@@ -1,6 +1,7 @@
 The '''Forbidden Artifact''' is a type of [[Artifact]] associated with dark magic and forbidden knowledge. Research category 1.
 
 {{Infobox
+| image      = Cracked Wisp Shell.png
 | type       = Item
 | id         = 2431
 | stack      = 64

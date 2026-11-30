@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Void Metal Boots.png
 | type = Armor
 | id = 2461
 | armor = 3
@@ -16,11 +17,11 @@ The '''Void Metal Boots''' are foot armor made from void metal.
 === Crafting ===
 Requires the research [[List of research#Void Ingot|Void Ingot]].
 {{Crafting
-|A1=[[Void Ingot]]
-|C1=[[Void Ingot]]
-|A2=[[Void Ingot]]
-|C2=[[Void Ingot]]
-|Output=[[Void Metal Boots]]
+|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Void Metal Boots|icon=Void Metal Boots.png}}
 }}
 <!-- generated:recipes end -->
 

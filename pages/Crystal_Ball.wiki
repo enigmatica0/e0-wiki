@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Crystal Ball.png
 | type       = Item
 | stack      = 1
 | made       = Infuser
@@ -10,16 +11,16 @@ The '''Crystal Ball''' is a magical artifact used for learning and viewing [[Sea
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[Runic Essence: Air]]
-|B1=[[Runic Essence: Magic]]
-|C1=[[Runic Essence: Water]]
-|A2=[[Runic Essence: Earth]]
-|B2=[[Vis Detector]]
-|C2=[[Runic Essence: Fire]]
-|A3=[[mcw:Gold Ingot|Gold Ingot]]
-|B3=[[Runic Essence: Dark]]
-|C3=[[mcw:Gold Ingot|Gold Ingot]]
-|Output=[[Crystal Ball]]
+|A1={{Slot|Runic Essence: Air|icon=Runic Essence- Air.png}}
+|B1={{Slot|Runic Essence: Magic|icon=Runic Essence- Magic.png}}
+|C1={{Slot|Runic Essence: Water|icon=Runic Essence- Water.png}}
+|A2={{Slot|Runic Essence: Earth|icon=Runic Essence- Earth.png}}
+|B2={{Slot|Vis Detector|icon=Vis Detector.png}}
+|C2={{Slot|Runic Essence: Fire|icon=Runic Essence- Fire.png}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Runic Essence: Dark|icon=Runic Essence- Dark.png}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|Output={{Slot|Crystal Ball|icon=Crystal Ball.png}}
 }}
 <!-- generated:recipes end -->
 

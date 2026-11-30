@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Stabilized Singularity.png
 | type       = Item
 | id         = 2401:1
 }}
@@ -9,7 +10,7 @@ The '''Stabilized Singularity''' is a [[Machine Upgrades|machine upgrade]] that 
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Stabilized Singularity|Stabilized Singularity]].
-Made in the [[Thaumic Infuser]] from [[mcw:Stone Slab|Stone Slab]], [[Arcane Singularity]], [[Earthen Crystal]], costing 50 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, costing 50 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

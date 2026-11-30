@@ -12,15 +12,15 @@ The '''Thaumic Duplicator''' is a machine that duplicates items using [[Crucible
 === Crafting ===
 Requires the research [[List of research#Thaumic Duplicator|Thaumic Duplicator]].
 {{Crafting
-|A1=[[mcw:Gold Ingot|Gold Ingot]]
-|B1=[[Animated Piston]]
-|C1=[[mcw:Gold Ingot|Gold Ingot]]
-|A2=[[Enchanted Wood]]
-|C2=[[Enchanted Wood]]
-|A3=[[mcw:Gold Ingot|Gold Ingot]]
-|B3=[[Animated Piston]]
-|C3=[[mcw:Gold Ingot|Gold Ingot]]
-|Output=[[Thaumic Duplicator]]
+|A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B1={{Slot|Animated Piston|icon=Animated Piston.png}}
+|C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Animated Piston|icon=Animated Piston.png}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|Output={{Slot|Thaumic Duplicator}}
 }}
 <!-- generated:recipes end -->
 

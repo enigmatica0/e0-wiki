@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Concentrated Evil.png
 | type       = Item
 | id         = 2401:3
 }}
@@ -9,7 +10,7 @@ The '''Concentrated Evil''' is a [[Machine Upgrades|machine upgrade]] associated
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Concentrated Evil|Concentrated Evil]].
-Made in the [[Dark Infuser]] from [[mcw:Stone Slab|Stone Slab]], [[mcw:Soul Sand|Soul Sand]], [[Tainted Crystal]], costing 75 [[vis]].
+Made in the [[Dark Infuser]] from {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, costing 75 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

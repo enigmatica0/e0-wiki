@@ -1,6 +1,7 @@
 The '''Taintweed''' is a poisonous plant that grows on [[Taint]] blocks in corrupted areas. It is non-luminous and drops artifacts when broken.
 
 {{Infobox
+| image      = Taintweed.png
 | type       = Block / Item
 | id         = Block 249 (metadata 4), Item 2405 (metadata 4)
 | hardness   = 0.0

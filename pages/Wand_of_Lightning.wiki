@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Wand of Lightning.png
 | type       = Weapon
 | durability = 100
 | made       = Infuser
@@ -9,7 +10,7 @@ The '''Wand of Lightning''' is a wand that fires lightning bolts at targets up t
 == Obtaining ==
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[Enchanted Wood]], costing 75 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, costing 75 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

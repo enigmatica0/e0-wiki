@@ -20,6 +20,13 @@ DIFFICULTY = ["Trivial", "Easy", "Moderate", "Hard", "Tricky", "Tortuous"]
 BEGIN, END = "<!-- generated:recipes begin -->", "<!-- generated:recipes end -->"
 PROJECTS = {r["index"]: r for r in D["research"]}
 VANILLA = set(D.get("vanilla_names", []))
+FILES = Path(__file__).resolve().parent.parent / "files"
+
+
+def icon_file(name):
+    """Wiki file name of an item's icon or block render, or None. ':' is not allowed in file names."""
+    fn = name.replace(":", "-").replace("/", "-") + ".png"
+    return fn if (FILES / fn).exists() else None
 
 
 def name(s):
@@ -30,14 +37,41 @@ def name(s):
 
 
 def link(s, count=True):
+    """Inline item reference with icon, for lists and prose."""
     if not isinstance(s, dict):
         return str(s)
-    t = f"[[mcw:{name(s)}|{name(s)}]]" if name(s) in VANILLA else f"[[{name(s)}]]"
-    if s.get("anymeta") and name(s) in ("Wool", "Dye", "Wooden Planks", "Wood", "Sapling", "Leaves"):
+    n = name(s)
+    if n in VANILLA:
+        ic = icon_file("MC " + n)
+        t = f"{{{{Item|mcw:{n}|{n}|icon={ic}|size=24px}}}}" if ic else f"[[mcw:{n}|{n}]]"
+    else:
+        ic = icon_file(n)
+        t = f"{{{{Item|{n}|icon={ic}|size=24px}}}}" if ic else f"[[{n}]]"
+    if s.get("anymeta") and n in ("Wool", "Dye", "Wooden Planks", "Wood", "Sapling", "Leaves"):
         t += " (any)"
     if count and s.get("count", 1) > 1:
         t += f" ×{s['count']}"
     return t
+
+
+def slot(s):
+    """Crafting grid cell."""
+    if not isinstance(s, dict):
+        return str(s)
+    n = name(s)
+    parts = [n]
+    if n in VANILLA:
+        parts.append(f"link=mcw:{n}")
+        ic = icon_file("MC " + n)
+        if ic:
+            parts.append(f"icon={ic}")
+    else:
+        ic = icon_file(n)
+        if ic:
+            parts.append(f"icon={ic}")
+    if s.get("count", 1) > 1:
+        parts.append(f"n={s['count']}")
+    return "{{Slot|" + "|".join(parts) + "}}"
 
 
 def page_path(title):
@@ -48,7 +82,7 @@ def grid(rec):
     res = rec["result"]
     out = ["{{Crafting"]
     if rec.get("shapeless"):
-        cells = [link(x) for x in rec["ingredients"]]
+        cells = [slot(x) for x in rec["ingredients"]]
         for i, c in enumerate(cells):
             out.append(f"|{'ABC'[i % 3]}{i // 3 + 1}={c}")
         out.append("|shapeless=1")
@@ -56,10 +90,8 @@ def grid(rec):
         for r, row in enumerate(rec["pattern"]):
             for c, ch in enumerate(row):
                 if ch != " " and ch in rec["key"]:
-                    out.append(f"|{'ABC'[c]}{r + 1}={link(rec['key'][ch], count=False)}")
-    out.append(f"|Output={link(res, count=False)}")
-    if res.get("count", 1) > 1:
-        out.append(f"|Amount={res['count']}")
+                    out.append(f"|{'ABC'[c]}{r + 1}={slot(rec['key'][ch])}")
+    out.append(f"|Output={slot(res)}")
     return "".join(out[:1]) + "\n" + "\n".join(out[1:]) + "\n}}"
 
 

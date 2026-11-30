@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Inert Carpet.png
 | type = Item
 | id = 2486
 | stack = 1
@@ -15,16 +16,16 @@ The '''Inert Carpet''' is a non-functional variant of the [[Flying Carpet]]. It 
 === Crafting ===
 Requires the research [[List of research#Inert Carpet|Inert Carpet]].
 {{Crafting
-|A1=[[mcw:Gold Ingot|Gold Ingot]]
-|B1=[[Enchanted Fabric]]
-|C1=[[mcw:Gold Ingot|Gold Ingot]]
-|A2=[[Enchanted Fabric]]
-|B2=[[Enchanted Fabric]]
-|C2=[[Enchanted Fabric]]
-|A3=[[mcw:Gold Ingot|Gold Ingot]]
-|B3=[[Enchanted Fabric]]
-|C3=[[mcw:Gold Ingot|Gold Ingot]]
-|Output=[[Inert Carpet]]
+|A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B1={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png}}
+|C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|A2={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png}}
+|B2={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png}}
+|C2={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|Output={{Slot|Inert Carpet|icon=Inert Carpet.png}}
 }}
 <!-- generated:recipes end -->
 

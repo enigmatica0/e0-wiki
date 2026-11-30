@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Void Metal Chestplate.png
 | type = Armor
 | id = 2459
 | armor = 8
@@ -16,15 +17,15 @@ The '''Void Metal Chestplate''' is a chestplate made from void metal.
 === Crafting ===
 Requires the research [[List of research#Void Ingot|Void Ingot]].
 {{Crafting
-|A1=[[Void Ingot]]
-|C1=[[Void Ingot]]
-|A2=[[Void Ingot]]
-|B2=[[Void Ingot]]
-|C2=[[Void Ingot]]
-|A3=[[Void Ingot]]
-|B3=[[Void Ingot]]
-|C3=[[Void Ingot]]
-|Output=[[Void Metal Chestplate]]
+|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Void Metal Chestplate|icon=Void Metal Chestplate.png}}
 }}
 <!-- generated:recipes end -->
 

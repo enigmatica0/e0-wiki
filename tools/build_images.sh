@@ -1,0 +1,18 @@
+#!/bin/sh
+# Rebuild all images and image-related wiki content.
+#   TC_ZIP_DIR: directory with the extracted original ThaumCraft2.1.6d.zip (thaumcraft/resources/...)
+#   TC_SRC:     decompiled port source root (common/, client/)
+#   PY:         python with Pillow
+set -e
+cd "$(dirname "$0")/.."
+: "${TC_ZIP_DIR:?}" "${TC_SRC:?}" "${PY:=python3}"
+mkdir -p files pages/MediaWiki
+TC_SRC="$TC_SRC" "$PY" tools/extract_icons.py "$TC_ZIP_DIR" files
+"$PY" tools/render_blocks.py "$TC_ZIP_DIR" models files 128
+# viewer data: models page + textures as File:TC2 <name>
+{ cat files/blockmodels.json; echo; } > pages/MediaWiki/BlockModels.json.wiki
+for t in $("$PY" -c 'import json;print(" ".join(json.load(open("files/textures.json"))))'); do
+  cp "$TC_ZIP_DIR/thaumcraft/resources/$t" "files/TC2 $t"
+done
+rm -f files/blockmodels.json files/textures.json files/icons.json
+"$PY" tools/add_images.py

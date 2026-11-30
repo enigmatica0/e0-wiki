@@ -12,16 +12,16 @@ The '''Thaumic Generator''' is a machine that converts [[Vis]] into Buildcraft a
 === Crafting ===
 Requires the research [[List of research#Thaumic Generator|Thaumic Generator]].
 {{Crafting
-|A1=[[mcw:Glass Pane|Glass Pane]]
-|B1=[[Enchanted Wood]]
-|C1=[[mcw:Glass Pane|Glass Pane]]
-|A2=[[Enchanted Wood]]
-|B2=[[Stabilized Singularity]]
-|C2=[[Enchanted Wood]]
-|A3=[[mcw:Glass Pane|Glass Pane]]
-|B3=[[Enchanted Wood]]
-|C3=[[mcw:Glass Pane|Glass Pane]]
-|Output=[[Thaumic Generator]]
+|A1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B2={{Slot|Stabilized Singularity|icon=Stabilized Singularity.png}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|Output={{Slot|Thaumic Generator}}
 }}
 <!-- generated:recipes end -->
 

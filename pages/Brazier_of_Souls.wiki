@@ -18,14 +18,14 @@ The '''Brazier of Souls''' is a magical apparatus that burns fuel and transfers 
 === Crafting ===
 Requires the research [[List of research#Brazier of Souls|Brazier of Souls]].
 {{Crafting
-|A1=[[Void Ingot]]
-|B1=[[Soul Fragment]]
-|C1=[[Void Ingot]]
-|A2=[[Void Ingot]]
-|B2=[[Extract of Warmest Fire]]
-|C2=[[Void Ingot]]
-|B3=[[Void Ingot]]
-|Output=[[Brazier of Souls]]
+|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B1={{Slot|Soul Fragment|icon=Soul Fragment.png}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B2={{Slot|Extract of Warmest Fire|icon=Extract of Warmest Fire.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Brazier of Souls}}
 }}
 <!-- generated:recipes end -->
 

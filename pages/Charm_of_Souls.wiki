@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Charm of Souls.png
 | type       = Charm
 | durability = 51
 | made       = Infuser
@@ -10,7 +11,7 @@ The '''Charm of Souls''' is a charm that absorbs experience orbs when carried.
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Charm of Souls|Charm of Souls]].
-Made in the [[Dark Infuser]] from [[Extract of Foulest Taint]], [[Soul Fragment]], costing 150 [[vis]].
+Made in the [[Dark Infuser]] from {{Item|Extract of Foulest Taint|icon=Extract of Foulest Taint.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}}, costing 150 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

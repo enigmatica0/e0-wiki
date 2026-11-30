@@ -12,16 +12,16 @@ The '''Dark Infuser''' is a variant of the [[Thaumic Infuser]] that processes on
 === Crafting ===
 Requires the research [[List of research#Dark Infuser|Dark Infuser]].
 {{Crafting
-|A1=[[mcw:Obsidian|Obsidian]]
-|B1=[[mcw:Stone Slab|Stone Slab]]
-|C1=[[mcw:Obsidian|Obsidian]]
-|A2=[[mcw:Iron Ingot|Iron Ingot]]
-|B2=[[Tainted Crystal]]
-|C2=[[mcw:Iron Ingot|Iron Ingot]]
-|A3=[[mcw:Obsidian|Obsidian]]
-|B3=[[mcw:Obsidian|Obsidian]]
-|C3=[[mcw:Obsidian|Obsidian]]
-|Output=[[Dark Infuser]]
+|A1={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
+|B1={{Slot|Stone Slab|link=mcw:Stone Slab|icon=MC Stone Slab.png}}
+|C1={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
+|A2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
+|B3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
+|C3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
+|Output={{Slot|Dark Infuser}}
 }}
 <!-- generated:recipes end -->
 

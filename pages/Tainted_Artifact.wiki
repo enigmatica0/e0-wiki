@@ -1,6 +1,7 @@
 The '''Tainted Artifact''' is a type of [[Artifact]] associated with the [[Taint]] and corruption. Research category 2.
 
 {{Infobox
+| image      = Intact Taintspore Pod.png
 | type       = Item
 | id         = 2432
 | stack      = 64

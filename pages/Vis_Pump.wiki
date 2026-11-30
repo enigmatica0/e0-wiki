@@ -12,16 +12,16 @@ The '''Vis Pump''' is a directional transport block that actively draws [[Vis]] 
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[Enchanted Wood]]
-|B1=[[Aqueous Crystal]]
-|C1=[[Enchanted Wood]]
-|A2=[[Enchanted Wood]]
-|B2=[[Vis Conduit]]
-|C2=[[Enchanted Wood]]
-|A3=[[Enchanted Wood]]
-|B3=[[Arcane Bellows]]
-|C3=[[Enchanted Wood]]
-|Output=[[Vis Pump]]
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B2={{Slot|Vis Conduit}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Arcane Bellows}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Vis Pump}}
 }}
 <!-- generated:recipes end -->
 

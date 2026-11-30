@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Wand of Fire.png
 | type       = Weapon/Tool
 | durability = 1000
 | made       = Infuser
@@ -9,7 +10,7 @@ The '''Wand of Fire''' is a wand that fires a stream of fire while held.
 == Obtaining ==
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[Enchanted Wood]], costing 75 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, costing 75 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

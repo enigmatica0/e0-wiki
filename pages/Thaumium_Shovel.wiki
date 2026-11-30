@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Thaumium Shovel.png
 | type       = Tool
 | durability = 400
 | damage     = 2
@@ -12,10 +13,10 @@ The '''Thaumium Shovel''' is a tool made from [[Thaumium Ingot]]. It has harvest
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[Thaumium Ingot]]
-|A2=[[mcw:Stick|Stick]]
-|A3=[[mcw:Stick|Stick]]
-|Output=[[Thaumium Shovel]]
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|A3={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|Output={{Slot|Thaumium Shovel|icon=Thaumium Shovel.png}}
 }}
 <!-- generated:recipes end -->
 

@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Wand of Bone.png
 | type       = Tool/Weapon
 | durability = 25
 | made       = Infuser
@@ -10,7 +11,7 @@ The '''Wand of Bone''' is a wand that summons skeleton allies.
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Wand of Bone|Wand of Bone]].
-Made in the [[Dark Infuser]] from [[Tainted Crystal]], [[mcw:Bone|Bone]], costing 75 [[vis]].
+Made in the [[Dark Infuser]] from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, costing 75 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

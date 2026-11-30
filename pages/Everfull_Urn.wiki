@@ -17,7 +17,7 @@ The '''Everfull Urn''' is a decorative block that emits rising water particles a
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Everfull Urn|Everfull Urn]].
-Made in the [[Thaumic Infuser]] from [[Aqueous Crystal]], [[mcw:Water Bucket|Water Bucket]], [[mcw:Water Bucket|Water Bucket]], [[mcw:Brick|Brick]], [[mcw:Brick|Brick]], [[mcw:Brick|Brick]], costing 25 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Water Bucket|Water Bucket|icon=MC Water Bucket.png|size=24px}}, {{Item|mcw:Water Bucket|Water Bucket|icon=MC Water Bucket.png|size=24px}}, {{Item|mcw:Brick|Brick|icon=MC Brick.png|size=24px}}, {{Item|mcw:Brick|Brick|icon=MC Brick.png|size=24px}}, {{Item|mcw:Brick|Brick|icon=MC Brick.png|size=24px}}, costing 25 [[vis]].
 <!-- generated:recipes end -->
 
 == Mechanics ==

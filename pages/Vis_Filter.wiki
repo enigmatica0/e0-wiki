@@ -12,16 +12,16 @@ The '''Vis Filter''' is a [[Vis]] transport block that actively draws [[Taint]] 
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[Enchanted Wood]]
-|B1=[[mcw:Iron Ingot|Iron Ingot]]
-|C1=[[Enchanted Wood]]
-|A2=[[Vis Conduit]]
-|B2=[[Alumentum]]
-|C2=[[Vis Conduit]]
-|A3=[[Enchanted Wood]]
-|B3=[[mcw:Iron Ingot|Iron Ingot]]
-|C3=[[Enchanted Wood]]
-|Output=[[Vis Filter]]
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A2={{Slot|Vis Conduit}}
+|B2={{Slot|Alumentum|icon=Alumentum.png}}
+|C2={{Slot|Vis Conduit}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Vis Filter}}
 }}
 <!-- generated:recipes end -->
 

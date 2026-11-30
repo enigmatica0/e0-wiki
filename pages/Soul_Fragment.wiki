@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Soul Fragment.png
 | type       = Item
 | stack      = Yes
 | made       = Crucible
@@ -10,7 +11,7 @@ The '''Soul Fragment''' is an alchemical component extracted from entities and u
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Dark Infuser]] from [[mcw:Soul Sand|Soul Sand]], [[mcw:Soul Sand|Soul Sand]], [[mcw:Soul Sand|Soul Sand]], [[mcw:Soul Sand|Soul Sand]], [[mcw:Soul Sand|Soul Sand]], costing 60 [[vis]].
+Made in the [[Dark Infuser]] from {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, costing 60 [[vis]].
 <!-- generated:recipes end -->
 
 === Crucible ===

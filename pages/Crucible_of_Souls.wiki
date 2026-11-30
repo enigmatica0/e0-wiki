@@ -12,7 +12,7 @@ The '''Crucible of Souls''' is a specialized crucible that extracts essence from
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Crucible of Souls|Crucible of Souls]].
-Made in the [[Dark Infuser]] from [[Crucible]], [[mcw:Bone|Bone]], [[mcw:Rotten Flesh|Rotten Flesh]], [[mcw:Ghast Tear|Ghast Tear]], [[Soul Fragment]], costing 50 [[vis]].
+Made in the [[Dark Infuser]] from [[Crucible]], {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}, {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}}, costing 50 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

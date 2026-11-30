@@ -1,7 +1,7 @@
 <includeonly>{| class="wikitable infobox" style="float:right; clear:right; margin:0 0 1em 1em; width:22em; font-size:90%;"
 ! colspan="2" style="font-size:120%;" | {{{title|{{PAGENAME}}}}}
 {{#if:{{{image|}}}|{{!}}-
-{{!}} colspan="2" style="text-align:center;" {{!}} [[File:{{{image}}}|150px]]}}
+{{!}} colspan="2" class="tc2-infobox-image" data-block="{{{title|{{PAGENAME}}}}}" {{!}} [[File:{{{image}}}|{{{imagesize|128px}}}|{{{title|{{PAGENAME}}}}}]]}}
 {{#if:{{{type|}}}|{{!}}-
 ! Type
 {{!}} {{{type}}}}}

@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Elemental Crusher.png
 | type       = Tool/Weapon
 | made       = Infuser
 }}
@@ -9,7 +10,7 @@ The '''Elemental Crusher''' is a hammer that mines stone and ores efficiently an
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Elemental Crusher|Elemental Crusher]].
-Made in the [[Thaumic Infuser]] from [[Void Crusher]], [[Pickaxe of the Core]], [[Shovel of Renewal]], [[Extract of Deepest Earth]], [[Extract of Warmest Fire]], costing 500 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Void Crusher|icon=Void Crusher.png|size=24px}}, {{Item|Pickaxe of the Core|icon=Pickaxe of the Core.png|size=24px}}, {{Item|Shovel of Renewal|icon=Shovel of Renewal.png|size=24px}}, {{Item|Extract of Deepest Earth|icon=Extract of Deepest Earth.png|size=24px}}, {{Item|Extract of Warmest Fire|icon=Extract of Warmest Fire.png|size=24px}}, costing 500 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

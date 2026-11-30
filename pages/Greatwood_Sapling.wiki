@@ -1,6 +1,7 @@
 The '''Greatwood Sapling''' is a young tree seedling that grows into a large [[Greatwood Log|Greatwood]] tree when conditions are right. It generates naturally in areas with high [[Vis]] aura and can be planted and grown by players.
 
 {{Infobox
+| image      = Greatwood Sapling.png
 | type       = Block / Item
 | id         = Block 249 (metadata 3), Item 2405 (metadata 3)
 | hardness   = 0.0

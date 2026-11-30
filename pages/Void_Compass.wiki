@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Void Compass.png
 | type = Item
 | id = 2483
 | stack = 1

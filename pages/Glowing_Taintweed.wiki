@@ -1,6 +1,7 @@
 The '''Glowing Taintweed''' is a luminescent poisonous plant that grows on [[Taint]] blocks. Unlike regular Taintweed, it emits light and indicates heavily corrupted areas.
 
 {{Infobox
+| image      = Glowing Taintweed.png
 | type       = Block / Item
 | id         = Block 249 (metadata 2), Item 2405 (metadata 2)
 | hardness   = 0.0

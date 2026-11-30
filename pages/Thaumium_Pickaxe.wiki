@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Thaumium Pickaxe.png
 | type       = Tool
 | durability = 400
 | damage     = 2
@@ -12,12 +13,12 @@ The '''Thaumium Pickaxe''' is a tool made from [[Thaumium Ingot]]. It is as effe
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[Thaumium Ingot]]
-|B1=[[Thaumium Ingot]]
-|C1=[[Thaumium Ingot]]
-|B2=[[mcw:Stick|Stick]]
-|B3=[[mcw:Stick|Stick]]
-|Output=[[Thaumium Pickaxe]]
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B2={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|B3={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|Output={{Slot|Thaumium Pickaxe|icon=Thaumium Pickaxe.png}}
 }}
 <!-- generated:recipes end -->
 

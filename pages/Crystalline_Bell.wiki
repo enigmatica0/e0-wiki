@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Crystalline Bell.png
 | type       = Item
 | durability = 100
 | made       = Infuser
@@ -10,7 +11,7 @@ The '''Crystalline Bell''' is a tool used for harvesting [[Crystals]] from cryst
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Crystalline Bell|Crystalline Bell]].
-Made in the [[Thaumic Infuser]] from [[mcw:Glass|Glass]], [[mcw:Diamond|Diamond]], costing 150 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Diamond|Diamond|icon=MC Diamond.png|size=24px}}, costing 150 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

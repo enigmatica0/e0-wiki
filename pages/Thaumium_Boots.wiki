@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Thaumium Boots.png
 | type       = Armor
 | armor      = 2
 | durability = 25
@@ -12,11 +13,11 @@ The '''Thaumium Boots''' are footwear made from [[Thaumium Ingot]].
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[Thaumium Ingot]]
-|C1=[[Thaumium Ingot]]
-|A2=[[Thaumium Ingot]]
-|C2=[[Thaumium Ingot]]
-|Output=[[Thaumium Boots]]
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|Output={{Slot|Thaumium Boots|icon=Thaumium Boots.png}}
 }}
 <!-- generated:recipes end -->
 

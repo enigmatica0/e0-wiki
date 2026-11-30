@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Pickaxe of the Core.png
 | type       = Tool
 | durability = 400
 | made       = Infuser
@@ -11,12 +12,12 @@ The '''Pickaxe of the Core''' is a pickaxe crafted from [[Thaumium Ingot|Thaumiu
 === Crafting ===
 Requires the research [[List of research#Pickaxe of the Core|Pickaxe of the Core]].
 {{Crafting
-|A1=[[Fiery Crystal]]
-|B1=[[Fiery Crystal]]
-|C1=[[Fiery Crystal]]
-|B2=[[Thaumium Pickaxe]]
-|B3=[[Enchanted Wood]]
-|Output=[[Pickaxe of the Core]]
+|A1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|B1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|C1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|B2={{Slot|Thaumium Pickaxe|icon=Thaumium Pickaxe.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Pickaxe of the Core|icon=Pickaxe of the Core.png}}
 }}
 <!-- generated:recipes end -->
 

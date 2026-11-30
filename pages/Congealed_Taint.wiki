@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Congealed Taint.png
 | type       = Item
 | stack      = Yes
 | made       = Crucible

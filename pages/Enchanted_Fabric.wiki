@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Enchanted Fabric.png
 | type       = Item
 | stack      = Yes
 }}
@@ -9,15 +10,15 @@ The '''Enchanted Fabric''' is a magically-treated cloth material used in alchemi
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from [[Vis Crystal]], [[mcw:String|String]], [[mcw:Wool|Wool]] (any), costing 25 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[mcw:String|String]], [[mcw:Wool|Wool]] (any), costing 25 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Aqueous Crystal]], [[mcw:String|String]], [[mcw:Wool|Wool]] (any), costing 25 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Earthen Crystal]], [[mcw:String|String]], [[mcw:Wool|Wool]] (any), costing 25 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[mcw:String|String]], [[mcw:Wool|Wool]] (any), costing 25 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
 <!-- generated:recipes end -->
 
 Enchanted Fabric is created by infusing cloth with magical essence or by extracting it from magical sources.

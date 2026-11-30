@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Charm of Cleansing.png
 | type       = Charm
 | durability = 50
 | made       = Infuser
@@ -10,7 +11,7 @@ The '''Charm of Cleansing''' is a charm that removes harmful potion effects from
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Charm of Cleansing|Charm of Cleansing]].
-Made in the [[Thaumic Infuser]] from [[mcw:Iron Ingot|Iron Ingot]], [[Cinderpearl Pod]], costing 100 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, {{Item|Cinderpearl Pod|icon=Cinderpearl Pod.png|size=24px}}, costing 100 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

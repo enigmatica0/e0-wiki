@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Arcane Focus.png
 | type       = Item / Tool
 | durability = 2500
 | stack      = No (1)
@@ -10,12 +11,12 @@ An '''Arcane Focus''' is a tool used in the [[Arcane Bore]] to control its minin
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|B1=[[mcw:Iron Ingot|Iron Ingot]]
-|A2=[[mcw:Iron Ingot|Iron Ingot]]
-|B2=[[Vis Crystal]]
-|C2=[[mcw:Iron Ingot|Iron Ingot]]
-|B3=[[mcw:Iron Ingot|Iron Ingot]]
-|Output=[[Arcane Focus]]
+|B1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|Output={{Slot|Arcane Focus|icon=Arcane Focus.png}}
 }}
 <!-- generated:recipes end -->
 

@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Hoe of the Mystic.png
 | type       = Tool
 | durability = 400
 | made       = Infuser
@@ -11,11 +12,11 @@ The '''Hoe of the Mystic''' is a hoe crafted from [[Thaumium Ingot|Thaumium]] th
 === Crafting ===
 Requires the research [[List of research#Hoe of the Mystic|Hoe of the Mystic]].
 {{Crafting
-|A1=[[Vis Crystal]]
-|B1=[[Vis Crystal]]
-|B2=[[Thaumium Hoe]]
-|B3=[[Enchanted Wood]]
-|Output=[[Hoe of the Mystic]]
+|A1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|B2={{Slot|Thaumium Hoe|icon=Thaumium Hoe.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Hoe of the Mystic|icon=Hoe of the Mystic.png}}
 }}
 <!-- generated:recipes end -->
 

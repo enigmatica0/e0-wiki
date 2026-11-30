@@ -13,16 +13,16 @@ The '''Traveling Trunk''' is a mob entity that carries items, follows the player
 === Crafting ===
 Requires the research [[List of research#Traveling Trunk|Traveling Trunk]].
 {{Crafting
-|A1=[[Enchanted Wood]]
-|B1=[[Enchanted Wood]]
-|C1=[[Enchanted Wood]]
-|A2=[[Enchanted Wood]]
-|B2=[[Soul Fragment]]
-|C2=[[Enchanted Wood]]
-|A3=[[Enchanted Wood]]
-|B3=[[Enchanted Wood]]
-|C3=[[Enchanted Wood]]
-|Output=[[Traveling Trunk]]
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B2={{Slot|Soul Fragment|icon=Soul Fragment.png}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Traveling Trunk}}
 }}
 <!-- generated:recipes end -->
 

@@ -13,7 +13,7 @@ The '''Totem of Dawn''' is a magical wooden block that generates white aura wisp
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Totem of Dawn|Totem of Dawn]].
-Made in the [[Thaumic Infuser]] from [[Nitor]], [[Silverwood Log]], [[Vis Crystal]], costing 50 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Nitor|icon=Nitor.png|size=24px}}, [[Silverwood Log]], {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, costing 50 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

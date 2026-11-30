@@ -13,16 +13,16 @@ The '''Vis Purifier''' is a [[Vis]] transport block that continuously removes [[
 === Crafting ===
 Requires the research [[List of research#Vis Purifier|Vis Purifier]].
 {{Crafting
-|A1=[[mcw:Gold Ingot|Gold Ingot]]
-|B1=[[Enchanted Silverwood]]
-|C1=[[mcw:Gold Ingot|Gold Ingot]]
-|A2=[[Silverwood Log]]
-|B2=[[Enchanted Silverwood]]
-|C2=[[Silverwood Log]]
-|A3=[[mcw:Gold Ingot|Gold Ingot]]
-|B3=[[Enchanted Silverwood]]
-|C3=[[mcw:Gold Ingot|Gold Ingot]]
-|Output=[[Vis Purifier]]
+|A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B1={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png}}
+|C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|A2={{Slot|Silverwood Log}}
+|B2={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png}}
+|C2={{Slot|Silverwood Log}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|Output={{Slot|Vis Purifier}}
 }}
 <!-- generated:recipes end -->
 

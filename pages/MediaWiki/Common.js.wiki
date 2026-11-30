@@ -1,0 +1,167 @@
+/* Interactive 3D block viewer.
+ *
+ * Models: MediaWiki:BlockModels.json (generated from models/*.json by tools/render_blocks.py;
+ * format documented there). Textures: File:TC2 <sheet name> (e.g. File:TC2 blocks.png).
+ * Hooks:
+ *  - an infobox image cell with data-block="Name" gets a "3D" toggle if a model exists;
+ *  - <div class="tc2-block3d" data-block="Name"></div> (Template:Block3D) renders directly.
+ */
+( function () {
+	var THREE_URL = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+	var ORBIT_URL = 'https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js';
+	var modelsPromise, threePromise, textureCache = {};
+
+	function loadModels() {
+		if ( !modelsPromise ) {
+			modelsPromise = $.getJSON( mw.util.getUrl( 'MediaWiki:BlockModels.json', { action: 'raw', ctype: 'application/json' } ) );
+		}
+		return modelsPromise;
+	}
+	function loadThree() {
+		if ( !threePromise ) {
+			threePromise = $.getScript( THREE_URL ).then( function () { return $.getScript( ORBIT_URL ); } );
+		}
+		return threePromise;
+	}
+	function texture( file ) {
+		if ( !textureCache[ file ] ) {
+			var url = mw.util.getUrl( 'Special:FilePath/TC2 ' + file );
+			textureCache[ file ] = new Promise( function ( resolve ) {
+				new THREE.TextureLoader().load( url, function ( t ) {
+					t.magFilter = THREE.NearestFilter;
+					t.minFilter = THREE.NearestFilter;
+					t.flipY = false;
+					resolve( t );
+				} );
+			} );
+		}
+		return textureCache[ file ];
+	}
+
+	var SHADE = { up: 1.0, down: 0.5, north: 0.8, south: 0.8, west: 0.6, east: 0.6 };
+	function quad( f, t, face ) {
+		var x1 = f[ 0 ], y1 = f[ 1 ], z1 = f[ 2 ], x2 = t[ 0 ], y2 = t[ 1 ], z2 = t[ 2 ];
+		return {
+			up: [ [ x1, y2, z1 ], [ x2, y2, z1 ], [ x2, y2, z2 ], [ x1, y2, z2 ] ],
+			down: [ [ x1, y1, z2 ], [ x2, y1, z2 ], [ x2, y1, z1 ], [ x1, y1, z1 ] ],
+			north: [ [ x2, y2, z1 ], [ x1, y2, z1 ], [ x1, y1, z1 ], [ x2, y1, z1 ] ],
+			south: [ [ x1, y2, z2 ], [ x2, y2, z2 ], [ x2, y1, z2 ], [ x1, y1, z2 ] ],
+			west: [ [ x1, y2, z1 ], [ x1, y2, z2 ], [ x1, y1, z2 ], [ x1, y1, z1 ] ],
+			east: [ [ x2, y2, z2 ], [ x2, y2, z1 ], [ x2, y1, z1 ], [ x2, y1, z2 ] ]
+		}[ face ];
+	}
+	// [file, u1, v1, u2, v2, texW, texH] in pixels
+	function atlasUV( face, f, t, ref ) {
+		var sheet = 'blocks.png', idx = ref;
+		if ( typeof ref === 'object' ) { sheet = ref.sheet + '.png'; idx = ref.index; }
+		var ox = idx % 16 * 16, oy = Math.floor( idx / 16 ) * 16;
+		var x1 = f[ 0 ], y1 = f[ 1 ], z1 = f[ 2 ], x2 = t[ 0 ], y2 = t[ 1 ], z2 = t[ 2 ];
+		var r = {
+			up: [ x1, z1, x2, z2 ], down: [ x1, 16 - z2, x2, 16 - z1 ],
+			north: [ 16 - x2, 16 - y2, 16 - x1, 16 - y1 ], south: [ x1, 16 - y2, x2, 16 - y1 ],
+			west: [ z1, 16 - y2, z2, 16 - y1 ], east: [ 16 - z2, 16 - y2, 16 - z1, 16 - y1 ]
+		}[ face ];
+		return [ sheet, ox + r[ 0 ], oy + r[ 1 ], ox + r[ 2 ], oy + r[ 3 ], 256, 256 ];
+	}
+	function modelUV( face, f, t, box ) {
+		var u = box.uv[ 0 ], v = box.uv[ 1 ];
+		var dx = Math.abs( t[ 0 ] - f[ 0 ] ), dy = Math.abs( t[ 1 ] - f[ 1 ] ), dz = Math.abs( t[ 2 ] - f[ 2 ] );
+		var r = {
+			up: [ u + dz, v, u + dz + dx, v + dz ],
+			down: [ u + dz + dx, v, u + dz + 2 * dx, v + dz ],
+			north: [ u + dz, v + dz, u + dz + dx, v + dz + dy ],
+			east: [ u, v + dz, u + dz, v + dz + dy ],
+			south: [ u + 2 * dz + dx, v + dz, u + 2 * dz + 2 * dx, v + dz + dy ],
+			west: [ u + dz + dx, v + dz, u + 2 * dz + dx, v + dz + dy ]
+		}[ face ];
+		var ts = box.texsize || [ 64, 32 ];
+		return [ box.texture, r[ 0 ], r[ 1 ], r[ 2 ], r[ 3 ], ts[ 0 ], ts[ 1 ] ];
+	}
+
+	function buildModel( model ) {
+		var group = new THREE.Group(), pending = [];
+		model.boxes.forEach( function ( box ) {
+			Object.keys( SHADE ).forEach( function ( face ) {
+				var src;
+				if ( box.faces ) {
+					if ( box.faces[ face ] === undefined || box.faces[ face ] === null ) { return; }
+					src = atlasUV( face, box.from, box.to, box.faces[ face ] );
+				} else {
+					src = modelUV( face, box.from, box.to, box );
+				}
+				var q = quad( box.from, box.to, face ), pos = [], uv = [];
+				var uvs = [ [ src[ 1 ], src[ 2 ] ], [ src[ 3 ], src[ 2 ] ], [ src[ 3 ], src[ 4 ] ], [ src[ 1 ], src[ 4 ] ] ];
+				[ 0, 1, 2, 0, 2, 3 ].forEach( function ( i ) {
+					pos.push( q[ i ][ 0 ] - 8, q[ i ][ 1 ] - 8, q[ i ][ 2 ] - 8 );
+					uv.push( uvs[ i ][ 0 ] / src[ 5 ], uvs[ i ][ 1 ] / src[ 6 ] );
+				} );
+				var g = new THREE.BufferGeometry();
+				g.setAttribute( 'position', new THREE.Float32BufferAttribute( pos, 3 ) );
+				g.setAttribute( 'uv', new THREE.Float32BufferAttribute( uv, 2 ) );
+				var s = box.shade === false ? 1 : SHADE[ face ];
+				pending.push( texture( src[ 0 ] ).then( function ( tex ) {
+					var m = new THREE.MeshBasicMaterial( {
+						map: tex, color: new THREE.Color( s, s, s ),
+						transparent: true, alphaTest: 0.1, side: THREE.DoubleSide
+					} );
+					group.add( new THREE.Mesh( g, m ) );
+				} ) );
+			} );
+		} );
+		return Promise.all( pending ).then( function () { return group; } );
+	}
+
+	function mountViewer( el, model ) {
+		var w = el.clientWidth || 240, h = el.clientHeight || 240;
+		var renderer = new THREE.WebGLRenderer( { antialias: true, alpha: true } );
+		renderer.setPixelRatio( window.devicePixelRatio || 1 );
+		renderer.setSize( w, h );
+		el.appendChild( renderer.domElement );
+		var scene = new THREE.Scene();
+		var cam = new THREE.PerspectiveCamera( 30, w / h, 1, 500 );
+		cam.position.set( 26, 22, 26 );
+		var controls = new THREE.OrbitControls( cam, renderer.domElement );
+		controls.enablePan = false;
+		controls.autoRotate = true;
+		controls.autoRotateSpeed = 2;
+		controls.minDistance = 20;
+		controls.maxDistance = 80;
+		renderer.domElement.addEventListener( 'pointerdown', function () { controls.autoRotate = false; } );
+		buildModel( model ).then( function ( g ) { scene.add( g ); } );
+		( function loop() {
+			if ( !document.body.contains( renderer.domElement ) ) { renderer.dispose(); return; }
+			controls.update();
+			renderer.render( scene, cam );
+			requestAnimationFrame( loop );
+		}() );
+	}
+
+	function init( $content ) {
+		var $cells = $content.find( '.tc2-infobox-image[data-block]' );
+		var $direct = $content.find( '.tc2-block3d[data-block]' );
+		if ( !$cells.length && !$direct.length ) { return; }
+		loadModels().then( function ( models ) {
+			$direct.each( function () {
+				var model = models[ this.getAttribute( 'data-block' ) ];
+				if ( model ) { var el = this; loadThree().then( function () { mountViewer( el, model ); } ); }
+			} );
+			$cells.each( function () {
+				var cell = this, model = models[ cell.getAttribute( 'data-block' ) ];
+				if ( !model ) { return; }
+				var $img = $( cell ).find( 'img' ).first().closest( 'a, span' );
+				var $box = $( '<div class="tc2-viewer"></div>' ).hide();
+				var $btn = $( '<button type="button" class="tc2-3d-toggle">View in 3D</button>' );
+				$btn.on( 'click', function () {
+					if ( $box.is( ':visible' ) ) {
+						$box.hide().empty(); $img.show(); $btn.text( 'View in 3D' );
+					} else {
+						$img.hide(); $box.show(); $btn.text( 'Show icon' );
+						loadThree().then( function () { mountViewer( $box[ 0 ], model ); } );
+					}
+				} );
+				$( cell ).append( $box, $btn );
+			} );
+		} );
+	}
+	mw.hook( 'wikipage.content' ).add( init );
+}() );

@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Wand of Reversal.png
 | type       = Tool
 | durability = 50
 | made       = Infuser
@@ -10,7 +11,7 @@ The '''Wand of Reversal''' is a wand that removes enchantments and upgrades from
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Wand of Reversal|Wand of Reversal]].
-Made in the [[Thaumic Infuser]] from [[Arcane Singularity]], [[Enchanted Wood]], costing 50 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, costing 50 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

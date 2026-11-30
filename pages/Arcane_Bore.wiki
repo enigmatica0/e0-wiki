@@ -11,16 +11,16 @@ The '''Arcane Bore''' is a mining machine powered by [[Arcane Singularity|arcane
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[mcw:Gold Ingot|Gold Ingot]]
-|B1=[[Enchanted Wood]]
-|C1=[[mcw:Gold Ingot|Gold Ingot]]
-|A2=[[Enchanted Wood]]
-|B2=[[Animated Piston]]
-|C2=[[Enchanted Wood]]
-|A3=[[mcw:Gold Ingot|Gold Ingot]]
-|B3=[[Enchanted Wood]]
-|C3=[[mcw:Gold Ingot|Gold Ingot]]
-|Output=[[Arcane Bore]]
+|A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B2={{Slot|Animated Piston|icon=Animated Piston.png}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|Output={{Slot|Arcane Bore}}
 }}
 <!-- generated:recipes end -->
 

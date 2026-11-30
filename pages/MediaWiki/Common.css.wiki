@@ -1,0 +1,18 @@
+/* Pixel art: keep textures sharp when scaled. */
+.infobox img, .tc2-item img, .tc2-grid img, .tc2-icon img { image-rendering: pixelated; image-rendering: crisp-edges; }
+
+/* Item links with icons */
+.tc2-item { white-space: nowrap; }
+.tc2-item img { vertical-align: middle; margin-right: 0.2em; }
+
+/* Crafting grid */
+table.tc2-grid { border-collapse: separate; border-spacing: 3px; background: #8b8b8b; border: 2px solid #373737; }
+table.tc2-grid td.tc2-slot { width: 40px; height: 40px; padding: 0; text-align: center; vertical-align: middle; background: #8b8b8b; border: 2px solid; border-color: #373737 #fff #fff #373737; font-size: 75%; line-height: 1.1; }
+table.tc2-grid td.tc2-arrow { background: none; border: none; font-size: 200%; color: #fff; padding: 0 0.3em; }
+table.tc2-grid td.tc2-out { width: 52px; height: 52px; }
+.tc2-slot .tc2-amount { position: relative; top: 10px; left: -6px; font-weight: bold; color: #fff; text-shadow: 1px 1px 0 #3f3f3f; font-size: 120%; }
+
+/* 3D viewer */
+.tc2-infobox-image { text-align: center; }
+.tc2-viewer, .tc2-block3d { width: 240px; height: 240px; margin: 0 auto; cursor: grab; }
+.tc2-3d-toggle { display: block; margin: 0.4em auto 0; font-size: 85%; padding: 0.2em 0.8em; cursor: pointer; }

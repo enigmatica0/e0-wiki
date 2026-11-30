@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Animated Piston.png
 | type       = Item
 | stack      = Yes
 }}
@@ -9,7 +10,7 @@ The '''Animated Piston''' is a component used in recipes involving moving parts.
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[mcw:Gold Ingot|Gold Ingot]], [[mcw:Piston|Piston]], costing 50 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, {{Item|mcw:Piston|Piston|icon=MC Piston.png|size=24px}}, costing 50 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

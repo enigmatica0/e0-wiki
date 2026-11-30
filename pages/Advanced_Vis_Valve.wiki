@@ -13,12 +13,12 @@ The '''Advanced Vis Valve''' is an upgraded [[Vis]] transport block with three r
 === Crafting ===
 Requires the research [[List of research#Advanced Vis Valve|Advanced Vis Valve]].
 {{Crafting
-|B1=[[Vis Crystal]]
-|A2=[[mcw:Gold Ingot|Gold Ingot]]
-|B2=[[Vis Valve]]
-|C2=[[mcw:Gold Ingot|Gold Ingot]]
-|B3=[[Tainted Crystal]]
-|Output=[[Advanced Vis Valve]]
+|B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|A2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B2={{Slot|Vis Valve}}
+|C2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|Output={{Slot|Advanced Vis Valve}}
 }}
 <!-- generated:recipes end -->
 

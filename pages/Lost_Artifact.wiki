@@ -1,6 +1,7 @@
 The '''Lost Artifact''' is a type of [[Artifact]] associated with ancient, lost civilizations. Research category 0.
 
 {{Infobox
+| image      = Ancient Pottery.png
 | type       = Item
 | id         = 2430
 | stack      = 64

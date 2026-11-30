@@ -17,16 +17,16 @@ The '''Void Chest''' is a large storage block with 72 inventory slots (stack lim
 === Crafting ===
 Requires the research [[List of research#Void Chest|Void Chest]].
 {{Crafting
-|A1=[[Void Ingot]]
-|B1=[[Eldritch Mechanism]]
-|C1=[[Void Ingot]]
-|A2=[[Void Ingot]]
-|B2=[[Portable Hole]]
-|C2=[[Void Ingot]]
-|A3=[[Void Ingot]]
-|B3=[[Void Ingot]]
-|C3=[[Void Ingot]]
-|Output=[[Void Chest]]
+|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B1={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B2={{Slot|Portable Hole|icon=Portable Hole.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Void Chest}}
 }}
 <!-- generated:recipes end -->
 

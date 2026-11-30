@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Thaumium Ingot.png
 | type       = Item
 | stack      = Yes
 | made       = Crucible
@@ -10,15 +11,15 @@ The '''Thaumium Ingot''' is an alchemical metal created through transmutation. I
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from [[Vis Crystal]], [[mcw:Iron Ingot|Iron Ingot]], costing 5 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[mcw:Iron Ingot|Iron Ingot]], costing 5 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Aqueous Crystal]], [[mcw:Iron Ingot|Iron Ingot]], costing 5 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Earthen Crystal]], [[mcw:Iron Ingot|Iron Ingot]], costing 5 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[mcw:Iron Ingot|Iron Ingot]], costing 5 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
 <!-- generated:recipes end -->
 
 === Crucible ===

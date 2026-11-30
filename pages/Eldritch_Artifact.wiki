@@ -1,6 +1,7 @@
 The '''Eldritch Artifact''' is a type of [[Artifact]] associated with void magic and alien objects. Research category 3.
 
 {{Infobox
+| image      = Disturbing Mirror.png
 | type       = Item
 | id         = 2433
 | stack      = 64
@@ -38,11 +39,11 @@ The Eldritch Mechanism variant (metadata 1) can also be crafted:
 ==== Crafting ====
 Requires the research [[List of research#Eldritch Mechanism|Eldritch Mechanism]].
 {{Crafting
-|B1=[[Void Ingot]]
-|A2=[[Void Ingot]]
-|C2=[[Void Ingot]]
-|B3=[[Void Ingot]]
-|Output=[[Eldritch Mechanism]]
+|B1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
 }}
 <!-- generated:recipes Eldritch Mechanism end -->
 

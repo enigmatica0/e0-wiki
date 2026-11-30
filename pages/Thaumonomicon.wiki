@@ -1,6 +1,7 @@
 The '''Thaumonomicon''' is a reference book that displays all discovered research projects when right-clicked.
 
 {{Infobox
+| image      = Thaumonomicon.png
 | type       = Item
 | id         = 2438
 | stack      = 1
@@ -12,25 +13,25 @@ The '''Thaumonomicon''' is a reference book that displays all discovered researc
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|B1=[[Discovery]]
-|A2=[[Discovery]]
-|B2=[[mcw:Book|Book]]
-|C2=[[Discovery]]
-|B3=[[Discovery]]
-|Output=[[Thaumonomicon]]
+|B1={{Slot|Discovery}}
+|A2={{Slot|Discovery}}
+|B2={{Slot|Book|link=mcw:Book|icon=MC Book.png}}
+|C2={{Slot|Discovery}}
+|B3={{Slot|Discovery}}
+|Output={{Slot|Thaumonomicon|icon=Thaumonomicon.png}}
 }}
 
 {{Crafting
-|A1=[[Fragment of Lost Knowledge]]
-|B1=[[Fragment of Lost Knowledge]]
-|C1=[[Fragment of Lost Knowledge]]
-|A2=[[Fragment of Lost Knowledge]]
-|B2=[[mcw:Book|Book]]
-|C2=[[Fragment of Lost Knowledge]]
-|A3=[[Fragment of Lost Knowledge]]
-|B3=[[Fragment of Lost Knowledge]]
-|C3=[[Fragment of Lost Knowledge]]
-|Output=[[Thaumonomicon]]
+|A1={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|B1={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|C1={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|A2={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|B2={{Slot|Book|link=mcw:Book|icon=MC Book.png}}
+|C2={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|A3={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|B3={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|C3={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|Output={{Slot|Thaumonomicon|icon=Thaumonomicon.png}}
 }}
 <!-- generated:recipes end -->
 

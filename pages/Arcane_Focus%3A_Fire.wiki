@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Arcane Focus- Fire.png
 | type       = Item / Tool
 | durability = 2000
 | stack      = No (1)
@@ -10,7 +11,7 @@ The '''Arcane Focus: Fire''' is a specialized [[Arcane Focus]] that consumes low
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Arcane Focus: Fire|Arcane Focus: Fire]].
-Made in the [[Thaumic Infuser]] from [[Arcane Focus]], [[Fiery Crystal]], costing 10 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, costing 10 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

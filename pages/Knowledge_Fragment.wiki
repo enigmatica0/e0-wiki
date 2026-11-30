@@ -1,6 +1,7 @@
 The '''Knowledge Fragment''' is a reusable research item obtained as a byproduct from the [[Quaesitum]]. Each fragment represents one of the four research categories and can be used as a primary research item to generate [[Theory]] items.
 
 {{Infobox
+| image      = Fragment of Eldritch Knowledge.png
 | type       = Item
 | id         = 2435
 | stack      = 64

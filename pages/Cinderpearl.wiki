@@ -1,6 +1,7 @@
 The '''Cinderpearl''' is a bright, burning plant that generates in hot biomes. It produces Components (Quicksilver) when harvested and emits a bright orange glow.
 
 {{Infobox
+| image      = Cinderpearl.png
 | type       = Block / Item
 | id         = Block 249 (metadata 1), Item 2405 (metadata 1)
 | hardness   = 0.0

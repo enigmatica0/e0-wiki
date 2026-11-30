@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Thaumium Chestplate.png
 | type       = Armor
 | armor      = 6
 | durability = 25
@@ -12,15 +13,15 @@ The '''Thaumium Chestplate''' is a chestpiece made from [[Thaumium Ingot]].
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[Thaumium Ingot]]
-|C1=[[Thaumium Ingot]]
-|A2=[[Thaumium Ingot]]
-|B2=[[Thaumium Ingot]]
-|C2=[[Thaumium Ingot]]
-|A3=[[Thaumium Ingot]]
-|B3=[[Thaumium Ingot]]
-|C3=[[Thaumium Ingot]]
-|Output=[[Thaumium Chestplate]]
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|Output={{Slot|Thaumium Chestplate|icon=Thaumium Chestplate.png}}
 }}
 <!-- generated:recipes end -->
 

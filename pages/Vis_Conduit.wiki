@@ -12,17 +12,16 @@ The '''Vis Conduit''' is a basic transport block for [[Vis]] and [[Taint]]. It c
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[mcw:Wooden Planks|Wooden Planks]]
-|B1=[[mcw:Glass Pane|Glass Pane]]
-|C1=[[mcw:Wooden Planks|Wooden Planks]]
-|A2=[[mcw:Glass Pane|Glass Pane]]
-|B2=[[mcw:Redstone|Redstone]]
-|C2=[[mcw:Glass Pane|Glass Pane]]
-|A3=[[mcw:Wooden Planks|Wooden Planks]]
-|B3=[[mcw:Glass Pane|Glass Pane]]
-|C3=[[mcw:Wooden Planks|Wooden Planks]]
-|Output=[[Vis Conduit]]
-|Amount=8
+|A1={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png}}
+|B1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C1={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png}}
+|A2={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|B2={{Slot|Redstone|link=mcw:Redstone|icon=MC Redstone.png}}
+|C2={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|A3={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png}}
+|B3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C3={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png}}
+|Output={{Slot|Vis Conduit|n=8}}
 }}
 <!-- generated:recipes end -->
 

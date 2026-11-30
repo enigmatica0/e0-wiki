@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Enchanted Wood.png
 | type       = Item
 | stack      = Yes
 }}
@@ -9,25 +10,25 @@ The '''Enchanted Wood''' is a magically-treated wood material used in alchemical
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from [[Vis Crystal]], [[mcw:Oak Wood|Oak Wood]], costing 15 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}}, costing 15 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Vis Crystal]], [[Greatwood Log]], costing 15 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, [[Greatwood Log]], costing 15 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[mcw:Oak Wood|Oak Wood]], costing 15 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}}, costing 15 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[Greatwood Log]], costing 15 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, [[Greatwood Log]], costing 15 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Aqueous Crystal]], [[mcw:Oak Wood|Oak Wood]], costing 15 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}}, costing 15 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Aqueous Crystal]], [[Greatwood Log]], costing 15 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, [[Greatwood Log]], costing 15 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Earthen Crystal]], [[mcw:Oak Wood|Oak Wood]], costing 15 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}}, costing 15 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Earthen Crystal]], [[Greatwood Log]], costing 15 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, [[Greatwood Log]], costing 15 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[mcw:Oak Wood|Oak Wood]], costing 15 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}}, costing 15 [[vis]].
 
-Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[Greatwood Log]], costing 15 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, [[Greatwood Log]], costing 15 [[vis]].
 <!-- generated:recipes end -->
 
 Enchanted Wood is created by infusing regular wood with magical essence or by extracting it from magical sources.

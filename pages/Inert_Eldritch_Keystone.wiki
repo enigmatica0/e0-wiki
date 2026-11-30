@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Inert Eldritch Keystone.png
 | type = Item
 | id = 2481
 | stack = 16
@@ -15,11 +16,11 @@ The '''Inert Eldritch Keystone''' is a non-functional variant of the [[Eldritch 
 === Crafting ===
 Requires the research [[List of research#Inert Eldritch Keystone|Inert Eldritch Keystone]].
 {{Crafting
-|B1=[[Eldritch Mechanism]]
-|A2=[[Eldritch Mechanism]]
-|C2=[[Eldritch Mechanism]]
-|B3=[[Eldritch Mechanism]]
-|Output=[[Inert Eldritch Keystone]]
+|B1={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|A2={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|C2={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|B3={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|Output={{Slot|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png}}
 }}
 <!-- generated:recipes end -->
 

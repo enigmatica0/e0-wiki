@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Goggles of Revealing.png
 | type       = Armor
 | durability = 350
 | made       = Infuser
@@ -11,13 +12,13 @@ The '''Goggles of Revealing''' are enchanted eyewear.
 === Crafting ===
 Requires the research [[List of research#Goggles of Revealing|Goggles of Revealing]].
 {{Crafting
-|A1=[[Thaumometer]]
-|B1=[[mcw:Gold Ingot|Gold Ingot]]
-|C1=[[Thaumometer]]
-|A2=[[mcw:Leather|Leather]]
-|B2=[[mcw:Leather|Leather]]
-|C2=[[mcw:Leather|Leather]]
-|Output=[[Goggles of Revealing]]
+|A1={{Slot|Thaumometer|icon=Thaumometer.png}}
+|B1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|C1={{Slot|Thaumometer|icon=Thaumometer.png}}
+|A2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png}}
+|B2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png}}
+|C2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png}}
+|Output={{Slot|Goggles of Revealing|icon=Goggles of Revealing.png}}
 }}
 <!-- generated:recipes end -->
 

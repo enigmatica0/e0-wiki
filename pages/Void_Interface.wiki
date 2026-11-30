@@ -17,14 +17,14 @@ The '''Void Interface''' is a networking block that links multiple [[Void Chest]
 === Crafting ===
 Requires the research [[List of research#Void Interface|Void Interface]].
 {{Crafting
-|B1=[[Void Ingot]]
-|A2=[[Void Ingot]]
-|B2=[[Portable Hole]]
-|C2=[[Void Ingot]]
-|A3=[[Void Ingot]]
-|B3=[[Eldritch Mechanism]]
-|C3=[[Void Ingot]]
-|Output=[[Void Interface]]
+|B1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B2={{Slot|Portable Hole|icon=Portable Hole.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B3={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|C3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Void Interface}}
 }}
 <!-- generated:recipes end -->
 

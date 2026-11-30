@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Sword of the Zephyr.png
 | type       = Weapon
 | durability = 400
 | damage     = 2
@@ -12,12 +13,12 @@ The '''Sword of the Zephyr''' is a sword crafted from [[Thaumium Ingot|Thaumium]
 === Crafting ===
 Requires the research [[List of research#Sword of the Zephyr|Sword of the Zephyr]].
 {{Crafting
-|B1=[[Vaporous Crystal]]
-|A2=[[Vaporous Crystal]]
-|B2=[[Thaumium Sword]]
-|C2=[[Vaporous Crystal]]
-|B3=[[Enchanted Wood]]
-|Output=[[Sword of the Zephyr]]
+|B1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|A2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B2={{Slot|Thaumium Sword|icon=Thaumium Sword.png}}
+|C2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Sword of the Zephyr|icon=Sword of the Zephyr.png}}
 }}
 <!-- generated:recipes end -->
 

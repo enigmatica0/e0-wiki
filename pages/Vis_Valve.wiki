@@ -12,10 +12,10 @@ The '''Vis Valve''' is a [[Vis]] transport block with a simple on/off gate contr
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[Vis Conduit]]
-|B1=[[mcw:Lever|Lever]]
-|C1=[[Vis Conduit]]
-|Output=[[Vis Valve]]
+|A1={{Slot|Vis Conduit}}
+|B1={{Slot|Lever|link=mcw:Lever|icon=MC Lever.png}}
+|C1={{Slot|Vis Conduit}}
+|Output={{Slot|Vis Valve}}
 }}
 <!-- generated:recipes end -->
 

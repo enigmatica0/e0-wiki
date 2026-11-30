@@ -19,8 +19,10 @@ Lua modules (namespace Module) use the .lua extension.
 Config via env: WIKI_API (public https URL: session cookies are Secure), WIKI_BOT_USER, WIKI_BOT_PASS, SYNC_STATE (json path).
 Stdlib only.
 """
+import hashlib
 import http.cookiejar
 import json
+import uuid
 import os
 import subprocess
 import sys
@@ -30,6 +32,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 PAGES = REPO / "pages"
+FILES = REPO / "files"  # files/<Name>.png -> File:<Name>.png (repo -> wiki only)
 API = os.environ.get("WIKI_API", "https://tc2.wiki.varnaparna.fun/api.php")
 BOT_USER = os.environ["WIKI_BOT_USER"]  # "SyncBot@sync"
 BOT_PASS = os.environ["WIKI_BOT_PASS"]
@@ -84,6 +87,27 @@ class Wiki:
         model = {"contentmodel": "Scribunto"} if title.startswith("Module:") else {}
         self.call(post=True, action="edit", title=title, text=text, summary=summary,
                   bot="1", token=self.csrf, **model)
+
+    def file_sha1(self, name):
+        p = self.call(action="query", prop="imageinfo", titles=f"File:{name}", iiprop="sha1")["query"]["pages"][0]
+        return None if p.get("missing") or "imageinfo" not in p else p["imageinfo"][0]["sha1"]
+
+    def upload(self, name, data, comment):
+        boundary = uuid.uuid4().hex
+        fields = {"action": "upload", "filename": name, "comment": comment, "ignorewarnings": "1",
+                  "format": "json", "formatversion": "2", "token": self.csrf}
+        body = b""
+        for k, v in fields.items():
+            body += f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+        body += (f'--{boundary}\r\nContent-Disposition: form-data; name="file"; filename="{name}"\r\n'
+                 f"Content-Type: application/octet-stream\r\n\r\n").encode() + data + f"\r\n--{boundary}--\r\n".encode()
+        req = urllib.request.Request(API, data=body)
+        req.add_header("Content-Type", f"multipart/form-data; boundary={boundary}")
+        req.add_header("User-Agent", "tc2-wiki-sync/1")
+        with self.opener.open(req, timeout=120) as r:
+            res = json.load(r)
+        if "error" in res:
+            raise RuntimeError(f"upload {name}: {res['error']}")
 
     def delete(self, title, reason):
         try:
@@ -192,6 +216,19 @@ def main():
             continue
         w.edit(title, text, f"git {head[:8]}: {subject}"[:250])
         log("repo->wiki:", title)
+
+    # repo -> wiki: files (uploaded when their content differs from the wiki's copy)
+    if FILES.is_dir() and (last != head or not last):
+        changed_files = None
+        if last:
+            changed_files = {l for l in git("diff", "--name-only", f"{last}..{head}", "--", "files").splitlines()}
+        for f in sorted(FILES.rglob("*")):
+            if not f.is_file() or (changed_files is not None and f.relative_to(REPO).as_posix() not in changed_files):
+                continue
+            data = f.read_bytes()
+            if w.file_sha1(f.name) != hashlib.sha1(data).hexdigest():
+                w.upload(f.name, data, f"git {head[:8]}")
+                log("repo->wiki: file", f.name)
 
     if git("rev-parse", "HEAD").strip() != head or git("status", "--porcelain", "-b").count("ahead"):
         git("push", "--quiet")

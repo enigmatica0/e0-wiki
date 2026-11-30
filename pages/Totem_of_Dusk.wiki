@@ -12,7 +12,7 @@ The '''Totem of Dusk''' is a magical wooden block that generates dark aura wisps
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Totem of Dusk|Totem of Dusk]].
-Made in the [[Dark Infuser]] from [[Alumentum]], [[Tainted Log]], [[Tainted Crystal]], costing 50 [[vis]].
+Made in the [[Dark Infuser]] from {{Item|Alumentum|icon=Alumentum.png|size=24px}}, [[Tainted Log]], {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, costing 50 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Extract of Purest Magic.png
 | type       = Item
 | stack      = Yes
 }}
@@ -9,7 +10,7 @@ The '''Extract of Purest Magic''' is a concentrated essence of refined vis used 
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from [[Vis Crystal]], [[Shimmerleaf]], [[mcw:Water Bottle|Water Bottle]], costing 250 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}}, costing 250 [[vis]].
 <!-- generated:recipes end -->
 
 Extract of Purest Magic is obtained through extraction processes or complex infusions.

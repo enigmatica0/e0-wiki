@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Wand of Equal Trade.png
 | type       = Tool
 | durability = 500
 | made       = Infuser
@@ -9,7 +10,7 @@ The '''Wand of Equal Trade''' is a wand that swaps blocks with items in the play
 == Obtaining ==
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from [[Earthen Crystal]], [[Enchanted Wood]], costing 75 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, costing 75 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

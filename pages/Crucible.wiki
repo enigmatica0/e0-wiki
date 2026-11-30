@@ -12,10 +12,10 @@ The '''Crucible (Tier 1)''' is a machine that dissolves items into [[Vis]] for u
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[Vis Crystal]]
-|A2=[[mcw:Cauldron|Cauldron]]
-|A3=[[mcw:Furnace|Furnace]]
-|Output=[[Crucible]]
+|A1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|A2={{Slot|Cauldron|link=mcw:Cauldron|icon=MC Cauldron.png}}
+|A3={{Slot|Furnace|link=mcw:Furnace|icon=MC Furnace.png}}
+|Output={{Slot|Crucible}}
 }}
 <!-- generated:recipes end -->
 

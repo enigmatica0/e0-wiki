@@ -14,16 +14,16 @@ The '''Quaesitum''' is the block in which [[research]] is done. It turns researc
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[mcw:Feather|Feather]]
-|B1=[[mcw:Glass Bottle|Glass Bottle]]
-|C1=[[mcw:Ink Sac|Ink Sac]]
-|A2=[[mcw:Gold Ingot|Gold Ingot]]
-|B2=[[mcw:Gold Ingot|Gold Ingot]]
-|C2=[[mcw:Gold Ingot|Gold Ingot]]
-|A3=[[mcw:Stone|Stone]]
-|B3=[[mcw:Stone|Stone]]
-|C3=[[mcw:Stone|Stone]]
-|Output=[[Quaesitum]]
+|A1={{Slot|Feather|link=mcw:Feather|icon=MC Feather.png}}
+|B1={{Slot|Glass Bottle|link=mcw:Glass Bottle|icon=MC Glass Bottle.png}}
+|C1={{Slot|Ink Sac|link=mcw:Ink Sac|icon=MC Ink Sac.png}}
+|A2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|C2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|A3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|B3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|C3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|Output={{Slot|Quaesitum}}
 }}
 <!-- generated:recipes end -->
 

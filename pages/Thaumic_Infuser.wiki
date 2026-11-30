@@ -11,16 +11,16 @@ The '''Thaumic Infuser''' is a machine that infuses items by combining a central
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[mcw:Iron Ingot|Iron Ingot]]
-|B1=[[mcw:Stone Slab|Stone Slab]]
-|C1=[[mcw:Iron Ingot|Iron Ingot]]
-|A2=[[mcw:Iron Ingot|Iron Ingot]]
-|B2=[[Vis Crystal]]
-|C2=[[mcw:Iron Ingot|Iron Ingot]]
-|A3=[[mcw:Stone|Stone]]
-|B3=[[mcw:Stone|Stone]]
-|C3=[[mcw:Stone|Stone]]
-|Output=[[Thaumic Infuser]]
+|A1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B1={{Slot|Stone Slab|link=mcw:Stone Slab|icon=MC Stone Slab.png}}
+|C1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|B3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|C3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|Output={{Slot|Thaumic Infuser}}
 }}
 <!-- generated:recipes end -->
 

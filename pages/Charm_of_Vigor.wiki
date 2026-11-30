@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Charm of Vigor.png
 | type       = Charm
 | durability = 100
 | made       = Infuser
@@ -10,7 +11,7 @@ The '''Charm of Vigor''' is a charm that restores hunger and allows the player t
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Charm of Vigor|Charm of Vigor]].
-Made in the [[Thaumic Infuser]] from [[mcw:Golden Apple|Golden Apple]], [[mcw:Raw Fish|Raw Fish]], costing 75 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|mcw:Golden Apple|Golden Apple|icon=MC Golden Apple.png|size=24px}}, {{Item|mcw:Raw Fish|Raw Fish|icon=MC Raw Fish.png|size=24px}}, costing 75 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

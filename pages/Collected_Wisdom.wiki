@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Collected Wisdom.png
 | type       = Item
 | id         = 2401:6
 }}
@@ -9,7 +10,7 @@ The '''Collected Wisdom''' is a [[Machine Upgrades|machine upgrade]] associated 
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Collected Wisdom|Collected Wisdom]].
-Made in the [[Thaumic Infuser]] from [[mcw:Stone Slab|Stone Slab]], [[Zombie Brain]], [[Vis Crystal]], costing 100 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}, {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, costing 100 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

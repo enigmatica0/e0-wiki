@@ -11,14 +11,14 @@ The '''Arcane Bellows''' is a small machine that accelerates adjacent machines w
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[Enchanted Wood]]
-|B1=[[Enchanted Wood]]
-|A2=[[mcw:Leather|Leather]]
-|B2=[[Vaporous Crystal]]
-|C2=[[mcw:Iron Ingot|Iron Ingot]]
-|A3=[[Enchanted Wood]]
-|B3=[[Enchanted Wood]]
-|Output=[[Arcane Bellows]]
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png}}
+|B2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Arcane Bellows}}
 }}
 <!-- generated:recipes end -->
 

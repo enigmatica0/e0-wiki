@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Elemental Cutter.png
 | type       = Weapon
 | made       = Infuser
 }}
@@ -9,7 +10,7 @@ The '''Elemental Cutter''' is an axe that strikes multiple enemies with lightnin
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Elemental Cutter|Elemental Cutter]].
-Made in the [[Thaumic Infuser]] from [[Void Cutter]], [[Sword of the Zephyr]], [[Axe of the Stream]], [[Extract of Lightest Air]], [[Extract of Coolest Water]], costing 500 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}, {{Item|Sword of the Zephyr|icon=Sword of the Zephyr.png|size=24px}}, {{Item|Axe of the Stream|icon=Axe of the Stream.png|size=24px}}, {{Item|Extract of Lightest Air|icon=Extract of Lightest Air.png|size=24px}}, {{Item|Extract of Coolest Water|icon=Extract of Coolest Water.png|size=24px}}, costing 500 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

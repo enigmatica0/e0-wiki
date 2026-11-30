@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Bow of Bone.png
 | type       = Weapon
 | durability = 440
 | made       = Infuser
@@ -11,13 +12,13 @@ The '''Bow of Bone''' is a bow that fires bone arrows with damage that scales wi
 === Crafting ===
 Requires the research [[List of research#Bow of Bone|Bow of Bone]].
 {{Crafting
-|B1=[[mcw:Bone|Bone]]
-|C1=[[Tainted Crystal]]
-|A2=[[Wand of Bone]]
-|C2=[[Tainted Crystal]]
-|B3=[[mcw:Bone|Bone]]
-|C3=[[Tainted Crystal]]
-|Output=[[Bow of Bone]]
+|B1={{Slot|Bone|link=mcw:Bone|icon=MC Bone.png}}
+|C1={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|A2={{Slot|Wand of Bone|icon=Wand of Bone.png}}
+|C2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|B3={{Slot|Bone|link=mcw:Bone|icon=MC Bone.png}}
+|C3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|Output={{Slot|Bow of Bone|icon=Bow of Bone.png}}
 }}
 <!-- generated:recipes end -->
 

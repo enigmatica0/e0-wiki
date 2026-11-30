@@ -15,16 +15,16 @@
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[Vis Crystal]]
-|B1=[[Vis Crystal]]
-|C1=[[Vis Crystal]]
-|A2=[[Vis Crystal]]
-|B2=[[Vis Crystal]]
-|C2=[[Vis Crystal]]
-|A3=[[Vis Crystal]]
-|B3=[[Vis Crystal]]
-|C3=[[Vis Crystal]]
-|Output=[[Vis Ore]]
+|A1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|A2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|B2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|A3={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|B3={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C3={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|Output={{Slot|Vis Ore}}
 }}
 <!-- generated:recipes end -->
 
@@ -32,16 +32,16 @@
 === Aqueous Vis Ore ===
 ==== Crafting ====
 {{Crafting
-|A1=[[Aqueous Crystal]]
-|B1=[[Aqueous Crystal]]
-|C1=[[Aqueous Crystal]]
-|A2=[[Aqueous Crystal]]
-|B2=[[Aqueous Crystal]]
-|C2=[[Aqueous Crystal]]
-|A3=[[Aqueous Crystal]]
-|B3=[[Aqueous Crystal]]
-|C3=[[Aqueous Crystal]]
-|Output=[[Aqueous Vis Ore]]
+|A1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|B1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|C1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|A2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|B2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|C2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|A3={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|B3={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|C3={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|Output={{Slot|Aqueous Vis Ore}}
 }}
 <!-- generated:recipes Aqueous Vis Ore end -->
 
@@ -49,16 +49,16 @@
 === Earthen Vis Ore ===
 ==== Crafting ====
 {{Crafting
-|A1=[[Earthen Crystal]]
-|B1=[[Earthen Crystal]]
-|C1=[[Earthen Crystal]]
-|A2=[[Earthen Crystal]]
-|B2=[[Earthen Crystal]]
-|C2=[[Earthen Crystal]]
-|A3=[[Earthen Crystal]]
-|B3=[[Earthen Crystal]]
-|C3=[[Earthen Crystal]]
-|Output=[[Earthen Vis Ore]]
+|A1={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B1={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|C1={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|A2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|C2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|A3={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B3={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|C3={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|Output={{Slot|Earthen Vis Ore}}
 }}
 <!-- generated:recipes Earthen Vis Ore end -->
 
@@ -66,16 +66,16 @@
 === Fiery Vis Ore ===
 ==== Crafting ====
 {{Crafting
-|A1=[[Fiery Crystal]]
-|B1=[[Fiery Crystal]]
-|C1=[[Fiery Crystal]]
-|A2=[[Fiery Crystal]]
-|B2=[[Fiery Crystal]]
-|C2=[[Fiery Crystal]]
-|A3=[[Fiery Crystal]]
-|B3=[[Fiery Crystal]]
-|C3=[[Fiery Crystal]]
-|Output=[[Fiery Vis Ore]]
+|A1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|B1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|C1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|A2={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|B2={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|C2={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|A3={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|B3={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|C3={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|Output={{Slot|Fiery Vis Ore}}
 }}
 <!-- generated:recipes Fiery Vis Ore end -->
 
@@ -83,16 +83,16 @@
 === Tainted Vis Ore ===
 ==== Crafting ====
 {{Crafting
-|A1=[[Tainted Crystal]]
-|B1=[[Tainted Crystal]]
-|C1=[[Tainted Crystal]]
-|A2=[[Tainted Crystal]]
-|B2=[[Tainted Crystal]]
-|C2=[[Tainted Crystal]]
-|A3=[[Tainted Crystal]]
-|B3=[[Tainted Crystal]]
-|C3=[[Tainted Crystal]]
-|Output=[[Tainted Vis Ore]]
+|A1={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|B1={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|C1={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|A2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|B2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|C2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|A3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|B3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|C3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|Output={{Slot|Tainted Vis Ore}}
 }}
 <!-- generated:recipes Tainted Vis Ore end -->
 
@@ -100,16 +100,16 @@
 === Vaporous Vis Ore ===
 ==== Crafting ====
 {{Crafting
-|A1=[[Vaporous Crystal]]
-|B1=[[Vaporous Crystal]]
-|C1=[[Vaporous Crystal]]
-|A2=[[Vaporous Crystal]]
-|B2=[[Vaporous Crystal]]
-|C2=[[Vaporous Crystal]]
-|A3=[[Vaporous Crystal]]
-|B3=[[Vaporous Crystal]]
-|C3=[[Vaporous Crystal]]
-|Output=[[Vaporous Vis Ore]]
+|A1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|C1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|A2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|C2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|A3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|C3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|Output={{Slot|Vaporous Vis Ore}}
 }}
 <!-- generated:recipes Vaporous Vis Ore end -->
 

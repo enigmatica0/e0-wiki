@@ -12,15 +12,15 @@ The '''Vis Storage Tank''' is a large-capacity [[Vis]] storage and transport blo
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[Enchanted Wood]]
-|B1=[[mcw:Glass Pane|Glass Pane]]
-|C1=[[Enchanted Wood]]
-|A2=[[mcw:Glass Pane|Glass Pane]]
-|C2=[[mcw:Glass Pane|Glass Pane]]
-|A3=[[Enchanted Wood]]
-|B3=[[mcw:Glass Pane|Glass Pane]]
-|C3=[[Enchanted Wood]]
-|Output=[[Vis Storage Tank]]
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A2={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C2={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Vis Storage Tank}}
 }}
 <!-- generated:recipes end -->
 

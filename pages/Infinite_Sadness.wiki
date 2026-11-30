@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Infinite Sadness.png
 | type       = Item
 | id         = 2401:4
 }}

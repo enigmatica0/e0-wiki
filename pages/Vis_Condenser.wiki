@@ -12,14 +12,14 @@ The '''Vis Condenser''' is a machine that generates [[Vis]] from ambient [[Aura]
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|B1=[[Vis Crystal]]
-|A2=[[mcw:Iron Ingot|Iron Ingot]]
-|B2=[[Vis Conduit]]
-|C2=[[mcw:Iron Ingot|Iron Ingot]]
-|A3=[[Enchanted Wood]]
-|B3=[[Enchanted Wood]]
-|C3=[[Enchanted Wood]]
-|Output=[[Vis Condenser]]
+|B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|A2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B2={{Slot|Vis Conduit}}
+|C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Vis Condenser}}
 }}
 <!-- generated:recipes end -->
 

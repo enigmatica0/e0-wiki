@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Aqueous Crystal.png
 | type       = Item
 | stack      = Yes
 | made       = Vis Crystalizer

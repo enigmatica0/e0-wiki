@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Shovel of Renewal.png
 | type       = Tool
 | durability = 400
 | made       = Infuser
@@ -11,12 +12,12 @@ The '''Shovel of Renewal''' is a shovel crafted from [[Thaumium Ingot|Thaumium]]
 === Crafting ===
 Requires the research [[List of research#Shovel of Renewal|Shovel of Renewal]].
 {{Crafting
-|B1=[[Earthen Crystal]]
-|A2=[[Earthen Crystal]]
-|B2=[[Thaumium Shovel]]
-|C2=[[Earthen Crystal]]
-|B3=[[Enchanted Wood]]
-|Output=[[Shovel of Renewal]]
+|B1={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|A2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B2={{Slot|Thaumium Shovel|icon=Thaumium Shovel.png}}
+|C2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Shovel of Renewal|icon=Shovel of Renewal.png}}
 }}
 <!-- generated:recipes end -->
 

@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Thaumium Sword.png
 | type       = Weapon
 | durability = 400
 | damage     = 2
@@ -12,10 +13,10 @@ The '''Thaumium Sword''' is a weapon made from [[Thaumium Ingot]]. It is as effe
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1=[[Thaumium Ingot]]
-|A2=[[Thaumium Ingot]]
-|A3=[[mcw:Stick|Stick]]
-|Output=[[Thaumium Sword]]
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A3={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|Output={{Slot|Thaumium Sword|icon=Thaumium Sword.png}}
 }}
 <!-- generated:recipes end -->
 

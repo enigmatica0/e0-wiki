@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Zombie Brain.png
 | type       = Item
 | stack      = Yes
 | made       = Crucible

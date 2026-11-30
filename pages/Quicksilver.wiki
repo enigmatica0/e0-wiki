@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Quicksilver.png
 | type       = Item
 | stack      = Yes
 | made       = Crucible

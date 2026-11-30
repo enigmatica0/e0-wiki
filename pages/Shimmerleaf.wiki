@@ -1,6 +1,7 @@
 The '''Shimmerleaf''' is a glowing plant that generates naturally in areas with moderate [[Vis]] aura. It is decorative and can be harvested for the item form.
 
 {{Infobox
+| image      = Shimmerleaf.png
 | type       = Block / Item
 | id         = Block 249 (metadata 0), Item 2405 (metadata 0)
 | hardness   = 0.0

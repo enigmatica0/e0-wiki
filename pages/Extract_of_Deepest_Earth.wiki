@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Extract of Deepest Earth.png
 | type       = Item
 | stack      = Yes
 }}
@@ -9,7 +10,7 @@ The '''Extract of Deepest Earth''' is a concentrated essence of stone and soil u
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from [[Earthen Crystal]], [[Shimmerleaf]], [[mcw:Water Bottle|Water Bottle]], costing 250 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}}, costing 250 [[vis]].
 <!-- generated:recipes end -->
 
 Extract of Deepest Earth is obtained through extraction processes or extraction magic from earth sources.

@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Mask of Cruelty.png
 | type       = Armor
 | made       = Infuser
 }}
@@ -10,16 +11,16 @@ The '''Mask of Cruelty''' is a mask that inflicts random harmful effects on targ
 === Crafting ===
 Requires the research [[List of research#Mask of Cruelty|Mask of Cruelty]].
 {{Crafting
-|A1=[[Totem of Dusk]]
-|B1=[[Totem of Dusk]]
-|C1=[[Totem of Dusk]]
-|A2=[[Tainted Crystal]]
-|B2=[[Totem of Dusk]]
-|C2=[[Tainted Crystal]]
-|A3=[[Totem of Dusk]]
-|B3=[[Totem of Dusk]]
-|C3=[[Totem of Dusk]]
-|Output=[[Mask of Cruelty]]
+|A1={{Slot|Totem of Dusk}}
+|B1={{Slot|Totem of Dusk}}
+|C1={{Slot|Totem of Dusk}}
+|A2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|B2={{Slot|Totem of Dusk}}
+|C2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|A3={{Slot|Totem of Dusk}}
+|B3={{Slot|Totem of Dusk}}
+|C3={{Slot|Totem of Dusk}}
+|Output={{Slot|Mask of Cruelty|icon=Mask of Cruelty.png}}
 }}
 <!-- generated:recipes end -->
 

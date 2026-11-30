@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Arcane Focus- Water.png
 | type       = Item / Tool
 | durability = 2000
 | stack      = No (1)
@@ -10,7 +11,7 @@ The '''Arcane Focus: Water''' is a specialized [[Arcane Focus]] with the longest
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Arcane Focus: Water|Arcane Focus: Water]].
-Made in the [[Thaumic Infuser]] from [[Arcane Focus]], [[Aqueous Crystal]], costing 10 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, costing 10 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

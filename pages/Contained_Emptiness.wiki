@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Contained Emptiness.png
 | type       = Item
 | id         = 2401:5
 }}
@@ -9,7 +10,7 @@ The '''Contained Emptiness''' is a [[Machine Upgrades|machine upgrade]] associat
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Contained Emptiness|Contained Emptiness]].
-Made in the [[Thaumic Infuser]] from [[mcw:Stone Slab|Stone Slab]], [[Portable Hole]], [[Depleted Crystal]], costing 75 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|Portable Hole|icon=Portable Hole.png|size=24px}}, {{Item|Depleted Crystal|icon=Depleted Crystal.png|size=24px}}, costing 75 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

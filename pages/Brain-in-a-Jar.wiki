@@ -17,7 +17,7 @@ The '''Brain-in-a-Jar''' is a decorative block that rotates to track nearby play
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Brain-in-a-Jar|Brain-in-a-Jar]].
-Made in the [[Dark Infuser]] from [[Zombie Brain]], [[mcw:Glass|Glass]], [[Soul Fragment]], costing 24 [[vis]].
+Made in the [[Dark Infuser]] from {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}}, costing 24 [[vis]].
 <!-- generated:recipes end -->
 
 == Mechanics ==

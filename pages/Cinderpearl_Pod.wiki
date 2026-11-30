@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Cinderpearl Pod.png
 | type       = Item
 | stack      = Yes
 | made       = Crucible

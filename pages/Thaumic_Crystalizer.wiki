@@ -12,16 +12,16 @@ The '''Thaumic Crystalizer''' is a machine that grows [[Crystals]] from ambient 
 === Crafting ===
 Requires the research [[List of research#Thaumic Crystalizer|Thaumic Crystalizer]].
 {{Crafting
-|A1=[[Vaporous Crystal]]
-|B1=[[Vis Crystal]]
-|C1=[[Aqueous Crystal]]
-|A2=[[Earthen Crystal]]
-|B2=[[mcw:Diamond|Diamond]]
-|C2=[[Fiery Crystal]]
-|A3=[[mcw:Gold Ingot|Gold Ingot]]
-|B3=[[mcw:Iron Ingot|Iron Ingot]]
-|C3=[[mcw:Gold Ingot|Gold Ingot]]
-|Output=[[Thaumic Crystalizer]]
+|A1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|A2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B2={{Slot|Diamond|link=mcw:Diamond|icon=MC Diamond.png}}
+|C2={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|Output={{Slot|Thaumic Crystalizer}}
 }}
 <!-- generated:recipes end -->
 

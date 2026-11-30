@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Axe of the Stream.png
 | type       = Tool
 | durability = 400
 | made       = Infuser
@@ -11,12 +12,12 @@ The '''Axe of the Stream''' is an axe crafted from [[Thaumium Ingot|Thaumium]] t
 === Crafting ===
 Requires the research [[List of research#Axe of the Stream|Axe of the Stream]].
 {{Crafting
-|A1=[[Aqueous Crystal]]
-|B1=[[Aqueous Crystal]]
-|A2=[[Thaumium Axe]]
-|B2=[[Aqueous Crystal]]
-|A3=[[Enchanted Wood]]
-|Output=[[Axe of the Stream]]
+|A1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|B1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|A2={{Slot|Thaumium Axe|icon=Thaumium Axe.png}}
+|B2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Axe of the Stream|icon=Axe of the Stream.png}}
 }}
 <!-- generated:recipes end -->
 
