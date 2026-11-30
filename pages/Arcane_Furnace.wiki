@@ -44,4 +44,4 @@ Randomly selects output slot (0-8) for each smelted item. Only burns fuel when a
 
 Unlike vanilla furnaces, the Arcane Furnace does not require fuel items; it draws energy from the surrounding aura.
 
-[[Category:Machines]] [[Category:Thaumcraft]]
+[[Category:Machines]] 

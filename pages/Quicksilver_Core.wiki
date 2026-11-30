@@ -27,4 +27,4 @@ Right-click on a compatible machine with the Quicksilver Core in hand to install
 
 Speed upgrades improve the rate at which machines accumulate vis toward their recipe costs, reducing the total time needed to complete a recipe.
 
-[[Category:Items]] [[Category:Thaumcraft]]
+[[Category:Items]] 

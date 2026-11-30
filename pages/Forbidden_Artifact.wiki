@@ -29,13 +29,14 @@ Forbidden Artifacts represent items associated with dark, forbidden magic. Six v
 
 == Obtaining ==
 
-Forbidden Artifacts are found as drops from certain mobs and blocks. They are obtained by:
+Forbidden Artifacts are found as drops from corrupted mobs:
 
-* Killing specific mobs in dark or corrupted areas
-* Breaking blocks associated with forbidden structures
-* Finding them as research byproducts from the [[Quaesitum]] (see [[Quaesitum#Researching an item|Quaesitum]])
+* Wisps (44% drop chance; metadata 0: Cracked Wisp Shell)
+* Brainy Zombies (33% drop chance; metadata 1: Distorted Skull)
 
-Some Forbidden Artifact variants have specific research requirements to generate as byproducts (metadata 2 and 3 require Dark Infuser).
+Some Forbidden Artifact variants have specific research requirements to be used in the [[Quaesitum]] (metadata 2–3 require Dark Infuser research).
+
+They may also be generated as research byproducts from the [[Quaesitum]] (see [[Quaesitum#Researching an item|Quaesitum]]).
 
 == Usage ==
 

@@ -33,4 +33,4 @@ Players begin by using basic wooden apparatus like the [[Crucible]] to craft mag
 * [[Flux]] – Aura contamination and its effects
 * [[Taint]] – Corruption and purification
 
-[[Category:Thaumcraft 2]]
+

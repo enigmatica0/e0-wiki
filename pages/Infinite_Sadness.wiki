@@ -13,4 +13,4 @@ This upgrade item exists in the ItemUpgrades registry but has no clear tooltip o
 
 This upgrade may be a placeholder or may have been intended for functionality that was not implemented in this version.
 
-[[Category:Items]] [[Category:Thaumcraft]]
+[[Category:Items]] 

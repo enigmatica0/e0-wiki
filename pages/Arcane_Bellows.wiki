@@ -47,4 +47,4 @@ Bellows apply suction which increases vis flow through adjacent pipes. Each bell
 
 Bellows detect supported machine types on each tick. Repositioning a bellows or placing/breaking an adjacent machine updates immediately. Only the single block directly ahead is affected.
 
-[[Category:Machines]] [[Category:Thaumcraft]]
+[[Category:Machines]] 

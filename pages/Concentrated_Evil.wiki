@@ -25,4 +25,4 @@ The exact function in this version is not clearly implemented.
 
 This upgrade likely becomes functional through research projects or advanced game progression not fully detailed in the base code.
 
-[[Category:Items]] [[Category:Thaumcraft]]
+[[Category:Items]] 

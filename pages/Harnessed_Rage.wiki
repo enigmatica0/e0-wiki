@@ -24,4 +24,4 @@ The exact function in this version is unclear.
 
 This upgrade may become functional through research projects or additional code not present in the base game logic.
 
-[[Category:Items]] [[Category:Thaumcraft]]
+[[Category:Items]] 

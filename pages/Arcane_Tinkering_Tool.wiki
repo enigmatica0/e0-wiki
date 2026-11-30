@@ -44,4 +44,4 @@ Each successful interaction costs 1 durability. The tool has 250 durability tota
 
 The tool plays a distinctive sound each time it successfully rotates or interacts with a compatible block.
 
-[[Category:Tools]] [[Category:Thaumcraft]]
+[[Category:Tools]] 
