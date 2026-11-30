@@ -1,0 +1,58 @@
+The '''Tainted Tree''' is a large immobile monster made of corrupted wood that spawns in highly [[Taint|tainted]] areas. It reflects arrows and spawns [[Grub|Grubs]] when attacked. Tainted Trees are stationary and do not move.
+
+{{Infobox
+| type       = Mob
+| health     = 75
+| armor      = 1
+| spawn      = High taint areas (1/3 spawn weight)
+| drops      = [[Tainted Artifact|Artifact: Tainted]]
+}}
+
+== Spawning ==
+
+Tainted Trees spawn only in areas where the local [[Taint]] aura exceeds 40% of maximum. They require a 3×3×5 column of mostly air blocks to spawn (tall grass is ignored). There can be at most one Tainted Tree per 128×24×128 block area; if another Tainted Tree already exists in that range, a new one will not spawn.
+
+Spawn weight is 3 (less common than most monsters).
+
+== Behavior ==
+
+Tainted Trees are entirely stationary—they do not move, jump, or strafe. They are rooted in place and always face yaw rotation 0.
+
+Each update, there is a 1 in 100 chance they will call taint plant conversion on their current tile (see [[Taint#Tainted Plants|Taint]]).
+
+=== Arrow Reflection ===
+
+Tainted Trees reflect all arrows within a 6-block radius around them. When an arrow enters this zone:
+* Its velocity is reversed (multiplied by -1 in all axes)
+* Its rotation angles are reversed
+* A sound effect and particle poof appear
+
+If the arrow's shooter is a living entity, the Tainted Tree becomes angry (angerLevel = 500) and focuses that entity.
+
+=== Combat State ===
+
+When angry (angerLevel > 0), the Tainted Tree changes its texture to an angry variant and focuses on its attacker. If hit while angry and not recently attacking, it has a 33% chance to spawn a [[Grub]].
+
+Each Tainted Tree can spawn Grubs with a minimum 25-tick cooldown between spawns. When a Grub is spawned, the tree shudders for 6-11 ticks (visual effect).
+
+Anger decays at 1 per tick, lasting up to 1000 ticks on initial hit or 500 ticks after arrow reflection.
+
+== Combat ==
+
+Tainted Trees have 75 health points and 1 armor point (0.5 armor damage reduction). They deal no direct damage—they only spawn Grubs as harassment.
+
+Attack distance is 10 blocks; they attack once per 25 ticks if an enemy remains in range and within their vertical bounds.
+
+## Drops ==
+
+Grubs spawned by the tree drop [[Tainted Artifact|Artifact: Tainted]] (type Thorn Pod). When defeated, a Tainted Tree drops 2-4 [[Tainted Artifact|Artifact: Tainted]] (type Thorn Pod) based on the killing blow's enchantment level.
+
+Each Tainted Tree grants 15 experience points when defeated.
+
+## Notes ==
+
+Tainted Trees cannot despawn, persist through saves, and have different model variations (determined by a 10-seed random value at spawn).
+
+They are immune to being knocked back and have fixed yaw rotation of 0 degrees always.
+
+[[Category:Mobs]]

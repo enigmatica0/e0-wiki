@@ -1,0 +1,38 @@
+{{Infobox
+| type       = Charm
+| durability = 100
+| made       = Infuser
+}}
+
+The '''Charm of Life''' is a [[Thaumcraft]] charm that restores the wearer's health over time.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Charm of Life|Charm of Life]].
+Made in the [[Thaumic Infuser]] from [[mcw:Ender Pearl|Ender Pearl]], [[mcw:Cactus Green|Cactus Green]], costing 150 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Charm of Life must be placed in the player's inventory to take effect. While carried, it restores 1 health point (0.5 hearts) every second (20 ticks) to the player, up to their maximum health.
+
+Each heal costs 1 durability.
+
+== Material properties ==
+
+The charm has the following properties:
+* Durability: 100
+* Stack size: 1
+* Vis repair cost: 1.0 per point of damage
+
+The Charm of Life supports [[Enchantments|Self Repair]] enchantment for automatic repair using [[Vis]].
+
+== See also ==
+
+* [[Charm of Vigor]]
+* [[Charm of the Dead]]
+* [[Charm of Cleansing]]
+* [[Charm of Souls]]
+
+[[Category:Charms]] [[Category:Items]]

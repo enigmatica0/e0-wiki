@@ -1,0 +1,58 @@
+{{Infobox
+| type       = Block / Machine
+| id         = 243:3
+| vis        = 500 max
+| stack      = Yes (64)
+}}
+
+The '''Vis Storage Tank''' is a large-capacity [[Vis]] storage and transport block. It holds significantly more vis than a standard [[Vis Conduit]] and can be stacked vertically to create larger storage networks.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1=[[Enchanted Wood]]
+|B1=[[mcw:Glass Pane|Glass Pane]]
+|C1=[[Enchanted Wood]]
+|A2=[[mcw:Glass Pane|Glass Pane]]
+|C2=[[mcw:Glass Pane|Glass Pane]]
+|A3=[[Enchanted Wood]]
+|B3=[[mcw:Glass Pane|Glass Pane]]
+|C3=[[Enchanted Wood]]
+|Output=[[Vis Storage Tank]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Vis Storage Tank stores up to 500 units of vis (pure and/or tainted, combined). It acts as both a storage vessel and a transport block, connecting to other IConnection blocks on all sides.
+
+=== Stacking ===
+
+Multiple storage tanks can be placed vertically one above another to form a stack. When stacked, the tanks share vis across the entire stack. Vis is distributed proportionally based on each tank's total capacity. The stack transfers vis to and from adjacent sources at all faces.
+
+Adjacent tanks in a vertical stack are considered a single unit for transfer purposes. If the stack is full, suction becomes 0, preventing further inflow.
+
+=== Connection Rules ===
+
+The tank connects on all six sides to adjacent IConnection blocks (including other tanks below and above). It has a suction value of 10 on all sides, drawing vis from connected sources.
+
+The top and bottom faces can connect horizontally to [[:Category:Machines|machines]].
+
+=== Overfill Penalty ===
+
+If tainted vis exceeds 90% of the tank's capacity (450 units on a standard tank):
+- A standard tank has a 1 in 3333 chance per tick to trigger a [[Taint#Taint Explosion|taint explosion]] and be destroyed.
+- A tank that is part of a stack has a 1 in 999 chance per tick.
+
+The check occurs every 10 ticks, not every tick.
+
+== See also ==
+
+* [[Vis Conduit]]
+* [[Vis Pump]]
+* [[Vis Filter]]
+
+[[Category:Blocks]]
+[[Category:Machines]]

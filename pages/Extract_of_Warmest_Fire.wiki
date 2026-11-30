@@ -1,0 +1,30 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+}}
+
+The '''Extract of Warmest Fire''' is a concentrated essence of flame and heat used in alchemical recipes.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[Shimmerleaf]], [[mcw:Water Bottle|Water Bottle]], costing 250 [[vis]].
+<!-- generated:recipes end -->
+
+Extract of Warmest Fire is obtained through extraction processes or extraction magic from fire sources.
+
+== Usage ==
+
+Extract of Warmest Fire is used as a component in recipes involving fire aspection, heating, and thermal transmutations.
+
+== See also ==
+
+* [[Extract of Purest Magic]]
+* [[Extract of Lightest Air]]
+* [[Extract of Coolest Water]]
+* [[Extract of Deepest Earth]]
+* [[Extract of Foulest Taint]]
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]]

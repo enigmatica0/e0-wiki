@@ -1,0 +1,29 @@
+{{Infobox
+| type       = Armor
+| made       = Infuser
+}}
+
+The '''Seven League Boots''' are rare [[Thaumcraft]] enchanted footwear that greatly enhance the wearer's movement capabilities.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Seven League Boots|Seven League Boots]].
+Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[Boots of Striding]], [[mcw:Feather|Feather]], costing 75 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Seven League Boots provide extraordinary movement speed, allowing the wearer to traverse vast distances quickly. They are among the most sought-after movement enhancement items in Thaumcraft.
+
+## Material properties ==
+
+The boots are crafted from rare Thaumcraft materials.
+
+## See also ==
+
+* [[Boots of Striding]]
+* [[Boots of the Meteor]]
+* [[Thaumium Boots]]
+
+[[Category:Armor]] [[Category:Items]]

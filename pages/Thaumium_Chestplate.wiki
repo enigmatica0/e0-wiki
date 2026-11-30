@@ -1,0 +1,49 @@
+{{Infobox
+| type       = Armor
+| armor      = 6
+| durability = 25
+| made       = Crafting table
+}}
+
+The '''Thaumium Chestplate''' is a [[Thaumcraft]] chestpiece made from [[Thaumium Ingot]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1=[[Thaumium Ingot]]
+|C1=[[Thaumium Ingot]]
+|A2=[[Thaumium Ingot]]
+|B2=[[Thaumium Ingot]]
+|C2=[[Thaumium Ingot]]
+|A3=[[Thaumium Ingot]]
+|B3=[[Thaumium Ingot]]
+|C3=[[Thaumium Ingot]]
+|Output=[[Thaumium Chestplate]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Thaumium Chestplate is worn as body armor and provides 6 armor points of protection, the most of any Thaumium armor piece.
+
+== Material properties ==
+
+The Thaumium armor material has the following properties:
+* Protection level: 25
+* Durability: 25
+* Enchantability: 25
+
+== See also ==
+
+* [[Thaumium Helm]]
+* [[Thaumium Leggings]]
+* [[Thaumium Boots]]
+* [[Thaumium Sword]]
+* [[Thaumium Pickaxe]]
+* [[Thaumium Axe]]
+* [[Thaumium Shovel]]
+* [[Thaumium Hoe]]
+
+[[Category:Armor]] [[Category:Items]]

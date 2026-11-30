@@ -1,0 +1,130 @@
+The '''Knowledge Fragment''' is a research byproduct item that represents incomplete knowledge in one of the four [[Research#Categories|research categories]]. When placed as the main research item in a [[Quaesitum]], a Knowledge Fragment generates random Theories in its category.
+
+{{Infobox
+| type       = Item
+| id         = 2435
+| stack      = 64
+| rarity     = Uncommon
+}}
+
+A '''Knowledge Fragment''' is a reusable research item obtained as a byproduct when researching [[Theory]], artifact, or other Knowledge Fragment items in the [[Quaesitum]]. Each fragment represents one of the four research categories: Aer (0), Ignis/Necromancy (1), Entropy/Poisoning (2), or Void (3).
+
+== Obtaining ==
+
+Knowledge Fragments are generated as byproducts during [[Quaesitum]] cycles:
+
+; From Theory Research
+: When a Theory completes a cycle but does not fully progress (success results in a Knowledge Fragment instead), or when a Theory fails and is consumed, a Knowledge Fragment may be generated in a matching category.
+
+; From Artifact Research
+: When an [[Artifact]] is used as the primary research item in the [[Quaesitum]], Theories and Knowledge Fragments are generated as byproducts.
+
+; From Knowledge Fragment Research
+: When a Knowledge Fragment is used as the primary research item in the [[Quaesitum]], it generates more Theories and Knowledge Fragments in the same category.
+
+== Usage ==
+
+=== Main Research Item ===
+
+Place a Knowledge Fragment in Slot 0 (the primary research item slot) of a [[Quaesitum]]:
+
+1. Each research cycle, the table attempts to generate a new [[Theory]] in the Knowledge Fragment's category.
+2. If successful (based on the success rate), one or more Theories are added to the output slots.
+3. The Knowledge Fragment remains in Slot 0 and is not consumed (can be reused indefinitely).
+4. If unsuccessful, Knowledge Fragments may be generated instead of Theories.
+
+=== Crafting ===
+
+Knowledge Fragments can be combined with other items:
+
+{{Crafting
+|A1=[[Knowledge Fragment]] |B1=[[Knowledge Fragment]] |C1=[[Knowledge Fragment]]
+|A2=[[Knowledge Fragment]] |B2=[[mcw:Book|Book]] |C2=[[Knowledge Fragment]]
+|A3=[[Knowledge Fragment]] |B3=[[Knowledge Fragment]] |C3=[[Knowledge Fragment]]
+|Output=[[Thaumonomicon]]
+|Amount=1
+}}
+
+Nine Knowledge Fragments and one Book are combined to create a [[Thaumonomicon]].
+
+== Mechanics ==
+
+=== Category Identification ===
+
+Each Knowledge Fragment is associated with one of the four research categories based on its metadata value:
+
+; Category 0 (Aer)
+: Fragment of Lost Knowledge
+
+; Category 1 (Ignis/Necromancy)
+: Fragment of Forbidden Knowledge
+
+; Category 2 (Entropy/Poisoning)
+: Fragment of Tainted Knowledge
+
+; Category 3 (Void)
+: Fragment of Eldritch Knowledge
+
+=== Research Rates ===
+
+When a Knowledge Fragment is the primary research item:
+
+; Success Rate
+: Base success = 12.5% (before booster modifications). Each booster item in a matching category adds value/2; otherwise adds value/3.
+
+; Loss Rate
+: Base loss = 80% (before booster modifications). Rarer booster items reduce loss chance (Uncommon −5%, Rare −10%, Epic −15%).
+
+; Failure Rate
+: Knowledge Fragments do not have a traditional "failure" outcome like Theories. Instead, unsuccessful cycles may generate more Knowledge Fragments instead of Theories.
+
+=== Booster Item Bonuses ===
+
+Booster items increase the success rate when researching with a Knowledge Fragment:
+
+; Matching Category Booster
+: Adds half the booster item's research value to the success rate.
+
+; Non-Matching Category Booster
+: Adds one-third the booster item's research value to the success rate.
+
+=== Output Generation ===
+
+Each successful research cycle with a Knowledge Fragment generates:
+
+; Theory Generation
+: If a random success check passes, a [[Theory]] is generated in the Knowledge Fragment's category with a random difficulty level (0–5).
+
+; Theory Quantity
+: Multiple Theories may be generated in a single cycle if the success value is sufficiently high.
+
+; Fragment Generation
+: If unsuccessful or if success value remains after Theory generation, additional Knowledge Fragments may be generated instead.
+
+== Display Name ==
+
+The Knowledge Fragment's display name reflects its category:
+
+; Aer (Category 0)
+: "Fragment of Lost Knowledge"
+
+; Ignis/Necromancy (Category 1)
+: "Fragment of Forbidden Knowledge"
+
+; Entropy/Poisoning (Category 2)
+: "Fragment of Tainted Knowledge"
+
+; Void (Category 3)
+: "Fragment of Eldritch Knowledge"
+
+== Notes ==
+
+* Knowledge Fragments are reusable; placing one in a [[Quaesitum]] does not consume it.
+* Knowledge Fragments are stackable (up to 64 per stack).
+* Knowledge Fragments have a lower base success rate than [[Theory]] research, making them less efficient for generating Theories.
+* In multiplayer, each player can collect and use Knowledge Fragments independently.
+* Knowledge Fragments are useful for converting artifact research byproducts into usable Theories.
+* The Thaumonomicon crafting recipe is the primary use for Knowledge Fragment collection (requires 9 fragments).
+
+[[Category:Items]]
+[[Category:Research]]

@@ -1,0 +1,46 @@
+{{Infobox
+| type       = Armor
+| made       = Infuser
+}}
+
+The '''Mask of Cruelty''' is a [[Thaumcraft]] mask that emits a debuff aura around the wearer.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Mask of Cruelty|Mask of Cruelty]].
+{{Crafting
+|A1=[[Totem of Dusk]]
+|B1=[[Totem of Dusk]]
+|C1=[[Totem of Dusk]]
+|A2=[[Tainted Crystal]]
+|B2=[[Totem of Dusk]]
+|C2=[[Tainted Crystal]]
+|A3=[[Totem of Dusk]]
+|B3=[[Totem of Dusk]]
+|C3=[[Totem of Dusk]]
+|Output=[[Mask of Cruelty]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+When worn, the Mask of Cruelty creates an aura extending 24 blocks that inflicts random harmful effects on nearby entities. The effects can include:
+* Blindness
+* Confusion
+* Nausea
+* Weakness
+* Other status effects
+
+## Material properties ==
+
+The mask is crafted from special Thaumcraft materials and supports [[Enchantments|Self Repair]] enchantment for automatic repair using [[Vis]].
+
+The vis repair cost is 0.75 per point of damage.
+
+== See also ==
+
+* [[Goggles of Revealing]]
+* [[Thaumium Helm]]
+
+[[Category:Armor]] [[Category:Items]]

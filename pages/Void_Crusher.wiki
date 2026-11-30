@@ -1,0 +1,57 @@
+{{Infobox
+| type = Tool
+| id = 2462
+| tool = Pickaxe
+| hardness =
+| resistance =
+| stack = 1
+| durability = 2000
+| damage = 3
+| made = Crafting table
+| research =
+}}
+
+The '''Void Crusher''' is a pickaxe-like tool made from void metal. It is a rare tool that can mine any block with a harvest level of 3 or lower, including obsidian, diamonds, and all stone-type blocks. It is effective against obsidian at 40x speed and against [[Taint|tainted]] blocks at 10x speed.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Void Crusher|Void Crusher]].
+{{Crafting
+|A1=[[Eldritch Mechanism]]
+|A2=[[Void Ingot]]
+|A3=[[Void Ingot]]
+|Output=[[Void Crusher]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Void Crusher functions as both a pickaxe and a shovel. It has a harvest level of 3, allowing it to mine:
+* [[mcw:Obsidian|Obsidian]] (40x effective speed)
+* [[mcw:Diamond Ore|Diamond Ore]] and [[mcw:Diamond Block|Diamond Block]]
+* [[mcw:Gold Ore|Gold Ore]] and [[mcw:Gold Block|Gold Block]]
+* [[mcw:Iron Ore|Iron Ore]] and [[mcw:Iron Block|Iron Block]]
+* [[mcw:Lapis Lazuli Ore|Lapis Ore]] and [[mcw:Lapis Lazuli Block|Lapis Block]]
+* [[mcw:Redstone Ore|Redstone Ore]] and [[mcw:Glowing Redstone Ore|Glowing Redstone Ore]]
+* All stone, cobblestone, dirt, sand, and gravel blocks
+* [[Taint|Tainted]] blocks (10x effective speed)
+
+It has a tool material with:
+* Durability: 2000 uses
+* Efficiency: 8.0
+* Enchantability: 17
+* Knockback on hit: When striking an entity, the Void Crusher deals knockback with a force multiplier of 4
+
+The tool takes 1 durability per hit against an entity.
+
+== Mechanics ==
+
+When striking an entity, the Void Crusher applies a knockback effect proportional to the attack force. The knockback vector is scaled by a factor of 4 relative to the standard tool knockback.
+
+== Notes ==
+
+The Void Crusher is classified as both a pickaxe and a shovel for tool compatibility purposes in modded recipes. It is a rare item and cannot be repaired in a standard crafting grid.
+
+[[Category:Items]] [[Category:Tools]] [[Category:Void]]

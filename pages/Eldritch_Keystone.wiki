@@ -1,0 +1,51 @@
+{{Infobox
+| type = Item
+| id = 2481
+| stack = 16
+| durability = 0
+| made =
+| research =
+}}
+
+The '''Eldritch Keystone''' is a rare item used to unlock [[Void Lock|Void Locks]] in Eldritch structures. It has two variants: inert and active.
+
+== Obtaining ==
+
+<!-- generated:recipes Eldritch Keystone: Tlhutlh begin -->
+=== Eldritch Keystone: Tlhutlh ===
+==== Infusion ====
+Requires the research [[List of research#Eldritch Keystone: Tlhutlh|Eldritch Keystone: Tlhutlh]].
+Made in the [[Thaumic Infuser]] from [[Inert Eldritch Keystone]], [[Extract of Purest Magic]], costing 5 [[vis]].
+<!-- generated:recipes Eldritch Keystone: Tlhutlh end -->
+
+The Eldritch Keystone is obtained through [[Infusion]] crafting.
+
+== Variants ==
+
+The Eldritch Keystone has two metadata variants:
+* '''Metadata 0: Inert Eldritch Keystone''' - Non-functional version with no effect
+* '''Metadata 1: Eldritch Keystone: Tlhutlh''' - Functional key that unlocks Void Locks
+
+== Usage ==
+
+Right-click an Eldritch Keystone: Tlhutlh on a [[Void Lock]] (block ID 240, metadata 4) to unlock it. This sets the lock's unlock state to the keystone variant number and triggers structure generation in an adjacent section.
+
+When activated:
+* The Void Lock plays the "thaumcraft.place" sound effect
+* The adjacent Eldritch structure section is revealed and populated with loot
+* The keystone is consumed (stack size decreases by 1)
+* Any blocks currently occupying the structure space are cleared
+
+== Mechanics ==
+
+Each Void Lock tracks an unlocked state:
+* -1: Locked (default)
+* 1 or higher: Unlocked by that keystone variant
+
+The keystone variant number is transferred to the lock's unlocked state when used. This allows for different keystone types to unlock different structure sections in future versions.
+
+== Notes ==
+
+The Eldritch Keystone: Tlhutlh is required to unlock Void Locks in Eldritch structures. Only the active (metadata 1) variant has an effect. The inert variant serves as placeholder or for creative mode use.
+
+[[Category:Items]] [[Category:Void]]

@@ -1,0 +1,193 @@
+[[Thaumic Infuser]] and [[Dark Infuser]] recipes. The infuser consumes the listed [[vis]] while it works; see the machine pages for speed and vis draw.
+
+{| class="wikitable sortable"
+! Result !! Machine !! Ingredients !! Vis !! Research
+|-
+| [[Alumentum]] || [[Thaumic Infuser]] || [[mcw:Coal|Coal]], [[mcw:Redstone|Redstone]] || 9 || —
+|-
+| [[Animated Piston]] || [[Thaumic Infuser]] || [[Vaporous Crystal]], [[mcw:Gold Ingot|Gold Ingot]], [[mcw:Piston|Piston]] || 50 || —
+|-
+| [[Arcane Focus: Air]] || [[Thaumic Infuser]] || [[Arcane Focus]], [[Vaporous Crystal]] || 10 || Arcane Focus: Air
+|-
+| [[Arcane Focus: Earth]] || [[Thaumic Infuser]] || [[Arcane Focus]], [[Earthen Crystal]] || 10 || Arcane Focus: Earth
+|-
+| [[Arcane Focus: Fire]] || [[Thaumic Infuser]] || [[Arcane Focus]], [[Fiery Crystal]] || 10 || Arcane Focus: Fire
+|-
+| [[Arcane Focus: Water]] || [[Thaumic Infuser]] || [[Arcane Focus]], [[Aqueous Crystal]] || 10 || Arcane Focus: Water
+|-
+| [[Arcane Furnace]] || [[Thaumic Infuser]] || [[Fiery Crystal]], [[mcw:Furnace|Furnace]], [[mcw:Block of Iron|Block of Iron]] || 20 || —
+|-
+| [[Arcane Seal]] || [[Thaumic Infuser]] || [[mcw:Gold Ingot|Gold Ingot]], [[mcw:Redstone|Redstone]] || 25 || —
+|-
+| [[Arcane Singularity]] || [[Thaumic Infuser]] || [[Alumentum]], [[Nitor]] || 10 || —
+|-
+| [[Boots of Striding]] || [[Thaumic Infuser]] || [[Earthen Crystal]], [[mcw:Leather Boots|Leather Boots]], [[mcw:Feather|Feather]] || 50 || —
+|-
+| [[Boots of the Meteor]] || [[Thaumic Infuser]] || [[Fiery Crystal]], [[Seven League Boots]], [[mcw:Blaze Powder|Blaze Powder]] || 100 || Boots of the Meteor
+|-
+| [[Brain-in-a-Jar]] || [[Dark Infuser]] || [[Zombie Brain]], [[mcw:Glass|Glass]], [[Soul Fragment]] || 24 || Brain-in-a-Jar
+|-
+| [[Charm of Cleansing]] || [[Thaumic Infuser]] || [[mcw:Iron Ingot|Iron Ingot]], [[Cinderpearl Pod]] || 100 || Charm of Cleansing
+|-
+| [[Charm of Life]] || [[Thaumic Infuser]] || [[mcw:Ender Pearl|Ender Pearl]], [[mcw:Cactus Green|Cactus Green]] || 150 || Charm of Life
+|-
+| [[Charm of Souls]] || [[Dark Infuser]] || [[Extract of Foulest Taint]], [[Soul Fragment]] || 150 || Charm of Souls
+|-
+| [[Charm of Vigor]] || [[Thaumic Infuser]] || [[mcw:Golden Apple|Golden Apple]], [[mcw:Raw Fish|Raw Fish]] || 75 || Charm of Vigor
+|-
+| [[Charm of the Dead]] || [[Dark Infuser]] || [[Distorted Skull]], [[Zombie Brain]] || 150 || Charm of the Dead
+|-
+| [[Collected Wisdom]] || [[Thaumic Infuser]] || [[mcw:Stone Slab|Stone Slab]], [[Zombie Brain]], [[Vis Crystal]] || 100 || Collected Wisdom
+|-
+| [[Concentrated Evil]] || [[Dark Infuser]] || [[mcw:Stone Slab|Stone Slab]], [[mcw:Soul Sand|Soul Sand]], [[Tainted Crystal]] || 75 || Concentrated Evil
+|-
+| [[Concentrated Taint]] || [[Dark Infuser]] || [[mcw:Glass Bottle|Glass Bottle]], [[Congealed Taint]] || 10 || Concentrated Taint
+|-
+| [[Concentrated Vis]] || [[Thaumic Infuser]] || [[mcw:Glass Bottle|Glass Bottle]], [[Vis Crystal]] || 140 || Concentrated Vis
+|-
+| [[Contained Emptiness]] || [[Thaumic Infuser]] || [[mcw:Stone Slab|Stone Slab]], [[Portable Hole]], [[Depleted Crystal]] || 75 || Contained Emptiness
+|-
+| [[Crucible of Eyes]] || [[Thaumic Infuser]] || [[Crucible]], [[mcw:Spider Eye|Spider Eye]], [[mcw:Redstone|Redstone]] || 25 || Crucible of Eyes
+|-
+| [[Crucible of Souls]] || [[Dark Infuser]] || [[Crucible]], [[mcw:Bone|Bone]], [[mcw:Rotten Flesh|Rotten Flesh]], [[mcw:Ghast Tear|Ghast Tear]], [[Soul Fragment]] || 50 || Crucible of Souls
+|-
+| [[Crystalline Bell]] || [[Thaumic Infuser]] || [[mcw:Glass|Glass]], [[mcw:Diamond|Diamond]] || 150 || Crystalline Bell
+|-
+| [[Dawnstone]] || [[Thaumic Infuser]] || [[mcw:Blaze Powder|Blaze Powder]], [[mcw:Glowstone Dust|Glowstone Dust]], [[mcw:Gold Nugget|Gold Nugget]] || 10 || Dawnstone
+|-
+| [[Eldritch Keystone: Tlhutlh]] || [[Thaumic Infuser]] || [[Inert Eldritch Keystone]], [[Extract of Purest Magic]] || 5 || Eldritch Keystone: Tlhutlh
+|-
+| [[Elemental Crusher]] || [[Thaumic Infuser]] || [[Void Crusher]], [[Pickaxe of the Core]], [[Shovel of Renewal]], [[Extract of Deepest Earth]], [[Extract of Warmest Fire]] || 500 || Elemental Crusher
+|-
+| [[Elemental Cutter]] || [[Thaumic Infuser]] || [[Void Cutter]], [[Sword of the Zephyr]], [[Axe of the Stream]], [[Extract of Lightest Air]], [[Extract of Coolest Water]] || 500 || Elemental Cutter
+|-
+| [[Enchanted Fabric]] || [[Thaumic Infuser]] || [[Vis Crystal]], [[mcw:String|String]], [[mcw:Wool|Wool]] (any) || 25 || —
+|-
+| [[Enchanted Fabric]] || [[Thaumic Infuser]] || [[Vaporous Crystal]], [[mcw:String|String]], [[mcw:Wool|Wool]] (any) || 25 || —
+|-
+| [[Enchanted Fabric]] || [[Thaumic Infuser]] || [[Aqueous Crystal]], [[mcw:String|String]], [[mcw:Wool|Wool]] (any) || 25 || —
+|-
+| [[Enchanted Fabric]] || [[Thaumic Infuser]] || [[Earthen Crystal]], [[mcw:String|String]], [[mcw:Wool|Wool]] (any) || 25 || —
+|-
+| [[Enchanted Fabric]] || [[Thaumic Infuser]] || [[Fiery Crystal]], [[mcw:String|String]], [[mcw:Wool|Wool]] (any) || 25 || —
+|-
+| [[Enchanted Silverwood]] || [[Thaumic Infuser]] || [[Vis Crystal]], [[Silverwood Log]] || 25 || —
+|-
+| [[Enchanted Silverwood]] || [[Thaumic Infuser]] || [[Vaporous Crystal]], [[Silverwood Log]] || 25 || —
+|-
+| [[Enchanted Silverwood]] || [[Thaumic Infuser]] || [[Aqueous Crystal]], [[Silverwood Log]] || 25 || —
+|-
+| [[Enchanted Silverwood]] || [[Thaumic Infuser]] || [[Earthen Crystal]], [[Silverwood Log]] || 25 || —
+|-
+| [[Enchanted Silverwood]] || [[Thaumic Infuser]] || [[Fiery Crystal]], [[Silverwood Log]] || 25 || —
+|-
+| [[Enchanted Wood]] ×4 || [[Thaumic Infuser]] || [[Vis Crystal]], [[mcw:Oak Wood|Oak Wood]] || 15 || —
+|-
+| [[Enchanted Wood]] ×5 || [[Thaumic Infuser]] || [[Vis Crystal]], [[Greatwood Log]] || 15 || —
+|-
+| [[Enchanted Wood]] ×4 || [[Thaumic Infuser]] || [[Vaporous Crystal]], [[mcw:Oak Wood|Oak Wood]] || 15 || —
+|-
+| [[Enchanted Wood]] ×5 || [[Thaumic Infuser]] || [[Vaporous Crystal]], [[Greatwood Log]] || 15 || —
+|-
+| [[Enchanted Wood]] ×4 || [[Thaumic Infuser]] || [[Aqueous Crystal]], [[mcw:Oak Wood|Oak Wood]] || 15 || —
+|-
+| [[Enchanted Wood]] ×5 || [[Thaumic Infuser]] || [[Aqueous Crystal]], [[Greatwood Log]] || 15 || —
+|-
+| [[Enchanted Wood]] ×4 || [[Thaumic Infuser]] || [[Earthen Crystal]], [[mcw:Oak Wood|Oak Wood]] || 15 || —
+|-
+| [[Enchanted Wood]] ×5 || [[Thaumic Infuser]] || [[Earthen Crystal]], [[Greatwood Log]] || 15 || —
+|-
+| [[Enchanted Wood]] ×4 || [[Thaumic Infuser]] || [[Fiery Crystal]], [[mcw:Oak Wood|Oak Wood]] || 15 || —
+|-
+| [[Enchanted Wood]] ×5 || [[Thaumic Infuser]] || [[Fiery Crystal]], [[Greatwood Log]] || 15 || —
+|-
+| [[Everfull Urn]] || [[Thaumic Infuser]] || [[Aqueous Crystal]], [[mcw:Water Bucket|Water Bucket]], [[mcw:Water Bucket|Water Bucket]], [[mcw:Brick|Brick]], [[mcw:Brick|Brick]], [[mcw:Brick|Brick]] || 25 || Everfull Urn
+|-
+| [[Extract of Coolest Water]] || [[Thaumic Infuser]] || [[Aqueous Crystal]], [[Shimmerleaf]], [[mcw:Water Bottle|Water Bottle]] || 250 || —
+|-
+| [[Extract of Deepest Earth]] || [[Thaumic Infuser]] || [[Earthen Crystal]], [[Shimmerleaf]], [[mcw:Water Bottle|Water Bottle]] || 250 || —
+|-
+| [[Extract of Foulest Taint]] || [[Thaumic Infuser]] || [[Tainted Crystal]], [[Shimmerleaf]], [[mcw:Water Bottle|Water Bottle]] || 250 || —
+|-
+| [[Extract of Lightest Air]] || [[Thaumic Infuser]] || [[Vaporous Crystal]], [[Shimmerleaf]], [[mcw:Water Bottle|Water Bottle]] || 250 || —
+|-
+| [[Extract of Purest Magic]] || [[Thaumic Infuser]] || [[Vis Crystal]], [[Shimmerleaf]], [[mcw:Water Bottle|Water Bottle]] || 250 || —
+|-
+| [[Extract of Warmest Fire]] || [[Thaumic Infuser]] || [[Fiery Crystal]], [[Shimmerleaf]], [[mcw:Water Bottle|Water Bottle]] || 250 || —
+|-
+| [[Flying Carpet]] || [[Thaumic Infuser]] || [[Inert Carpet]], [[Extract of Lightest Air]] || 300 || Inert Carpet
+|-
+| [[Harnessed Rage]] || [[Dark Infuser]] || [[mcw:Stone Slab|Stone Slab]], [[mcw:Netherrack|Netherrack]], [[Fiery Crystal]] || 50 || Harnessed Rage
+|-
+| [[Nitor]] || [[Thaumic Infuser]] || [[mcw:Glowstone Dust|Glowstone Dust]], [[mcw:Redstone|Redstone]] || 10 || —
+|-
+| [[Occultic Enchanter]] || [[Thaumic Infuser]] || [[Thaumic Enchanter]], [[Brain-in-a-Jar]], [[Extract of Purest Magic]] || 200 || Occultic Enchanter
+|-
+| [[Portable Hole]] || [[Thaumic Infuser]] || [[Arcane Singularity]], [[Enchanted Fabric]], [[mcw:Ender Pearl|Ender Pearl]] || 50 || —
+|-
+| [[Potion of Purity]] || [[Thaumic Infuser]] || [[mcw:Glass Bottle|Glass Bottle]], [[Silverwood Leaves]] || 25 || Potion of Purity
+|-
+| [[Quicksilver Core]] || [[Thaumic Infuser]] || [[mcw:Stone Slab|Stone Slab]], [[Quicksilver]], [[Vaporous Crystal]] || 50 || Quicksilver Core
+|-
+| [[Runic Essence: Air]] ×2 || [[Thaumic Infuser]] || [[Vaporous Crystal]], [[mcw:Gold Nugget|Gold Nugget]], [[Nitor]] || 15 || —
+|-
+| [[Runic Essence: Dark]] ×2 || [[Thaumic Infuser]] || [[Tainted Crystal]], [[mcw:Gold Nugget|Gold Nugget]], [[Nitor]] || 15 || —
+|-
+| [[Runic Essence: Earth]] ×2 || [[Thaumic Infuser]] || [[Earthen Crystal]], [[mcw:Gold Nugget|Gold Nugget]], [[Nitor]] || 15 || —
+|-
+| [[Runic Essence: Fire]] ×2 || [[Thaumic Infuser]] || [[Fiery Crystal]], [[mcw:Gold Nugget|Gold Nugget]], [[Nitor]] || 15 || —
+|-
+| [[Runic Essence: Magic]] ×2 || [[Thaumic Infuser]] || [[Vis Crystal]], [[mcw:Gold Nugget|Gold Nugget]], [[Nitor]] || 15 || —
+|-
+| [[Runic Essence: Water]] ×2 || [[Thaumic Infuser]] || [[Aqueous Crystal]], [[mcw:Gold Nugget|Gold Nugget]], [[Nitor]] || 15 || —
+|-
+| [[Seven League Boots]] || [[Thaumic Infuser]] || [[Vaporous Crystal]], [[Boots of Striding]], [[mcw:Feather|Feather]] || 75 || Seven League Boots
+|-
+| [[Soul Fragment]] || [[Dark Infuser]] || [[mcw:Soul Sand|Soul Sand]], [[mcw:Soul Sand|Soul Sand]], [[mcw:Soul Sand|Soul Sand]], [[mcw:Soul Sand|Soul Sand]], [[mcw:Soul Sand|Soul Sand]] || 60 || —
+|-
+| [[Stabilized Singularity]] || [[Thaumic Infuser]] || [[mcw:Stone Slab|Stone Slab]], [[Arcane Singularity]], [[Earthen Crystal]] || 50 || Stabilized Singularity
+|-
+| [[Taint Detector]] || [[Thaumic Infuser]] || [[Tainted Crystal]], [[mcw:Compass|Compass]], [[mcw:Gold Ingot|Gold Ingot]] || 50 || —
+|-
+| [[Thaumic Enchanter]] || [[Thaumic Infuser]] || [[mcw:Enchantment Table|Enchantment Table]], [[Vis Conduit]], [[Extract of Purest Magic]] || 20 || Thaumic Enchanter
+|-
+| [[Thaumium Crucible]] || [[Thaumic Infuser]] || [[Crucible of Eyes]], [[Thaumium Ingot]], [[Thaumium Ingot]] || 50 || Thaumium Crucible
+|-
+| [[Thaumium Ingot]] || [[Thaumic Infuser]] || [[Vis Crystal]], [[mcw:Iron Ingot|Iron Ingot]] || 5 || —
+|-
+| [[Thaumium Ingot]] || [[Thaumic Infuser]] || [[Vaporous Crystal]], [[mcw:Iron Ingot|Iron Ingot]] || 5 || —
+|-
+| [[Thaumium Ingot]] || [[Thaumic Infuser]] || [[Aqueous Crystal]], [[mcw:Iron Ingot|Iron Ingot]] || 5 || —
+|-
+| [[Thaumium Ingot]] || [[Thaumic Infuser]] || [[Earthen Crystal]], [[mcw:Iron Ingot|Iron Ingot]] || 5 || —
+|-
+| [[Thaumium Ingot]] || [[Thaumic Infuser]] || [[Fiery Crystal]], [[mcw:Iron Ingot|Iron Ingot]] || 5 || —
+|-
+| [[Thaumium Reinforced Tank]] || [[Thaumic Infuser]] || [[Vis Storage Tank]], [[Thaumium Ingot]] || 75 || Thaumium Reinforced Tank
+|-
+| [[Thaumometer]] || [[Thaumic Infuser]] || [[Vis Detector]], [[Taint Detector]], [[Vaporous Crystal]], [[Earthen Crystal]], [[Aqueous Crystal]], [[Fiery Crystal]] || 50 || —
+|-
+| [[Totem of Dawn]] || [[Thaumic Infuser]] || [[Nitor]], [[Silverwood Log]], [[Vis Crystal]] || 50 || Totem of Dawn
+|-
+| [[Totem of Dusk]] || [[Dark Infuser]] || [[Alumentum]], [[Tainted Log]], [[Tainted Crystal]] || 50 || Totem of Dusk
+|-
+| [[Vis Detector]] || [[Thaumic Infuser]] || [[Vis Crystal]], [[mcw:Compass|Compass]], [[mcw:Gold Ingot|Gold Ingot]] || 50 || —
+|-
+| [[Void Bracelet]] || [[Thaumic Infuser]] || [[Arcane Seal]], [[mcw:Iron Ingot|Iron Ingot]], [[mcw:Ender Pearl|Ender Pearl]], [[Runic Essence: Magic]], [[Runic Essence: Air]] || 200 || Void Bracelet
+|-
+| [[Void Ingot]] || [[Dark Infuser]] || [[Seed of Darkness]], [[Quicksilver]], [[mcw:Iron Ingot|Iron Ingot]] || 25 || Void Ingot
+|-
+| [[Wand of Bone]] || [[Dark Infuser]] || [[Tainted Crystal]], [[mcw:Bone|Bone]] || 75 || Wand of Bone
+|-
+| [[Wand of Equal Trade]] || [[Thaumic Infuser]] || [[Earthen Crystal]], [[Enchanted Wood]] || 75 || —
+|-
+| [[Wand of Fire]] || [[Thaumic Infuser]] || [[Fiery Crystal]], [[Enchanted Wood]] || 75 || —
+|-
+| [[Wand of Lightning]] || [[Thaumic Infuser]] || [[Vaporous Crystal]], [[Enchanted Wood]] || 75 || —
+|-
+| [[Wand of Reversal]] || [[Thaumic Infuser]] || [[Arcane Singularity]], [[Enchanted Wood]] || 50 || Wand of Reversal
+|-
+| [[Wand of Water]] || [[Thaumic Infuser]] || [[Aqueous Crystal]], [[Enchanted Wood]] || 75 || —
+|}
+
+[[Category:Lists]]

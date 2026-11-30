@@ -1,0 +1,28 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+| made       = Vis Crystalizer
+}}
+
+The '''Tainted Crystal''' is a crafting material containing corrupted [[Vis]]. It is grown in a [[Vis Crystalizer]] and used in dark alchemical recipes.
+
+== Obtaining ==
+
+=== Vis Crystalizer ===
+Tainted Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory slots in tainted or corrupted biomes. The crystalizer consumes ambient vis to produce crystals over time.
+
+== Usage ==
+
+Tainted Crystals are consumed in the [[Crucible]] for 9 vis each. They are used as components in recipes involving taint and corruption.
+
+== See also ==
+
+* [[Vis Crystal]]
+* [[Vaporous Crystal]]
+* [[Aqueous Crystal]]
+* [[Earthen Crystal]]
+* [[Fiery Crystal]]
+* [[Depleted Crystal]]
+* [[Taint]]
+
+[[Category:Items]] [[Category:Alchemical components]]

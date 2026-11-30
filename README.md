@@ -20,8 +20,9 @@ Edit either way. For bulk or generated changes, prefer git.
 | `pages/Template/Infobox_block.wiki` | `Template:Infobox block` |
 | `pages/Module/Recipe.lua` | `Module:Recipe` (Lua, Scribunto) |
 | `pages/Foo%2FBar.wiki` | `Foo/Bar` (subpage) |
+| `pages/Arcane_Focus%3A_Air.wiki` | `Arcane Focus: Air` |
 
-Spaces become `_`, `/` becomes `%2F`, the namespace is the directory.
+Spaces become `_`, `/` becomes `%2F`, `:` becomes `%3A`, the namespace is the directory.
 
 ## Deployment (`deploy/`)
 

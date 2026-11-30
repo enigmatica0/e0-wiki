@@ -1,0 +1,28 @@
+{{Infobox
+| type       = Item
+| id         = 2401:3
+}}
+
+The '''Concentrated Evil''' is a [[Machine Upgrades|machine upgrade]] associated with taint functions. Its specific implementation in Thaumcraft 2.1.6d is unclear.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Concentrated Evil|Concentrated Evil]].
+Made in the [[Dark Infuser]] from [[mcw:Stone Slab|Stone Slab]], [[mcw:Soul Sand|Soul Sand]], [[Tainted Crystal]], costing 75 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+According to the ItemUpgrades tooltip, Concentrated Evil "Unlocks functions that involve taint." This suggests it may:
+* Enable tainted vis processing in certain machines
+* Unlock special recipes involving [[Taint]]
+* Allow machines to process dark or forbidden materials
+
+The exact function in this version is not clearly implemented.
+
+== Notes ==
+
+This upgrade likely becomes functional through research projects or advanced game progression not fully detailed in the base code.
+
+[[Category:Items]] [[Category:Thaumcraft]]

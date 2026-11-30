@@ -1,0 +1,72 @@
+{{Infobox
+| type       = Block / Machine
+| id         = 244:6
+| stack      = Yes (64)
+}}
+
+The '''Darkness Generator''' is a specialized machine that converts crop seeds into Void essence using the light of the moon and darkness of the sky. It requires a [[Monolith]] structure to operate.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Darkness Generator|Darkness Generator]].
+{{Crafting
+|B1=[[Seed of Darkness]]
+|A2=[[Void Ingot]]
+|B2=[[Eldritch Mechanism]]
+|C2=[[Void Ingot]]
+|A3=[[Eldritch Stone]]
+|B3=[[Eldritch Stone]]
+|C3=[[Eldritch Stone]]
+|Output=[[Darkness Generator]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Darkness Generator has two inventory slots and processes seeds into void essence. It requires a valid [[Monolith]] structure within a 5-block search radius to function.
+
+=== Inventory ===
+
+* '''Slot 0 (top):''' Accepts crop seeds: wheat seeds, melon seeds, pumpkin seeds, or nether wart seeds.
+* '''Slot 1 (bottom):''' Outputs Void essence components (itemComponents:8).
+
+=== Monolith Requirement ===
+
+The generator searches for a [[Monolith]] block within a 5×5×5 cube centered on itself (±5 blocks in all directions). The monolith must be a vertical stack with the generator one block above the bottom of the monolith stack.
+
+If no valid monolith is found on first tick, the machine stores this state and does not process seeds.
+
+=== Processing Rate ===
+
+The generator accumulates progress toward producing void essence. Progress increments depend on:
+
+* **Moon phase:** Varies from 0 to 16, calculated as |moonPhase - 4| × 4. Full moons (phase 4) provide 0 penalty; new moons (phase 0 or 8) provide 16 penalty.
+* **Light level:** Current ambient light level at the generator's location (0-15).
+* **Penalty:** moon_penalty + light_level.
+
+Progress per tick: 32 - penalty.
+
+Optimal conditions (full moon, darkness) grant +32 progress per tick. Worst conditions (new moon, bright daylight) grant 32 - 31 = +1 progress per tick.
+
+=== Conversion ===
+
+When progress reaches 90,000 and a valid seed is in slot 0:
+- The generator produces one Void essence ([[Seed of Darkness|itemComponents:8]]) in slot 1 (if slot 1 is empty or holds the same item with space).
+- The seed in slot 0 is consumed (stackSize decreases).
+- Progress resets to 0.
+
+If slot 1 is full (64 stacks of void essence), the generator stops processing and progress is capped at 89,999.
+
+=== Lightning Effect ===
+
+Approximately every 50 ticks on average (1 in 50 chance per tick), when processing, a lightning bolt spawns between the monolith and the generator for visual effect.
+
+== See also ==
+
+* [[Monolith]]
+* Void
+
+[[Category:Blocks]]
+[[Category:Machines]]

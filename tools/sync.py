@@ -13,7 +13,7 @@ Conflicts (same page changed in both places within one interval): the repo
 version wins and is pushed to the wiki; the wiki revision stays in page history
 and is logged.
 
-File layout: title "Foo bar/Baz" in namespace "Template" <-> pages/Template/Foo_bar%2FBaz.wiki
+File layout: title "Foo bar/Baz: Qux" in namespace "Template" <-> pages/Template/Foo_bar%2FBaz%3A_Qux.wiki
 Lua modules (namespace Module) use the .lua extension.
 
 Config via env: WIKI_API (public https URL: session cookies are Secure), WIKI_BOT_USER, WIKI_BOT_PASS, SYNC_STATE (json path).
@@ -120,12 +120,12 @@ def title_to_path(title, nsnames):
     else:
         base, name = PAGES, title
     ext = ".lua" if ns == "Module" and rest and not rest.endswith("/doc") else ".wiki"
-    return base / (name.replace(" ", "_").replace("/", "%2F") + ext)
+    return base / (name.replace(" ", "_").replace("/", "%2F").replace(":", "%3A") + ext)
 
 
 def path_to_title(path):
     rel = path.relative_to(PAGES)
-    name = rel.stem.replace("%2F", "/").replace("_", " ")
+    name = rel.stem.replace("%2F", "/").replace("%3A", ":").replace("_", " ")
     return f"{rel.parent.as_posix()}:{name}" if rel.parent != Path(".") else name
 
 

@@ -1,0 +1,58 @@
+The '''Tainted Ground''' block (also called Taint block) represents corrupted terrain infused with [[Taint]]. It is hard to mine, emits dim light, and converts passive animals that walk on it into hostile [[Taint|tainted]] variants.
+
+{{Infobox
+| type       = Block
+| id         = 250
+| hardness   = 5.0
+| resistance = 10.0
+| light      = 0.15
+| tool       = Pickaxe (required)
+| drops      = Components (Taint) - metadata 5-9 only
+}}
+
+== Characteristics ==
+
+Tainted Ground has significant durability (hardness 5.0, same as Obsidian) and blast resistance (10.0), making it difficult to destroy. It emits dim purple light (level 0.15).
+
+The block has 16 metadata variants (0-15), representing different stages and types of corruption. Most metadata values (0-9) are variations of tainted ground; metadata 10 is the [[Intact Taintspore Pod|Taint Spore Pod]]; metadata 15 is a corrupted/spent state.
+
+## Drops ==
+
+* Metadata 0-4: No drops (taint blocks)
+* Metadata 5-9: Drops 1 Components (Taint variant) if mining level requirement is met
+* Metadata 10: Drops 1 [[Tainted Artifact|Artifact: Tainted]] (Tainted Artifact variant 4)
+* Metadata 15: Corrupted state with no drops
+
+Mining fortune affects drop quantity for metadata 5-9 blocks.
+
+## Entity Conversion ==
+
+When living creatures walk on Tainted Ground (all metadata except 10), there is a chance they convert to their tainted variant. The conversion chance is based on local [[Taint]] aura:
+
+Conversion Chance = (Local Taint / (auraMax / 30)) out of 100
+
+Creatures that can be converted:
+* [[mcw:Pig|Pig]] → [[Tainted Pig]]
+* [[mcw:Chicken|Chicken]] → [[Tainted Chicken]]
+* [[mcw:Creeper|Creeper]] → [[Tainted Creeper]]
+* [[mcw:Sheep|Sheep]] → [[Tainted Sheep]]
+* [[mcw:Cow|Cow]] → [[Tainted Cow]]
+* [[mcw:Villager|Villager]] → [[Tainted Villager]]
+* [[Wisp]] → Converts to type 5 (hostile [[Wisp|Wisp]])
+
+Converted entities immediately spawn at their current location, and the original entity is removed.
+
+## Taint Spore Pod ==
+
+Metadata 10 represents a [[Intact Taintspore Pod|Taint Spore Pod]] — a swollen, bulbous version of the block that serves as a spreading mechanism. See [[Taint#Taint Spread|Taint]] for complete information.
+
+## Notes ==
+
+Tainted Ground emits its light level even in complete darkness, making tainted regions faintly visible from space at night.
+
+The block is highly resistant to explosions, making tainted regions difficult to terraform with explosives.
+
+Tainted Ground cannot be turned back into normal terrain through any standard means and must be manually broken and replaced.
+
+[[Category:Blocks]]
+[[Category:Taint]]

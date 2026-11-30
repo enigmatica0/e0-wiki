@@ -1,0 +1,35 @@
+{{Infobox
+| type       = Machine
+| id         = 244:3
+| made       = Crafting table
+}}
+
+The '''Thaumic Enchanter''' is a machine that applies enchantments to items using [[Vis]]. It presents three randomly generated enchantment options and allows players to select one to apply, consuming vis and processing time.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Thaumic Enchanter|Thaumic Enchanter]].
+Made in the [[Thaumic Infuser]] from [[mcw:Enchantment Table|Enchantment Table]], [[Vis Conduit]], [[Extract of Purest Magic]], costing 20 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Thaumic Enchanter has a single item slot where enchantable items are placed. When an item is placed, the machine generates three enchantment options and displays them in the GUI with their vis costs. Players click one of the three options to apply that enchantment.
+
+The enchanter draws up to 10 vis per tick from the [[Aura]] as the enchantment progresses. The enchantment completes when sufficient vis has been accumulated, and the machine applies the selected enchantment to the item.
+
+The enchanter displays an animated book in its interface, rotating to face nearby players. When no players are nearby, the book rotates freely.
+
+== Mechanics ==
+
+Enchantment options are generated randomly based on the item type and current enchantment levels. Each enchantment has a cost and can only be applied if the item is not already at maximum enchantment for that level.
+
+The enchanter maintains three enchantment level slots internally, tracking what enchantments are currently available and at what levels.
+
+== Notes ==
+
+The enchanter requires vis to function; if the aura is depleted, enchanting will slow and eventually stop. The machine does not prevent invalid enchantments from being displayed but will refuse to apply them if they would exceed item limits.
+
+[[Category:Machines]] [[Category:Thaumcraft]]

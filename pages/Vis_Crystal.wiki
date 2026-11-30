@@ -1,0 +1,27 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+| made       = Vis Crystalizer
+}}
+
+The '''Vis Crystal''' is a crafting material and energy source containing refined [[Vis]]. It is grown in a [[Vis Crystalizer]] and used in various alchemical recipes.
+
+== Obtaining ==
+
+=== Vis Crystalizer ===
+Vis Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory slots. The crystalizer consumes ambient vis to produce crystals over time.
+
+== Usage ==
+
+Vis Crystals are consumed in the [[Crucible]] for 25 vis each. They are also used as components in various alchemical recipes and infusions.
+
+== See also ==
+
+* [[Vaporous Crystal]]
+* [[Aqueous Crystal]]
+* [[Earthen Crystal]]
+* [[Fiery Crystal]]
+* [[Tainted Crystal]]
+* [[Depleted Crystal]]
+
+[[Category:Items]] [[Category:Alchemical components]]

@@ -1,0 +1,48 @@
+The '''Thaumic Slime''' is a monster that spawns in the overworld. It absorbs [[Vis]] and [[Taint]] from the environment and grows larger as it accumulates them. Larger slimes deal more damage to players on contact.
+
+{{Infobox
+| type       = Mob
+| health     = size² (see below)
+| spawn      = Difficult 1+, 4 weight
+| drops      = [[Crystals]], [[Lost Artifact|Artifact: Lost]]
+}}
+
+== Spawning ==
+
+Thaumic Slimes spawn only on difficulties above peaceful. Base spawn weight is 4. For each slime, the spawn system rolls a 1 in 8 chance, then checks the chunk's internal random seed for a 1 in 10 chance to allow spawning.
+
+They spawn at size 2 by default.
+
+== Behavior ==
+
+Thaumic Slimes are gravity-affected, ground-bound creatures that jump periodically when idle. Jump delay is 10-30 ticks (0.5-1.5 seconds), or divided by 3 if a player is within 16 blocks.
+
+Slimes accumulate [[Vis]] (currentVis) and [[Taint]] (currentTaint) from the local aura at a rate of 1 per tick if goodVibes or badVibes are present in the aura chunk. When either value reaches or exceeds 50 × size, the slime's size increases by 1, up to a maximum of size 15. At this point, currentVis and currentTaint are halved.
+
+Slimes are colored based on which resource they have more of: blue for [[Vis]], purple for [[Taint]].
+
+== Combat ==
+
+A Thaumic Slime deals damage on contact with players:
+* Damage = min(10, size), dealt every jump
+
+The damage range is 0.6 × size blocks; if a player is within this distance, they take damage.
+
+When a slime larger than size 15 jumps, it creates an explosion with power 1.0 at the slime's position.
+
+== Drops ==
+
+* Size 3+: 50% chance to drop 1 [[Vis Crystal|Crystal]] (type 0)
+* Size 3+: 11% chance to drop 1 [[Lost Artifact|Artifact: Lost]]
+
+Slimes grant experience equal to their size.
+
+== Division ==
+
+When a slime of size > 1 is killed, it splits into 2 baby slimes. Each baby has a 75% chance to spawn; if both fail, no slimes result. Each baby slime is size max(1, parent_size / 2), and inherits the parent's color ([[Vis]]-colored or Taint-colored).
+
+== Notes ==
+
+Slimes must be on difficulty 1 or higher to spawn. They cannot spawn on peaceful difficulty and die immediately if set to peaceful while alive.
+
+[[Category:Mobs]]

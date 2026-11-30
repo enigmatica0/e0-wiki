@@ -1,0 +1,41 @@
+{{Infobox
+| type = Item
+| id = 2481
+| stack = 16
+| durability = 0
+| made =
+| research =
+}}
+
+The '''Inert Eldritch Keystone''' is a non-functional variant of the [[Eldritch Keystone: Tlhutlh]]. It has no effect when used on [[Void Lock|Void Locks]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Inert Eldritch Keystone|Inert Eldritch Keystone]].
+{{Crafting
+|B1=[[Eldritch Mechanism]]
+|A2=[[Eldritch Mechanism]]
+|C2=[[Eldritch Mechanism]]
+|B3=[[Eldritch Mechanism]]
+|Output=[[Inert Eldritch Keystone]]
+}}
+<!-- generated:recipes end -->
+
+The Inert Eldritch Keystone is obtained through [[Infusion]] crafting or as a creative/debug item.
+
+== Usage ==
+
+The Inert Eldritch Keystone (metadata 0) cannot unlock [[Void Lock|Void Locks]]. Right-clicking on a lock with this item has no effect. It serves as a crafting component or placeholder item.
+
+== Variants ==
+
+* '''Metadata 0: Inert Eldritch Keystone''' - Non-functional (this item)
+* '''Metadata 1: [[Eldritch Keystone: Tlhutlh]]''' - Functional key
+
+== Notes ==
+
+The Inert Eldritch Keystone is functionally different from the active variant. Only the active variant (metadata 1) can unlock Void Locks and trigger structure generation.
+
+[[Category:Items]] [[Category:Void]]

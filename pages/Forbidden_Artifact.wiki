@@ -1,0 +1,106 @@
+The '''Forbidden Artifact''' is a type of [[Artifact]] associated with forbidden and tainted knowledge. Forbidden Artifacts have high research value and are specifically valuable for forbidden and evil research categories.
+
+{{Infobox
+| type       = Item
+| id         = 2431
+| stack      = 64
+| rarity     = Common to Epic
+}}
+
+Forbidden Artifacts represent items associated with dark, forbidden magic and eldritch corruption. Six variants exist with different names and rarities. These artifacts can be used as booster items in the [[Quaesitum]] or placed as the main research item to generate [[Theory]] items. Forbidden Artifacts are valuable for progressing evil and tainted research projects.
+
+== Variants ==
+
+{| class="wikitable"
+! Metadata !! Name !! Rarity !! Description
+|-
+| 0 || Cracked Wisp Shell || Common || A broken crystalline shell
+|-
+| 1 || Distorted Skull || Common || A deformed skeletal fragment
+|-
+| 2 || Inhuman Skull || Uncommon || A skull of non-human origin
+|-
+| 3 || Darkened Crystal Eye || Uncommon || A dark crystal in eye shape
+|-
+| 4 || Knotted Spite || Rare || A twisted dark artifact
+|-
+| 5 || Tome of Forbidden Knowledge || Exceptional (Epic) || A book of dark magic
+|}
+
+== Obtaining ==
+
+Forbidden Artifacts are found as loot in world structures associated with dark or corrupted areas, such as:
+
+* Nether structures
+* Dark caves
+* Corrupted or tainted biomes
+* Structures with evil themes
+
+Forbidden Artifacts are less common than Lost or Ancient Artifacts but more common than [[Eldritch Artifact|Eldritch Artifacts]]. They may also be generated as research byproducts when researching forbidden or tainted projects.
+
+== Usage ==
+
+=== Booster Items ===
+
+Forbidden Artifacts can be placed in Slots 1 or 2 of a [[Quaesitum]]:
+
+* Each Forbidden Artifact adds its research value to the success rate.
+* Rarer variants have higher research values.
+* Rarer artifacts reduce loss chance (Uncommon −5%, Rare −10%, Epic −15%).
+* Forbidden Artifacts are not consumed unless lost due to the loss mechanic.
+* Forbidden Artifacts boost forbidden and evil research most effectively.
+
+=== Primary Research Item ===
+
+A Forbidden Artifact can be placed in Slot 0 of a [[Quaesitum]]:
+
+* Each research cycle generates byproduct [[Theory]] and [[Knowledge Fragment]] items.
+* Theories are more likely to be generated in forbidden or evil research categories.
+* The artifact remains in Slot 0 and is not consumed.
+* Success rate is higher than Lost Artifacts due to increased research value.
+
+=== Research Value ===
+
+Forbidden Artifacts have high research values, comparable to or exceeding Eldritch Artifacts:
+
+* Common (metadata 0–1): 10–15 value
+* Uncommon (metadata 2–3): 15–22 value
+* Rare (metadata 4): 22–35 value
+* Exceptional (metadata 5): 35–55 value
+
+Forbidden Artifacts provide a significant boost to research success rates, especially for forbidden and evil research projects.
+
+== Display Names ==
+
+Forbidden Artifacts have unique names reflecting their dark nature:
+
+* Cracked Wisp Shell (common)
+* Distorted Skull (common)
+* Inhuman Skull (uncommon)
+* Darkened Crystal Eye (uncommon)
+* Knotted Spite (rare)
+* Tome of Forbidden Knowledge (exceptional)
+
+The tooltip on Forbidden Artifacts includes "Forbidden Artifact" to distinguish them from other artifact types.
+
+== Notes ==
+
+* Forbidden Artifacts are valuable for mid-to-late game research in forbidden and evil categories.
+* The Tome of Forbidden Knowledge is the rarest Forbidden Artifact to find.
+* Forbidden Artifacts are more common than Eldritch Artifacts but rarer than Lost or Ancient Artifacts.
+* Finding Forbidden Artifacts is particularly useful for researching dark-themed technologies.
+* In multiplayer, Forbidden Artifacts are independent items per player.
+* Forbidden Artifacts are associated with research category 2 (Entropy/Poisoning) and category 1 (Ignis/Necromancy).
+
+== See also ==
+
+* [[Artifact]]
+* [[Lost Artifact]]
+* [[Ancient Artifact]]
+* [[Eldritch Artifact]]
+* [[Tainted Artifact]]
+* [[Taint]] (mechanic)
+* [[Quaesitum]]
+
+[[Category:Items]]
+[[Category:Research]]

@@ -1,0 +1,154 @@
+'''Crystal Ore''' is a naturally generating ore block containing [[Vis]] or [[Taint]]-aligned [[Crystals]]. Individual crystal ore blocks grow over time when exposed to positive aura (goodVibes).
+
+{{Infobox
+| type       = Block (tile entity)
+| id         = 245
+| hardness   = 0.75
+| resistance = 2.5
+| light      = 0.8
+| tool       = Pickaxe
+| drops      = [[Crystals]]
+}}
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1=[[Vis Crystal]]
+|B1=[[Vis Crystal]]
+|C1=[[Vis Crystal]]
+|A2=[[Vis Crystal]]
+|B2=[[Vis Crystal]]
+|C2=[[Vis Crystal]]
+|A3=[[Vis Crystal]]
+|B3=[[Vis Crystal]]
+|C3=[[Vis Crystal]]
+|Output=[[Vis Ore]]
+}}
+<!-- generated:recipes end -->
+
+<!-- generated:recipes Aqueous Vis Ore begin -->
+=== Aqueous Vis Ore ===
+==== Crafting ====
+{{Crafting
+|A1=[[Aqueous Crystal]]
+|B1=[[Aqueous Crystal]]
+|C1=[[Aqueous Crystal]]
+|A2=[[Aqueous Crystal]]
+|B2=[[Aqueous Crystal]]
+|C2=[[Aqueous Crystal]]
+|A3=[[Aqueous Crystal]]
+|B3=[[Aqueous Crystal]]
+|C3=[[Aqueous Crystal]]
+|Output=[[Aqueous Vis Ore]]
+}}
+<!-- generated:recipes Aqueous Vis Ore end -->
+
+<!-- generated:recipes Earthen Vis Ore begin -->
+=== Earthen Vis Ore ===
+==== Crafting ====
+{{Crafting
+|A1=[[Earthen Crystal]]
+|B1=[[Earthen Crystal]]
+|C1=[[Earthen Crystal]]
+|A2=[[Earthen Crystal]]
+|B2=[[Earthen Crystal]]
+|C2=[[Earthen Crystal]]
+|A3=[[Earthen Crystal]]
+|B3=[[Earthen Crystal]]
+|C3=[[Earthen Crystal]]
+|Output=[[Earthen Vis Ore]]
+}}
+<!-- generated:recipes Earthen Vis Ore end -->
+
+<!-- generated:recipes Fiery Vis Ore begin -->
+=== Fiery Vis Ore ===
+==== Crafting ====
+{{Crafting
+|A1=[[Fiery Crystal]]
+|B1=[[Fiery Crystal]]
+|C1=[[Fiery Crystal]]
+|A2=[[Fiery Crystal]]
+|B2=[[Fiery Crystal]]
+|C2=[[Fiery Crystal]]
+|A3=[[Fiery Crystal]]
+|B3=[[Fiery Crystal]]
+|C3=[[Fiery Crystal]]
+|Output=[[Fiery Vis Ore]]
+}}
+<!-- generated:recipes Fiery Vis Ore end -->
+
+<!-- generated:recipes Tainted Vis Ore begin -->
+=== Tainted Vis Ore ===
+==== Crafting ====
+{{Crafting
+|A1=[[Tainted Crystal]]
+|B1=[[Tainted Crystal]]
+|C1=[[Tainted Crystal]]
+|A2=[[Tainted Crystal]]
+|B2=[[Tainted Crystal]]
+|C2=[[Tainted Crystal]]
+|A3=[[Tainted Crystal]]
+|B3=[[Tainted Crystal]]
+|C3=[[Tainted Crystal]]
+|Output=[[Tainted Vis Ore]]
+}}
+<!-- generated:recipes Tainted Vis Ore end -->
+
+<!-- generated:recipes Vaporous Vis Ore begin -->
+=== Vaporous Vis Ore ===
+==== Crafting ====
+{{Crafting
+|A1=[[Vaporous Crystal]]
+|B1=[[Vaporous Crystal]]
+|C1=[[Vaporous Crystal]]
+|A2=[[Vaporous Crystal]]
+|B2=[[Vaporous Crystal]]
+|C2=[[Vaporous Crystal]]
+|A3=[[Vaporous Crystal]]
+|B3=[[Vaporous Crystal]]
+|C3=[[Vaporous Crystal]]
+|Output=[[Vaporous Vis Ore]]
+}}
+<!-- generated:recipes Vaporous Vis Ore end -->
+
+Crystal Ore generates naturally in veins scattered throughout the world. It spawns in the upper third of the world height (up to 1/3 of max world height) with 25 attempts per chunk. Each ore block generates with 1-4 crystals inside.
+
+Crystal Ore has 6 metadata types (0-5), representing the six types of crystals:
+* 0: Vis
+* 1: Vaporous
+* 2: Aqueous
+* 3: Earthen
+* 4: Fiery
+* 5: Tainted
+
+The ore block appears as a container growing crystals in one of six directions: top, bottom, front, back, left, or right.
+
+Mining Crystal Ore yields crystals matching its metadata value and quantity.
+
+== Growth ==
+
+Crystal Ore blocks can grow additional crystals when exposed to positive [[Aura]] energy (goodVibes). Crystal growth has two rates:
+
+* If crystals < 5: Grows when random(crystals × 75) == 0 (slow growth)
+* If crystals < 3: Grows when random(crystals × 150) == 0 (very slow growth for small crystals)
+
+Growth does not occur when at maximum capacity (5 crystals) or in tainted regions (metadata 5).
+
+== Aura Interactions ==
+
+When a Crystal Ore block is destroyed:
+* Metadata 0-4 (Vis-aligned): Adds badVibes (negative aura) × 5 per crystal to the chunk
+* Metadata 5 (Tainted): Adds goodVibes (positive aura) × 5 per crystal to the chunk
+
+This creates an interesting dynamic: mining Vis crystals corrupts the aura, while mining Tainted crystals purifies it.
+
+== Notes ==
+
+Crystal Ore generates only on stone blocks, ensuring it remains underground.
+
+The emissive light level (0.8) makes veins visible in dark caves even when surrounded by stone.
+
+[[Category:Blocks]]
+[[Category:Ores]]

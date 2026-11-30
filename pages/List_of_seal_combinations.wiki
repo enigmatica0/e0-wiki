@@ -1,0 +1,218 @@
+This page lists all functional [[Runic Essence|rune combinations]] for [[Seal|seals]], including their effects, range, and activation delay.
+
+== Legend ==
+
+* '''Range''' is measured in blocks from the seal in the direction of its orientation.
+* '''Delay''' is the time between activations, in ticks (20 ticks = 1 second). Seals do not activate when powered by [[mcw:Redstone#Redstone power|redstone power]].
+* '''Targets''' describes what entities the seal can affect (animals, mobs, players, items, crops, etc.).
+* Rune notation: (Primary, Secondary, Tertiary). -1 means the slot is empty.
+
+== Magic Seals (Rune 0) ==
+
+{| class="wikitable"
+! Rune Combo !! Effect !! Range !! Targets !! Delay
+|-
+| 0, —, — || Boost aura vis regeneration by 1 || Chunk || Aura chunk || 20 ticks
+|-
+| 0, 0, — || Boost aura vis regeneration by 1 || Chunk || Aura chunk || 15 ticks
+|-
+| 0, 0, 0 || Boost aura vis regeneration by 1 || Chunk || Aura chunk || 10 ticks
+|-
+| 0, 1, 0–5 || Portal entry / exit (linked by rune 2 value) || 1 block || Entities at seal || Continuous while player present
+|-
+| 0, 3, — || Generate sparkle effects || Seal location || Visual only || 5 ticks
+|-
+| 0, 3, 3 || Generate sparkle effects || Seal location || Visual only || 5 ticks
+|-
+| 0, 4, — || Detect items, mobs, animals, players || 3 blocks || All entity types || 5 ticks
+|-
+| 0, 4, 0 || Detect mobs only || 6 blocks || Mobs || 5 ticks
+|-
+| 0, 4, 1 || Detect items, mobs, animals, players || 9 blocks || All entity types || 5 ticks
+|-
+| 0, 4, 3 || Detect animals only || 6 blocks || Animals || 5 ticks
+|-
+| 0, 4, 4 || Detect items only || 6 blocks || Item entities || 5 ticks
+|-
+| 0, 4, 5 || Detect players only || 6 blocks || Players || 5 ticks
+|}
+
+Detection seals set a redstone output signal when targets are found within range.
+
+== Air Seals (Rune 1) ==
+
+{| class="wikitable"
+! Rune Combo !! Effect !! Range !! Targets !! Delay
+|-
+| 1, —, — || Push entities away || 3 blocks || All creatures and items || 2 ticks
+|-
+| 1, 1, — || Push entities away || 5 blocks || All creatures and items || 2 ticks
+|-
+| 1, 1, 0 || Push entities away (creatures only) || 7 blocks || Creatures only || 2 ticks
+|-
+| 1, 1, 1 || Push entities away || 7 blocks || All creatures and items || 2 ticks
+|-
+| 1, 1, 3 || Push entities away (items only) || 7 blocks || Items only || 2 ticks
+|-
+| 1, 4, — || Shock entities with lightning || 6 + (rune1 count × 2) blocks || Varies by rune config || 8 + 1d3 − (rune1 count × 2) ticks
+|-
+| 1, 4, 0 || Shock mobs only || 6 blocks || Mobs || Varies
+|-
+| 1, 4, 1 || Shock mobs (1 rune = 2× hits per activation) || 6 blocks || Mobs || Varies
+|-
+| 1, 4, 2 || Shock mobs (adds slowness) || 6 blocks || Mobs with slowness || Varies
+|-
+| 1, 4, 3 || Shock animals only || 6 blocks || Animals || Varies
+|-
+| 1, 4, 4 || Shock entities (hits all in range) || 6 blocks || Multiple targets || Varies
+|-
+| 1, 4, 5 || Shock players only || 6 blocks || Players || Varies
+|-
+| 1, 5, — || Pull entities toward seal || 5 blocks || All creatures and items || 2 ticks
+|-
+| 1, 5, 0 || Pull entities (creatures only) || 7 blocks || Creatures only || 2 ticks
+|-
+| 1, 5, 1 || Pull entities toward seal || 7 blocks || All creatures and items || 2 ticks
+|-
+| 1, 5, 3 || Pull entities (items only) || 7 blocks || Items only || 2 ticks
+|-
+| 1, 5, 4 || Pull + vacuum items to nearby chests || 6 blocks || Items vacuumed to inventory || 2 ticks
+|-
+| 1, 5, 5 || Pull entities + vacuum items (gentler pull) || 6 blocks || Items vacuumed to inventory || 2 ticks
+|}
+
+Shock effects deal 3 damage per hit and can apply slowness. Push and pull strength scales with rune count. Item vacuum searches a 5-block radius for containers.
+
+== Water Seals (Rune 2) ==
+
+{| class="wikitable"
+! Rune Combo !! Effect !! Range !! Targets !! Delay
+|-
+| 2, —, — || Hydrate farmland || 3 blocks || Tilled farmland || 20 ticks
+|-
+| 2, 0, — || Heal all entities || 3 blocks || All living things || 20 ticks
+|-
+| 2, 0, 0 || Heal players only || 5 blocks || Players || 20 ticks
+|-
+| 2, 0, 1 || Heal creatures (no players) || 5 blocks || Mobs and animals || 10 ticks
+|-
+| 2, 0, 2 || Heal all + regeneration buff || 5 blocks || All living things with Regen II || 20 ticks
+|-
+| 2, 0, 3 || Heal animals only || 5 blocks || Animals || 20 ticks
+|-
+| 2, 0, 4 || Heal all (no mobs) || 5 blocks || Players and animals || 20 ticks
+|-
+| 2, 0, 5 || Heal players and tamed creatures || 5 blocks || Players and tameable || 20 ticks
+|-
+| 2, 1, — || Freeze (slow motion) || 6 blocks || All entities || Continuous
+|-
+| 2, 1, 0 || Freeze mobs only || 10 blocks || Mobs || Continuous
+|-
+| 2, 1, 1 || Freeze all entities || 10 blocks || All entities || Continuous
+|-
+| 2, 1, 2 || Freeze mobs (upward thrust) || 15 blocks || Mobs with lift || Continuous
+|-
+| 2, 1, 3 || Freeze animals only || 10 blocks || Animals || Continuous
+|-
+| 2, 1, 4 || Freeze all entities (hits all in range) || 10 blocks || Multiple targets || Continuous
+|-
+| 2, 1, 5 || Freeze players only || 10 blocks || Players || Continuous
+|-
+| 2, 3, — || Fertilize crops || 3 blocks || Wheat, melons, pumpkins, etc. || 30 ticks
+|-
+| 2, 3, 1 || Fertilize crops (faster) || 3 blocks || Wheat, melons, pumpkins, etc. || 15 ticks
+|-
+| 2, 3, 3 || Fertilize crops (larger area) || 6 blocks || Wheat, melons, pumpkins, etc. || 30 ticks
+|}
+
+Healing effects restore 1 health point per activation. Freeze effects reduce motion to 5% of normal. Fertilize effects work on vanilla crops and other mod crops when available. All effects search within their range based on seal orientation.
+
+== Earth Seals (Rune 3) ==
+
+{| class="wikitable"
+! Rune Combo !! Effect !! Range !! Targets !! Delay
+|-
+| 3, —, — || Till soil to farmland || 3 blocks || Grass and dirt blocks || 20 ticks
+|-
+| 3, 0, — || Replant crops (seeds from inventory) || 6 blocks || Empty farmland || 40 ticks
+|-
+| 3, 0, 1 || Replant crops (faster) || 6 blocks || Empty farmland || 20 ticks
+|-
+| 3, 0, 3 || Replant crops (larger area) || 12 blocks || Empty farmland || 40 ticks
+|-
+| 3, 2, — || Harvest mature crops || 3 blocks || Wheat, melons, pumpkins, etc. || 20 ticks
+|-
+| 3, 2, 1 || Harvest mature crops (faster) || 3 blocks || Wheat, melons, pumpkins, etc. || 10 ticks
+|-
+| 3, 2, 3 || Harvest mature crops (larger area) || 6 blocks || Wheat, melons, pumpkins, etc. || 20 ticks
+|-
+| 3, 3, — || Till soil to farmland || 3 blocks || Grass and dirt blocks || 20 ticks
+|-
+| 3, 3, 1 || Till soil (faster) || 3 blocks || Grass and dirt blocks || 10 ticks
+|-
+| 3, 3, 3 || Till soil (larger area) || 6 blocks || Grass and dirt blocks || 20 ticks
+|}
+
+Tilling works only on grass or dirt blocks with air above them. Replanting requires seeds in adjacent containers and tilled farmland with air above it. Harvesting drops items in the world. All effects work within their range based on seal orientation.
+
+== Fire Seals (Rune 4) ==
+
+{| class="wikitable"
+! Rune Combo !! Effect !! Range !! Targets !! Damage !! Delay
+|-
+| 4, —, — || Scorch ground (area attack) || 4 blocks || All entities || 1 || None (every tick)
+|-
+| 4, 1, — || Beam attack (single target) || 6 blocks || Living creatures || 1 || 5 ticks
+|-
+| 4, 1, 1 || Beam attack (enhanced) || 9 blocks || Living creatures || 2 || 5 ticks
+|-
+| 4, 1, 4 || Beam attack (maximum) || 9 blocks || Living creatures || 3 || 5 ticks
+|-
+| 4, 4, — || Scorch attack || 5 blocks || All entities || 2 || None (every tick)
+|-
+| 4, 4, 0 || Scorch mobs only || 7 blocks || Mobs only || 3 || None (every tick)
+|-
+| 4, 4, 1 || Scorch all entities || 8 blocks || All creatures || 3 || None (every tick)
+|-
+| 4, 4, 2 || Scorch with area effect || 6 blocks || All creatures || 6 || None (every tick)
+|-
+| 4, 4, 3 || Scorch animals only || 7 blocks || Animals only || 3 || None (every tick)
+|-
+| 4, 4, 4 || Scorch all entities (hits multiple) || 7 blocks || Multiple targets || 3 || None (every tick)
+|-
+| 4, 4, 5 || Scorch players only || 7 blocks || Players only || 3 || None (every tick)
+|}
+
+Beam seals target only living creatures and ignore players, tamed creatures, and traveling trunks. Scorch seals create visual effects and damage on affected targets. Fire effect delays that show "None" execute every game tick (20 times per second), making them very fast.
+
+== Dark Seals (Rune 5) ==
+
+{| class="wikitable"
+! Rune Combo !! Effect !! Range !! Targets !! Delay
+|-
+| 5, 0, — || Nullify aura (reduce vis and taint) || Chunk || Aura chunk || 100 ticks
+|-
+| 5, 0, 0 || Nullify aura (faster) || Chunk || Aura chunk || 80 ticks
+|-
+| 5, 3, — || Prevent mob spawning || 6 blocks || Newly spawned mobs || None
+|-
+| 5, 3, 3 || Prevent mob spawning (larger area) || 12 blocks || Newly spawned mobs || None
+|}
+
+Nullify aura seals operate on the aura chunk level (256×256 blocks horizontally) and reduce both vis and taint by 1 per activation, while increasing badVibes. Spawn prevention kills mobs that have existed for less than 5 ticks.
+
+== Notes ==
+
+* Many combinations have delay = "None (every tick)": these execute on every game tick (20 times per second) and are very fast.
+* Detection seals (Rune 0, Secondary 4) provide redstone output for automation.
+* Portal seals (Rune 0, Secondary 1) work in pairs and require players to open the portal.
+* Freeze seals (Rune 2, Secondary 1) are continuous while powered and affect all entities in range.
+* Fire seals' damage values represent the number of effect particles or damage events per activation cycle.
+* All ranges are measured in blocks from the seal's output face (determined by orientation).
+
+== See also ==
+
+* [[Seal]] (overview and mechanics)
+* [[Runic Essence]] (essence types)
+
+[[Category:Seals]] [[Category:Mechanics]]

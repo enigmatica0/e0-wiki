@@ -1,0 +1,41 @@
+{{Infobox
+| type = Item
+| id = 2486
+| stack = 1
+| durability = 0
+| made =
+| research =
+}}
+
+The '''Inert Carpet''' is a non-functional variant of the [[Flying Carpet]]. It is obtained when a Flying Carpet is fully exhausted and breaks.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Inert Carpet|Inert Carpet]].
+{{Crafting
+|A1=[[mcw:Gold Ingot|Gold Ingot]]
+|B1=[[Enchanted Fabric]]
+|C1=[[mcw:Gold Ingot|Gold Ingot]]
+|A2=[[Enchanted Fabric]]
+|B2=[[Enchanted Fabric]]
+|C2=[[Enchanted Fabric]]
+|A3=[[mcw:Gold Ingot|Gold Ingot]]
+|B3=[[Enchanted Fabric]]
+|C3=[[mcw:Gold Ingot|Gold Ingot]]
+|Output=[[Inert Carpet]]
+}}
+<!-- generated:recipes end -->
+
+The Inert Carpet is dropped when a [[Flying Carpet]] entity reaches maximum endurance (600+ ticks of flight). It can also be obtained as a crafting result or through creative mode.
+
+== Usage ==
+
+The Inert Carpet cannot fly and has no functionality. It serves as a crafting component or can be repaired back into a [[Flying Carpet]] through [[Infusion]] crafting.
+
+== Notes ==
+
+The Inert Carpet represents a broken Flying Carpet that must be repaired or recrafted to be usable again. It has an epic rarity rating but no interactive capabilities.
+
+[[Category:Items]] [[Category:Void]]

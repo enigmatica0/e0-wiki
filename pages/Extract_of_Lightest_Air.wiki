@@ -1,0 +1,30 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+}}
+
+The '''Extract of Lightest Air''' is a concentrated essence of wind and air used in alchemical recipes.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[Shimmerleaf]], [[mcw:Water Bottle|Water Bottle]], costing 250 [[vis]].
+<!-- generated:recipes end -->
+
+Extract of Lightest Air is obtained through extraction processes or extraction magic from air sources.
+
+== Usage ==
+
+Extract of Lightest Air is used as a component in recipes involving air aspection, wind, and levitation transmutations.
+
+== See also ==
+
+* [[Extract of Purest Magic]]
+* [[Extract of Coolest Water]]
+* [[Extract of Deepest Earth]]
+* [[Extract of Warmest Fire]]
+* [[Extract of Foulest Taint]]
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]]

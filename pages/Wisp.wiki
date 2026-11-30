@@ -1,0 +1,43 @@
+The '''Wisp''' is a flying monster that spawns in areas of high [[Vis]] or [[Taint]]. Wisps have no physical body and attack by firing lightning bolts from a distance.
+
+{{Infobox
+| type       = Mob
+| health     = 22
+| spawn      = Varies by type (see below)
+| drops      = [[Crystals]] or [[Forbidden Artifact|Artifact: Forbidden]]
+}}
+
+== Spawning ==
+
+Wisps spawn naturally when difficulty is not set to peaceful. They can spawn at higher rates in areas with high concentrations of [[Vis]] or [[Taint]] aura, and their type is determined by biome and local aura state:
+
+* Type 0 (Blue): Spawns in areas of high [[Vis]], neutral biomes
+* Type 1 (Green): Air biomes, cool/snowy weather
+* Type 2 (Cyan): Water biomes or rainy weather
+* Type 3 (Brown): Earth/dirt biomes
+* Type 4 (Red): Fire biomes or near lava
+* Type 5 (Purple): Areas of high [[Taint]]
+
+Wisp spawning uses a 1 in 2 chance base rate, with final spawning dependent on aura conditions and biome. The spawn weights are set to 4 (default weight on 1.2.5 vanilla mobs).
+
+== Behavior ==
+
+Wisps wander in search of [[vis]], flying randomly within 60 blocks of their current position. When they detect a hostile mob or player within 16 blocks (Type 5 only; other types are purely passive), they attempt to approach. They maintain a 12-block attack range.
+
+When within attack range, a Wisp charges for 20 ticks, then fires a lightning bolt dealing 1 damage to the target. After firing, the Wisp must recharge for 30 ticks before attacking again.
+
+Wisps emit wisp particle effects from their position constantly. They are immune to despawning under most conditions, but will immediately die if the difficulty is set to peaceful.
+
+== Drops ==
+
+Wisps have an 56% chance to drop 1-3 [[Crystals]] of the same color as their type (matching their type number 0-4). Otherwise, they drop an [[Forbidden Artifact|Artifact: Forbidden]].
+
+Wisps grant 5 experience points when defeated.
+
+== Notes ==
+
+Type 5 (tainted) Wisps are the only Wisps that actively hunt players. All other types are passive.
+
+The wisp type remains fixed for the individual Wisp's lifetime after spawning.
+
+[[Category:Mobs]]

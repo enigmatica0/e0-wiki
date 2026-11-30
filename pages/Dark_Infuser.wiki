@@ -1,0 +1,38 @@
+{{Infobox
+| type       = Machine
+| id         = 244:2
+| made       = Crafting table
+}}
+
+The '''Dark Infuser''' is a variant of the [[Thaumic Infuser]] that processes only dark infusion recipes. It functions identically to the standard infuser but filters recipes to those marked as dark-only, allowing access to tainted or forbidden infusions.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Dark Infuser|Dark Infuser]].
+{{Crafting
+|A1=[[mcw:Obsidian|Obsidian]]
+|B1=[[mcw:Stone Slab|Stone Slab]]
+|C1=[[mcw:Obsidian|Obsidian]]
+|A2=[[mcw:Iron Ingot|Iron Ingot]]
+|B2=[[Tainted Crystal]]
+|C2=[[mcw:Iron Ingot|Iron Ingot]]
+|A3=[[mcw:Obsidian|Obsidian]]
+|B3=[[mcw:Obsidian|Obsidian]]
+|C3=[[mcw:Obsidian|Obsidian]]
+|Output=[[Dark Infuser]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Dark Infuser is mechanically identical to the Thaumic Infuser, with eight inventory slots and the ability to accept one upgrade. Its sole difference is that it only processes recipes explicitly marked as dark infusions in the recipe database, excluding all standard infuser recipes.
+
+The Dark Infuser pulls vis, displays progress, produces void fragments, and responds to upgrades in exactly the same manner as its standard counterpart.
+
+== Notes ==
+
+The Dark Infuser is not part of the standard Thaumcraft progression and is intended for advanced players working with tainted or forbidden vis sources.
+
+[[Category:Machines]] [[Category:Thaumcraft]]

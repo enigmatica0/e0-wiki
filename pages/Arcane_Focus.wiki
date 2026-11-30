@@ -1,0 +1,57 @@
+{{Infobox
+| type       = Item / Tool
+| durability = 2500
+| stack      = No (1)
+}}
+
+An '''Arcane Focus''' is a tool used in the [[Arcane Bore]] to control its mining behavior. The generic focus provides baseline mining capabilities. Specialized focus types offer different trade-offs between range, area, and speed.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|B1=[[mcw:Iron Ingot|Iron Ingot]]
+|A2=[[mcw:Iron Ingot|Iron Ingot]]
+|B2=[[Vis Crystal]]
+|C2=[[mcw:Iron Ingot|Iron Ingot]]
+|B3=[[mcw:Iron Ingot|Iron Ingot]]
+|Output=[[Arcane Focus]]
+}}
+<!-- generated:recipes end -->
+
+== Variants ==
+
+There are five focus types:
+
+* [[Arcane Focus]] — Baseline focus with moderate range and area.
+* [[Arcane Focus: Air]] — Faster but narrower; improved speed.
+* [[Arcane Focus: Water]] — Extreme range, deeper mining capability.
+* [[Arcane Focus: Earth]] — Wider area, more efficient at mining multiple blocks.
+* [[Arcane Focus: Fire]] — Consumes low-value items to improve efficiency.
+
+== Usage ==
+
+Place a focus in the top inventory slot of the [[Arcane Bore]]. The bore will mine according to the focus's characteristics. Each block mined damages the focus by 1 durability.
+
+The generic [[Arcane Focus]] has 2500 durability. Typed foci have 2000 durability.
+
+== Specifications ==
+
+=== Generic Focus ===
+
+* Range: 40 blocks
+* Area: 2×2 (radius 2 perpendicular to mining direction)
+* Delay: 4 ticks between mining attempts (5 blocks per second)
+* Durability: 2500
+
+=== Repair ===
+
+Foci can be repaired with [[Vis]] at a cost of 0.05 vis per point of damage (5 points cost 0.25 vis).
+
+== See also ==
+
+* [[Arcane Bore]]
+* [[Arcane Singularity]]
+
+[[Category:Items]]
+[[Category:Tools]]

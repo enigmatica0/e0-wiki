@@ -1,0 +1,44 @@
+The '''Tainted Villager''' is a corrupted villager that spawns when normal villagers walk on [[Taint]] blocks. It becomes hostile and attacks players and other creatures.
+
+{{Infobox
+| type       = Mob
+| health     = 20
+| armor      = 1
+| spawn      = When converting vanilla [[mcw:Villager|Villager]] on taint
+| drops      = [[Tainted Artifact|Artifact: Tainted]]
+}}
+
+== Spawning ==
+
+Tainted Villagers do not spawn naturally. They are created only when a vanilla villager walks on a [[Taint]] block and is converted. The chance of conversion depends on local [[Taint]] aura levels.
+
+== Behavior ==
+
+Tainted Villagers become hostile and actively attack:
+* Players (within 16 blocks)
+* Other villagers (within 16 blocks)
+* Animals (within 16 blocks)
+
+They pursue targets with melee attacks and can leap at targets. Tainted Villagers emit purple taint particles every 5 ticks, indicating their corrupted state.
+
+Move speed is 0.3 blocks per second (0.4 attack speed).
+
+== Combat ==
+
+Tainted Villagers have 20 health and 1 armor point (0.5 armor damage reduction). They deal 3 damage per melee attack.
+
+They are roughly equivalent in threat level to other tainted humanoids.
+
+== Drops ==
+
+* 33% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Fang)
+* 33% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Claw)
+* 2% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Tentacle)
+
+They grant no experience when defeated.
+
+== Notes ==
+
+Tainted Villagers cannot trade or interact with players like vanilla villagers. Once converted, they remain hostile indefinitely and cannot be restored to their villager state through any means.
+
+[[Category:Mobs]]

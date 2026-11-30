@@ -1,0 +1,25 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+}}
+
+The '''Animated Piston''' is a mechanical component imbued with magical animation. It is used in complex machines and enchanted devices.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[mcw:Gold Ingot|Gold Ingot]], [[mcw:Piston|Piston]], costing 50 [[vis]].
+<!-- generated:recipes end -->
+
+Animated Pistons are created by infusing a standard piston with magical animation magic through infusion or complex crafting.
+
+== Usage ==
+
+Animated Pistons are used as components in recipes involving magical mechanics and moving parts. They serve as advanced components in machine crafting.
+
+== See also ==
+
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]]

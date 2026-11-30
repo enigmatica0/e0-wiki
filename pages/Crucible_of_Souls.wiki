@@ -1,0 +1,45 @@
+{{Infobox
+| type       = Block
+| id         = BlockApparatusMetal:3
+| made       = Crafting table
+| vis        = 750 (capacity)
+}}
+
+The '''Crucible (Tier 4)''' is a specialized crucible designed for extracting essence from living matter. It stores up to 750 vis and operates at reduced efficiency for life essence extraction.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Crucible of Souls|Crucible of Souls]].
+Made in the [[Dark Infuser]] from [[Crucible]], [[mcw:Bone|Bone]], [[mcw:Rotten Flesh|Rotten Flesh]], [[mcw:Ghast Tear|Ghast Tear]], [[Soul Fragment]], costing 50 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Crucible (Tier 4) converts items at a base efficiency of 0.4 and processes at a base speed of 0.75 ticks per conversion. The reduced efficiency reflects the complexity of extracting essence from living sources.
+
+=== Placement on Arcane Furnace ===
+When placed directly above an [[Arcane Furnace]], the crucible's conversion efficiency increases by 0.1 plus 0.025 for each attached bellows, up to a maximum of 1.0.
+
+=== Bellows ===
+[[Bellows]] can be attached to the sides of the crucible to increase processing speed by 0.5 per bellows.
+
+=== Overflow ===
+When the crucible exceeds its capacity, [[Vis|Pure Vis]] is ejected first at a rate of 1 per tick.
+
+=== Redstone ===
+The crucible does not emit redstone signals.
+
+== Mechanics ==
+
+The crucible consumes items according to its recipe list, converting them into vis. Processing speed and efficiency modifiers are applied multiplicatively when stacked.
+
+== See also ==
+
+* [[Crucible|Crucible (Tier 1)]]
+* [[Crucible of Eyes|Crucible (Tier 2)]]
+* [[Thaumium Crucible|Crucible (Tier 3)]]
+* [[Crucible Recipes]]
+
+[[Category:Blocks]] [[Category:Machines]]

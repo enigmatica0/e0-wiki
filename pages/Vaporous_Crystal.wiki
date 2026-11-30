@@ -1,0 +1,27 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+| made       = Vis Crystalizer
+}}
+
+The '''Vaporous Crystal''' is a crafting material containing [[Vis]] aspected toward air and wind. It is grown in a [[Vis Crystalizer]] and used in alchemical recipes.
+
+== Obtaining ==
+
+=== Vis Crystalizer ===
+Vaporous Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory slots in air-aligned biomes. The crystalizer consumes ambient vis to produce crystals over time.
+
+== Usage ==
+
+Vaporous Crystals are consumed in the [[Crucible]] for 25 vis each. They are used as components in recipes requiring air aspect.
+
+== See also ==
+
+* [[Vis Crystal]]
+* [[Aqueous Crystal]]
+* [[Earthen Crystal]]
+* [[Fiery Crystal]]
+* [[Tainted Crystal]]
+* [[Depleted Crystal]]
+
+[[Category:Items]] [[Category:Alchemical components]]

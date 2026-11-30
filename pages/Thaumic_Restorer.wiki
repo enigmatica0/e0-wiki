@@ -1,0 +1,48 @@
+{{Infobox
+| type       = Machine
+| id         = 241:2
+| made       = Crafting table
+}}
+
+The '''Thaumic Restorer''' is a machine that repairs damaged tools and equipment using [[Vis]]. It restores durability to items without requiring material components, drawing energy from the [[Aura]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Thaumic Restorer|Thaumic Restorer]].
+{{Crafting
+|A1=[[Enchanted Wood]]
+|B1=[[mcw:Iron Ingot|Iron Ingot]]
+|C1=[[Enchanted Wood]]
+|A2=[[Enchanted Wood]]
+|B2=[[Animated Piston]]
+|C2=[[Enchanted Wood]]
+|A3=[[Enchanted Wood]]
+|B3=[[mcw:Iron Ingot|Iron Ingot]]
+|C3=[[Enchanted Wood]]
+|Output=[[Thaumic Restorer]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Thaumic Restorer has 12 inventory slots for damaged items. It stores up to 5 vis per item being repaired and draws vis from the [[Aura]] as needed. The machine accepts 1 upgrade:
+
+* [[Collected Wisdom]] (upgrade 6): Increases repair capacity
+
+Each item in the restorer stores its own vis accumulation, allowing multiple items to be repaired simultaneously or sequentially.
+
+== Mechanics ==
+
+The restorer checks each item slot for items that implement the <code>IVisRepairable</code> interface. Items that have this interface receive vis-based durability restoration without consuming the item. The process is continuous and passive; the machine automatically repairs any compatible items as long as vis is available.
+
+The restorer does not require redstone power and operates on a standing basis, consuming vis whenever damaged items are present.
+
+== Notes ==
+
+Only items that are explicitly marked as vis-repairable can be repaired by this machine. Standard minecraft tools generally require the Self Repair enchantment for this compatibility, while Thaumcraft tools may have native support.
+
+The restorer does not remove items or eject them when repaired; they remain in slots until manually removed.
+
+[[Category:Machines]] [[Category:Thaumcraft]]

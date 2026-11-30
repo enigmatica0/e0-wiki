@@ -1,0 +1,49 @@
+{{Infobox
+| type       = Weapon
+| made       = Infuser
+}}
+
+The '''Elemental Cutter''' is a specialized [[Thaumcraft]] axe that strikes multiple enemies with lightning and excels at cutting through webs.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Elemental Cutter|Elemental Cutter]].
+Made in the [[Thaumic Infuser]] from [[Void Cutter]], [[Sword of the Zephyr]], [[Axe of the Stream]], [[Extract of Lightest Air]], [[Extract of Coolest Water]], costing 500 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+=== Combat ===
+
+When striking an entity, the Elemental Cutter strikes all living entities within 4 blocks of the target with lightning bolts dealing 4 damage each.
+
+=== Mining ===
+
+The Elemental Cutter has enhanced mining speeds against:
+* '''Spider webs:''' 15 times faster than normal
+* '''Tainted blocks:''' 10 times faster than normal
+* '''Wood:''' normal efficiency
+* '''Other blocks:''' 1.5 times normal speed
+
+== Weapon damage ===
+
+The Elemental Cutter has a base damage bonus of 4 plus the tool material's damage modifier.
+
+== Material properties ==
+
+The tool is crafted from Thaumium materials with:
+* Durability: 400 (standard Thaumium durability)
+* Vis repair cost: estimated 0.7-1.0 per point of damage (exact value varies)
+
+== See also ==
+
+* [[Sword of the Zephyr]]
+* [[Axe of the Stream]]
+* [[Pickaxe of the Core]]
+* [[Shovel of Renewal]]
+* [[Hoe of the Mystic]]
+* [[Bow of Bone]]
+* [[Elemental Crusher]]
+
+[[Category:Weapons]] [[Category:Items]] [[Category:Elemental tools]]

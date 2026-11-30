@@ -1,0 +1,39 @@
+The following are magical enchantments added by [[Thaumcraft]]. These enchantments can be applied to various tools, weapons, and armor through enchanting tables and other magical means.
+
+== Enchantment list ==
+
+;Damage-based
+* [[Ice Aspect]] - Freezes enemies, slowing their movement
+* [[Venom Aspect]] - Poisons enemies
+* [[Vampiric]] - Heals the wielder from damage dealt
+* [[Soulstealer]] - Harvests experience from killed mobs
+
+;Tool/Weapon-specific
+* [[Potency]] - Increases magical damage or effect power
+* [[Relic Hunter]] - Increases rare drops from special mobs
+
+;Armor-specific
+* [[Striding]] - Increases movement speed (boots only)
+* [[Swimming]] - Improves underwater movement (leggings only)
+
+;Universal
+* [[Self Repair]] - Automatically repairs using [[Vis]]
+
+== Enchanting ==
+
+Thaumcraft items can be enchanted at standard Minecraft enchanting tables. Each enchantment has specific requirements based on item enchantability, and can reach multiple levels.
+
+== Applying enchantments ==
+
+Enchantments are applied through:
+* Standard enchanting tables
+* [[Thaumic Enchanter]] (more control over outcomes)
+* [[Infusion]] crafting for special items
+
+## See also ==
+
+* [[Thaumium Ingot|Thaumium]] tools and armor
+* [[:Category:Wands|Wands]]
+* [[:Category:Charms|Charms]]
+
+[[Category:Mechanics]] [[Category:Enchantments]]

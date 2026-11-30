@@ -1,0 +1,68 @@
+{{Infobox
+| type = Block
+| id = 242:0
+| stack = 64
+| hardness =
+| resistance =
+| tool =
+| made =
+| research =
+}}
+
+The '''Void Chest''' is a large storage block that can hold 72 items. It is part of the Void network storage system and can be linked to [[Void Interface]] blocks for networked access.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Void Chest|Void Chest]].
+{{Crafting
+|A1=[[Void Ingot]]
+|B1=[[Eldritch Mechanism]]
+|C1=[[Void Ingot]]
+|A2=[[Void Ingot]]
+|B2=[[Portable Hole]]
+|C2=[[Void Ingot]]
+|A3=[[Void Ingot]]
+|B3=[[Void Ingot]]
+|C3=[[Void Ingot]]
+|Output=[[Void Chest]]
+}}
+<!-- generated:recipes end -->
+
+The Void Chest is obtained through [[Infusion]] crafting.
+
+== Usage ==
+
+=== Storage ===
+
+The Void Chest provides 72 inventory slots, with a stack limit of 64 items per slot. The total storage capacity is equivalent to 9 standard double chests.
+
+=== Network Integration ===
+
+Void Chests can be detected and linked by [[Void Interface]] blocks placed directly above them. When linked, the interface can access the chest's inventory remotely from up to 8 blocks away.
+
+=== Access ===
+
+The chest provides inventory access from all sides, with full 72-slot access from any direction (ISidedInventory support). This allows hoppers and other mechanical systems to interact with it.
+
+=== Storage Features ===
+
+* 72 inventory slots
+* Stack limit: 64 items per slot
+* 8-block interaction range
+* Full NBT save/load support
+* Sided inventory support for modded interactions
+* Closes with "thaumcraft.stoneclose" sound effect
+
+== Mechanics ==
+
+When placed in the world, the Void Chest registers itself in the Void network. [[Void Interface]] blocks scan for Void Chests below them and automatically link to any they find, sorting them by distance from the interface block.
+
+Multiple Void Chests can be linked to a single Void Interface, creating a multiplexed storage system where the interface can access any linked chest's inventory.
+
+== Notes ==
+
+The Void Chest is the fundamental storage block of the Void network. It must be directly below a Void Interface to be part of the network. Destroying either the chest or the interface will sever the network connection.
+
+[[Category:Blocks]] [[Category:Machines]] [[Category:Void]]

@@ -1,0 +1,32 @@
+{{Infobox
+| type       = Enchantment
+}}
+
+'''Self Repair''' is a [[Thaumcraft]] enchantment that automatically repairs damaged [[Vis]]-repairable items using [[Vis]] from the environment.
+
+== Effect ==
+
+When an item enchanted with Self Repair takes damage, it automatically repairs itself over time by consuming [[Vis]] from the aura. This prevents tools and weapons from breaking permanently while maintaining their effectiveness.
+
+## Levels ==
+
+Self Repair has a maximum of 1 level.
+
+## Enchanting ==
+
+Self Repair can only be applied to items that implement the IVisRepairable interface, such as:
+* [[:Category:Wands|Wands]]
+* [[:Category:Charms|Charms]]
+* [[:Category:Tools|Elemental tools]]
+* Special armor pieces
+
+The enchantment has the following characteristics:
+* Minimum enchanting level: 35
+* Maximum enchanting level: 85
+
+## See also ==
+
+* [[Enchantments]]
+* [[Vis]]
+
+[[Category:Enchantments]]

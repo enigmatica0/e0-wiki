@@ -1,0 +1,119 @@
+The '''Tainted Artifact''' is a type of [[Artifact]] associated with the [[Taint]] and corrupted nature. Tainted Artifacts are often generated as research byproducts and can be used as booster items in the [[Quaesitum]].
+
+{{Infobox
+| type       = Item
+| id         = 2432
+| stack      = 64
+| rarity     = Common to Epic
+}}
+
+Tainted Artifacts represent items corrupted by the Taint or other corrupting forces. Six variants exist with different names and rarities. These artifacts are frequently obtained as research byproducts from evil and poisoning research projects. Tainted Artifacts can be used as booster items in the [[Quaesitum]] or placed as the main research item to generate [[Theory]] items.
+
+== Variants ==
+
+{| class="wikitable"
+! Metadata !! Name !! Rarity !! Description
+|-
+| 0 || Taint Spores || Common || A collection of corrupted spores
+|-
+| 1 || Tainted Organ || Common || An organ corrupted by taint
+|-
+| 2 || Tainted Fruit || Uncommon || A fruit grown from corrupted plants
+|-
+| 3 || Tainted Branch || Uncommon || A branch from tainted vegetation
+|-
+| 4 || Intact Taintspore Pod || Rare || An intact pod containing spores
+|-
+| 5 || Writhing Taint Tendrils || Exceptional (Epic) || Active taint matter
+|}
+
+== Obtaining ==
+
+Tainted Artifacts are primarily obtained as research byproducts from the [[Quaesitum]] when:
+
+* Researching evil or poisoning projects
+* Using Forbidden Artifacts or other evil items as primary research items
+* Researching in areas with high Taint levels
+
+Tainted Artifacts may also be found in the world in areas of extreme Taint corruption.
+
+== Usage ==
+
+=== Booster Items ===
+
+Tainted Artifacts can be placed in Slots 1 or 2 of a [[Quaesitum]]:
+
+* Each Tainted Artifact adds its research value to the success rate.
+* Rarer variants have higher research values.
+* Rarer artifacts reduce loss chance (Uncommon −5%, Rare −10%, Epic −15%).
+* Tainted Artifacts are not consumed unless lost due to the loss mechanic.
+* Tainted Artifacts boost evil and poisoning research most effectively.
+
+=== Primary Research Item ===
+
+A Tainted Artifact can be placed in Slot 0 of a [[Quaesitum]]:
+
+* Each research cycle generates byproduct [[Theory]] and [[Knowledge Fragment]] items.
+* Theories are more likely to be generated in evil or poisoning research categories.
+* The artifact remains in Slot 0 and is not consumed.
+* Success rate depends on the artifact's rarity and research value.
+
+=== Research Value ===
+
+Tainted Artifacts have moderate research values, comparable to or slightly lower than Forbidden Artifacts:
+
+* Common (metadata 0–1): 8–12 value
+* Uncommon (metadata 2–3): 12–18 value
+* Rare (metadata 4): 18–28 value
+* Exceptional (metadata 5): 28–45 value
+
+Tainted Artifacts provide a reasonable boost to research success rates for evil-category projects.
+
+== Display Names ==
+
+Tainted Artifacts have unique names reflecting their corrupted nature:
+
+* Taint Spores (common)
+* Tainted Organ (common)
+* Tainted Fruit (uncommon)
+* Tainted Branch (uncommon)
+* Intact Taintspore Pod (rare)
+* Writhing Taint Tendrils (exceptional)
+
+The tooltip on Tainted Artifacts includes "Tainted Artifact" to distinguish them from other artifact types.
+
+== Cycling and Accumulation ==
+
+Tainted Artifacts frequently accumulate as research byproducts when researching evil projects. Players often find themselves with excess Tainted Artifacts, which can be:
+
+* Used as booster items to accelerate future evil research.
+* Used as primary research items to generate more theories.
+* Discarded or stored for later use.
+
+This accumulation allows for self-sustaining evil research chains.
+
+== Crafting ==
+
+Tainted Artifacts cannot be crafted; they are only found in the world or generated through research.
+
+== Notes ==
+
+* Tainted Artifacts are frequently obtained as research byproducts, making them abundant.
+* Finding rarer Tainted Artifacts is valuable for evil research boosting.
+* Tainted Artifacts are associated with research category 2 (Entropy/Poisoning).
+* In multiplayer, Tainted Artifacts are independent items per player.
+* Tainted Artifacts are particularly useful for researching corruption-related technologies.
+* The Writhing Taint Tendrils is the rarest and most valuable Tainted Artifact.
+
+== See also ==
+
+* [[Artifact]]
+* [[Lost Artifact]]
+* [[Ancient Artifact]]
+* [[Eldritch Artifact]]
+* [[Forbidden Artifact]]
+* [[Taint]] (mechanic)
+* [[Quaesitum]]
+
+[[Category:Items]]
+[[Category:Research]]

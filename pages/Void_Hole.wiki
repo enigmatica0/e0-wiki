@@ -1,0 +1,52 @@
+{{Infobox
+| type = Block
+| id = 240:1
+| stack = 64
+| hardness =
+| resistance =
+| tool =
+| made =
+| research =
+}}
+
+The '''Void Hole''' is a temporary placeholder block created when using a [[Portable Hole]] to bore tunnels. It automatically restores the original blocks after a set time.
+
+== Obtaining ==
+
+Void Holes are created by using a [[Portable Hole]] on solid blocks, not by crafting or mining.
+
+== Mechanics ==
+
+When the [[Portable Hole]] creates a tunnel, the void blocks created are temporary placeholder blocks that store information about the original blocks they replaced.
+
+=== Countdown ===
+
+Each Void Hole has a countdown timer that determines how long it remains before reverting to the original block:
+* Minimum duration: 50 ticks (2.5 seconds)
+* Duration scaling: Maximum(20 × tunnel_length, 50) ticks
+
+This allows longer tunnels to remain visible for a proportionally longer time.
+
+=== Restoration ===
+
+When the countdown expires, the Void Hole automatically:
+* Restores the original block ID
+* Restores the original metadata
+* Restores the original tile entity if present
+* Removes itself from the world
+
+=== Memory System ===
+
+The Void Hole extends the TileMemory class, which stores:
+* Original blockID
+* Original metadata
+* Original position coordinates
+* Original tile entity (if any)
+
+This allows for perfect restoration of complex blocks like containers or machines.
+
+== Notes ==
+
+Void Holes are temporary and cannot be harvested. They serve as visual feedback that the tunnel will be temporary. The timeout ensures that portals and tunnel effects don't persist indefinitely if abandoned.
+
+[[Category:Blocks]] [[Category:Void]]

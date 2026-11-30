@@ -1,0 +1,44 @@
+The '''Tainted Cow''' is a corrupted cow that spawns when normal cows walk on [[Taint]] blocks. It is hostile and attacks players and other creatures.
+
+{{Infobox
+| type       = Mob
+| health     = 20
+| armor      = 1
+| spawn      = When converting vanilla [[mcw:Cow|Cow]] on taint
+| drops      = [[Tainted Artifact|Artifact: Tainted]]
+}}
+
+== Spawning ==
+
+Tainted Cows do not spawn naturally. They are created only when a vanilla cow walks on a [[Taint]] block and is converted. The chance of conversion depends on local [[Taint]] aura levels.
+
+== Behavior ==
+
+Tainted Cows are hostile and actively attack:
+* Players (within 16 blocks)
+* Villagers (within 16 blocks)
+* Other animals (within 16 blocks)
+
+They pursue targets with melee attacks and can leap at targets. Tainted Cows emit purple taint particles every 5 ticks, indicating their corrupted state.
+
+Move speed is 0.3 blocks per second (0.4 attack speed).
+
+== Combat ==
+
+Tainted Cows have 20 health and 1 armor point (0.5 armor damage reduction). They deal 3 damage per melee attack.
+
+They are more durable than Tainted Chickens but still manageable individually.
+
+== Drops ==
+
+* 33% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Fang)
+* 33% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Claw)
+* 2% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Tentacle)
+
+They grant no experience when defeated.
+
+== Notes ==
+
+Tainted Cows cannot be lured with wheat or befriended like vanilla cows. Once converted, they remain hostile indefinitely.
+
+[[Category:Mobs]]

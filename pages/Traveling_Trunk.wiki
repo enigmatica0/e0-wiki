@@ -1,0 +1,105 @@
+{{Infobox
+| type = Mob
+| health = 20
+| spawn = Not naturally spawned
+| drops = Inventory contents
+}}
+
+The '''Traveling Trunk''' is a ridable, inventory-bearing mob entity that follows the player and stores items. It is summoned through [[Infusion]] crafting.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Traveling Trunk|Traveling Trunk]].
+{{Crafting
+|A1=[[Enchanted Wood]]
+|B1=[[Enchanted Wood]]
+|C1=[[Enchanted Wood]]
+|A2=[[Enchanted Wood]]
+|B2=[[Soul Fragment]]
+|C2=[[Enchanted Wood]]
+|A3=[[Enchanted Wood]]
+|B3=[[Enchanted Wood]]
+|C3=[[Enchanted Wood]]
+|Output=[[Traveling Trunk]]
+}}
+<!-- generated:recipes end -->
+
+The Traveling Trunk is obtained through [[Infusion]] crafting and spawns as an entity in the world.
+
+== Usage ==
+
+=== Spawning ===
+
+Right-click in the world to place a Traveling Trunk entity at the target location. The trunk will appear as a mobile chest-like creature that follows the player.
+
+=== Inventory ===
+
+The Traveling Trunk has an internal inventory:
+* Base slots: 27 (3×3×3 inventory grid)
+* With "Roomy" upgrade: 36 slots
+* Stack limit: 64 items per slot
+
+Items can be accessed by right-clicking the trunk entity.
+
+=== Upgrades ===
+
+The trunk supports two item upgrades that modify its behavior:
+
+* '''Upgrade 1 (Greedy)''': Automatically pulls nearby items into the trunk's inventory
+* '''Upgrade 2 (Angry)''': Changes the trunk's texture to indicate combat mode; allows the trunk to attack threats
+* '''Upgrade 5 (Roomy)''': Increases inventory to 36 slots and enlarges the trunk model by 10%
+
+Upgrades modify the trunk's texture and behavior accordingly.
+
+=== Combat ===
+
+When damaged, the Traveling Trunk becomes angry (angerLevel = 300 ticks) and will attack the source of damage:
+* Can track damage from entities and arrows
+* Sets the damaged entity as the attack target
+* Armor rating: 1 (equivalent to protection level 1)
+* Health: 20 (10 hearts)
+
+=== Auto-Eating ===
+
+When the trunk's health drops below half maximum, it automatically:
+* Searches inventory for food items (ItemFood instances)
+* Consumes food to heal itself
+* Plays eating/burping sounds
+* Shows heart particles on successful healing
+* Eating delay: 10-25 ticks between items
+
+=== Special Properties ===
+
+* Fire immunity: The trunk is immune to fire
+* Fire resistance effect: 10 ticks of fire resistance per tick in fire
+* Experience: Drops 7 XP when killed
+* Movement: Prevents entity spawning (pushing other entities away)
+
+== Mechanics ==
+
+=== Inventory Management ===
+
+The trunk's inventory persists through world saves using NBT:
+* Stored in "Inventory" NBT tag
+* Anger level saved in "Anger" short
+* Stay flag saved in "Stay" boolean
+* Upgrades saved in "upgrades" byte array
+
+=== Upgrade Integration ===
+
+The trunk checks for installed upgrades on each update:
+* Checks "hasUpgrade" for each upgrade byte
+* Applies upgrade effects based on installed upgrades
+* Can chain together multiple upgrades
+
+=== Size and Collision ===
+
+The trunk is 0.8×0.8 blocks (base size), or 0.9×0.9 with Roomy upgrade. It has full collision detection and physics.
+
+== Notes ==
+
+The Traveling Trunk is an autonomous companion that cannot be controlled directly but will follow the player. It automatically collects items with the Greedy upgrade and will defend itself when attacked with the Angry upgrade. The trunk will eat food automatically when wounded to maintain itself.
+
+[[Category:Mobs]] [[Category:Void]]

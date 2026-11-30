@@ -1,0 +1,49 @@
+{{Infobox
+| type       = Block
+| id         = BlockApparatusMetal:5
+| made       = Crafting table
+| vis        = 10 (capacity)
+}}
+
+The '''Vis Condenser''' is a machine that generates [[Vis]] from ambient [[Aura]] using [[Crystals]]. It stores up to 10 vis and has two inventory slots for crystals.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|B1=[[Vis Crystal]]
+|A2=[[mcw:Iron Ingot|Iron Ingot]]
+|B2=[[Vis Conduit]]
+|C2=[[mcw:Iron Ingot|Iron Ingot]]
+|A3=[[Enchanted Wood]]
+|B3=[[Enchanted Wood]]
+|C3=[[Enchanted Wood]]
+|Output=[[Vis Condenser]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Vis Condenser converts ambient aura into vis using crystals placed in its two inventory slots. The rate of conversion depends on the type of crystal used and the local aura level.
+
+=== Inventory ===
+The machine has two inventory slots for crystals. Both slots can be used simultaneously.
+
+=== Output ===
+Generated vis is stored internally up to the 10 vis capacity. When full, excess vis is lost.
+
+=== Redstone ===
+The machine does not respond to redstone signals or emit redstone output.
+
+== Mechanics ==
+
+The condenser consumes vis from the ambient aura according to available crystals and local aura density. Processing speed and efficiency vary based on crystal type and biome.
+
+== See also ==
+
+* [[Vis Generator]]
+* [[Vis Crystalizer]]
+* [[Crystals]]
+
+[[Category:Blocks]] [[Category:Machines]]

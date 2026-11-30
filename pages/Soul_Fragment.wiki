@@ -1,0 +1,28 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+| made       = Crucible
+}}
+
+The '''Soul Fragment''' is an alchemical component extracted from entities and used in necromantic and essential recipes.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Dark Infuser]] from [[mcw:Soul Sand|Soul Sand]], [[mcw:Soul Sand|Soul Sand]], [[mcw:Soul Sand|Soul Sand]], [[mcw:Soul Sand|Soul Sand]], [[mcw:Soul Sand|Soul Sand]], costing 60 [[vis]].
+<!-- generated:recipes end -->
+
+=== Crucible ===
+Soul Fragments are obtained by dissolving essence of sentient matter in a [[Crucible]] for 16 vis each.
+
+== Usage ==
+
+Soul Fragments are consumed in the [[Crucible]] for 16 vis per unit. They are used as components in recipes involving soul essence and sentient magic.
+
+== See also ==
+
+* [[Zombie Brain]]
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]]

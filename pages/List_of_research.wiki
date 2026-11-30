@@ -1,0 +1,334 @@
+Every research entry in Thaumcraft 2.1.6d. Research is started from a [[Theory]] produced in the [[Quaesitum]]; the category decides which [[Knowledge Fragment|knowledge fragments]] advance it. Completing research produces a [[Discovery]], which unlocks the recipe listed.
+
+{| class="wikitable sortable"
+! Research !! Category !! Difficulty !! Unlocks !! Prerequisites !! Specific items
+|-
+| {{anchor|Thaumic Restorer}}[[Thaumic Restorer]] || Lost || Moderate || Crafting recipe || — || [[Arcane Tinkering Tool]]
+|-
+| {{anchor|Thaumic Duplicator}}[[Thaumic Duplicator]] || Lost || Hard || Crafting recipe || — || [[Arcane Tinkering Tool]]
+|-
+| {{anchor|Goggles of Revealing}}[[Goggles of Revealing]] || Lost || Moderate || Crafting recipe || — || [[mcw:Eye of Ender|Eye of Ender]]
+|-
+| {{anchor|Crucible of Eyes}}[[Crucible of Eyes]] || Lost || Moderate || Infusion (25 vis) || — || [[Crucible]]
+|-
+| {{anchor|Thaumium Crucible}}[[Thaumium Crucible]] || Lost || Hard || Infusion (50 vis) || Crucible of Eyes || [[Crucible of Eyes]]
+|-
+| {{anchor|Crucible of Souls}}[[Crucible of Souls]] || Forbidden || Tricky || Dark infusion (50 vis) || Dark Infuser || [[Inhuman Skull]], [[Darkened Crystal Eye]], [[Tome of Forbidden Knowledge]], [[mcw:Bone|Bone]], [[mcw:Rotten Flesh|Rotten Flesh]], [[mcw:Ghast Tear|Ghast Tear]], [[mcw:Soul Sand|Soul Sand]]
+|-
+| {{anchor|Seven League Boots}}[[Seven League Boots]] || Lost || Hard || Infusion (75 vis) || — || [[Boots of Striding]], [[Boots of the Meteor]]
+|-
+| {{anchor|Boots of the Meteor}}[[Boots of the Meteor]] || Lost || Tricky || Infusion (100 vis) || Seven League Boots || [[Boots of Striding]], [[Seven League Boots]]
+|-
+| {{anchor|Quicksilver Core}}[[Quicksilver Core]] || Lost || Moderate || Infusion (50 vis) || — || —
+|-
+| {{anchor|Stabilized Singularity}}[[Stabilized Singularity]] || Lost || Moderate || Infusion (50 vis) || — || —
+|-
+| {{anchor|Harnessed Rage}}[[Harnessed Rage]] || Forbidden || Hard || Dark infusion (50 vis) || Dark Infuser || —
+|-
+| {{anchor|Concentrated Evil}}[[Concentrated Evil]] || Tainted || Hard || Dark infusion (75 vis) || Dark Infuser || —
+|-
+| {{anchor|Contained Emptiness}}[[Contained Emptiness]] || Eldritch || Hard || Infusion (75 vis) || — || —
+|-
+| {{anchor|Arcane Focus: Air}}[[Arcane Focus: Air]] || Lost || Moderate || Infusion (10 vis) || — || [[Arcane Focus]], [[Arcane Focus: Water]], [[Arcane Focus: Earth]], [[Arcane Focus: Fire]]
+|-
+| {{anchor|Arcane Focus: Water}}[[Arcane Focus: Water]] || Lost || Moderate || Infusion (10 vis) || — || [[Arcane Focus]], [[Arcane Focus: Air]], [[Arcane Focus: Earth]], [[Arcane Focus: Fire]]
+|-
+| {{anchor|Arcane Focus: Earth}}[[Arcane Focus: Earth]] || Lost || Moderate || Infusion (10 vis) || — || [[Arcane Focus]], [[Arcane Focus: Air]], [[Arcane Focus: Water]], [[Arcane Focus: Fire]]
+|-
+| {{anchor|Arcane Focus: Fire}}[[Arcane Focus: Fire]] || Lost || Moderate || Infusion (10 vis) || — || [[Arcane Focus]], [[Arcane Focus: Air]], [[Arcane Focus: Water]], [[Arcane Focus: Earth]]
+|-
+| {{anchor|Brain-in-a-Jar}}[[Brain-in-a-Jar]] (restricted) || Forbidden || Hard || Dark infusion (24 vis) || Dark Infuser || [[Zombie Brain]]
+|-
+| {{anchor|Vis Purifier}}[[Vis Purifier]] || Tainted || Tortuous || Crafting recipe || — || [[Silverwood Log]], [[Tainted Log]], [[Vis Filter]]
+|-
+| {{anchor|Totem of Dawn}}[[Totem of Dawn]] || Tainted || Hard || Infusion (50 vis) || — || [[Silverwood Log]]
+|-
+| {{anchor|Totem of Dusk}}[[Totem of Dusk]] || Tainted || Hard || Dark infusion (50 vis) || Dark Infuser || [[Tainted Log]]
+|-
+| {{anchor|Traveling Trunk}}[[Traveling Trunk]] || Lost || Moderate || Crafting recipe || — || [[Enchanted Wood]], [[mcw:Soul Sand|Soul Sand]]
+|-
+| {{anchor|Thaumic Generator}}[[Thaumic Generator]] || Lost || Hard || Crafting recipe || — || [[Stabilized Singularity]], [[Vaporous Crystal]]
+|-
+| {{anchor|Thaumic Enchanter}}[[Thaumic Enchanter]] || Lost || Hard || Infusion (20 vis) || — || [[mcw:Book|Book]], [[mcw:Bookshelf|Bookshelf]]
+|-
+| {{anchor|Thaumic Crystalizer}}[[Thaumic Crystalizer]] || Lost || Hard || Crafting recipe || — || [[Vis Crystal]], [[Vaporous Crystal]], [[Aqueous Crystal]], [[Earthen Crystal]], [[Fiery Crystal]], [[Tainted Crystal]], [[Depleted Crystal]]
+|-
+| {{anchor|Void Chest}}[[Void Chest]] || Eldritch || Hard || Crafting recipe || — || [[Void Chest]]
+|-
+| {{anchor|Crystalline Bell}}[[Crystalline Bell]] (restricted) || Lost || Tricky || Infusion (150 vis) || — || [[Arcane Tinkering Tool]], [[Vis Crystal]], [[Vaporous Crystal]], [[Aqueous Crystal]], [[Earthen Crystal]], [[Fiery Crystal]], [[Tainted Crystal]], [[Depleted Crystal]]
+|-
+| {{anchor|Charm of Life}}[[Charm of Life]] || Lost || Tricky || Infusion (150 vis) || — || [[mcw:Ender Pearl|Ender Pearl]]
+|-
+| {{anchor|Charm of Vigor}}[[Charm of Vigor]] || Lost || Tricky || Infusion (75 vis) || — || [[mcw:Raw Fish|Raw Fish]]
+|-
+| {{anchor|Sword of the Zephyr}}[[Sword of the Zephyr]] || Lost || Hard || Crafting recipe || — || —
+|-
+| {{anchor|Axe of the Stream}}[[Axe of the Stream]] || Lost || Hard || Crafting recipe || — || —
+|-
+| {{anchor|Void Bracelet}}[[Void Bracelet]] || Eldritch || Tortuous || Infusion (200 vis) || — || [[Arcane Seal]], [[Disturbing Mirror]]
+|-
+| {{anchor|Wand of Reversal}}[[Wand of Reversal]] || Lost || Tricky || Infusion (50 vis) || — || —
+|-
+| {{anchor|Void Interface}}[[Void Interface]] || Eldritch || Tortuous || Crafting recipe || — || [[Void Interface]]
+|-
+| {{anchor|Void Ingot}}[[Void Ingot]] || Eldritch || Moderate || Dark infusion (25 vis) || Dark Infuser || [[Void Crusher]], [[Void Cutter]], [[Seed of Darkness]], [[Void Ingot]], [[Shard of strange metal]]
+|-
+| {{anchor|Eldritch Stone}}[[Eldritch Stone]] || Eldritch || Easy || Crafting recipe || — || —
+|-
+| {{anchor|Pickaxe of the Core}}[[Pickaxe of the Core]] || Lost || Hard || Crafting recipe || — || —
+|-
+| {{anchor|Dark Infuser}}[[Dark Infuser]] || Forbidden || Moderate || Crafting recipe || — || —
+|-
+| {{anchor|Darkness Generator}}[[Darkness Generator]] || Eldritch || Hard || Crafting recipe || — || [[Seed of Darkness]], [[Void Ingot]]
+|-
+| {{anchor|Concentrated Taint}}[[Concentrated Taint]] || Tainted || Hard || Dark infusion (10 vis) || Dark Infuser || —
+|-
+| {{anchor|Potion of Purity}}[[Potion of Purity]] || Tainted || Hard || Infusion (25 vis) || Vis Purifier || —
+|-
+| {{anchor|Concentrated Vis}}[[Concentrated Vis]] || Lost || Moderate || Infusion (140 vis) || — || —
+|-
+| {{anchor|Advanced Vis Valve}}[[Advanced Vis Valve]] || Tainted || Hard || Crafting recipe || — || [[Vis Valve]]
+|-
+| {{anchor|Eldritch Mechanism}}[[Eldritch Mechanism]] || Eldritch || Hard || Crafting recipe || Void Ingot || [[Void Crusher]], [[Void Cutter]]
+|-
+| {{anchor|Inert Eldritch Keystone}}[[Inert Eldritch Keystone]] || Eldritch || Hard || Crafting recipe || Eldritch Mechanism || [[Eldritch Mechanism]]
+|-
+| {{anchor|Eldritch Keystone: Tlhutlh}}[[Eldritch Keystone: Tlhutlh]] (restricted) || Eldritch || Tricky || Infusion (5 vis) || Inert Eldritch Keystone || [[Inert Eldritch Keystone]]
+|-
+| {{anchor|Charm of the Dead}}[[Charm of the Dead]] || Forbidden || Tricky || Dark infusion (150 vis) || Dark Infuser || [[Inhuman Skull]], [[Darkened Crystal Eye]], [[Tome of Forbidden Knowledge]], [[mcw:Bone|Bone]], [[mcw:Rotten Flesh|Rotten Flesh]], [[mcw:Ghast Tear|Ghast Tear]]
+|-
+| {{anchor|Charm of Cleansing}}[[Charm of Cleansing]] || Lost || Hard || Infusion (100 vis) || — || [[Cinderpearl Pod]]
+|-
+| {{anchor|Void Crusher}}[[Void Crusher]] || Eldritch || Hard || Crafting recipe || Void Ingot, Eldritch Mechanism || [[Void Crusher]], [[Void Ingot]], [[Eldritch Mechanism]]
+|-
+| {{anchor|Void Cutter}}[[Void Cutter]] || Eldritch || Hard || Crafting recipe || Void Ingot, Eldritch Mechanism || [[Void Cutter]], [[Void Ingot]], [[Eldritch Mechanism]]
+|-
+| {{anchor|Wand of Bone}}[[Wand of Bone]] || Forbidden || Hard || Dark infusion (75 vis) || Dark Infuser || —
+|-
+| {{anchor|Shovel of Renewal}}[[Shovel of Renewal]] || Lost || Hard || Crafting recipe || — || —
+|-
+| {{anchor|Thaumium Reinforced Tank}}[[Thaumium Reinforced Tank]] || Tainted || Moderate || Infusion (75 vis) || — || [[Vis Storage Tank]]
+|-
+| {{anchor|Mask of Cruelty}}[[Mask of Cruelty]] || Forbidden || Tricky || Crafting recipe || Totem of Dusk || —
+|-
+| {{anchor|Inert Carpet}}[[Inert Carpet]] || Lost || Tortuous || Crafting recipe || — || —
+|-
+| {{anchor|Hoe of the Mystic}}[[Hoe of the Mystic]] || Lost || Hard || Crafting recipe || — || —
+|-
+| {{anchor|Bow of Bone}}[[Bow of Bone]] || Forbidden || Hard || Crafting recipe || Wand of Bone || —
+|-
+| {{anchor|Vampiric}}Vampiric || Forbidden || Moderate || [[Vampiric]] enchantment || — || —
+|-
+| {{anchor|Soulstealer}}Soulstealer || Forbidden || Moderate || [[Soulstealer]] enchantment || — || —
+|-
+| {{anchor|Self Repair}}Self Repair || Lost || Moderate || [[Self Repair]] enchantment || — || —
+|-
+| {{anchor|Relic Hunter}}Relic Hunter || Lost || Moderate || [[Relic Hunter]] enchantment || — || —
+|-
+| {{anchor|Charm of Souls}}[[Charm of Souls]] || Forbidden || Tricky || Dark infusion (150 vis) || Dark Infuser || —
+|-
+| {{anchor|Brazier of Souls}}[[Brazier of Souls]] || Forbidden || Tricky || Crafting recipe || Dark Infuser || —
+|-
+| {{anchor|Elemental Crusher}}[[Elemental Crusher]] || Lost || Tortuous || Infusion (500 vis) || Void Crusher, Shovel of Renewal, Pickaxe of the Core || —
+|-
+| {{anchor|Elemental Cutter}}[[Elemental Cutter]] || Lost || Tortuous || Infusion (500 vis) || Void Cutter, Sword of the Zephyr, Axe of the Stream || —
+|-
+| {{anchor|Collected Wisdom}}[[Collected Wisdom]] || Lost || Tricky || Infusion (100 vis) || — || [[Zombie Brain]]
+|-
+| {{anchor|Occultic Enchanter}}[[Occultic Enchanter]] || Forbidden || Tricky || Infusion (200 vis) || Brain-in-a-Jar, Thaumic Enchanter || [[Zombie Brain]]
+|-
+| {{anchor|Potency}}Potency || Lost || Hard || [[Potency]] enchantment || — || —
+|-
+| {{anchor|Everfull Urn}}[[Everfull Urn]] || Lost || Moderate || Infusion (25 vis) || — || —
+|-
+| {{anchor|Dawnstone}}[[Dawnstone]] || Lost || Moderate || Infusion (10 vis) || — || —
+|}
+
+== Research items ==
+Items with fixed research properties in the [[Quaesitum]]. ''Value'' is the item's research value; ''category'' is the research category it produces. ''Specific research'' lists entries the item can lead to directly.
+
+Any other item that can be melted in a [[Crucible]] has a research value of the square root of its [[Item vis values|vis value]], rounded, minimum 1. Its category is chosen at random each time: Lost 94%, Forbidden 3%, Tainted 2%, Eldritch 1%.
+
+{| class="wikitable sortable"
+! Item !! Value !! Category !! Specific research
+|-
+| [[Ancient Pottery]] || 10 || Lost || —
+|-
+| [[Ancient Seal]] || 40 || Lost || —
+|-
+| [[Ancient Stone Tablet]] || 80 || Lost || —
+|-
+| [[Ancient Weapon]] || 20 || Lost || —
+|-
+| [[Aqueous Crystal]] || from vis value || Lost || Thaumic Crystalizer, Crystalline Bell
+|-
+| [[Arcane Focus]] || from vis value || Lost || Arcane Focus: Air, Arcane Focus: Water, Arcane Focus: Earth, Arcane Focus: Fire
+|-
+| [[Arcane Focus: Air]] || 6 || Lost || Arcane Focus: Water, Arcane Focus: Earth, Arcane Focus: Fire
+|-
+| [[Arcane Focus: Earth]] || 6 || Lost || Arcane Focus: Air, Arcane Focus: Water, Arcane Focus: Fire
+|-
+| [[Arcane Focus: Fire]] || 6 || Lost || Arcane Focus: Air, Arcane Focus: Water, Arcane Focus: Earth
+|-
+| [[Arcane Focus: Water]] || 6 || Lost || Arcane Focus: Air, Arcane Focus: Earth, Arcane Focus: Fire
+|-
+| [[Arcane Seal]] || from vis value || Lost || Void Bracelet
+|-
+| [[Arcane Tinkering Tool]] || 6 || Lost || Thaumic Restorer, Thaumic Duplicator, Crystalline Bell
+|-
+| [[mcw:Bone|Bone]] || from vis value || Forbidden || Crucible of Souls, Charm of the Dead
+|-
+| [[mcw:Book|Book]] || 5 || Lost || Thaumic Enchanter
+|-
+| [[mcw:Bookshelf|Bookshelf]] || 8 || Lost || Thaumic Enchanter
+|-
+| [[Boots of Striding]] || 10 || Lost || Seven League Boots, Boots of the Meteor
+|-
+| [[Boots of the Meteor]] || 13 || Lost || Seven League Boots
+|-
+| [[Cinderpearl Pod]] || from vis value || Lost || Charm of Cleansing
+|-
+| [[Congealed Taint]] || from vis value || Tainted || —
+|-
+| [[Cracked Wisp Shell]] || 10 || Forbidden || —
+|-
+| [[Crucible]] || 7 || Lost || Crucible of Eyes
+|-
+| [[Crucible of Eyes]] || 12 || Lost || Thaumium Crucible
+|-
+| [[Darkened Crystal Eye]] || 20 || Forbidden || Crucible of Souls, Charm of the Dead
+|-
+| [[Depleted Crystal]] || from vis value || Lost || Thaumic Crystalizer, Crystalline Bell
+|-
+| [[Distorted Skull]] || 10 || Forbidden || —
+|-
+| [[Disturbing Mirror]] || 20 || Eldritch || Void Bracelet
+|-
+| [[mcw:Dragon Egg|Dragon Egg]] || 100 || Eldritch || —
+|-
+| [[Earthen Crystal]] || from vis value || Lost || Thaumic Crystalizer, Crystalline Bell
+|-
+| [[Eldritch Mechanism]] || 10 || Eldritch || Void Cutter, Void Crusher, Inert Eldritch Keystone
+|-
+| [[Eldritch Repository]] || 80 || Eldritch || —
+|-
+| [[Enchanted Wood]] || from vis value || Lost || Traveling Trunk
+|-
+| [[mcw:End Stone|End Stone]] || from vis value || Eldritch || —
+|-
+| [[mcw:Ender Pearl|Ender Pearl]] || from vis value || Eldritch || Charm of Life
+|-
+| [[Extract of Foulest Taint]] || from vis value || Tainted || —
+|-
+| [[mcw:Eye of Ender|Eye of Ender]] || from vis value || Eldritch || Goggles of Revealing
+|-
+| [[Fiery Crystal]] || from vis value || Lost || Thaumic Crystalizer, Crystalline Bell
+|-
+| [[Fragment of Eldritch Knowledge]] || 10 || Eldritch || —
+|-
+| [[Fragment of Forbidden Knowledge]] || 10 || Forbidden || —
+|-
+| [[Fragment of Lost Knowledge]] || 10 || Lost || —
+|-
+| [[Fragment of Tainted Knowledge]] || 10 || Tainted || —
+|-
+| [[mcw:Ghast Tear|Ghast Tear]] || from vis value || Forbidden || Crucible of Souls, Charm of the Dead
+|-
+| [[Glowing Eldritch Device]] || 40 || Eldritch || —
+|-
+| [[Glowing Taintweed]] || 2 || Tainted || —
+|-
+| [[Inert Eldritch Keystone]] || 25 || Eldritch || Eldritch Keystone: Tlhutlh
+|-
+| [[Inhuman Skull]] || 20 || Forbidden || Crucible of Souls, Charm of the Dead
+|-
+| [[Intact Taintspore Pod]] || 40 || Tainted || —
+|-
+| [[Knotted Spite]] || 40 || Forbidden || —
+|-
+| [[mcw:Mycelium|Mycelium]] || from vis value || Tainted || —
+|-
+| [[mcw:Nether Brick|Nether Brick]] || from vis value || Forbidden || —
+|-
+| [[mcw:Nether Brick Fence|Nether Brick Fence]] || from vis value || Forbidden || —
+|-
+| [[mcw:Nether Brick Stairs|Nether Brick Stairs]] || from vis value || Forbidden || —
+|-
+| [[mcw:Nether Wart|Nether Wart]] || from vis value || Forbidden || —
+|-
+| [[mcw:Netherrack|Netherrack]] || from vis value || Forbidden || —
+|-
+| [[mcw:Netherrack|Netherrack]] || from vis value || Forbidden || —
+|-
+| [[Opalescent Eye]] || 20 || Eldritch || —
+|-
+| [[Quicksilver]] || from vis value || random || —
+|-
+| [[mcw:Raw Fish|Raw Fish]] || from vis value || Lost || Charm of Vigor
+|-
+| [[mcw:Rotten Flesh|Rotten Flesh]] || from vis value || Forbidden || Crucible of Souls, Charm of the Dead
+|-
+| [[Seed of Darkness]] || from vis value || Eldritch || Void Ingot, Darkness Generator
+|-
+| [[Seven League Boots]] || 12 || Lost || Boots of the Meteor
+|-
+| [[Shard of strange metal]] || 10 || Eldritch || Void Ingot
+|-
+| [[Silverwood Log]] || from vis value || Lost || Vis Purifier, Totem of Dawn
+|-
+| [[Soul Fragment]] || 8 || random || —
+|-
+| [[mcw:Soul Sand|Soul Sand]] || from vis value || Forbidden || Traveling Trunk, Crucible of Souls
+|-
+| [[Stabilized Singularity]] || from vis value || Lost || Thaumic Generator
+|-
+| [[Taint Spores]] || 10 || Tainted || —
+|-
+| [[Tainted Branch]] || 20 || Tainted || —
+|-
+| [[Tainted Crystal]] || from vis value || Tainted || Thaumic Crystalizer, Crystalline Bell
+|-
+| [[Tainted Fruit]] || 20 || Tainted || —
+|-
+| [[Tainted Leaves]] || 2 || Tainted || —
+|-
+| [[Tainted Log]] || from vis value || Tainted || Vis Purifier, Totem of Dusk
+|-
+| [[Tainted Log]] || 3 || Tainted || —
+|-
+| [[Tainted Organ]] || 10 || Tainted || —
+|-
+| [[Taintweed]] || 2 || Tainted || —
+|-
+| [[Tarnished Chalice]] || 10 || Lost || —
+|-
+| [[Tome of Forbidden Knowledge]] || 80 || Forbidden || Crucible of Souls, Charm of the Dead
+|-
+| [[Vaporous Crystal]] || from vis value || Lost || Thaumic Crystalizer, Thaumic Generator, Crystalline Bell
+|-
+| [[Vis Crystal]] || from vis value || Lost || Thaumic Crystalizer, Crystalline Bell
+|-
+| [[Vis Filter]] || 5 || Tainted || Vis Purifier
+|-
+| [[Vis Storage Tank]] || 4 || Tainted || Thaumium Reinforced Tank
+|-
+| [[Vis Valve]] || 15 || Tainted || Advanced Vis Valve
+|-
+| [[Void Chest]] || 25 || Eldritch || Void Chest
+|-
+| [[Void Crusher]] || 15 || Eldritch || Void Crusher, Void Ingot, Eldritch Mechanism
+|-
+| [[Void Cutter]] || 15 || Eldritch || Void Cutter, Void Ingot, Eldritch Mechanism
+|-
+| [[Void Ingot]] || from vis value || Eldritch || Void Cutter, Void Crusher, Void Ingot, Darkness Generator
+|-
+| [[Void Interface]] || 25 || Eldritch || Void Interface
+|-
+| [[Worn Statuette]] || 20 || Lost || —
+|-
+| [[Writhing Taint Tendrils]] || 80 || Tainted || —
+|-
+| [[Zombie Brain]] || 20 || Forbidden || Brain-in-a-Jar, Occultic Enchanter, Collected Wisdom
+|}
+
+[[Category:Research]] [[Category:Lists]]

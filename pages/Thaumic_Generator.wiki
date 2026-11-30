@@ -1,0 +1,48 @@
+{{Infobox
+| type       = Block
+| id         = BlockApparatusMetal:5
+| made       = Crafting table
+}}
+
+The '''Vis Generator''' is a machine that converts [[Vis]] into Buildcraft and IC2-compatible energy. It stores up to 5000 energy units and emits power to adjacent machines.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Thaumic Generator|Thaumic Generator]].
+{{Crafting
+|A1=[[mcw:Glass Pane|Glass Pane]]
+|B1=[[Enchanted Wood]]
+|C1=[[mcw:Glass Pane|Glass Pane]]
+|A2=[[Enchanted Wood]]
+|B2=[[Stabilized Singularity]]
+|C2=[[Enchanted Wood]]
+|A3=[[mcw:Glass Pane|Glass Pane]]
+|B3=[[Enchanted Wood]]
+|C3=[[mcw:Glass Pane|Glass Pane]]
+|Output=[[Thaumic Generator]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Vis Generator accepts vis as input and converts it into Buildcraft Energy (MJ) or IC2 Energy (EU) depending on which power system is connected to its sides. The machine emits power to any adjacent machines that accept power.
+
+=== Energy output ===
+The machine stores up to 5000 energy units internally. Power output occurs automatically when adjacent machines can accept power.
+
+=== Redstone ===
+The machine does not respond to redstone signals or emit redstone output.
+
+== Mechanics ==
+
+Conversion efficiency between vis and power output depends on the connected power system. The machine prioritizes power output to adjacent machines at a steady rate.
+
+== See also ==
+
+* [[Vis Condenser]]
+* [[Vis Crystalizer]]
+* [[Vis]]
+
+[[Category:Blocks]] [[Category:Machines]]

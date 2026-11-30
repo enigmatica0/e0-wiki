@@ -1,0 +1,34 @@
+{{Infobox
+| type       = Armor
+| armor      = 2
+| durability = 25
+| made       = Infuser
+}}
+
+The '''Boots of Striding''' are [[Thaumcraft]] enchanted footwear that enhance the wearer's movement speed.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[Earthen Crystal]], [[mcw:Leather Boots|Leather Boots]], [[mcw:Feather|Feather]], costing 50 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Boots of Striding increase the wearer's movement speed, allowing faster traversal of the world.
+
+The boots can be enchanted with the [[Enchantments|Striding]] enchantment to further enhance their effectiveness.
+
+== Material properties ==
+
+The boots are crafted from special Thaumcraft materials with:
+* Armor: 2 points
+* Durability: 25
+
+## See also ==
+
+* [[Boots of the Meteor]]
+* [[Seven League Boots]]
+* [[Thaumium Boots]]
+
+[[Category:Armor]] [[Category:Items]]

@@ -1,0 +1,44 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+}}
+
+The '''Enchanted Wood''' is a magically-treated wood material used in alchemical recipes. It is obtained through infusion or extraction processes.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[Vis Crystal]], [[mcw:Oak Wood|Oak Wood]], costing 15 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Vis Crystal]], [[Greatwood Log]], costing 15 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[mcw:Oak Wood|Oak Wood]], costing 15 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[Greatwood Log]], costing 15 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Aqueous Crystal]], [[mcw:Oak Wood|Oak Wood]], costing 15 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Aqueous Crystal]], [[Greatwood Log]], costing 15 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Earthen Crystal]], [[mcw:Oak Wood|Oak Wood]], costing 15 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Earthen Crystal]], [[Greatwood Log]], costing 15 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[mcw:Oak Wood|Oak Wood]], costing 15 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[Greatwood Log]], costing 15 [[vis]].
+<!-- generated:recipes end -->
+
+Enchanted Wood is created by infusing regular wood with magical essence or by extracting it from magical sources.
+
+== Usage ==
+
+Enchanted Wood is consumed in the [[Crucible]] for a small amount of vis. It serves as a component in recipes requiring enchanted wood aspection.
+
+== See also ==
+
+* [[Enchanted Silverwood]]
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]]

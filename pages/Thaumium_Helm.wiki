@@ -1,0 +1,46 @@
+{{Infobox
+| type       = Armor
+| armor      = 2
+| durability = 25
+| made       = Crafting table
+}}
+
+The '''Thaumium Helm''' is a [[Thaumcraft]] helmet made from [[Thaumium Ingot]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1=[[Thaumium Ingot]]
+|B1=[[Thaumium Ingot]]
+|C1=[[Thaumium Ingot]]
+|A2=[[Thaumium Ingot]]
+|C2=[[Thaumium Ingot]]
+|Output=[[Thaumium Helm]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Thaumium Helm is worn as headgear and provides 2 armor points of protection.
+
+== Material properties ==
+
+The Thaumium armor material has the following properties:
+* Protection level: 25
+* Durability: 25
+* Enchantability: 25
+
+== See also ==
+
+* [[Thaumium Chestplate]]
+* [[Thaumium Leggings]]
+* [[Thaumium Boots]]
+* [[Thaumium Sword]]
+* [[Thaumium Pickaxe]]
+* [[Thaumium Axe]]
+* [[Thaumium Shovel]]
+* [[Thaumium Hoe]]
+
+[[Category:Armor]] [[Category:Items]]

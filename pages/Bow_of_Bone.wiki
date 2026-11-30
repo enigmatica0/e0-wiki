@@ -1,0 +1,56 @@
+{{Infobox
+| type       = Weapon
+| durability = 440
+| made       = Infuser
+}}
+
+The '''Bow of Bone''' is an elemental [[Thaumcraft]] bow that fires special bone arrows instead of regular arrows.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Bow of Bone|Bow of Bone]].
+{{Crafting
+|B1=[[mcw:Bone|Bone]]
+|C1=[[Tainted Crystal]]
+|A2=[[Wand of Bone]]
+|C2=[[Tainted Crystal]]
+|B3=[[mcw:Bone|Bone]]
+|C3=[[Tainted Crystal]]
+|Output=[[Bow of Bone]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Bow of Bone fires custom bone arrows and charges up over 18 ticks (0.9 seconds) maximum. The arrow damage scales with charge time:
+* Damage = (charge/10)^2 / 3 + charge/15, multiplied by 2.5
+* Fully charged damage: approximately 2.5
+
+The bow has 440 durability before breaking.
+
+== Enchantments ==
+
+The Bow of Bone supports the following enchantments:
+* '''Power:''' adds 0.5 × level + 0.5 damage per level
+* '''Punch:''' adds knockback
+* '''Flame:''' sets arrows on fire for 100 ticks (5 seconds)
+* '''Infinity:''' provides infinite arrows (for creative mode)
+
+== Material properties ==
+
+The tool is crafted from Thaumium materials with:
+* Durability: 440
+* Vis repair cost: 0.6 per point of damage
+
+== See also ==
+
+* [[Sword of the Zephyr]]
+* [[Axe of the Stream]]
+* [[Pickaxe of the Core]]
+* [[Shovel of Renewal]]
+* [[Hoe of the Mystic]]
+* [[Elemental Crusher]]
+* [[Elemental Cutter]]
+
+[[Category:Weapons]] [[Category:Items]] [[Category:Elemental tools]]

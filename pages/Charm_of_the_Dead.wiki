@@ -1,0 +1,38 @@
+{{Infobox
+| type       = Charm
+| durability = 50
+| made       = Infuser
+}}
+
+The '''Charm of the Dead''' is a [[Thaumcraft]] charm that creates an aura of confusion around undead mobs.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Charm of the Dead|Charm of the Dead]].
+Made in the [[Dark Infuser]] from [[Distorted Skull]], [[Zombie Brain]], costing 150 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Charm of the Dead must be placed in the player's inventory to take effect. While carried, it emits an aura with an 8-block radius that confuses nearby undead creatures, making them unable to attack the player.
+
+The charm degrades as the aura is maintained.
+
+== Material properties ==
+
+The charm has the following properties:
+* Durability: 50
+* Stack size: 1
+* Vis repair cost: 4.0 per point of damage
+
+The Charm of the Dead supports [[Enchantments|Self Repair]] enchantment for automatic repair using [[Vis]].
+
+== See also ==
+
+* [[Charm of Life]]
+* [[Charm of Vigor]]
+* [[Charm of Cleansing]]
+* [[Charm of Souls]]
+
+[[Category:Charms]] [[Category:Items]]

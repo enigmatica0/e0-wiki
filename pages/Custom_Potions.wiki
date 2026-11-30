@@ -1,0 +1,61 @@
+{{Infobox
+| type       = Item
+| stack      = 16
+| made       = Infuser
+}}
+
+'''Custom Potions''' are [[Thaumcraft]] throwable splash potions crafted from various magical materials.
+
+== Obtaining ==
+<!-- generated:recipes Concentrated Taint begin -->
+=== Concentrated Taint ===
+==== Infusion ====
+Requires the research [[List of research#Concentrated Taint|Concentrated Taint]].
+Made in the [[Dark Infuser]] from [[mcw:Glass Bottle|Glass Bottle]], [[Congealed Taint]], costing 10 [[vis]].
+<!-- generated:recipes Concentrated Taint end -->
+
+<!-- generated:recipes Concentrated Vis begin -->
+=== Concentrated Vis ===
+==== Infusion ====
+Requires the research [[List of research#Concentrated Vis|Concentrated Vis]].
+Made in the [[Thaumic Infuser]] from [[mcw:Glass Bottle|Glass Bottle]], [[Vis Crystal]], costing 140 [[vis]].
+<!-- generated:recipes Concentrated Vis end -->
+
+<!-- generated:recipes Potion of Purity begin -->
+=== Potion of Purity ===
+==== Infusion ====
+Requires the research [[List of research#Potion of Purity|Potion of Purity]].
+Made in the [[Thaumic Infuser]] from [[mcw:Glass Bottle|Glass Bottle]], [[Silverwood Leaves]], costing 25 [[vis]].
+<!-- generated:recipes Potion of Purity end -->
+
+== Variants ==
+
+There are three types of custom potions:
+
+=== Concentrated Vis ===
+
+Concentrated Vis potions restore [[Vis]] to nearby Thaumcraft devices when thrown. They are useful for charging crucibles and other vis-consuming machines remotely.
+
+=== Concentrated Taint ===
+
+Concentrated Taint potions spread [[Taint]] when thrown. These are primarily used in controlled experiments or by players studying taint mechanics.
+
+=== Potion of Purity ===
+
+Potion of Purity cleanses [[Taint]] from the environment when thrown. These potions are essential for reversing taint contamination and protecting areas from corruption.
+
+## Usage ==
+
+Custom potions are thrown like splash potions. When right-clicked, they are thrown and create a splash effect upon impact, applying their effects to nearby areas.
+
+## Material properties ==
+
+All custom potions are crafted from Thaumcraft materials.
+* Stack size: 16
+
+## See also ==
+
+* [[Vis]]
+* [[Taint]]
+
+[[Category:Items]] [[Category:Potions]]

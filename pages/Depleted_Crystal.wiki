@@ -1,0 +1,25 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+}}
+
+The '''Depleted Crystal''' is a byproduct of crystalline vis that has been exhausted. It retains minimal vis and can be reprocessed in alchemical recipes.
+
+== Obtaining ==
+
+Depleted Crystals are created when vis crystals are fully consumed or when crystallization processes exhaust a crystal's vis content.
+
+== Usage ==
+
+Depleted Crystals are consumed in the [[Crucible]] for 4 vis each. They are used in recipes involving the recycling or transmutation of depleted magical materials.
+
+== See also ==
+
+* [[Vis Crystal]]
+* [[Vaporous Crystal]]
+* [[Aqueous Crystal]]
+* [[Earthen Crystal]]
+* [[Fiery Crystal]]
+* [[Tainted Crystal]]
+
+[[Category:Items]] [[Category:Alchemical components]]

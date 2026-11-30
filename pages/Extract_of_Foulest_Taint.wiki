@@ -1,0 +1,31 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+}}
+
+The '''Extract of Foulest Taint''' is a concentrated essence of corruption and decay used in dark alchemical recipes.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[Tainted Crystal]], [[Shimmerleaf]], [[mcw:Water Bottle|Water Bottle]], costing 250 [[vis]].
+<!-- generated:recipes end -->
+
+Extract of Foulest Taint is obtained through extraction processes or extraction magic from tainted sources.
+
+== Usage ==
+
+Extract of Foulest Taint is used as a component in recipes involving taint aspection, corruption, and dark transmutations.
+
+== See also ==
+
+* [[Extract of Purest Magic]]
+* [[Extract of Lightest Air]]
+* [[Extract of Coolest Water]]
+* [[Extract of Deepest Earth]]
+* [[Extract of Warmest Fire]]
+* [[Taint]]
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]]

@@ -1,0 +1,27 @@
+The '''Cinnabar Ore''' is a naturally generated ore found deep underground. It is the primary source of [[Quicksilver]].
+
+{{Infobox
+| type       = Block
+| id         = 246
+| hardness   = 1.5
+| resistance = 5.0
+| tool       = [[mcw:Pickaxe|Pickaxe]] (iron or better)
+| drops      = [[Quicksilver]]
+}}
+
+== Obtaining ==
+
+Cinnabar Ore is found in veins in the stone between Y-level 0 and Y-level (world height ÷ 5). It generates once per chunk with roughly 15 attempts, with each ore block placed randomly within the chunk.
+
+Cinnabar Ore can be mined with an iron pickaxe or better. It yields 1 [[Quicksilver]] when smelted in a furnace or destroyed by a player with the appropriate tool.
+
+== Smelting ==
+
+Smelting Cinnabar Ore in a furnace yields 1 [[Quicksilver]].
+
+== Notes ==
+
+Cinnabar Ore generates at relatively shallow depths compared to vanilla ores, making it accessible in early-stage mining operations. Its generation is not biome-dependent.
+
+[[Category:Blocks]]
+[[Category:Ores]]

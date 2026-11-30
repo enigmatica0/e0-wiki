@@ -1,0 +1,35 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+| made       = Crucible
+}}
+
+The '''Thaumium Ingot''' is an alchemical metal created through transmutation. It is used in advanced crafting recipes and alchemical processes.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[Vis Crystal]], [[mcw:Iron Ingot|Iron Ingot]], costing 5 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[mcw:Iron Ingot|Iron Ingot]], costing 5 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Aqueous Crystal]], [[mcw:Iron Ingot|Iron Ingot]], costing 5 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Earthen Crystal]], [[mcw:Iron Ingot|Iron Ingot]], costing 5 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[mcw:Iron Ingot|Iron Ingot]], costing 5 [[vis]].
+<!-- generated:recipes end -->
+
+=== Crucible ===
+Thaumium Ingots are obtained by dissolving pure thaumium materials or transmuting materials in a [[Crucible]] for 35 vis each.
+
+== Usage ==
+
+Thaumium Ingots are consumed in the [[Crucible]] for 35 vis per unit. They are used as components in advanced recipes and can be crafted into tools and machines.
+
+== See also ==
+
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]]

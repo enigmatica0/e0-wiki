@@ -1,0 +1,131 @@
+The '''Runic Essence''' is a family of items used to configure the effects of [[Seal|seals]]. There are six types, each corresponding to a different school of magic.
+
+== Overview ==
+
+Runic essences are placed into [[Seal|seals]] to determine what magical effect the seal will perform. Each type represents a different aspect of magic and determines the seal's primary behavior. The secondary and tertiary rune slots further customize the effect using additional essences or by leaving them empty.
+
+== Types ==
+
+=== Magic (Rune 0) ===
+
+The basic rune representing pure magical essence. Magic seals are used for aura manipulation, detection of entities and items, and access to [[#Portal|portals]].
+
+Recipes: Crafted in the standard Infuser recipe (25 vis cost).
+
+Effects: [[List of seal combinations#Magic seals (Rune 0)|See seal combinations list]]
+
+=== Air (Rune 1) ===
+
+Represents wind and movement. Air seals control the motion of entities and items through pushing, pulling, and evocation effects.
+
+Effects: [[List of seal combinations#Air seals (Rune 1)|See seal combinations list]]
+
+Specialization: Air seals are fast-acting (2 tick delay by default) and can quickly displace entities. With certain secondary runes (Rune 5), they can pull entities instead of push them, and with the right configuration, they also act as item vacuums.
+
+=== Water (Rune 2) ===
+
+Represents fluidity and growth. Water seals provide healing to living entities, hydrate farmland, and accelerate crop growth.
+
+Effects: [[List of seal combinations#Water seals (Rune 2)|See seal combinations list]]
+
+Specialization: Water seals have the longest base delays (20 ticks or longer) among most seal types. Healing effects can be customized to target specific entity types, and some combinations provide regeneration buffs in addition to healing.
+
+=== Earth (Rune 3) ===
+
+Represents cultivation and harvest. Earth seals perform farming operations including tilling soil, replanting crops, and harvesting mature plants and vegetation.
+
+Effects: [[List of seal combinations#Earth seals (Rune 3)|See seal combinations list]]
+
+Specialization: Earth seals operate on farmland and require light. The area of effect varies based on secondary rune configuration. Harvest and replanting operations automatically search nearby inventories (chests, etc.) for seeds or to store harvested crops.
+
+=== Fire (Rune 4) ===
+
+Represents destruction and energy. Fire seals deal direct damage through beam attacks and scorching effects.
+
+Effects: [[List of seal combinations#Fire seals (Rune 4)|See seal combinations list]]
+
+Specialization: Fire seals can be configured to target different entity types (animals, mobs, players). Some secondary rune combinations create ranged beam attacks while others cause area effect scorching.
+
+=== Dark (Rune 5) ===
+
+Represents void, emptiness, and protection. Dark seals suppress the ambient aura in a chunk and prevent hostile mob spawning.
+
+Effects: [[List of seal combinations#Dark seals (Rune 5)|See seal combinations list]]
+
+Specialization: Dark seals operate on the chunk level (256×256 blocks horizontally) and affect aura values directly. Spawn prevention reduces newly-spawned mobs' ticker value, eliminating them before they establish.
+
+== Obtaining ==
+
+<!-- generated:recipes Runic Essence: Air begin -->
+=== Runic Essence: Air ===
+==== Infusion ====
+Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[mcw:Gold Nugget|Gold Nugget]], [[Nitor]], costing 15 [[vis]].
+<!-- generated:recipes Runic Essence: Air end -->
+
+<!-- generated:recipes Runic Essence: Dark begin -->
+=== Runic Essence: Dark ===
+==== Infusion ====
+Made in the [[Thaumic Infuser]] from [[Tainted Crystal]], [[mcw:Gold Nugget|Gold Nugget]], [[Nitor]], costing 15 [[vis]].
+<!-- generated:recipes Runic Essence: Dark end -->
+
+<!-- generated:recipes Runic Essence: Earth begin -->
+=== Runic Essence: Earth ===
+==== Infusion ====
+Made in the [[Thaumic Infuser]] from [[Earthen Crystal]], [[mcw:Gold Nugget|Gold Nugget]], [[Nitor]], costing 15 [[vis]].
+<!-- generated:recipes Runic Essence: Earth end -->
+
+<!-- generated:recipes Runic Essence: Fire begin -->
+=== Runic Essence: Fire ===
+==== Infusion ====
+Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[mcw:Gold Nugget|Gold Nugget]], [[Nitor]], costing 15 [[vis]].
+<!-- generated:recipes Runic Essence: Fire end -->
+
+<!-- generated:recipes Runic Essence: Magic begin -->
+=== Runic Essence: Magic ===
+==== Infusion ====
+Made in the [[Thaumic Infuser]] from [[Vis Crystal]], [[mcw:Gold Nugget|Gold Nugget]], [[Nitor]], costing 15 [[vis]].
+<!-- generated:recipes Runic Essence: Magic end -->
+
+<!-- generated:recipes Runic Essence: Water begin -->
+=== Runic Essence: Water ===
+==== Infusion ====
+Made in the [[Thaumic Infuser]] from [[Aqueous Crystal]], [[mcw:Gold Nugget|Gold Nugget]], [[Nitor]], costing 15 [[vis]].
+<!-- generated:recipes Runic Essence: Water end -->
+
+Runic essences are created in an [[Infuser]] with 25 vis cost. The exact recipe and type depend on the essence variant.
+
+{| class="wikitable"
+! Essence !! Ingredients
+|-
+| Magic || Gold Ingot, Redstone
+|-
+| Air || Gold Ingot, Redstone + Air aspect specialization
+|-
+| Water || Gold Ingot, Redstone + Water aspect specialization
+|-
+| Earth || Gold Ingot, Redstone + Earth aspect specialization
+|-
+| Fire || Gold Ingot, Redstone + Fire aspect specialization
+|-
+| Dark || Gold Ingot, Redstone + Dark aspect specialization
+|}
+
+(Note: The above table shows general infuser patterns; exact recipes may vary by game configuration.)
+
+== Stackability ==
+
+Runic essences stack up to 16 per slot.
+
+== Notes ==
+
+* Runic essences are unused in themselves; they only have value when placed in seals.
+* Once placed in a seal, an essence cannot be removed; a new seal must be crafted.
+* All essence types have the same rarity (Uncommon).
+
+== See also ==
+
+* [[Seal]] (how to use runic essences)
+* [[List of seal combinations]] (comprehensive effects reference)
+* [[Infuser]] (how to craft essences)
+
+[[Category:Items]] [[Category:Seals]]

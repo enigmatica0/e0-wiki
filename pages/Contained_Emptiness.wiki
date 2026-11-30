@@ -1,0 +1,28 @@
+{{Infobox
+| type       = Item
+| id         = 2401:5
+}}
+
+The '''Contained Emptiness''' is a [[Machine Upgrades|machine upgrade]] associated with increased capacity.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Contained Emptiness|Contained Emptiness]].
+Made in the [[Thaumic Infuser]] from [[mcw:Stone Slab|Stone Slab]], [[Portable Hole]], [[Depleted Crystal]], costing 75 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+According to the ItemUpgrades tooltip, Contained Emptiness "Increases capacity." This likely refers to:
+* Expanded inventory slots in machines
+* Increased storage for items or resources
+* Greater processing capacity in certain machines
+
+The exact function in Thaumcraft 2.1.6d is not clearly implemented.
+
+== Notes ==
+
+The capacity upgrade may apply to [[Crucible|Crucibles]], storage devices, or tanks and may require research to unlock.
+
+[[Category:Items]] [[Category:Thaumcraft]]

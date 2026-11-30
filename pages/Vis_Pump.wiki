@@ -1,0 +1,69 @@
+{{Infobox
+| type       = Block / Machine
+| id         = 243:9
+| vis        = 4 max (pure + tainted)
+| stack      = Yes (64)
+}}
+
+The '''Vis Pump''' is a directional transport block that actively draws [[Vis]] from adjacent IConnection blocks into itself. It requires redstone power to operate and can be rotated to face any direction.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1=[[Enchanted Wood]]
+|B1=[[Aqueous Crystal]]
+|C1=[[Enchanted Wood]]
+|A2=[[Enchanted Wood]]
+|B2=[[Vis Conduit]]
+|C2=[[Enchanted Wood]]
+|A3=[[Enchanted Wood]]
+|B3=[[Arcane Bellows]]
+|C3=[[Enchanted Wood]]
+|Output=[[Vis Pump]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Vis Pump draws [[Vis]] from a single direction (determined by its rotation) into itself, then outputs to other connected IConnection blocks. It stores up to 4 units of vis and can transfer 1 unit per tick when powered.
+
+=== Redstone Control ===
+
+The pump only draws vis when powered by redstone. While powered, it pulls vis from the block facing its front side at a suction of 20 (or higher with adjacent [[:Category:Machines|Thaumic Bellows]]). When unpowered, suction is 0 and no transfer occurs.
+
+=== Rotation ===
+
+The pump can be rotated to face up, down, north, south, east, or west. It draws from the block in front of it and can output to other connected faces.
+
+=== Connection Rules ===
+
+The pump connects:
+- Always to the block it faces (front side)
+- To adjacent blocks on its left, right, top, and bottom sides
+- Never connects opposite the front face (back side)
+
+Adjacent [[:Category:Machines|Bellows]] boosting the pump increase its suction by 10 for each bellows (up to +40 with four bellows), drawing vis faster.
+
+=== Transfer Rate ===
+
+The pump draws up to 1 unit of vis per tick when powered. With bellows, it maintains the same 1-per-tick rate but with increased suction to draw from further or weaker sources.
+
+== Mechanics ==
+
+The pump attempts to pull vis once per tick from the block it faces. The amount pulled is limited by:
+- The vis available in the adjacent source
+- Its internal capacity (4 units max)
+- The fillAmount value (1 unit per tick)
+
+Vis is split 50/50 between pure and tainted when pulled, unless one type is depleted.
+
+== See also ==
+
+* [[Vis Conduit]]
+* [[Vis Storage Tank]]
+* [[:Category:Machines#Bellows|Thaumic Bellows]]
+
+[[Category:Blocks]]
+[[Category:Machines]]

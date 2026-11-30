@@ -1,0 +1,65 @@
+{{Infobox
+| type = Item
+| id = 2414
+| stack = 64
+| durability = 0
+| vis =
+| made =
+| research =
+}}
+
+The '''Arcane Singularity''' is a throwable item that creates a temporary destructive vortex when used. It spawns an entity that destroys blocks and items in an expanding area.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[Alumentum]], [[Nitor]], costing 10 [[vis]].
+<!-- generated:recipes end -->
+
+The Arcane Singularity is obtained through [[Infusion]] crafting. It can be stacked up to 64 and has an enchanted glow effect.
+
+== Usage ==
+
+Right-click while holding the Arcane Singularity to throw it. The singularity will travel through the air and begin its destructive phase after 60 ticks (3 seconds).
+
+=== Explosion Phase ===
+
+When the fuse reaches zero, the singularity detonates in an explosion:
+* Explosion radius: 4 blocks
+* Deals explosion damage to entities within range (8 times the singularity size per distance ratio, with resistance calculations)
+* Destroys blocks based on their blast resistance
+* Knockback radius: approximately 8 blocks (double the explosion radius)
+* Drops items from destroyed blocks with 90% chance
+
+=== Suction Phase ===
+
+After exploding, the singularity enters a 170-tick (8.5 seconds) suction phase where it:
+* Pulls nearby blocks into itself (within 10 block radius)
+* Pulls entities and items within 10 blocks toward the center
+* Absorbs nearby items and converts them to [[Vis]]
+* Damages living entities within melee range (3 magic damage per hit)
+* Consumes items based on their smelting [[Vis]] value
+* Pulls items toward the singularity with weaker force
+
+=== Aura Effect ===
+
+After the suction phase ends, the singularity converts accumulated [[Vis]] into aura changes:
+* 25% of collected vis becomes [[Flux]] (badVibes)
+* 33% of collected vis becomes good aura (goodVibes)
+
+The singularity automatically despawns after approximately 230 ticks (11.5 seconds) total.
+
+== Mechanics ==
+
+The singularity travels at 0.75 blocks per second initially in the direction the player was facing. It bounces off surfaces with a 0.25 bounce factor and applies gravity. Its behavior changes at tick 60:
+* Phase 1 (ticks 0-60): Flying, bouncing, visual effects
+* Phase 2 (ticks 60-230): Stationary, block/item absorption, entity pulling
+
+Blocks are selected based on distance and durability. The entity has 10 blocks of reach for item collection and pulls items with velocity proportional to their distance from center. Any damage to the singularity triggers immediate explosion.
+
+== Notes ==
+
+The Arcane Singularity is a rare and powerful item. It can destroy bedrock but cannot destroy bedrock blocks. The singularity's effects scale with its current status and location, making placement important for effectiveness.
+
+[[Category:Items]] [[Category:Void]]

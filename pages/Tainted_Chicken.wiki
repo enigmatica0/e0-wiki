@@ -1,0 +1,44 @@
+The '''Tainted Chicken''' is a corrupted chicken that spawns when normal chickens walk on [[Taint]] blocks. It is hostile and attacks players, villagers, and animals.
+
+{{Infobox
+| type       = Mob
+| health     = 8
+| armor      = 2
+| spawn      = When converting vanilla [[mcw:Chicken|Chicken]] on taint
+| drops      = [[Tainted Artifact|Artifact: Tainted]]
+}}
+
+== Spawning ==
+
+Tainted Chickens do not spawn naturally. They are created only when a vanilla chicken walks on a [[Taint]] block and is converted. The chance of conversion depends on local [[Taint]] aura levels.
+
+== Behavior ==
+
+Tainted Chickens are hostile and actively attack:
+* Players (within 16 blocks)
+* Villagers (within 16 blocks)
+* Other animals (within 16 blocks)
+
+They pursue targets with melee attacks and can leap at their targets. Tainted Chickens cannot fall damage (fall immunity) and emit purple taint particles every 5 ticks.
+
+Move speed is 0.3 blocks per second (0.4 attack speed toward players, 0.4 toward villagers/animals).
+
+== Combat ==
+
+Tainted Chickens have 8 health and 2 armor points (1 armor damage reduction). They deal 3 damage per melee attack.
+
+They are weak compared to other tainted creatures but dangerous in numbers.
+
+== Drops ==
+
+* 33% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Fang)
+* 33% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Claw)
+* 2% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Tentacle)
+
+They grant no experience when defeated.
+
+== Notes ==
+
+Tainted Chickens cannot be tamed or befriended like vanilla chickens. Once converted, they remain hostile.
+
+[[Category:Mobs]]

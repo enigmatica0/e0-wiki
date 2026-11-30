@@ -1,0 +1,27 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+| made       = Vis Crystalizer
+}}
+
+The '''Earthen Crystal''' is a crafting material containing [[Vis]] aspected toward earth. It is grown in a [[Vis Crystalizer]] and used in alchemical recipes.
+
+== Obtaining ==
+
+=== Vis Crystalizer ===
+Earthen Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory slots in earth-aligned biomes. The crystalizer consumes ambient vis to produce crystals over time.
+
+== Usage ==
+
+Earthen Crystals are consumed in the [[Crucible]] for 25 vis each. They are used as components in recipes requiring earth aspect.
+
+== See also ==
+
+* [[Vis Crystal]]
+* [[Vaporous Crystal]]
+* [[Aqueous Crystal]]
+* [[Fiery Crystal]]
+* [[Tainted Crystal]]
+* [[Depleted Crystal]]
+
+[[Category:Items]] [[Category:Alchemical components]]

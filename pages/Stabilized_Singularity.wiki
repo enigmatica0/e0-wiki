@@ -1,0 +1,30 @@
+{{Infobox
+| type       = Item
+| id         = 2401:1
+}}
+
+The '''Stabilized Singularity''' is a [[Machine Upgrades|machine upgrade]] that reduces the [[Vis]] cost of recipes in compatible machines. It is obtained through advanced research.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Stabilized Singularity|Stabilized Singularity]].
+Made in the [[Thaumic Infuser]] from [[mcw:Stone Slab|Stone Slab]], [[Arcane Singularity]], [[Earthen Crystal]], costing 50 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Stabilized Singularity is installed in machines that support efficiency upgrades:
+* [[Thaumic Infuser]]: Reduces recipe vis cost by 20% (cost × 0.8)
+* [[Dark Infuser]]: Reduces recipe vis cost by 20%
+* [[Thaumic Duplicator]]: Reduces recipe vis cost by 20%
+
+== Installation ==
+
+Right-click on a compatible machine with the Stabilized Singularity in hand to install it. The machine must have an empty upgrade slot and must support efficiency upgrades.
+
+== Notes ==
+
+Efficiency upgrades reduce the total vis consumed by recipes, making machines more economical in their use of aura resources. The cost reduction applies directly to the recipe cost before vis accumulation begins.
+
+[[Category:Items]] [[Category:Thaumcraft]]

@@ -1,0 +1,250 @@
+The '''vis value''' of an item is the amount of [[vis]] it gives when melted in a [[Crucible]], before the crucible's conversion rate is applied. It also sets the item's research value in the [[Quaesitum]] (see [[List of research#Research items|research items]]).
+
+== Derived values ==
+Items not in the table below get a value from their recipe the first time they are melted, and the result is cached:
+* An item made in the [[Thaumic Infuser]] or [[Dark Infuser]] is worth the infusion's vis cost plus the value of each ingredient.
+* Otherwise the first crafting recipe that makes the item is used: the values of its ingredients are added up and divided by the number of items the recipe makes. Ingredients are not derived in turn, so each one needs a listed value or a value cached from being melted earlier. If any ingredient is worth 0, the item is worth 0.
+* Items with no recipe and no listed value are worth 0 and cannot be melted.
+
+== Base values ==
+{| class="wikitable sortable"
+! Item !! Vis
+|-
+| [[mcw:Apple|Apple]] || 4
+|-
+| [[Aqueous Crystal]] || 25
+|-
+| [[mcw:Blaze Rod|Blaze Rod]] || 36
+|-
+| [[mcw:Bone|Bone]] || 4
+|-
+| [[mcw:Brick|Brick]] || 2
+|-
+| [[mcw:Brown Mushroom|Brown Mushroom]] || 4
+|-
+| [[mcw:Cactus|Cactus]] || 2
+|-
+| [[mcw:Cactus Green|Cactus Green]] || 4
+|-
+| [[Cinderpearl Pod]] || 9
+|-
+| [[Cinnabar Ore]] || 16
+|-
+| [[mcw:Clay|Clay]] || 1
+|-
+| [[mcw:Coal|Coal]] || 2
+|-
+| [[mcw:Coal Ore|Coal Ore]] || 2
+|-
+| [[mcw:Cobblestone|Cobblestone]] || 0.1
+|-
+| [[mcw:Cobweb|Cobweb]] || 4
+|-
+| [[mcw:Cocoa Beans|Cocoa Beans]] || 25
+|-
+| [[Congealed Taint]] || 16
+|-
+| [[mcw:Cooked Chicken|Cooked Chicken]] || 5
+|-
+| [[mcw:Cooked Fish|Cooked Fish]] || 5
+|-
+| [[mcw:Cooked Porkchop|Cooked Porkchop]] || 5
+|-
+| [[mcw:Dandelion|Dandelion]] || 4
+|-
+| [[mcw:Dead Bush|Dead Bush]] || 2
+|-
+| [[Depleted Crystal]] || 4
+|-
+| [[mcw:Diamond|Diamond]] || 64
+|-
+| [[mcw:Diamond Ore|Diamond Ore]] || 64
+|-
+| [[mcw:Dirt|Dirt]] || 1
+|-
+| [[Discovery]] || 50
+|-
+| [[Earthen Crystal]] || 25
+|-
+| [[mcw:Egg|Egg]] || 5
+|-
+| [[mcw:End Stone|End Stone]] || 2
+|-
+| [[mcw:Ender Pearl|Ender Pearl]] || 64
+|-
+| [[mcw:Feather|Feather]] || 4
+|-
+| [[Fiery Crystal]] || 25
+|-
+| [[mcw:Flint|Flint]] || 1
+|-
+| [[mcw:Ghast Tear|Ghast Tear]] || 64
+|-
+| [[mcw:Glass|Glass]] || 1
+|-
+| [[mcw:Glowstone Dust|Glowstone Dust]] || 9
+|-
+| [[mcw:Gold Ingot|Gold Ingot]] || 27
+|-
+| [[mcw:Gold Nugget|Gold Nugget]] || 3
+|-
+| [[mcw:Gold Ore|Gold Ore]] || 25
+|-
+| [[mcw:Grass Block|Grass Block]] || 1
+|-
+| [[mcw:Gravel|Gravel]] || 1
+|-
+| [[Greatwood Log]] || 2.5
+|-
+| [[mcw:Gunpowder|Gunpowder]] || 10
+|-
+| [[mcw:Ice|Ice]] || 1
+|-
+| [[mcw:Ink Sac|Ink Sac]] || 4
+|-
+| [[mcw:Iron Ingot|Iron Ingot]] || 5
+|-
+| [[mcw:Iron Ore|Iron Ore]] || 4
+|-
+| [[mcw:Lapis Lazuli|Lapis Lazuli]] || 9
+|-
+| [[mcw:Lapis Lazuli Ore|Lapis Lazuli Ore]] || 9
+|-
+| [[mcw:Lava Bucket|Lava Bucket]] || 17
+|-
+| [[mcw:Leather|Leather]] || 4
+|-
+| [[mcw:Leaves|Leaves]] || 2
+|-
+| [[mcw:Lily Pad|Lily Pad]] || 3
+|-
+| [[mcw:Melon|Melon]] || 2
+|-
+| [[mcw:Milk Bucket|Milk Bucket]] || 18
+|-
+| [[mcw:Moss Stone|Moss Stone]] || 4
+|-
+| [[mcw:Music Disc (11)|Music Disc (11)]] || 100
+|-
+| [[mcw:Music Disc (13)|Music Disc (13)]] || 100
+|-
+| [[mcw:Music Disc (cat)|Music Disc (cat)]] || 100
+|-
+| [[mcw:Music Disc (chirp)|Music Disc (chirp)]] || 100
+|-
+| [[mcw:Music Disc (far)|Music Disc (far)]] || 100
+|-
+| [[mcw:Music Disc (mall)|Music Disc (mall)]] || 100
+|-
+| [[mcw:Music Disc (mellohi)|Music Disc (mellohi)]] || 100
+|-
+| [[mcw:Music Disc (stal)|Music Disc (stal)]] || 100
+|-
+| [[mcw:Music Disc (strad)|Music Disc (strad)]] || 100
+|-
+| [[mcw:Music Disc (ward)|Music Disc (ward)]] || 100
+|-
+| [[mcw:Mycelium|Mycelium]] || 3
+|-
+| [[mcw:Nether Brick|Nether Brick]] || 2
+|-
+| [[mcw:Nether Wart|Nether Wart]] || 4
+|-
+| [[mcw:Netherrack|Netherrack]] || 1
+|-
+| [[Nitor]] || 30
+|-
+| [[mcw:Oak Wood|Oak Wood]] || 2
+|-
+| [[mcw:Obsidian|Obsidian]] || 16
+|-
+| [[mcw:Pumpkin|Pumpkin]] || 4
+|-
+| [[Quicksilver]] || 17
+|-
+| [[mcw:Raw Beef|Raw Beef]] || 4
+|-
+| [[mcw:Raw Chicken|Raw Chicken]] || 4
+|-
+| [[mcw:Raw Fish|Raw Fish]] || 4
+|-
+| [[mcw:Raw Porkchop|Raw Porkchop]] || 4
+|-
+| [[mcw:Red Mushroom|Red Mushroom]] || 4
+|-
+| [[mcw:Redstone|Redstone]] || 6
+|-
+| [[mcw:Redstone Ore|Redstone Ore]] || 16
+|-
+| [[mcw:Rose|Rose]] || 4
+|-
+| [[mcw:Rotten Flesh|Rotten Flesh]] || 4
+|-
+| [[mcw:Saddle|Saddle]] || 64
+|-
+| [[mcw:Sand|Sand]] || 1
+|-
+| [[mcw:Sandstone|Sandstone]] || 1
+|-
+| [[mcw:Sapling|Sapling]] || 2
+|-
+| [[Seed of Darkness]] || 16
+|-
+| [[mcw:Seeds|Seeds]] || 4
+|-
+| [[Silverwood Log]] || 25
+|-
+| [[mcw:Slimeball|Slimeball]] || 25
+|-
+| [[mcw:Snowball|Snowball]] || 0.25
+|-
+| [[Soul Fragment]] || 16
+|-
+| [[mcw:Soul Sand|Soul Sand]] || 2
+|-
+| [[mcw:Spider Eye|Spider Eye]] || 9
+|-
+| [[mcw:Steak|Steak]] || 5
+|-
+| [[mcw:Stick|Stick]] || 0.25
+|-
+| [[mcw:Stone|Stone]] || 1
+|-
+| [[mcw:Stone Bricks|Stone Bricks]] || 1
+|-
+| [[mcw:String|String]] || 4
+|-
+| [[mcw:Sugar Cane|Sugar Cane]] || 4
+|-
+| [[Tainted Crystal]] || 9
+|-
+| [[Tainted Log]] || 10
+|-
+| [[Tainted Vis Ore]] || 9
+|-
+| [[mcw:Tall Grass|Tall Grass]] || 2
+|-
+| [[Thaumium Ingot]] || 35
+|-
+| [[Theory]] || 20
+|-
+| [[Vaporous Crystal]] || 25
+|-
+| [[mcw:Vines|Vines]] || 4
+|-
+| [[Vis Crystal]] || 25
+|-
+| [[Void Compass]] || 250
+|-
+| [[mcw:Water Bucket|Water Bucket]] || 16
+|-
+| [[mcw:Wheat|Wheat]] || 4
+|-
+| [[mcw:Wooden Planks|Wooden Planks]] || 0.5
+|-
+| [[mcw:Wool|Wool]] || 4
+|-
+| [[Zombie Brain]] || 25
+|}
+
+[[Category:Lists]] [[Category:Mechanics]]

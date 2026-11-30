@@ -1,0 +1,40 @@
+{{Infobox
+| type       = Item
+| made       = Infuser
+}}
+
+The '''Vis Detector''' is a [[Thaumcraft]] tool that displays the current [[Vis]] levels in the local [[Aura|aura]].
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[Vis Crystal]], [[mcw:Compass|Compass]], [[mcw:Gold Ingot|Gold Ingot]], costing 50 [[vis]].
+<!-- generated:recipes end -->
+
+<!-- generated:recipes Taint Detector begin -->
+=== Taint Detector ===
+==== Infusion ====
+Made in the [[Thaumic Infuser]] from [[Tainted Crystal]], [[mcw:Compass|Compass]], [[mcw:Gold Ingot|Gold Ingot]], costing 50 [[vis]].
+<!-- generated:recipes Taint Detector end -->
+
+<!-- generated:recipes Thaumometer begin -->
+=== Thaumometer ===
+==== Infusion ====
+Made in the [[Thaumic Infuser]] from [[Vis Detector]], [[Taint Detector]], [[Vaporous Crystal]], [[Earthen Crystal]], [[Aqueous Crystal]], [[Fiery Crystal]], costing 50 [[vis]].
+<!-- generated:recipes Thaumometer end -->
+
+== Usage ==
+
+When right-clicked, the Vis Detector opens a GUI showing the current vis level and other aura information for the current chunk. This is useful for locating areas of high vis concentration or detecting depleted aura.
+
+## Material properties ==
+
+The Vis Detector is crafted from Thaumcraft materials.
+
+## See also ==
+
+* [[Goggles of Revealing]]
+* [[Taint Detector]]
+* [[Vis]]
+
+[[Category:Items]]

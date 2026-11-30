@@ -1,0 +1,23 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+| made       = Crucible
+}}
+
+The '''Quicksilver''' is a liquid metal component used in alchemical recipes. It is extracted from [[Cinnabar Ore]] in a [[Crucible]].
+
+== Obtaining ==
+
+=== Crucible ===
+Quicksilver is obtained by dissolving [[Cinnabar Ore]] in a [[Crucible]] for 17 vis.
+
+== Usage ==
+
+Quicksilver is consumed in the [[Crucible]] for 17 vis per unit. It serves as a component in various transmutation and infusion recipes requiring mercury aspect.
+
+== See also ==
+
+* [[Cinnabar Ore]]
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]]

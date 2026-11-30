@@ -1,0 +1,35 @@
+The '''Brainy Zombie''' is an enhanced zombie that spawns naturally in the overworld. It is faster, more durable, and more intelligent than its vanilla counterpart, dropping valuable components upon defeat.
+
+{{Infobox
+| type       = Mob
+| health     = 25
+| armor      = 3
+| spawn      = Default weight 6 (overworld only)
+| drops      = [[mcw:Rotten Flesh|Rotten Flesh]], Components, [[Forbidden Artifact|Artifact: Forbidden]]
+}}
+
+== Spawning ==
+
+Brainy Zombies spawn with the default monster spawn weight of 6. They cannot spawn in the Nether or mushroom islands biomes, and will only spawn in the overworld.
+
+== Behavior ==
+
+Brainy Zombies inherit the standard zombie AI with enhanced statistics. They move at 0.7 speed (compared to vanilla zombie's 0.6) and have an attack strength of 5. They have 3 armor points, granting 1.5 armor damage reduction.
+
+They pursue players and attack in melee combat like vanilla zombies, with improved movement speed making them more dangerous.
+
+== Combat ==
+
+Brainy Zombies have 25 health (compared to vanilla zombie's 20) and deal more damage due to their attack strength value of 5.
+
+== Drops ==
+
+* 50% Rotten Flesh (1 piece)
+* 33% chance for 1 Components (type 1)
+* 33% chance for 1 [[Forbidden Artifact|Artifact: Forbidden]] (type 1)
+
+== Notes ==
+
+Brainy Zombies cannot spawn in the Nether dimension or in mushroom island biomes, restricting them to overworld environments.
+
+[[Category:Mobs]]

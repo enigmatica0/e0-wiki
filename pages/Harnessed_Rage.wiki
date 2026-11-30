@@ -1,0 +1,27 @@
+{{Infobox
+| type       = Item
+| id         = 2401:2
+}}
+
+The '''Harnessed Rage''' is a [[Machine Upgrades|machine upgrade]] whose function in Thaumcraft 2.1.6d is not clearly implemented in the base code.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Harnessed Rage|Harnessed Rage]].
+Made in the [[Dark Infuser]] from [[mcw:Stone Slab|Stone Slab]], [[mcw:Netherrack|Netherrack]], [[Fiery Crystal]], costing 50 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+According to the ItemUpgrades tooltip, Harnessed Rage "Increases aggression and damage." This suggests it may affect:
+* Machines with damage-dealing capabilities
+* Crucibles or generators with enhanced output
+
+The exact function in this version is unclear.
+
+== Notes ==
+
+This upgrade may become functional through research projects or additional code not present in the base game logic.
+
+[[Category:Items]] [[Category:Thaumcraft]]

@@ -1,0 +1,38 @@
+{{Infobox
+| type       = Tool
+| durability = 50
+| made       = Infuser
+}}
+
+The '''Wand of Reversal''' is a [[Thaumcraft]] magical wand that removes runes from [[Seal]]s.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Wand of Reversal|Wand of Reversal]].
+Made in the [[Thaumic Infuser]] from [[Arcane Singularity]], [[Enchanted Wood]], costing 50 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Wand of Reversal is used to remove runes from seals, recovering some of the rune material and cost. Each removal costs 1 durability and has a success rate based on the Potency enchantment level.
+
+=== Recovery rate ===
+
+The base recovery chance is 6, increased by 2 per level of Potency enchantment.
+
+== Material properties ==
+
+The wand is crafted from Thaumium materials with:
+* Durability: 50
+
+== See also ==
+
+* [[Wand of Fire]]
+* [[Wand of Lightning]]
+* [[Wand of Water]]
+* [[Wand of Bone]]
+* [[Wand of Equal Trade]]
+* [[Seal]]
+
+[[Category:Tools]] [[Category:Items]] [[Category:Wands]]

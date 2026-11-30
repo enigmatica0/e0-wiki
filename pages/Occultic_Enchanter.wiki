@@ -1,0 +1,27 @@
+{{Infobox
+| type       = Machine
+| id         = 244:7
+| made       = Crafting table
+}}
+
+The '''Occultic Enchanter''' is an advanced enchanting machine that functions identically to the [[Thaumic Enchanter]] but can apply additional forbidden or dark enchantments.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Occultic Enchanter|Occultic Enchanter]].
+Made in the [[Thaumic Infuser]] from [[Thaumic Enchanter]], [[Brain-in-a-Jar]], [[Extract of Purest Magic]], costing 200 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Occultic Enchanter operates identically to the Thaumic Enchanter: it has a single item slot, displays three random enchantment options, and applies vis-based enchantments to items. The difference is in the pool of available enchantments, which includes dark and forbidden variants not available through the standard enchanter.
+
+Like the standard enchanter, it draws up to 10 vis per tick from the [[Aura]] and displays an animated book interface.
+
+== Notes ==
+
+The Occultic Enchanter's exact enchantment pool is not defined in the base code and may be extended through research or additional mods.
+
+[[Category:Machines]] [[Category:Thaumcraft]]

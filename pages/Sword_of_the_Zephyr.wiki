@@ -1,0 +1,54 @@
+{{Infobox
+| type       = Weapon
+| durability = 400
+| damage     = 2
+| made       = Infuser
+}}
+
+The '''Sword of the Zephyr''' is an elemental [[Thaumcraft]] weapon imbued with air magic. It allows the wielder to control the air around them in combat.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Sword of the Zephyr|Sword of the Zephyr]].
+{{Crafting
+|B1=[[Vaporous Crystal]]
+|A2=[[Vaporous Crystal]]
+|B2=[[Thaumium Sword]]
+|C2=[[Vaporous Crystal]]
+|B3=[[Enchanted Wood]]
+|Output=[[Sword of the Zephyr]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+=== Combat ===
+
+When striking an entity with the Sword of the Zephyr, all living entities within 2 blocks of the target are struck with lightning bolts dealing 4 damage each.
+
+=== Special abilities ===
+
+* '''Right-click on entity:''' Knocks the targeted entity backward with force proportional to distance (distance divided by 8).
+* '''Right-click in air:''' Launches the player upward and forward with 1500 millisecond cooldown. Provides 0.5 upward motion plus 3 times horizontal motion in the direction looking. Resets fall distance.
+* '''Passive effect:''' While held, reduces fall damage to 75% (multiplies fall damage by 0.75) and reduces falling speed (motionY multiplied by 0.9).
+
+Each special ability use costs 1 durability.
+
+== Material properties ==
+
+The tool is crafted from Thaumium materials with:
+* Durability: 400
+* Vis repair cost: 0.7 per point of damage
+
+== See also ==
+
+* [[Axe of the Stream]]
+* [[Pickaxe of the Core]]
+* [[Shovel of Renewal]]
+* [[Hoe of the Mystic]]
+* [[Bow of Bone]]
+* [[Elemental Crusher]]
+* [[Elemental Cutter]]
+
+[[Category:Weapons]] [[Category:Items]] [[Category:Elemental tools]]

@@ -1,0 +1,43 @@
+{{Infobox
+| type       = Tool/Weapon
+| made       = Infuser
+}}
+
+The '''Elemental Crusher''' is a specialized [[Thaumcraft]] tool that excels at mining stone and ore blocks while dealing devastating knockback in combat.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Elemental Crusher|Elemental Crusher]].
+Made in the [[Thaumic Infuser]] from [[Void Crusher]], [[Pickaxe of the Core]], [[Shovel of Renewal]], [[Extract of Deepest Earth]], [[Extract of Warmest Fire]], costing 500 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+=== Mining ===
+
+The Elemental Crusher is effective against stone and dirt blocks, as well as a wide variety of ores and stone variants. It has enhanced mining speeds against:
+* '''Obsidian:''' 40 times faster than normal
+* '''Tainted blocks:''' 20 times faster than normal
+* '''Iron and rock materials:''' normal efficiency
+
+=== Combat ===
+
+When striking an entity, the Elemental Crusher applies strong knockback (knockback power 6).
+
+== Material properties ==
+
+The tool is crafted from Thaumium materials with:
+* Vis repair cost: 1.0 per point of damage
+
+== See also ==
+
+* [[Sword of the Zephyr]]
+* [[Axe of the Stream]]
+* [[Pickaxe of the Core]]
+* [[Shovel of Renewal]]
+* [[Hoe of the Mystic]]
+* [[Bow of Bone]]
+* [[Elemental Cutter]]
+
+[[Category:Tools]] [[Category:Weapons]] [[Category:Items]] [[Category:Elemental tools]]

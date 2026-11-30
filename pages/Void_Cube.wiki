@@ -1,0 +1,72 @@
+{{Infobox
+| type = Block
+| id = 240:3
+| stack = 64
+| hardness =
+| resistance =
+| tool =
+| light = 0
+| made =
+| research =
+}}
+
+The '''Void Cube''' is the structural core of Eldritch ruins. It generates a massive multi-chambered structure when activated with the proper rune combination.
+
+== Obtaining ==
+
+The Void Cube is generated naturally or obtained through [[Infusion]] crafting.
+
+== Usage ==
+
+=== Rune Configuration ===
+
+The Void Cube stores a 4-byte array for rune configuration. Each byte represents a rune element that must be correctly positioned for structure generation.
+
+=== Structure Generation ===
+
+When all 4 adjacent Void Cubes contain matching rune configurations and a Void Lock is activated with the correct key, the entire Eldritch structure is generated.
+
+== Mechanics ==
+
+=== Structure Pattern ===
+
+The Void Cube generates a 15×15 structure with 8 layers (heights 6-13). The structure includes:
+* Arcane Stone (metadata 5) for walls and edges
+* Void Interface (metadata 2) for network access
+* Eldritch Chests (metadata 8) containing rare loot
+* Void Locks (metadata 4) for access control
+
+=== Generation Process ===
+
+1. Creates a 3×3 column downward from placement to bedrock with Arcane Stone edges
+2. Carves a central air shaft for access
+3. Builds the main structure using an internal blueprint pattern
+4. Places a Void Interface with random network ID (0-5)
+5. Generates 4 Void Locks with specific orientations (west, east, north, south)
+
+=== Loot Generation ===
+
+The structure generates two Eldritch Chests, each containing a weighted random selection from 288 possible items:
+* Artifact Eldritch variants: 200 entries
+* Artifact Eldritch variants: 66 entries (less rare)
+* Artifact Eldritch variants: 11 entries (rare)
+* Artifact Eldritch variants: 5 entries (very rare)
+* Component items: 34 entries total
+
+Each chest receives 1-2 stacks of random items from this weighted pool.
+
+=== Placement Tracking ===
+
+The Void Cube tracks placement state via the "placed" byte:
+* -1: Not placed/not ready
+* Other values: Specific rune configuration
+
+=== Neighbor Invalidation ===
+
+When adjacent Void Cubes are destroyed, they clear their placed state and trigger re-validation of the entire group. If the rune pattern breaks, an explosion effect occurs and the structure is not generated.
+
+== Notes ==
+
+The Void Cube is the focal point of Eldritch structure generation. Multiple cubes must work in tandem with correctly placed runes and Void Locks to generate the full structure. The structure is dangerous and contains valuable loot.
+
+[[Category:Blocks]] [[Category:Void]]

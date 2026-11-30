@@ -1,0 +1,51 @@
+{{Infobox
+| type       = Block
+| id         = BlockApparatusMetal:6
+| made       = Crafting table
+}}
+
+The '''Vis Crystalizer''' is a machine that grows [[Crystals]] from ambient [[Vis]]. It has ten inventory slots and processes crystals at a rate determined by the local biome.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Thaumic Crystalizer|Thaumic Crystalizer]].
+{{Crafting
+|A1=[[Vaporous Crystal]]
+|B1=[[Vis Crystal]]
+|C1=[[Aqueous Crystal]]
+|A2=[[Earthen Crystal]]
+|B2=[[mcw:Diamond|Diamond]]
+|C2=[[Fiery Crystal]]
+|A3=[[mcw:Gold Ingot|Gold Ingot]]
+|B3=[[mcw:Iron Ingot|Iron Ingot]]
+|C3=[[mcw:Gold Ingot|Gold Ingot]]
+|Output=[[Thaumic Crystalizer]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Vis Crystalizer grows crystals placed in its inventory slots by consuming ambient vis from the environment. The type of crystal grown depends on the local biome.
+
+=== Inventory ===
+The machine has ten inventory slots for crystals. All occupied slots process simultaneously.
+
+=== Processing speed ===
+Crystallization takes 25 ticks (1.25 seconds) per crystal by default. With an upgrade, processing time is reduced to 20 ticks (1 second). The biome of the machine's placement affects the types of crystals that can be grown.
+
+=== Redstone ===
+The machine does not respond to redstone signals or emit redstone output.
+
+== Mechanics ==
+
+The crystalizer consumes vis from ambient aura to grow crystals. Processing speed can be enhanced with upgrades. Crystal output types are biome-dependent.
+
+== See also ==
+
+* [[Vis Condenser]]
+* [[Vis Generator]]
+* [[Crystals]]
+
+[[Category:Blocks]] [[Category:Machines]]

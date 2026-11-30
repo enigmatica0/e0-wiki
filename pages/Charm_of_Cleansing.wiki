@@ -1,0 +1,43 @@
+{{Infobox
+| type       = Charm
+| durability = 50
+| made       = Infuser
+}}
+
+The '''Charm of Cleansing''' is a [[Thaumcraft]] charm that removes harmful potion effects from the wearer.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Charm of Cleansing|Charm of Cleansing]].
+Made in the [[Thaumic Infuser]] from [[mcw:Iron Ingot|Iron Ingot]], [[Cinderpearl Pod]], costing 100 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Charm of Cleansing must be placed in the player's inventory to take effect. While carried, it automatically removes the following harmful potion effects:
+* Fire
+* Blindness
+* Confusion
+* Poison
+* Weakness
+
+Each removal costs 1 durability.
+
+== Material properties ==
+
+The charm has the following properties:
+* Durability: 50
+* Stack size: 1
+* Vis repair cost: 1.0 per point of damage
+
+The Charm of Cleansing supports [[Enchantments|Self Repair]] enchantment for automatic repair using [[Vis]].
+
+== See also ==
+
+* [[Charm of Life]]
+* [[Charm of Vigor]]
+* [[Charm of the Dead]]
+* [[Charm of Souls]]
+
+[[Category:Charms]] [[Category:Items]]

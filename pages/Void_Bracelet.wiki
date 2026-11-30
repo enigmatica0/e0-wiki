@@ -1,0 +1,53 @@
+{{Infobox
+| type = Item
+| id = 2409
+| stack = 1
+| durability = 0
+| made =
+| research =
+}}
+
+The '''Void Bracelet''' is a rare item used to teleport between [[Runic Essence|rune]] networks. It can be linked to 7 different rune networks and allows instant teleportation to a random destination rune in the same dimension.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Void Bracelet|Void Bracelet]].
+Made in the [[Thaumic Infuser]] from [[Arcane Seal]], [[mcw:Iron Ingot|Iron Ingot]], [[mcw:Ender Pearl|Ender Pearl]], [[Runic Essence: Magic]], [[Runic Essence: Air]], costing 200 [[vis]].
+<!-- generated:recipes end -->
+
+The Void Bracelet is obtained through [[Infusion]] crafting.
+
+== Usage ==
+
+=== Linking to Networks ===
+
+Right-click on a [[Runic Essence|rune]] block to link the bracelet to that rune's network. The bracelet will display which network it is linked to in its tooltip:
+* Damage 0: Linked to the default network
+* Damage 1: Linked to the Magic network
+* Damage 2: Linked to the Air network
+* Damage 3: Linked to the Water network
+* Damage 4: Linked to the Earth network
+* Damage 5: Linked to the Fire network
+* Damage 6: Linked to the Dark network
+
+=== Teleportation ===
+
+Right-click while holding the bracelet to teleport to a random destination rune in the same network. The bracelet will select one of all available runes linked to the network in the current dimension and teleport the player there.
+
+=== Aura Effects ===
+
+Each teleportation increases [[Flux]] (badVibes) in both the departure and destination chunks by 25 each. The player can hear the [[mcw:Enderman|Endermen]] portal sound effect during teleportation.
+
+== Mechanics ==
+
+The bracelet searches for all runes (special tiles of type 0) linked to its network in the same dimension. If no valid destinations are found, the teleportation fails and no aura is affected. If multiple runes are found, one is selected at random.
+
+The player is positioned 0.5 blocks away from the destination rune, oriented according to the rune's facing direction. The rune is marked with a 40-tick delay after teleportation.
+
+== Notes ==
+
+The Void Bracelet requires that destination runes be active and placed in the world. Destroyed runes will not be valid destinations. The bracelet does not function if the player is in an area with an air block occupied at the teleport destination.
+
+[[Category:Items]] [[Category:Void]]

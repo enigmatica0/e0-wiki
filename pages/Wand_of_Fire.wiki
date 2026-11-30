@@ -1,0 +1,48 @@
+{{Infobox
+| type       = Weapon/Tool
+| durability = 1000
+| made       = Infuser
+}}
+
+The '''Wand of Fire''' is a [[Thaumcraft]] magical wand that fires a continuous stream of fire when held down.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[Enchanted Wood]], costing 75 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Wand of Fire fires a stream of fire particles while the player holds right-click. Each tick of fire costs 1 durability. The fire damages entities and spreads flames.
+
+=== Damage ===
+
+The base damage is 3, increased by 1 per level of Potency enchantment.
+
+=== Charges ===
+
+The Wand of Fire has 1000 uses before breaking. With Potency enchantment or Self Repair, it can be repaired with [[Vis]].
+
+== Enchantments ==
+
+The Wand of Fire supports the following enchantments:
+* '''Self Repair:''' automatically repairs damage over time using [[Vis]]
+* '''Durability:''' increases maximum uses
+* '''Potency:''' increases fire damage by 1 per level
+
+== Material properties ==
+
+The wand is crafted from Thaumium materials with:
+* Durability: 1000
+* Vis repair cost: 0.15 per point of damage
+
+== See also ==
+
+* [[Wand of Lightning]]
+* [[Wand of Reversal]]
+* [[Wand of Bone]]
+* [[Wand of Equal Trade]]
+* [[Wand of Water]]
+
+[[Category:Weapons]] [[Category:Tools]] [[Category:Items]] [[Category:Wands]]

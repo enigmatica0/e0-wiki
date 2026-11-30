@@ -1,0 +1,43 @@
+The '''Greatwood Sapling''' is a young tree seedling that grows into a large [[Greatwood Log|Greatwood]] tree when conditions are right. It generates naturally in areas with high [[Vis]] aura and can be planted and grown by players.
+
+{{Infobox
+| type       = Block / Item
+| id         = Block 249 (metadata 3), Item 2405 (metadata 3)
+| hardness   = 0.0
+| light      = 0
+| drops      = [[Greatwood Sapling|Greatwood Sapling (item)]]
+}}
+
+== Spawning ==
+
+Greatwood Saplings generate naturally during chunk generation in areas where local [[Vis]] aura exceeds 50% of maximum aura capacity. They appear as individual plants rather than clusters.
+
+## Growing ==
+
+A Greatwood Sapling can grow into a [[Greatwood Log|Greatwood]] tree under these conditions:
+* Light level 9 or higher above the sapling
+* Random tick (1 in 25 chance per tick when conditions are met)
+* Local aura chunk must have [[Vis]] > 50% of auraMax
+
+Growth is relatively slow and somewhat random, taking multiple game days typically.
+
+A grown Greatwood tree is 10-19 blocks tall with a 2×2 trunk of Greatwood Logs and spreading foliage.
+
+## Harvesting ==
+
+Greatwood Saplings drop when broken and can be collected. Shearing them with shears produces the item form without breaking the block.
+
+## Planting ==
+
+Players can place Greatwood Saplings by clicking on grass or dirt blocks with the sapling in their hand. The sapling is placed on the top of the target block.
+
+Saplings require the same conditions to grow whether naturally generated or player-placed.
+
+## Notes ==
+
+Greatwood Saplings are renewable resources if players can maintain areas with high [[Vis]] aura.
+
+The trees grown from saplings can be harvested for wood without destroying the saplings themselves, allowing sustainable wood farming in high-aura biomes.
+
+[[Category:Blocks]]
+[[Category:Plants]]

@@ -1,0 +1,39 @@
+{{Infobox
+| type       = Item / Tool
+| durability = 2000
+| stack      = No (1)
+}}
+
+The '''Arcane Focus: Earth''' is a specialized [[Arcane Focus]] with the widest mining area of all foci. Its 5×5 mining area makes it highly efficient for clearing large volumes.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Arcane Focus: Earth|Arcane Focus: Earth]].
+Made in the [[Thaumic Infuser]] from [[Arcane Focus]], [[Earthen Crystal]], costing 10 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Place this focus in the top inventory slot of the [[Arcane Bore]]. The bore will mine according to this focus's characteristics.
+
+== Specifications ==
+
+* Range: 40 blocks
+* Area: 5×5 (radius 5 perpendicular to mining direction)
+* Delay: 4 ticks between mining attempts (5 blocks per second when powered)
+* Durability: 2000
+
+The focus's wide 5×5 area makes it ideal for clearing large chambers or excavating wide mining tunnels. It mines up to 25 blocks per successful attempt (at maximum efficiency).
+
+== Repair ==
+
+This focus can be repaired with [[Vis]] at a cost of 0.05 vis per point of damage.
+
+== See also ==
+
+* [[Arcane Focus]]
+* [[Arcane Bore]]
+
+[[Category:Items]]
+[[Category:Tools]]

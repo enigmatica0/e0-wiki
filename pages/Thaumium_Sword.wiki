@@ -1,0 +1,45 @@
+{{Infobox
+| type       = Weapon
+| durability = 400
+| damage     = 2
+| made       = Crafting table
+}}
+
+The '''Thaumium Sword''' is a [[Thaumcraft]] weapon made from [[Thaumium Ingot]]. It is as effective as a diamond sword in vanilla Minecraft.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1=[[Thaumium Ingot]]
+|A2=[[Thaumium Ingot]]
+|A3=[[mcw:Stick|Stick]]
+|Output=[[Thaumium Sword]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Thaumium Sword is used as a melee weapon. It has 400 uses before breaking and deals 4 attack damage (6 total with vanilla bonus).
+
+== Material properties ==
+
+The Thaumium material has the following properties:
+* Harvest level: 3
+* Durability: 400
+* Mining efficiency: 7.0
+* Enchantability: 22
+
+== See also ==
+
+* [[Thaumium Shovel]]
+* [[Thaumium Pickaxe]]
+* [[Thaumium Axe]]
+* [[Thaumium Hoe]]
+* [[Thaumium Helm]]
+* [[Thaumium Chestplate]]
+* [[Thaumium Leggings]]
+* [[Thaumium Boots]]
+
+[[Category:Weapons]] [[Category:Items]]

@@ -1,0 +1,41 @@
+{{Infobox
+| type = Armor
+| id = 2458
+| armor = 3
+| stack = 1
+| durability =
+| made = Crafting table
+| research =
+}}
+
+The '''Void Metal Helm''' is a helmet made from void metal. It is a rare piece of armor with high protection properties.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Void Ingot|Void Ingot]].
+{{Crafting
+|A1=[[Void Ingot]]
+|B1=[[Void Ingot]]
+|C1=[[Void Ingot]]
+|A2=[[Void Ingot]]
+|C2=[[Void Ingot]]
+|Output=[[Void Metal Helm]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Void Metal Helm provides armor protection with:
+* Protection level: 3 (equivalent to [[mcw:Iron Helmet|iron helmet]])
+* Durability: 45 (void armor rating)
+* Enchantability: 17
+
+It renders using the void armor texture and is part of the Void Metal armor set. When worn, it provides standard armor protection against incoming damage.
+
+== Notes ==
+
+The Void Metal Helm is part of the complete [[Category:Void]] armor set, which includes helmet, chestplate, leggings, and boots. All pieces are made from the same void metal ingots and have equivalent protection and durability ratings.
+
+[[Category:Items]] [[Category:Armor]] [[Category:Void]]

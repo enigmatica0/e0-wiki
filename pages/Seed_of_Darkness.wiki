@@ -1,0 +1,24 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+| made       = Crucible
+}}
+
+The '''Seed of Darkness''' is an alchemical component extracted from tainted materials or dark sources. It is used in recipes involving shadow and decay.
+
+== Obtaining ==
+
+=== Crucible ===
+Seeds of Darkness are obtained by dissolving tainted materials in a [[Crucible]] for 16 vis each.
+
+== Usage ==
+
+Seeds of Darkness are consumed in the [[Crucible]] for 16 vis per unit. They are used as components in recipes involving shadow, decay, and taint aspection.
+
+== See also ==
+
+* [[Congealed Taint]]
+* [[Crucible Recipes]]
+* [[Taint]]
+
+[[Category:Items]] [[Category:Alchemical components]]

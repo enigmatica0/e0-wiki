@@ -1,0 +1,45 @@
+{{Infobox
+| type       = Block
+| id         = BlockApparatusMetal:1
+| made       = Crafting table
+| vis        = 600 (capacity)
+}}
+
+The '''Crucible (Tier 2)''' is an improved crucible that dissolves [[:Category:Items|Items]] into [[Vis]] more efficiently than the Tier 1 version. It stores up to 600 vis.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Crucible of Eyes|Crucible of Eyes]].
+Made in the [[Thaumic Infuser]] from [[Crucible]], [[mcw:Spider Eye|Spider Eye]], [[mcw:Redstone|Redstone]], costing 25 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Crucible (Tier 2) converts items at a base efficiency of 0.6 and processes at a base speed of 0.5 ticks per conversion, faster than the Tier 1 crucible.
+
+=== Placement on Arcane Furnace ===
+When placed directly above an [[Arcane Furnace]], the crucible's conversion efficiency increases by 0.1 plus 0.025 for each attached bellows, up to a maximum of 1.0.
+
+=== Bellows ===
+[[Bellows]] can be attached to the sides of the crucible to increase processing speed by 0.5 per bellows.
+
+=== Overflow ===
+When the crucible exceeds its capacity, [[Vis|Pure Vis]] is ejected first at a rate of 1 per tick.
+
+=== Redstone ===
+When the crucible reaches 90% of its maximum capacity (540 vis), it emits a redstone signal of full strength (15).
+
+== Mechanics ==
+
+The crucible consumes items according to its recipe list, converting them into vis. Processing speed and efficiency modifiers are applied multiplicatively when stacked.
+
+== See also ==
+
+* [[Crucible|Crucible (Tier 1)]]
+* [[Thaumium Crucible|Crucible (Tier 3)]]
+* [[Crucible of Souls|Crucible (Tier 4)]]
+* [[Crucible Recipes]]
+
+[[Category:Blocks]] [[Category:Machines]]

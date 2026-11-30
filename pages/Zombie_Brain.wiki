@@ -1,0 +1,22 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+| made       = Crucible
+}}
+
+The '''Zombie Brain''' is an alchemical component extracted from rotting flesh. It is obtained by dissolving zombie flesh in a [[Crucible]].
+
+== Obtaining ==
+
+=== Crucible ===
+Zombie Brains are obtained by dissolving zombie-related materials in a [[Crucible]] for 25 vis each.
+
+== Usage ==
+
+Zombie Brains are consumed in the [[Crucible]] for 25 vis per unit. They are used as components in necromantic and decay-aspected recipes.
+
+== See also ==
+
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]]

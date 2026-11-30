@@ -1,0 +1,30 @@
+{{Infobox
+| type       = Item
+| id         = 2401:0
+}}
+
+The '''Quicksilver Core''' is a [[Machine Upgrades|machine upgrade]] that increases processing speed in compatible machines. It is the most common upgrade type.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Quicksilver Core|Quicksilver Core]].
+Made in the [[Thaumic Infuser]] from [[mcw:Stone Slab|Stone Slab]], [[Quicksilver]], [[Vaporous Crystal]], costing 50 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Quicksilver Core is installed in machines that support speed upgrades:
+* [[Thaumic Infuser]]: Increases vis pull rate by 50% (base 0.5 → 0.75 per tick)
+* [[Dark Infuser]]: Increases vis pull rate by 50%
+* [[Thaumic Duplicator]]: Increases vis pull rate by 50%
+
+== Installation ==
+
+Right-click on a compatible machine with the Quicksilver Core in hand to install it. The machine must have an empty upgrade slot and must support speed upgrades.
+
+== Notes ==
+
+Speed upgrades improve the rate at which machines accumulate vis toward their recipe costs, reducing the total time needed to complete a recipe.
+
+[[Category:Items]] [[Category:Thaumcraft]]

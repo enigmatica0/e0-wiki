@@ -1,0 +1,85 @@
+The '''Thaumonomicon''' is a book that serves as the player's research guide and journal. When opened, it displays all discovered [[Research]] projects and provides descriptions of each research project.
+
+{{Infobox
+| type       = Item
+| id         = 2438
+| stack      = 1
+| rarity     = Rare
+}}
+
+The '''Thaumonomicon''' is a unique item that opens an interactive GUI when right-clicked. The GUI displays all [[Discovery]] items the player has obtained, organized by category, allowing the player to review research descriptions and understand what each discovered research project unlocks.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|B1=[[Discovery]]
+|A2=[[Discovery]]
+|B2=[[mcw:Book|Book]]
+|C2=[[Discovery]]
+|B3=[[Discovery]]
+|Output=[[Thaumonomicon]]
+}}
+
+{{Crafting
+|A1=[[Fragment of Lost Knowledge]]
+|B1=[[Fragment of Lost Knowledge]]
+|C1=[[Fragment of Lost Knowledge]]
+|A2=[[Fragment of Lost Knowledge]]
+|B2=[[mcw:Book|Book]]
+|C2=[[Fragment of Lost Knowledge]]
+|A3=[[Fragment of Lost Knowledge]]
+|B3=[[Fragment of Lost Knowledge]]
+|C3=[[Fragment of Lost Knowledge]]
+|Output=[[Thaumonomicon]]
+}}
+<!-- generated:recipes end -->
+
+The Thaumonomicon cannot be crafted directly. Instead, it must be obtained by unlocking research. The player receives a Thaumonomicon when they first complete research or find one in a [[Discovery]] item GUI.
+
+=== Finding ===
+
+Thaumonomicons may be found as random loot in world structures or obtained from [[Discovery]] items.
+
+== Usage ==
+
+=== Opening the Thaumonomicon ===
+
+Right-clicking the Thaumonomicon with the item held in hand opens the Thaumonomicon GUI. The GUI displays:
+
+* A list of all discovered research projects, organized by [[Research#Categories|research category]] (Aer, Ignis/Necromancy, Entropy/Poisoning, Void).
+* For each research project, a description text and information about what recipe it unlocks.
+* Navigation buttons to browse between categories.
+
+=== GUI Display ===
+
+The Thaumonomicon GUI shows each discovered research project with:
+
+; Name
+: The name of the discovered research (e.g., "Repair Device", "Duplicator").
+
+; Description
+: A short text description of the research purpose and what it does.
+
+; Recipe Type
+: Indicates how to use the discovery (Crafting table, [[Crucible]], [[Infuser]], Enchantment).
+
+; Output Item
+: The item or enchantment unlocked by the research.
+
+== Mechanics ==
+
+The Thaumonomicon reads from the player's research progress data, which is stored in NBT (Named Binary Tag) format in the player's data file. When a new [[Discovery]] is obtained, the player can review it in the Thaumonomicon.
+
+Each research project has an associated description string loaded from the game's research descriptions file. The Thaumonomicon displays only the descriptions for research projects the player has already discovered (obtained as [[Discovery]] items).
+
+== Notes ==
+
+* The Thaumonomicon is a single-item inventory, so it cannot be stacked.
+* In multiplayer, each player has their own Thaumonomicon data and discoveries.
+* The Thaumonomicon does not provide crafting recipes directly; it serves only as a reference guide. Players must still have discovered the research before recipes become available.
+* Discoveries for restricted research projects will only appear in the Thaumonomicon after those specific discoveries are obtained.
+
+[[Category:Items]]
+[[Category:Research]]

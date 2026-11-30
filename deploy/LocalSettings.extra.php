@@ -37,3 +37,13 @@ wfLoadExtension( 'CategoryTree' );
 wfLoadExtension( 'WikiEditor' );
 wfLoadExtension( 'CodeEditor' );
 wfLoadExtension( 'TemplateData' );
+
+# [[mcw:Iron Ingot]] links to the Minecraft Wiki (vanilla items and mobs).
+$wgHooks['InterwikiLoadPrefix'][] = static function ( $prefix, &$iwData ) {
+	if ( $prefix !== 'mcw' ) {
+		return true;
+	}
+	$iwData = [ 'iw_prefix' => 'mcw', 'iw_url' => 'https://minecraft.wiki/w/$1', 'iw_api' => '',
+		'iw_wikiid' => '', 'iw_local' => 0, 'iw_trans' => 0 ];
+	return false;
+};

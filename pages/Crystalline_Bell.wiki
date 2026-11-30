@@ -1,0 +1,33 @@
+{{Infobox
+| type       = Item
+| durability = 100
+| made       = Infuser
+}}
+
+The '''Crystalline Bell''' is a [[Thaumcraft]] tool used for harvesting [[Vis]] crystals and magical materials.
+
+## Usage ==
+
+The Crystalline Bell is used to collect vis crystals and other magical materials from the environment.  Its enchantability and durability make it suitable for extended gathering.
+
+## Material properties ==
+
+The bell has the following properties:
+* Durability: 100
+* Vis repair cost: 0.5 per point of damage
+
+The Crystalline Bell supports [[Enchantments|Self Repair]] enchantment for automatic repair using [[Vis]].
+
+## See also ==
+
+* [[Crystal Ball]]
+* [[Vis]]
+
+[[Category:Items]]
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Crystalline Bell|Crystalline Bell]].
+Made in the [[Thaumic Infuser]] from [[mcw:Glass|Glass]], [[mcw:Diamond|Diamond]], costing 150 [[vis]].
+<!-- generated:recipes end -->
+

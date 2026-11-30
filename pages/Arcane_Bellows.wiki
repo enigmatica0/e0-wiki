@@ -1,0 +1,44 @@
+{{Infobox
+| type       = Machine
+| id         = 243:2
+| made       = Crafting table
+}}
+
+The '''Arcane Bellows''' is a small machine that accelerates adjacent machines when powered. It faces a single direction and can boost [[Crucible|Crucibles]], the [[Arcane Furnace]], and certain conduit-related devices.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1=[[Enchanted Wood]]
+|B1=[[Enchanted Wood]]
+|A2=[[mcw:Leather|Leather]]
+|B2=[[Vaporous Crystal]]
+|C2=[[mcw:Iron Ingot|Iron Ingot]]
+|A3=[[Enchanted Wood]]
+|B3=[[Enchanted Wood]]
+|Output=[[Arcane Bellows]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Arcane Bellows face one of four horizontal directions. When placed, they face the direction the player is facing. The bellows can be rotated with the [[Arcane Tinkering Tool]].
+
+When powered by redstone (either directly or indirectly), the bellows pump air toward the adjacent machine in the direction they face. This accelerates processing in:
+* [[Crucible|Crucibles]] (all tiers)
+* [[Arcane Furnace]]
+* Vis [[Vis Conduit|Conduits]], vis pumps, and vis tanks (only when not powered by redstone)
+
+== Mechanics ==
+
+The bellows operate on a scaling system: when first activated, their scale animates from 1.0 down to 0.35, then back up to 1.0. The animation continues while power is applied. Each boost cycle applies one boost level to the adjacent machine, stacking up to 10 total.
+
+The bellows maintain no internal state and transmit no signal themselves; they are purely mechanical devices that require external redstone power to function.
+
+== Notes ==
+
+The bellows do not boost when the adjacent machine is not of a supported type. They must face directly adjacent to the target block; diagonal placement does not work.
+
+[[Category:Machines]] [[Category:Thaumcraft]]

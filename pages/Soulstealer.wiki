@@ -1,0 +1,29 @@
+{{Infobox
+| type       = Enchantment
+}}
+
+'''Soulstealer''' is a [[Thaumcraft]] weapon enchantment that harvests experience from killed mobs.
+
+== Effect ==
+
+When a weapon enchanted with Soulstealer kills an enemy, it harvests their experience and grants it directly to the player, bypassing the normal experience drop mechanics. This is particularly useful for experience grinding.
+
+== Levels ==
+
+Soulstealer has a maximum of 3 levels.
+
+== Enchanting ==
+
+Soulstealer can be applied to weapons and tools. The enchantment has the following characteristics:
+* Minimum enchanting level for level 1: 30
+* Minimum enchanting level for level 2: 50
+* Minimum enchanting level for level 3: 70
+* Maximum enchanting level: 75
+
+## See also ==
+
+* [[Vampiric]]
+* [[Relic Hunter]]
+* [[Enchantments]]
+
+[[Category:Enchantments]]

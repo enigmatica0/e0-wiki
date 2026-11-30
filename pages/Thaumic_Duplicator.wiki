@@ -1,0 +1,50 @@
+{{Infobox
+| type       = Machine
+| id         = 241:1
+| made       = Crafting table
+}}
+
+The '''Thaumic Duplicator''' is a machine that duplicates items using [[Crucible]] recipes. It scans for a valid result recipe and consumes vis from the [[Aura]] to create duplicate items without consuming ingredient components.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Thaumic Duplicator|Thaumic Duplicator]].
+{{Crafting
+|A1=[[mcw:Gold Ingot|Gold Ingot]]
+|B1=[[Animated Piston]]
+|C1=[[mcw:Gold Ingot|Gold Ingot]]
+|A2=[[Enchanted Wood]]
+|C2=[[Enchanted Wood]]
+|A3=[[mcw:Gold Ingot|Gold Ingot]]
+|B3=[[Animated Piston]]
+|C3=[[mcw:Gold Ingot|Gold Ingot]]
+|Output=[[Thaumic Duplicator]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Thaumic Duplicator has 10 inventory slots and can be rotated to face four horizontal directions using the [[Arcane Tinkering Tool]]. When placed, it faces the direction the player is facing.
+
+The duplicator attempts to match a [[Crucible]] recipe based on items in its input slots and duplicates the recipe output. The process consumes vis at a base rate of 0.5 per tick, plus 0.05 per boost level (up to 10). The duplicator has 1 upgrade slot and can accept two types of upgrades:
+
+* [[Quicksilver Core]] (upgrade 0): Increases duplication speed by 50%
+* [[Stabilized Singularity]] (upgrade 1): Reduces vis cost by 20%
+
+The duplicator displays a "press" animation in its GUI that progresses as vis is consumed. When sufficient vis is accumulated, the duplicate item is produced.
+
+== Mechanics ==
+
+The duplicator operates on aura boost levels similar to the [[Thaumic Infuser]], accumulating boost up to 10 levels and losing one level per 20 ticks if not replenished.
+
+The duplicator can be set to repeat mode, allowing continuous duplication of the same recipe without manual item placement between cycles.
+
+== Notes ==
+
+The duplicator only works with recipes defined in the [[Crucible]] recipe database. Items that cannot be produced by a crucible cannot be duplicated.
+
+If items in the input slots change during duplication, the progress is reset.
+
+[[Category:Machines]] [[Category:Thaumcraft]]

@@ -1,0 +1,42 @@
+{{Infobox
+| type       = Tool
+| id         = 2413
+| durability = 250
+| made       = Crafting table
+}}
+
+The '''Arcane Tinkering Tool''' is a utility item used to rotate and interact with machines and other Thaumcraft blocks. It has 250 durability and can be repaired with the Self Repair enchantment.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|B1=[[Thaumium Ingot]]
+|B2=[[mcw:Redstone|Redstone]]
+|C2=[[Thaumium Ingot]]
+|A3=[[Enchanted Wood]]
+|Output=[[Arcane Tinkering Tool]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Arcane Tinkering Tool is held and used by right-clicking on compatible blocks. It rotates machines that implement the <code>IRotatable</code> interface, allowing control over their facing direction without destroying and replacing them.
+
+The tool can interact with:
+* [[Arcane Bellows]] - rotates to change which direction it faces and boosts
+* [[Thaumic Duplicator]] - rotates to change output orientation
+* [[Crucible]] - cycles through facing direction
+* [[Crucible|Crucibles]] of all types - ejects their contents when right-clicked
+* [[Arcane Seal]] and [[Void Interface]] - toggles chunk display overlay (cosmetic)
+
+Each use consumes 1 durability. The tool has a repair tool flag set, allowing it to be repaired with the Self Repair enchantment or via the [[Thaumic Restorer]].
+
+== Notes ==
+
+The tool plays a sound each time it successfully interacts with a compatible block.
+
+The tool's display name in item form does not reflect that it has subtype metadata, though only one type (metadata 0) is used in the current version.
+
+[[Category:Tools]] [[Category:Thaumcraft]]

@@ -1,0 +1,37 @@
+{{Infobox
+| type       = Charm
+| durability = 51
+| made       = Infuser
+}}
+
+The '''Charm of Souls''' is a [[Thaumcraft]] charm that harvests experience from nearby mobs and stores their essence.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Charm of Souls|Charm of Souls]].
+Made in the [[Dark Infuser]] from [[Extract of Foulest Taint]], [[Soul Fragment]], costing 150 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Charm of Souls must be placed in the player's inventory to take effect. While carried, it harvests experience from dead mobs within a 2-block radius. The experience is stored as charges in the charm.
+
+When the charm reaches maximum charge (51 charges), it converts the stored experience into Ethereal Essence.
+
+== Material properties ==
+
+The charm has the following properties:
+* Durability (charge capacity): 51
+* Stack size: 1
+
+The Charm of Souls can be repaired and recharged through Thaumcraft infusion processes.
+
+== See also ==
+
+* [[Charm of Life]]
+* [[Charm of Vigor]]
+* [[Charm of the Dead]]
+* [[Charm of Cleansing]]
+
+[[Category:Charms]] [[Category:Items]]

@@ -1,0 +1,28 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+| made       = Crucible
+}}
+
+The '''Alumentum''' is a magically-infused metal component used in advanced recipes. It burns with intense alchemical energy.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[mcw:Coal|Coal]], [[mcw:Redstone|Redstone]], costing 9 [[vis]].
+<!-- generated:recipes end -->
+
+=== Crucible ===
+Alumentum is obtained by transmuting materials in a [[Crucible]].
+
+== Usage ==
+
+Alumentum is used as a component in advanced alchemical recipes involving fire and energy. It can serve as fuel for specialized alchemical furnaces.
+
+== See also ==
+
+* [[Nitor]]
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]]

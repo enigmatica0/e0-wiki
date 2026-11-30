@@ -1,0 +1,45 @@
+{{Infobox
+| type       = Armor
+| armor      = 2
+| durability = 25
+| made       = Crafting table
+}}
+
+The '''Thaumium Boots''' are [[Thaumcraft]] footwear made from [[Thaumium Ingot]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1=[[Thaumium Ingot]]
+|C1=[[Thaumium Ingot]]
+|A2=[[Thaumium Ingot]]
+|C2=[[Thaumium Ingot]]
+|Output=[[Thaumium Boots]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Thaumium Boots are worn as foot armor and provide 2 armor points of protection.
+
+== Material properties ==
+
+The Thaumium armor material has the following properties:
+* Protection level: 25
+* Durability: 25
+* Enchantability: 25
+
+== See also ==
+
+* [[Thaumium Helm]]
+* [[Thaumium Chestplate]]
+* [[Thaumium Leggings]]
+* [[Thaumium Sword]]
+* [[Thaumium Pickaxe]]
+* [[Thaumium Axe]]
+* [[Thaumium Shovel]]
+* [[Thaumium Hoe]]
+
+[[Category:Armor]] [[Category:Items]]

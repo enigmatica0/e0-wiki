@@ -1,0 +1,185 @@
+The '''Quaesitum''' is the machine used to conduct [[Research]]. Players place research items and booster items into the machine to generate new Theories, Knowledge Fragments, and Discoveries.
+
+{{Infobox
+| type       = Machine
+| id         = 234 (default)
+| hardness   = 2.0
+| resistance = 10.0
+| stack      = 64
+| made       = Crafting table
+| research   = The first research project (category 0, difficulty 2)
+}}
+
+The '''Quaesitum''' is a wooden block used to progress research by processing [[Theory]], [[Discovery]], and [[Artifact]] items alongside booster items and paper. The machine displays real-time success, failure, and loss percentages based on the items loaded into it.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1=[[mcw:Feather|Feather]]
+|B1=[[mcw:Glass Bottle|Glass Bottle]]
+|C1=[[mcw:Ink Sac|Ink Sac]]
+|A2=[[mcw:Gold Ingot|Gold Ingot]]
+|B2=[[mcw:Gold Ingot|Gold Ingot]]
+|C2=[[mcw:Gold Ingot|Gold Ingot]]
+|A3=[[mcw:Stone|Stone]]
+|B3=[[mcw:Stone|Stone]]
+|C3=[[mcw:Stone|Stone]]
+|Output=[[Quaesitum]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+=== Inventory Slots ===
+
+The Quaesitum has 13 inventory slots arranged in a 3×4 grid plus one special slot:
+
+; Primary Research Item (Slot 0, top-left)
+: Accepts [[Theory]], [[Discovery]], [[Artifact]], or [[Knowledge Fragment]] items. Only one item can be placed in this slot. The type of primary item determines the research outcome. Placing an item here triggers research progress.
+
+; Booster Items (Slots 1 and 2, middle and bottom-left)
+: Optional items that increase the success rate and reduce loss chance. Can be any research-value item (see [[Research#getResearchValue|Research Value]]). Booster items are not consumed unless lost (see below).
+
+; Paper Slot (Slot 3, top-right)
+: Must contain a single [[mcw:Paper|Paper]] item for research to proceed. One paper is consumed each time a research cycle completes (every 130+ ticks).
+
+; Output Slots (Slots 4–12, right side, 3×3 grid)
+: Nine slots that collect completed [[Discovery]] items, generated [[Theory]] items, and [[Knowledge Fragment]] items as research progresses.
+
+=== Research Processing ===
+
+When a research item and paper are present in the table:
+
+1. Each game tick (1/20 of a second), the research timer increments by one.
+2. When the timer reaches a threshold (the research max time), one research cycle completes.
+3. The base research time is 130 ticks for artifacts or 160–340 ticks for Theories (depending on difficulty).
+4. Research boosters (booster blocks in nearby chunks) reduce the max time by 2–4 ticks each.
+5. When a cycle completes, the table generates an outcome (see [[Research#Research Outcomes|Research Outcomes]]) and consumes one paper.
+6. The timer resets, and the next cycle begins if paper and a research item remain.
+
+=== GUI Display ===
+
+The Research Table GUI shows four key metrics in real time:
+
+; Success Rate
+: Displayed as a horizontal bar in green. This percentage determines the chance of progressing a Theory or generating a byproduct item.
+
+; Failure Rate
+: Displayed when a Theory is loaded. This percentage determines the chance of losing progress on a Theory instead of advancing it.
+
+; Loss Rate
+: Displayed as a horizontal bar in red. This percentage determines the chance that booster items will be consumed during the cycle.
+
+; Progress Meter
+: When a Theory is loaded, a vertical bar on the left side of the GUI shows the Theory's current progress (0–5 stages).
+
+== Mechanics ==
+
+=== Success, Failure, and Loss Calculations ===
+
+Success, failure, and loss rates depend on the primary research item and the booster items present:
+
+; Theory (Slot 0 is a Theory)
+: Success = 50 − difficulty² × 2, modified by booster item research value. Each booster in a matching category adds its research value to success; otherwise, adds value/2. Boosters add 50–90% base success rate after modifiers. Failure = 5 + difficulty² − bonus loss. Loss = 100 − bonus loss.
+
+; Knowledge Fragment (Slot 0 is a Knowledge Fragment)
+: Success = 12.5 (base, modified by booster items). Booster items in matching category add value/2; otherwise add value/3. Loss = 80 − bonus loss.
+
+; Artifact/Discovery (Slot 0 is an Artifact or Discovery)
+: Success = Research value of the item (based on crucible smelting value), modified by boosters. Booster items add their full research value if matching category, or value/2 otherwise. Loss = 75 − bonus loss. Each success point can generate multiple byproducts.
+
+=== Booster Item Rarity Bonuses ===
+
+When an item in a booster slot is consumed during loss, the loss chance is reduced based on the item's rarity:
+
+; Uncommon (green)
+: Loss −5%
+
+; Rare (blue)
+: Loss −10%
+
+; Epic (purple/magenta)
+: Loss −15%
+
+=== Booster Blocks ===
+
+The Research Table detects certain blocks in the world within 1 tile (adjacent) in any direction:
+
+; [[Arcane Lamp]] (each)
+: +2 ticks of research speed (reduces max time by 2), +1 success modifier.
+
+; [[Crucible]] (each)
+: +4 ticks of research speed, +2 success modifier.
+
+The bonuses stack up to a maximum. No more than two booster blocks can be used to calculate bonuses (the game finds up to two valid boosters).
+
+=== Paper Consumption ===
+
+One paper is consumed from Slot 3 at the end of each research cycle, regardless of outcome. If no paper is available, research pauses. The timer resets when paper is removed or when the cycle completes.
+
+=== Item Loss Mechanics ===
+
+Each research cycle, the loss percentage is calculated. The table then checks booster items in Slots 1 and 2:
+
+1. For each booster item present, a random number 0–99 is generated.
+2. If the random number is less than the loss rate, the item's stack size is reduced by one.
+3. If the stack size reaches zero, the item is removed from the slot.
+
+Rarer booster items reduce the loss rate before this check (Uncommon −5%, Rare −10%, Epic −15%).
+
+=== Theory Progression ===
+
+When a Theory completes (progress reaches 5):
+
+1. A [[Discovery]] item is generated for the same research project.
+2. The Theory is consumed from Slot 0.
+3. The Discovery is placed in an available output slot.
+4. One paper is consumed from Slot 3.
+
+If a Theory fails to progress and has no progress points, it may lose one difficulty stage or be destroyed entirely (1 in 20 chance at minimum progress).
+
+== Redstone Behavior ==
+
+The Research Table does not respond to or emit redstone signals.
+
+== Orientation ==
+
+The Research Table can be rotated using a Thaumcraft rotation tool or by right-clicking with an empty hand while sneaking (depending on configuration). The table has four orientations (0–3), but orientation does not affect functionality only visuals.
+
+== Crafting ==
+
+The Research Table itself is obtained as the first research project. To unlock it:
+
+1. Create a [[Theory]] item through other means (e.g., from artifact research).
+2. Place the Theory in a Research Table (see circular dependency note below).
+3. Progress the Theory to Discovery.
+4. Right-click the Discovery to unlock the Research Table recipe.
+
+Alternatively, the Research Table recipe can be unlocked through [[Knowledge Fragment]] research or by finding a [[Discovery]] item in the world.
+
+== Notes ==
+
+=== Inventory Management ===
+
+Output slots (Slots 4–12) accept only research items. Items placed in these slots from the player's inventory are automatically moved back to the player's inventory or dropped if slots 4–12 are full.
+
+=== Circular Dependency ===
+
+The first Research Table can be problematic to obtain due to its requirement for prior research. This is intentionally bypassed by either:
+
+* Finding a [[Discovery]] item in world structures.
+* Using Creative mode to place the first Research Table.
+* Using a [[Theory]] obtained from artifact research as the primary item.
+
+=== Performance ===
+
+The Research Table performs calculations every game tick, so placing many Research Tables in a world may impact performance.
+
+=== Multiplayer ===
+
+The Research Table stores NBT data for each player's research progress. In multiplayer, research progress is per-player, not per-world. Each player must conduct their own research independently.
+
+[[Category:Machines]]
+[[Category:Research]]

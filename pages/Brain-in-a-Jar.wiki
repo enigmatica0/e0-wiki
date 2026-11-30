@@ -1,0 +1,62 @@
+{{Infobox
+| type = Block
+| id = 243:0
+| stack = 64
+| hardness =
+| resistance =
+| tool =
+| light = 0
+| made =
+| research =
+}}
+
+The '''Brain-in-a-Jar''' is an animated decorative block that rotates to track nearby players, creating an interactive visual effect.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Brain-in-a-Jar|Brain-in-a-Jar]].
+Made in the [[Dark Infuser]] from [[Zombie Brain]], [[mcw:Glass|Glass]], [[Soul Fragment]], costing 24 [[vis]].
+<!-- generated:recipes end -->
+
+The Brain-in-a-Jar is obtained through [[Infusion]] crafting.
+
+== Usage ==
+
+The Brain in a Jar serves as an animated decoration that responds to player proximity.
+
+== Mechanics ==
+
+=== Player Detection ===
+
+The brain tracks the nearest player within a 5-block radius. When a player is nearby, the brain rotates to face them.
+
+=== Rotation System ===
+
+The brain has three rotation tracking values:
+* Current rotation (rota): Actual displayed angle
+* Previous rotation (rotb): Used for interpolation
+* Target rotation (field_40066_q): Calculated direction toward player
+
+The brain smoothly rotates toward its target at a rate of 0.04 radians per tick, creating fluid head movement.
+
+=== Engagement State ===
+
+When a player is in range and visible, the brain's engagement value (field_40059_f) increases by 0.1 per tick, up to a maximum. When engagement is below 0.5 or on a random 1-in-40 chance, the brain performs a random head shake (changing field_40061_d).
+
+When no player is nearby, the brain's target rotation automatically increments, causing a slow spin.
+
+=== Idle Behavior ===
+
+When not tracking a player, the brain continuously rotates slowly, with the target rotation incrementing by 0.01 radians per tick, completing a full rotation every ~628 ticks (~31 seconds).
+
+=== Visual Effects ===
+
+The brain bobbing motion uses a sine wave oscillation (field_40061_d) to create vertical head movement. This combines with the rotation to create lifelike head tracking and idle animations.
+
+== Notes ==
+
+The Brain in a Jar is a purely decorative block that provides interactive visual feedback. It has no functional interaction or effects on gameplay.
+
+[[Category:Blocks]] [[Category:Void]]

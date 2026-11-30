@@ -1,0 +1,35 @@
+{{Infobox
+| type       = Machine
+| id         = 242:4
+| made       = Crafting table
+}}
+
+The '''Arcane Furnace''' is a large smelting machine that processes multiple items simultaneously. It functions like a standard furnace but with expanded capacity and the ability to be accelerated by [[Arcane Bellows]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[mcw:Furnace|Furnace]], [[mcw:Block of Iron|Block of Iron]], costing 20 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Arcane Furnace contains 19 inventory slots accessed through different sides of the block:
+* The top side provides access to 9 slots (0–8)
+* The bottom side provides access to 1 output slot (18)
+* The four sides provide access to 9 slots (9–17)
+
+Each smelting operation takes 180 ticks (9 seconds) to complete. The furnace processes standard Minecraft furnace recipes without consuming fuel; instead, it consumes vis from the [[Aura]].
+
+== Mechanics ==
+
+The Arcane Furnace can be accelerated by placing [[Arcane Bellows]] adjacent to it. When the bellows are powered by redstone, the furnace processes faster. The furnace maintains a boost counter that increments when bellows are actively boosting it, allowing for cumulative acceleration effects.
+
+The furnace does not require redstone power to operate; it processes items passively as they are placed in input slots and can receive both fuel and input items through any accessible side.
+
+== Notes ==
+
+Unlike vanilla furnaces, the Arcane Furnace does not require fuel items; it draws energy from the surrounding aura.
+
+[[Category:Machines]] [[Category:Thaumcraft]]

@@ -1,0 +1,56 @@
+{{Infobox
+| type       = Tool
+| durability = 400
+| made       = Infuser
+}}
+
+The '''Shovel of Renewal''' is an elemental [[Thaumcraft]] tool imbued with earth magic. It is excellent for agriculture and can accelerate crop growth.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Shovel of Renewal|Shovel of Renewal]].
+{{Crafting
+|B1=[[Earthen Crystal]]
+|A2=[[Earthen Crystal]]
+|B2=[[Thaumium Shovel]]
+|C2=[[Earthen Crystal]]
+|B3=[[Enchanted Wood]]
+|Output=[[Shovel of Renewal]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+=== Mining ===
+
+The Shovel of Renewal mines tainted blocks 20 times faster than normal shovels.
+
+=== Agriculture ===
+
+When right-clicked on:
+* '''Saplings:''' instantly grows them into full trees
+* '''Mushrooms (brown/red):''' accelerates their growth
+* '''Pumpkin/melon stems:''' accelerates their growth
+* '''Crops:''' instantly matures them
+* '''Grass:''' spreads grass in a random pattern around the click location, checking up to 128 times with varying ranges
+
+The tool uses the Forge bonemeal hooks, making it compatible with other mods' fertilization systems.
+
+== Material properties ==
+
+The tool is crafted from Thaumium materials with:
+* Durability: 400
+* Vis repair cost: 0.6 per point of damage
+
+== See also ==
+
+* [[Sword of the Zephyr]]
+* [[Axe of the Stream]]
+* [[Pickaxe of the Core]]
+* [[Hoe of the Mystic]]
+* [[Bow of Bone]]
+* [[Elemental Crusher]]
+* [[Elemental Cutter]]
+
+[[Category:Tools]] [[Category:Items]] [[Category:Elemental tools]]

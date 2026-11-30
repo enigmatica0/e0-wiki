@@ -1,0 +1,49 @@
+{{Infobox
+| type       = Block
+| id         = BlockApparatusMetal:0
+| made       = Crafting table
+| vis        = 500 (capacity)
+}}
+
+The '''Crucible (Tier 1)''' is a machine that dissolves [[:Category:Items|Items]] into [[Vis]] for use in alchemical processes. It stores up to 500 vis.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1=[[Vis Crystal]]
+|A2=[[mcw:Cauldron|Cauldron]]
+|A3=[[mcw:Furnace|Furnace]]
+|Output=[[Crucible]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Crucible dissolves compatible items placed inside into vis. It converts items at a base efficiency of 0.5 and processes at a base speed of 0.25 ticks per conversion.
+
+=== Placement on Arcane Furnace ===
+When placed directly above an [[Arcane Furnace]], the crucible's conversion efficiency increases by 0.1 plus 0.025 for each attached bellows, up to a maximum of 1.0.
+
+=== Bellows ===
+[[Bellows]] can be attached to the sides of the crucible to increase processing speed by 0.5 per bellows.
+
+=== Overflow ===
+When the crucible exceeds its capacity, [[Vis|Pure Vis]] is ejected first at a rate of 1 per tick.
+
+=== Redstone ===
+The crucible does not emit redstone signals.
+
+== Mechanics ==
+
+The crucible consumes items according to its recipe list, converting them into vis. Processing speed and efficiency modifiers are applied multiplicatively when stacked (e.g., with multiple bellows and furnace placement).
+
+== See also ==
+
+* [[Crucible of Eyes|Crucible (Tier 2)]]
+* [[Thaumium Crucible|Crucible (Tier 3)]]
+* [[Crucible of Souls|Crucible (Tier 4)]]
+* [[Crucible Recipes]]
+
+[[Category:Blocks]] [[Category:Machines]]

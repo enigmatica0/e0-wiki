@@ -1,0 +1,34 @@
+The '''Grub''' is a small burrowing monster similar in size to a [[mcw:Silverfish|Silverfish]]. Grubs spawn from [[Tainted Tree|Tainted Trees]] when they are attacked. They are weak individually but dangerous in swarms.
+
+{{Infobox
+| type       = Mob
+| health     = 8
+| armor      = 0
+| drops      = [[Tainted Artifact|Artifact: Tainted]]
+}}
+
+== Spawning ==
+
+Grubs do not spawn naturally. They are spawned only by [[Tainted Tree|Tainted Trees]] when attacked. Each time a Tainted Tree is hit, there is a 33% chance it will spawn 1 Grub.
+
+Grubs despawn over time like most hostile monsters.
+
+== Behavior ==
+
+Grubs attack nearby entities with a 2-damage melee attack. They must approach within 2 blocks to strike. After attacking, they cannot attack again for 20 ticks (1 second).
+
+Grubs cannot take fall damage for the first 10 ticks of their existence (a spawn protection mechanic). They are ground-crawling creatures with minimal knockback resistance.
+
+== Combat ==
+
+Grubs deal 2 damage per attack with a 20-tick cooldown between attacks. They have only 8 health, making them killable with a single hit from most weapons. They grant no experience when defeated.
+
+== Drops ==
+
+Grubs have a 10% chance to drop 1 [[Tainted Artifact|Artifact: Tainted]] (type 2 or Grub Tooth).
+
+== Notes ==
+
+Grubs serve primarily as a harassment mechanic spawned by Tainted Trees during combat. Because they cannot be spawned on demand without a Tainted Tree, they are rarely encountered outside of contaminated areas.
+
+[[Category:Mobs]]

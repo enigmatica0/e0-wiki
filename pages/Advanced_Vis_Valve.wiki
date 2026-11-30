@@ -1,0 +1,67 @@
+{{Infobox
+| type       = Block / Machine
+| id         = 243:8
+| vis        = 4 max (pure + tainted)
+| stack      = Yes (64)
+}}
+
+The '''Advanced Vis Valve''' is an upgraded [[Vis]] transport block with three redstone-controllable modes: allow all vis, allow only pure vis, or allow only tainted vis. This allows precise filtering of vis flow in complex networks.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Advanced Vis Valve|Advanced Vis Valve]].
+{{Crafting
+|B1=[[Vis Crystal]]
+|A2=[[mcw:Gold Ingot|Gold Ingot]]
+|B2=[[Vis Valve]]
+|C2=[[mcw:Gold Ingot|Gold Ingot]]
+|B3=[[Tainted Crystal]]
+|Output=[[Advanced Vis Valve]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Advanced Vis Valve stores up to 4 units of vis and allows three distinct operating modes controlled by redstone power, toggled by redstone pulses.
+
+=== Modes ===
+
+* '''Mode 0 (all blocked):''' No vis flows. Suction is 0.
+* '''Mode 1 (pure only):''' Only pure [[Vis]] flows. Tainted vis cannot transfer; taint suction is set to 0.
+* '''Mode 2 (tainted only):''' Only [[Taint]] flows. Pure vis cannot transfer; pure vis suction is set to 0.
+
+The mode cycles: unpowered → mode 0 → mode 1 → mode 2 → mode 0 when power is reapplied.
+
+=== Redstone Control ===
+
+The valve remembers which mode it is in. When redstone power is applied, it stores the current mode and disables to mode 0. When power is removed:
+- If the stored mode is 0, it stays at 0.
+- If the stored mode is 1 or 2, it restores to that mode.
+
+Each power pulse (power loss followed by reapplication) advances the mode by one, cycling through all three settings.
+
+The valve checks for redstone power directly above it as well as power from adjacent blocks.
+
+=== Connection Rules ===
+
+The valve connects to adjacent IConnection blocks on all sides. It has the same connection properties as a standard [[Vis Conduit]].
+
+== Mechanics ==
+
+The Advanced Vis Valve controls suction independently for pure and tainted vis:
+- When blocking a type, its suction is set to 0.
+- When allowing a type, suction behaves normally based on network demand.
+- The valve itself has no intrinsic suction; it passes through suction from neighbors when that type is allowed.
+
+The state is preserved in NBT data.
+
+== See also ==
+
+* [[Vis Valve]]
+* [[Vis Conduit]]
+* [[Vis Filter]]
+
+[[Category:Blocks]]
+[[Category:Machines]]

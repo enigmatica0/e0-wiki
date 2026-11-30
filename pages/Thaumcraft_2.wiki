@@ -1,5 +1,36 @@
-'''Thaumcraft 2''' is a magic mod by Azanor for Minecraft 1.2.5. This wiki documents version '''2.1.6d'''.
+The '''Thaumcraft 2''' mod adds magic systems and magical items to Minecraft 1.2.5. Version 2.1.6d is documented here.
 
-''This page is a stub; detailed content is generated from the mod source.''
+== Overview ==
+
+Thaumcraft 2 introduces a world-spanning system of magical energy called [[Aura]], which regenerates differently in each biome. Players can harness this energy through magical apparatus and research to craft items and tools. The mod's mechanics revolve around three interrelated concepts: [[Vis]] (pure magical essence stored in the aura), [[Flux]] (magical contamination generated during certain crafting), and [[Taint]] (corruption that spreads through the world).
+
+== Core Systems ==
+
+=== Aura ===
+
+The aura is an invisible per-chunk magical field that fluctuates based on player activity, biome type, and machine usage. Each chunk maintains a local aura value that determines what magical items can be crafted there and how quickly the world recovers from disruption. See [[Aura]] for details on aura generation, regeneration, biome effects, and how machines interact with it.
+
+=== Vis ===
+
+Vis is the fundamental magical essence that powers machines and enchanted items. It exists within the aura and is drawn through networks of [[Vis Conduit|vis conduits]] connected to machines that need it. See [[Vis]] for how vis flows, how machines consume it, and how it replenishes.
+
+=== Flux ===
+
+Flux is a byproduct of certain crafting operations that contaminates the aura. Machines that generate flux reduce the local aura's healing rate and gradually convert the aura's pure vis into [[Taint]]. See [[Flux]] for how flux is produced and how it spreads through the aura system.
+
+=== Taint ===
+
+Taint is permanent corruption that spreads through blocks and biomes, spawning hostile tainted creatures and transforming the landscape. High taint in the aura causes blocks to transform into tainted variants and can be reversed only through dedicated purification efforts. See [[Taint]] for how taint spreads, what it does to blocks and mobs, and how to purify areas.
+
+== Progression ==
+
+Players begin by using basic wooden apparatus like the [[Crucible]] to craft magical components and intermediate items. These machines require no fuel or energy in a vacuum. As players advance, they unlock research allowing access to more efficient apparatus built from stone and metal (more powerful machines that consume [[Vis]] from networks). The most advanced path leads to endgame items and the mysterious void.
+
+== Main Topic Pages ==
+
+* [[Aura]] – Per-chunk magical fields and biome effects
+* [[Vis]] – Magical essence and conduit networks
+* [[Flux]] – Aura contamination and its effects
+* [[Taint]] – Corruption and purification
 
 [[Category:Thaumcraft 2]]

@@ -1,0 +1,70 @@
+'''Taint''' is permanent corruption that spreads through blocks and biomes when the [[Aura]]'s taint value grows unchecked. Tainted areas are hostile and inhospitable; mobs transform into tainted variants, blocks become corrupted, and the landscape grows increasingly distorted. Taint can be reversed through purification, but only with dedicated effort.
+
+== Aura Taint ==
+
+Each chunk's aura maintains a taint value (ranging from 0 to the aura maximum, 15,000 by default). Taint accumulates when [[Flux]] dominates the aura—as bad vibes increase, there is a percentage chance each tick that taint increases by 1, converting pure [[Vis]] into corruption.
+
+When a chunk's taint exceeds 50% of the aura maximum (7,500 by default), the chunk "taintifies": a random block within that chunk has a chance to become a tainted variant each update tick.
+
+== Taint Spread ==
+
+Taint spreads to adjacent blocks through a process of transformation:
+
+* '''Dirt and Grass''' become [[Tainted Ground]], the foundation of corrupted terrain
+* '''Wood''' transforms into [[Tainted Log]], a dark variant that spreads taint further
+* '''Leaves''' become [[Tainted Leaves]], which suppress tree growth in their vicinity
+* '''Crystals''' become unstable and corrupt
+* '''Other blocks''' may develop tainted variants depending on their type and surrounding taint level
+
+Taint spreads most readily through connected terrain—a single tainted block can taint adjacent blocks in its 3×3×3 vicinity if conditions are met. High taint levels in the aura increase the spread rate.
+
+Certain blocks resist taint and prevent it from spreading further, such as Silverwood and Greatwood trees when properly maintained.
+
+== Effects on Mobs ==
+
+Mobs that walk on tainted blocks become corrupted into tainted variants:
+
+* Pigs become Tainted Pigs
+* Cows become Tainted Cows
+* Sheep become Tainted Sheep
+* Chickens become Tainted Chickens
+* Creepers become Tainted Creepers
+* Villagers become Tainted Villagers
+
+The chance of transformation depends on the aura's taint value. Higher taint increases the probability. Tainted mobs are hostile and immune to purification once transformed.
+
+== Effects on Blocks ==
+
+The landscape distorts as taint spreads:
+
+* Grass and dirt transform into [[Tainted Ground]]
+* Tall grass is consumed and replaced with tainted plants (such as [[Taintweed]])
+* Trees become twisted and their leaves turn dark
+* Water remains unchanged but becomes a visual element of corrupted terrain
+* Sand may desertify or transform depending on adjacent taint
+
+Tainted terrain is unstable. Some tainted blocks may explode or collapse if disturbed, spreading taint further in the process.
+
+== Purification ==
+
+Taint is reversed through purification apparatus and focused magical effort:
+
+* Purifiers increase the aura's good vibes (0–100), which suppresses bad vibes and taint growth
+* When the aura's taint falls below 50% of the maximum, blocks no longer transform; existing tainted blocks remain
+* Existing tainted blocks must be manually cleansed or allowed to revert—this occurs slowly as the aura's good vibes remain high
+
+Over time, as an aura recovers (good vibes high, bad vibes low, taint decreasing), tainted plants die, wood reverts, and the landscape heals. Tainted soil gradually becomes normal grass.
+
+The purification process is time-consuming and requires sustained effort, especially in large tainted zones. However, once a region is cleansed and good vibes are maintained, it becomes a highly fertile area for magical work.
+
+== High-Taint Mechanics ==
+
+When taint reaches extreme levels (66% or higher), special events may occur:
+
+* Tainted structures may spawn spontaneously in extreme taint zones and spread corruption further
+* The corruption becomes self-sustaining; additional [[Flux]] from tainted creepers and other sources continues to amplify taint
+* Certain rare tainted creatures and plants appear only in extreme taint zones
+
+Intentional high-taint zones are exploitable for rare crafting materials and unique mob drops, but controlling the spread is essential to prevent regions from becoming permanently uninhabitable.
+
+[[Category:Mechanics]]

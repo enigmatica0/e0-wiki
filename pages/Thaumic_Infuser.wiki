@@ -1,0 +1,53 @@
+{{Infobox
+| type       = Machine
+| id         = 244:1
+| made       = Crafting table
+}}
+
+The '''Thaumic Infuser''' is a machine that infuses items with ingredients using [[Vis]]. It combines a central item with up to six ingredients in various configurations to produce a single infused result. The infuser consumes vis to combine items and can be upgraded to improve its efficiency or speed.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1=[[mcw:Iron Ingot|Iron Ingot]]
+|B1=[[mcw:Stone Slab|Stone Slab]]
+|C1=[[mcw:Iron Ingot|Iron Ingot]]
+|A2=[[mcw:Iron Ingot|Iron Ingot]]
+|B2=[[Vis Crystal]]
+|C2=[[mcw:Iron Ingot|Iron Ingot]]
+|A3=[[mcw:Stone|Stone]]
+|B3=[[mcw:Stone|Stone]]
+|C3=[[mcw:Stone|Stone]]
+|Output=[[Thaumic Infuser]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Thaumic Infuser has eight inventory slots: one central output slot, one slot for void fragments as byproducts, and six ingredient slots arranged around the center. Items are placed in the ingredient slots (slots 2–7), and the infuser will consume vis from nearby [[Aura]] to infuse the central item.
+
+The infuser cannot be powered by redstone and operates continuously when a valid recipe is loaded. Valid recipes require specific combinations of ingredients with their defined vis costs. The infuser displays a rotating progress bar in its GUI that fills as vis is consumed.
+
+The machine contains a 1 upgrade slot and can accept two types of upgrades:
+* [[Quicksilver Core]] (upgrade 0): Increases infusion speed by 50%
+* [[Stabilized Singularity]] (upgrade 1): Reduces vis cost by 20%
+
+The infuser pulls vis at a base rate of 0.5 per tick, plus 0.05 per boost level (up to 10 levels) from nearby aura. With the speed upgrade installed, it pulls an additional 0.5 per tick. If a recipe becomes invalid while infusion is in progress, the process resets and no progress is kept.
+
+Void fragments have a 50% chance to be produced when basic crystals (metadata 0–4) are consumed as ingredients.
+
+== Mechanics ==
+
+The infuser's infusion rate is affected by aura boost levels. The furnace searches the aura chunk it is in for boost resources and can consume them to accelerate processing, up to 10 boost levels. Boost levels decay over 20 ticks if not replenished.
+
+Infuser recipes are defined by ingredient combinations, their total vis cost, and the resulting output item. Recipes can be marked as "dark" and are only usable in the [[Dark Infuser]].
+
+== Notes ==
+
+The infuser plays a sound every time it absorbs vis from the aura, though the sound plays at reduced frequency (once per 62 ticks of operation).
+
+If ingredients in the input slots change while infusion is active, the progress is reset and no partially-completed recipe will carry over.
+
+[[Category:Machines]] [[Category:Thaumcraft]]

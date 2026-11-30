@@ -1,0 +1,34 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+}}
+
+The '''Enchanted Silverwood''' is a magically-treated wood material used in advanced alchemical recipes. It is obtained through infusion or extraction processes.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[Vis Crystal]], [[Silverwood Log]], costing 25 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[Silverwood Log]], costing 25 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Aqueous Crystal]], [[Silverwood Log]], costing 25 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Earthen Crystal]], [[Silverwood Log]], costing 25 [[vis]].
+
+Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[Silverwood Log]], costing 25 [[vis]].
+<!-- generated:recipes end -->
+
+Enchanted Silverwood is created by infusing [[Silverwood Log|Silverwood]] wood with magical essence or by extracting it from magical sources.
+
+== Usage ==
+
+Enchanted Silverwood is consumed in the [[Crucible]] for 10 vis per unit. It serves as a component in recipes requiring refined magical wood aspection.
+
+== See also ==
+
+* [[Enchanted Wood]]
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]]

@@ -1,0 +1,52 @@
+{{Infobox
+| type       = Tool
+| durability = 400
+| made       = Infuser
+}}
+
+The '''Pickaxe of the Core''' is an elemental [[Thaumcraft]] tool imbued with fire magic. It automatically smelts ores as they are mined.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Pickaxe of the Core|Pickaxe of the Core]].
+{{Crafting
+|A1=[[Fiery Crystal]]
+|B1=[[Fiery Crystal]]
+|C1=[[Fiery Crystal]]
+|B2=[[Thaumium Pickaxe]]
+|B3=[[Enchanted Wood]]
+|Output=[[Pickaxe of the Core]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+=== Mining ===
+
+When breaking ore blocks (metal ores and stone ores), the Pickaxe of the Core automatically smelts them and drops the smelted result instead of the raw ore. This behavior can be toggled with sneak (the toggle behavior is controlled by the config option tools.shift.enables).
+
+Each ore mined this way uses 1 durability.
+
+=== Combat ===
+
+When striking an entity with the Pickaxe of the Core, the target is set on fire for 3 seconds.
+
+== Material properties ==
+
+The tool is crafted from Thaumium materials with:
+* Durability: 400
+* Mining efficiency: +1 above normal (7.0 + 1 = 8.0)
+* Vis repair cost: 0.7 per point of damage
+
+== See also ==
+
+* [[Sword of the Zephyr]]
+* [[Axe of the Stream]]
+* [[Shovel of Renewal]]
+* [[Hoe of the Mystic]]
+* [[Bow of Bone]]
+* [[Elemental Crusher]]
+* [[Elemental Cutter]]
+
+[[Category:Tools]] [[Category:Items]] [[Category:Elemental tools]]

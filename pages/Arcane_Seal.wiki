@@ -1,0 +1,84 @@
+The '''Seal''' is a block-sized magical device capable of performing various effects based on the [[Runic Essence|rune combinations]] placed inside it.
+
+== Overview ==
+
+Seals are made in an [[Infuser]] and placed on [[Apprentice Stone]]. Each seal has three rune slots that can be filled with [[Runic Essence|runic essences]] to configure the seal's behavior and effect. The seal activates automatically according to a timed schedule, though activation can be suppressed by applying [[mcw:Redstone#Redstone power|redstone power]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[mcw:Gold Ingot|Gold Ingot]], [[mcw:Redstone|Redstone]], costing 25 [[vis]].
+<!-- generated:recipes end -->
+
+=== Infuser ===
+
+The Seal is created in an [[Infuser]] with the following ingredients:
+
+{{Infobox
+| type = Item
+| made = Infuser
+| vis = 25 vis
+}}
+
+Ingredients: [[mcw:Gold Ingot|Gold Ingot]], [[mcw:Redstone|Redstone]] (25 vis).
+
+== Placement ==
+
+A seal is placed on the face of an [[Apprentice Stone]] block, similar to how vanilla signs are placed. The placement face determines the seal's orientation, which affects the direction of its effect and the range of affected blocks or entities. There are six possible orientations:
+
+* 0: Down (effect radiates downward from above)
+* 1: Up (effect radiates upward from below)
+* 2: North-negative Z (effect radiates toward north)
+* 3: South-positive Z (effect radiates toward south)
+* 4: West-negative X (effect radiates toward west)
+* 5: East-positive X (effect radiates toward east)
+
+== Rune Configuration ==
+
+A seal has three rune slots. Each slot can hold one [[Runic Essence]] or remain empty (-1). The runes are added by using runic essences on the seal while it is empty of that slot.
+
+* Slot 0 (Primary): Determines the seal type (Magic, Air, Water, Earth, Fire, or Dark)
+* Slot 1 (Secondary): Modifies the primary rune's effect
+* Slot 2 (Tertiary): Further modifies or specifies the effect details
+
+For a complete list of all rune combinations and their effects, see [[List of seal combinations]].
+
+== Mechanics ==
+
+Each seal effect has a default activation delay (in ticks, 20 ticks = 1 second). The seal checks every tick if the delay has expired, and if so, executes its effect and resets the delay.
+
+Seals do not activate while powered by [[mcw:Redstone#Redstone power|redstone power]], except for the portal seal combination (Magic + Air), which overrides redstone suppression.
+
+The seal checks for redstone power on two blocks: the block containing the seal itself and the block directly above it.
+
+== Effects by Seal Type ==
+
+Each primary rune determines a broad category of effects:
+
+* [[Runic Essence: Magic|Magic]] (Rune 0): Aura manipulation, detection, and portal access
+* [[Runic Essence: Air|Air]] (Rune 1): Entity movement, pushing, pulling, and evocation
+* [[Runic Essence: Water|Water]] (Rune 2): Healing, hydration, and crop growth
+* [[Runic Essence: Earth|Earth]] (Rune 3): Farming operations including tilling, replanting, and harvesting
+* [[Runic Essence: Fire|Fire]] (Rune 4): Direct attack effects including beams and scorching
+* [[Runic Essence: Dark|Dark]] (Rune 5): Protective effects including aura nullification and spawn prevention
+
+== Powerup State ==
+
+When a seal activates, it sets an internal powerup flag that can be detected by [[mcw:Redstone#Redstone power|redstone comparators]] or other devices that monitor blocks for state changes. This flag is cleared once the seal finishes executing its effect or when the redstone signal changes.
+
+== Notes ==
+
+* Only one effect is executed per activation cycle, even if multiple targets are present (unless the rune combination explicitly allows multiple targets).
+* Seals with certain secondary and tertiary rune combinations (such as Air + multiple scanning modes) can target multiple entities but break after affecting one.
+* Portal seals create temporary special tile entries that link two seals together for entity teleportation.
+* Seals ignore players, except when configured for PvP with specific rune combinations.
+
+== See also ==
+
+* [[Runic Essence]] (all types)
+* [[List of seal combinations]] (comprehensive table of effects)
+* [[Apprentice Stone]]
+* [[Infuser]]
+
+[[Category:Blocks]] [[Category:Machines]] [[Category:Seals]]

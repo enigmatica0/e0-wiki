@@ -1,0 +1,51 @@
+{{Infobox
+| type       = Tool
+| durability = 400
+| made       = Infuser
+}}
+
+The '''Axe of the Stream''' is an elemental [[Thaumcraft]] tool imbued with water magic. It harvests wood and liquid with enhanced efficiency.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Axe of the Stream|Axe of the Stream]].
+{{Crafting
+|A1=[[Aqueous Crystal]]
+|B1=[[Aqueous Crystal]]
+|A2=[[Thaumium Axe]]
+|B2=[[Aqueous Crystal]]
+|A3=[[Enchanted Wood]]
+|Output=[[Axe of the Stream]]
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+=== Wood harvesting ===
+
+When the Axe of the Stream is used to break a wood block, it automatically fells all connected wood of the same type (creates a hidden chopper entity that breaks connected blocks). This behavior can be toggled with sneak (the toggle behavior is controlled by the config option tools.shift.enables).
+
+=== Special abilities ===
+
+* '''Right-click:''' Pulls all items within 8 blocks toward the player. Each item's motion is capped at 0.35 blocks per second on each axis.
+
+Right-click ability costs 1 durability per use.
+
+== Material properties ==
+
+The tool is crafted from Thaumium materials with:
+* Durability: 400
+* Vis repair cost: 0.7 per point of damage
+
+== See also ==
+
+* [[Sword of the Zephyr]]
+* [[Pickaxe of the Core]]
+* [[Shovel of Renewal]]
+* [[Hoe of the Mystic]]
+* [[Bow of Bone]]
+* [[Elemental Crusher]]
+* [[Elemental Cutter]]
+
+[[Category:Tools]] [[Category:Items]] [[Category:Elemental tools]]

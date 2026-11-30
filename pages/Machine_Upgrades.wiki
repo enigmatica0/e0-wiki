@@ -1,0 +1,56 @@
+{{Infobox
+| type       = Item
+| id         = 2401
+| made       = Various machines
+}}
+
+'''Machine Upgrades''' are items that enhance the performance of Thaumcraft machines. Each upgrade provides a specific benefit and can be installed in compatible machines using the [[Arcane Tinkering Tool]].
+
+== Overview ==
+
+Upgrades are installed directly into machines by right-clicking with the upgrade item. Each machine has a limited number of upgrade slots (typically 1–2) and will only accept specific upgrade types. Once installed, an upgrade cannot be removed without disassembling the machine.
+
+== Upgrade Types ==
+
+{| class="wikitable"
+! Upgrade !! ID !! Machines !! Effect !! Notes
+|-
+| [[Quicksilver Core]] || 0 || [[Thaumic Infuser]], [[Dark Infuser]], [[Thaumic Duplicator]] || +50% processing speed || Base rate × 1.5
+|-
+| [[Stabilized Singularity]] || 1 || [[Thaumic Infuser]], [[Dark Infuser]], [[Thaumic Duplicator]] || −20% vis cost || Cost × 0.8
+|-
+| [[Harnessed Rage]] || 2 || Crucibles, generators || Increases damage/aggression || Function unclear in TC 2.1.6d
+|-
+| [[Concentrated Evil]] || 3 || Certain machines || Unlocks taint functions || Function unclear in TC 2.1.6d
+|-
+| [[Infinite Sadness]] || 4 || Unknown || Unknown effect || Not present in standard recipes
+|-
+| [[Contained Emptiness]] || 5 || Possibly [[Thaumic Restorer]] || Increases capacity || Function unclear in TC 2.1.6d
+|-
+| [[Collected Wisdom]] || 6 || [[Thaumic Restorer]] || Increases mystical capacity || Affects vis storage per item
+|}
+
+== Installation ==
+
+To install an upgrade:
+1. Ensure you have an upgrade item in your inventory
+2. Right-click on a compatible machine with the upgrade in hand
+3. If the machine accepts the upgrade type and has an empty slot, the upgrade will be installed
+4. The machine will emit a sound confirmation and briefly disable the update marker
+
+== Mechanics ==
+
+Machines check upgrade compatibility before installation. Each machine type declares which upgrade IDs it will accept and how many upgrade slots it has. The upgrade system is designed to allow multiple different upgrades per machine, but current machines typically accept only 1–2 upgrade slots.
+
+Upgrades are stored in the machine's NBT data and persist through save/load cycles. Removing an upgrade requires either:
+* Destroying and replacing the machine (losing the upgrade)
+* Using creative mode inventory manipulation
+* Specific mod tools designed for upgrade removal
+
+== Notes ==
+
+The vis cost reduction upgrade (Stabilized Singularity) for infusers reduces the cost by 20% from the base cost of the recipe, stacking additively rather than multiplicatively if multiple infusers have it.
+
+Speed upgrades (Quicksilver Core) increase the vis pull rate and other processing speeds proportionally, allowing faster completion of recipes.
+
+[[Category:Items]] [[Category:Thaumcraft]]

@@ -1,0 +1,29 @@
+{{Infobox
+| type       = Item
+| id         = 2401:6
+}}
+
+The '''Collected Wisdom''' is a [[Machine Upgrades|machine upgrade]] associated with increased mystical capacity. Its specific function in Thaumcraft 2.1.6d is not clearly defined.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Collected Wisdom|Collected Wisdom]].
+Made in the [[Thaumic Infuser]] from [[mcw:Stone Slab|Stone Slab]], [[Zombie Brain]], [[Vis Crystal]], costing 100 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+According to the ItemUpgrades tooltip, Collected Wisdom "Increases mystical capacity or knowledge." This may relate to:
+* [[Thaumic Restorer]]: Possibly increases the amount of vis that can be stored per repaired item
+* Other machines with knowledge-related functions
+
+== Installation ==
+
+Right-click on a compatible machine with the Collected Wisdom in hand to install it.
+
+== Notes ==
+
+The exact implementation of Collected Wisdom in this version is unclear, and its effect may require research or specific game conditions to observe.
+
+[[Category:Items]] [[Category:Thaumcraft]]

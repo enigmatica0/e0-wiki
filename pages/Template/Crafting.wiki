@@ -11,9 +11,9 @@ A 3×3 crafting grid. Columns A–C, rows 1–3 (A1 is top left). Use wiki links
 
 <pre>
 {{Crafting
-|A1=[[Iron Ingot]] |B1=[[Thaumium Ingot]] |C1=
-|A2= |B2=[[Stick]] |C2=
-|A3= |B3=[[Stick]] |C3=
+|A1=[[mcw:Iron Ingot|Iron Ingot]] |B1=[[Thaumium Ingot]] |C1=
+|A2= |B2=[[mcw:Stick|Stick]] |C2=
+|A3= |B3=[[mcw:Stick|Stick]] |C3=
 |Output=Thaumium Pickaxe |Amount=1 |shapeless=
 }}
 </pre>

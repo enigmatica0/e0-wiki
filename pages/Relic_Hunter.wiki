@@ -1,0 +1,28 @@
+{{Infobox
+| type       = Enchantment
+}}
+
+'''Relic Hunter''' is a [[Thaumcraft]] weapon enchantment that increases the chance of rare drops from special mobs.
+
+## Effect ==
+
+When a weapon enchanted with Relic Hunter kills a special mob, it has an increased chance of dropping rare items and loot that would otherwise be uncommon. This is valuable for farming rare materials.
+
+## Levels ==
+
+Relic Hunter has a maximum of 3 levels. Higher levels increase the rarity of items found.
+
+## Enchanting ==
+
+Relic Hunter can be applied to weapons. The enchantment has the following characteristics:
+* Minimum enchanting level for level 1: 15
+* Minimum enchanting level for level 2: 35
+* Minimum enchanting level for level 3: 55
+* Maximum enchanting level: 75
+
+## See also ==
+
+* [[Soulstealer]]
+* [[Enchantments]]
+
+[[Category:Enchantments]]

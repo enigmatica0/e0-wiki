@@ -1,0 +1,56 @@
+{{Infobox
+| type       = Block / Machine
+| id         = 243:0
+| vis        = 4 max (pure + tainted)
+| stack      = Yes (64)
+}}
+
+The '''Vis Conduit''' is a basic transport block for [[Vis]] and [[Taint]]. It carries [[vis]] to and from adjacent [[Vis]] sources and machines.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1=[[mcw:Wooden Planks|Wooden Planks]]
+|B1=[[mcw:Glass Pane|Glass Pane]]
+|C1=[[mcw:Wooden Planks|Wooden Planks]]
+|A2=[[mcw:Glass Pane|Glass Pane]]
+|B2=[[mcw:Redstone|Redstone]]
+|C2=[[mcw:Glass Pane|Glass Pane]]
+|A3=[[mcw:Wooden Planks|Wooden Planks]]
+|B3=[[mcw:Glass Pane|Glass Pane]]
+|C3=[[mcw:Wooden Planks|Wooden Planks]]
+|Output=[[Vis Conduit]]
+|Amount=8
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Vis Conduit stores up to 4 units of vis (pure or tainted, combined) and transmits vis between adjacent blocks that implement the [[Vis#Vis Transfer|IConnection interface]]. It connects on all six sides.
+
+The conduit automatically equalizes vis with connected sources and other conduits based on suction values. Sources with higher suction values draw vis from lower suction sources. Conduits have 0 suction by default.
+
+=== Display ===
+
+The conduit shows a colored fill level in its texture: blue for pure vis, purple for tainted vis. The display updates only when the actual stored amounts change.
+
+=== Mechanics ===
+
+Vis transfer happens per-tick when the conduit has suction greater than zero. The conduit:
+- Accepts 4 units of fill per transfer attempt
+- Attempts to transfer equally, taking half pure and half tainted when available
+- Distributes excess to other connected IConnection blocks if one type runs out
+- Shows display colors that linger until amounts change significantly
+
+Adjacent [[:Category:Machines|Thaumic]] machines can connect in any direction unless their connection rules restrict it (see individual machine pages).
+
+== See also ==
+
+* [[Vis Storage Tank]]
+* [[Vis Pump]]
+* [[Vis Valve]]
+
+[[Category:Blocks]]
+[[Category:Machines]]

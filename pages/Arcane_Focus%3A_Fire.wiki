@@ -1,0 +1,45 @@
+{{Infobox
+| type       = Item / Tool
+| durability = 2000
+| stack      = No (1)
+}}
+
+The '''Arcane Focus: Fire''' is a specialized [[Arcane Focus]] that consumes low-value items to improve mining efficiency. It offers a unique trade-off: provide unwanted items to extend mining duration or reduce focus wear.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Arcane Focus: Fire|Arcane Focus: Fire]].
+Made in the [[Thaumic Infuser]] from [[Arcane Focus]], [[Fiery Crystal]], costing 10 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Place this focus in the top inventory slot of the [[Arcane Bore]]. The bore will mine according to this focus's characteristics. Low-value items placed in the bore's top inventory slot with the focus will be consumed to boost efficiency.
+
+== Specifications ==
+
+* Range: 40 blocks
+* Area: 3×3 (radius 3 perpendicular to mining direction)
+* Delay: 4 ticks between mining attempts (5 blocks per second when powered)
+* Durability: 2000
+
+The focus operates identically to the [[Arcane Focus|generic focus]] in speed and area, but its unique property allows consumption of items for efficiency bonuses.
+
+== Efficiency Mechanic ==
+
+The Fire focus can consume low-value items (such as dirt, stone, or other common blocks' drops) from the top inventory slot to improve mining performance. Items are consumed automatically as the bore mines, reducing the effective damage to the focus or potentially extending mining duration.
+
+Specific items and their efficiency bonuses are determined by the focus's consumption logic.
+
+== Repair ==
+
+This focus can be repaired with [[Vis]] at a cost of 0.05 vis per point of damage.
+
+== See also ==
+
+* [[Arcane Focus]]
+* [[Arcane Bore]]
+
+[[Category:Items]]
+[[Category:Tools]]

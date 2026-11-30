@@ -1,0 +1,1 @@
+<span id="{{{1}}}"></span><noinclude>Adds a link target: <code><nowiki>{{anchor|Name}}</nowiki></code> makes <code><nowiki>[[Page#Name]]</nowiki></code> work.</noinclude>

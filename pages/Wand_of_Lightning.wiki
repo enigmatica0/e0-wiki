@@ -1,0 +1,48 @@
+{{Infobox
+| type       = Weapon
+| durability = 100
+| made       = Infuser
+}}
+
+The '''Wand of Lightning''' is a [[Thaumcraft]] magical wand that fires lightning bolts at targeted entities.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[Enchanted Wood]], costing 75 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+When right-clicked on an entity within 25 blocks, the Wand of Lightning fires a lightning bolt at the target, dealing damage. Each bolt costs 1 durability.
+
+=== Damage ===
+
+The base damage is 5 plus 1 per level of Potency enchantment.
+
+=== Charges ===
+
+The Wand of Lightning has 100 uses before breaking. With Self Repair enchantment, it can be repaired with [[Vis]].
+
+== Enchantments ==
+
+The Wand of Lightning supports the following enchantments:
+* '''Self Repair:''' automatically repairs damage over time using [[Vis]]
+* '''Durability:''' increases maximum uses
+* '''Potency:''' increases lightning damage by 1 per level
+
+== Material properties ==
+
+The wand is crafted from Thaumium materials with:
+* Durability: 100
+* Vis repair cost: 1.0 per point of damage
+
+== See also ==
+
+* [[Wand of Fire]]
+* [[Wand of Reversal]]
+* [[Wand of Bone]]
+* [[Wand of Equal Trade]]
+* [[Wand of Water]]
+
+[[Category:Weapons]] [[Category:Items]] [[Category:Wands]]

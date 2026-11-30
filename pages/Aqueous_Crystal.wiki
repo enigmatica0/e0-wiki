@@ -1,0 +1,27 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+| made       = Vis Crystalizer
+}}
+
+The '''Aqueous Crystal''' is a crafting material containing [[Vis]] aspected toward water. It is grown in a [[Vis Crystalizer]] and used in alchemical recipes.
+
+== Obtaining ==
+
+=== Vis Crystalizer ===
+Aqueous Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory slots in water-aligned biomes. The crystalizer consumes ambient vis to produce crystals over time.
+
+== Usage ==
+
+Aqueous Crystals are consumed in the [[Crucible]] for 25 vis each. They are used as components in recipes requiring water aspect.
+
+== See also ==
+
+* [[Vis Crystal]]
+* [[Vaporous Crystal]]
+* [[Earthen Crystal]]
+* [[Fiery Crystal]]
+* [[Tainted Crystal]]
+* [[Depleted Crystal]]
+
+[[Category:Items]] [[Category:Alchemical components]]

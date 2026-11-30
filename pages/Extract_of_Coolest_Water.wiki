@@ -1,0 +1,30 @@
+{{Infobox
+| type       = Item
+| stack      = Yes
+}}
+
+The '''Extract of Coolest Water''' is a concentrated essence of water used in alchemical recipes.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Made in the [[Thaumic Infuser]] from [[Aqueous Crystal]], [[Shimmerleaf]], [[mcw:Water Bottle|Water Bottle]], costing 250 [[vis]].
+<!-- generated:recipes end -->
+
+Extract of Coolest Water is obtained through extraction processes or extraction magic from water sources.
+
+== Usage ==
+
+Extract of Coolest Water is used as a component in recipes involving water aspection, cooling, and liquid transmutations.
+
+== See also ==
+
+* [[Extract of Purest Magic]]
+* [[Extract of Lightest Air]]
+* [[Extract of Deepest Earth]]
+* [[Extract of Warmest Fire]]
+* [[Extract of Foulest Taint]]
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]]

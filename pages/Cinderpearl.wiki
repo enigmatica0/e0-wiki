@@ -1,0 +1,36 @@
+The '''Cinderpearl''' is a bright, burning plant that generates in hot biomes. It produces Components (Quicksilver) when harvested and emits a bright orange glow.
+
+{{Infobox
+| type       = Block / Item
+| id         = Block 249 (metadata 1), Item 2405 (metadata 1)
+| hardness   = 0.0
+| light      = 10
+| drops      = Components (Quicksilver)
+}}
+
+== Spawning ==
+
+Cinderpearls generate during world generation in fire-aligned biomes and areas with high local [[Vis]] aura. They appear as individual plants.
+
+## Harvesting ==
+
+Cinderpearl blocks drop Components (specifically the Quicksilver variant, type 2) when broken. Shearing them with shears produces the item form without breaking the block.
+
+The block itself has hardness 0 and breaks instantly to any tool or punch.
+
+## Light ==
+
+Cinderpearl emits light level 10 (brighter than torches' level 14 from a distance, but actually slightly lower numerically). The light is bright orange-red, matching the plant's visual theme.
+
+## Appearance ==
+
+Cinderpearls display smoke and flame particles continuously, creating a burning visual effect. The particles indicate the plant's fiery nature.
+
+## Notes ==
+
+Cinderpearls are valuable because they yield Quicksilver directly when broken, making them more useful than purely decorative plants. However, they generate only in specific biome conditions, limiting their availability.
+
+The particle effects are purely visual; Cinderpearls do not spread fire or cause actual burning despite their appearance.
+
+[[Category:Blocks]]
+[[Category:Plants]]

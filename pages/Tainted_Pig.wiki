@@ -1,0 +1,44 @@
+The '''Tainted Pig''' is a corrupted pig that spawns when normal pigs walk on [[Taint]] blocks. It is hostile and attacks players and other creatures.
+
+{{Infobox
+| type       = Mob
+| health     = 20
+| armor      = 1
+| spawn      = When converting vanilla [[mcw:Pig|Pig]] on taint
+| drops      = [[Tainted Artifact|Artifact: Tainted]]
+}}
+
+== Spawning ==
+
+Tainted Pigs do not spawn naturally. They are created only when a vanilla pig walks on a [[Taint]] block and is converted. The chance of conversion depends on local [[Taint]] aura levels.
+
+== Behavior ==
+
+Tainted Pigs are hostile and actively attack:
+* Players (within 16 blocks)
+* Villagers (within 16 blocks)
+* Other animals (within 16 blocks)
+
+They pursue targets with melee attacks and can leap at targets. Tainted Pigs emit purple taint particles every 5 ticks.
+
+Move speed is 0.3 blocks per second (0.4 attack speed).
+
+== Combat ==
+
+Tainted Pigs have 20 health and 1 armor point (0.5 armor damage reduction). They deal 3 damage per melee attack.
+
+They are roughly equivalent in threat level to Tainted Cows.
+
+== Drops ==
+
+* 33% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Fang)
+* 33% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Claw)
+* 2% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Tentacle)
+
+They grant no experience when defeated.
+
+== Notes ==
+
+Tainted Pigs cannot be lured with carrots or befriended like vanilla pigs. Once converted, they remain hostile indefinitely.
+
+[[Category:Mobs]]

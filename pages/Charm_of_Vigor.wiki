@@ -1,0 +1,36 @@
+{{Infobox
+| type       = Charm
+| durability = 100
+| made       = Infuser
+}}
+
+The '''Charm of Vigor''' is a [[Thaumcraft]] charm that restores the wearer's hunger and air while underwater.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Charm of Vigor|Charm of Vigor]].
+Made in the [[Thaumic Infuser]] from [[mcw:Golden Apple|Golden Apple]], [[mcw:Raw Fish|Raw Fish]], costing 75 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Charm of Vigor must be placed in the player's inventory to take effect. While carried, it restores hunger points and allows the player to breathe underwater.
+
+== Material properties ==
+
+The charm has the following properties:
+* Durability: 100
+* Stack size: 1
+* Vis repair cost: 0.5 per point of damage
+
+The Charm of Vigor supports [[Enchantments|Self Repair]] enchantment for automatic repair using [[Vis]].
+
+== See also ==
+
+* [[Charm of Life]]
+* [[Charm of the Dead]]
+* [[Charm of Cleansing]]
+* [[Charm of Souls]]
+
+[[Category:Charms]] [[Category:Items]]
