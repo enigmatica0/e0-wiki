@@ -1,3 +1,4 @@
+name: tc2-wiki
 services:
   mediawiki:
     build: .
