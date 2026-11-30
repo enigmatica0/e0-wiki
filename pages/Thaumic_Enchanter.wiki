@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumic Enchanter''' is a machine that generates random enchantments for items and applies them using [[Vis]] from the [[Aura]].
+The '''Thaumic Enchanter''' is a machine that generates random enchantments for items and applies them using [[Vis]] supplied through [[Vis Conduit|vis conduits]].
 
 == Obtaining ==
 
@@ -45,7 +45,7 @@ Enchantment cost formula: enchantmentLevel × 2 × (enchantmentLevel ÷ 2).
 
 === Enchantment Application ===
 
-The enchanter draws 10 vis per tick from the aura to apply the selected enchantment. When accumulated vis equals the enchantment cost, the enchantment applies and three new options generate.
+The enchanter draws up to 10 vis per tick from connected [[Vis Conduit|vis conduits]] and other vis sources to apply the selected enchantment. When accumulated vis equals the enchantment cost, the enchantment applies and three new options generate.
 
 === Display ===
 
@@ -53,6 +53,6 @@ An animated book rotates to face nearby players within 3 blocks. When no players
 
 == Notes ==
 
-If the aura becomes depleted, enchantment application slows and eventually stops.
+If the connected vis supply runs dry, progress pauses until more vis arrives.
 
 [[Category:Machines]]

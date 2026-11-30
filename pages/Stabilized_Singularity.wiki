@@ -42,6 +42,6 @@ Right-click on a compatible machine with the Stabilized Singularity in hand to i
 
 == Notes ==
 
-Efficiency upgrades reduce the total vis consumed by recipes, making machines more economical in their use of aura resources. The cost reduction applies directly to the recipe cost before vis accumulation begins.
+Efficiency upgrades reduce the total vis consumed by recipes, The cost reduction applies directly to the recipe cost before vis accumulation begins.
 
 [[Category:Items]]

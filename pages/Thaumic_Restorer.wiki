@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumic Restorer''' is a machine that repairs damaged tools and equipment using [[Vis]]. It restores durability to items without requiring material components, drawing energy from the [[Aura]].
+The '''Thaumic Restorer''' is a machine that repairs damaged tools and equipment using [[Vis]]. It restores durability to items without requiring material components, using [[vis]] supplied through [[Vis Conduit|vis conduits]].
 
 == Obtaining ==
 

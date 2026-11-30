@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumic Infuser''' is a machine that infuses items by combining a central item with up to six ingredients and consuming [[Vis]] from the [[Aura]]. It produces a single infused result.
+The '''Thaumic Infuser''' is a machine that infuses items by combining a central item with up to six ingredients and consuming [[Vis]] supplied through [[Vis Conduit|vis conduits]]. It produces a single infused result.
 
 == Obtaining ==
 
@@ -38,7 +38,7 @@ Place ingredients in slots 2–7 and the base item in one of the remaining slots
 
 === Infusion Process ===
 
-The infuser draws vis from the nearby [[Aura]] at the following rates:
+The infuser draws pure vis from [[Vis Conduit|vis conduits]], tanks or other vis sources on any of its six sides (it never takes vis from the [[aura]]), at up to:
 * Base rate: 0.5 vis per tick
 * Boost bonus: +0.05 vis per tick per boost level (up to 10 levels maximum)
 * With [[Quicksilver Core]] upgrade: +0.5 vis per tick
@@ -63,7 +63,7 @@ When a basic [[Vis Crystal]] (metadata 0–4) is consumed as an ingredient, it h
 
 === Boost Levels ===
 
-The infuser detects boost resources in the aura chunk it occupies. Boost levels (0–10) increase vis pull rate by 0.05 per level. Boost levels decay by 1 every 20 ticks if not replenished.
+The infuser can take [[Aura#Boost|boost]] from the [[aura]] of its chunk: while the chunk has boost, the infuser moves 1 point of it into itself periodically, up to 10. Each point raises the draw rate by 0.05 vis per tick; the infuser's boost drops by 1 every 20 ticks when it is not being replenished. While working, the infuser adds 1 [[flux]] to its chunk every 62 ticks.
 
 === Sound ===
 

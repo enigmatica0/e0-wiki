@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumic Duplicator''' is a machine that duplicates items using [[Crucible]] recipes. It scans for a valid result recipe and consumes vis from the [[Aura]] to create duplicate items without consuming ingredient components.
+The '''Thaumic Duplicator''' is a machine that duplicates items using [[Crucible]] recipes. It scans for a valid result recipe and consumes [[vis]] supplied through [[Vis Conduit|vis conduits]] to create duplicate items without consuming ingredient components.
 
 == Obtaining ==
 
@@ -40,7 +40,7 @@ Place one item in slot 9 to duplicate. The duplicator creates 2 copies normally 
 Cobblestone: 2 vis per copy. Other items: smelting_value * 5 vis per copy (or * 4 with efficiency upgrade). Duplicator must have vis available continuously or progress resets.
 
 === Vis consumption ===
-Base rate: 0.5 + 0.05 * boost per tick (+ 0.5 with efficiency upgrade). Boosts (from local aura) cap at 10, drain at 1 per 20 ticks when not accumulating. Cannot proceed while powered by redstone.
+Base rate: 0.5 + 0.05 * boost per tick (+ 0.5 with efficiency upgrade). Boost (taken from the chunk's [[aura]] boost) caps at 10, drain at 1 per 20 ticks when not accumulating. Cannot proceed while powered by redstone.
 
 === Upgrades ===
 One slot accepts:

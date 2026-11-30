@@ -12,11 +12,11 @@ This page lists all functional [[Runic Essence|rune combinations]] for [[Seal|se
 {| class="wikitable"
 ! Rune Combo !! Effect !! Range !! Targets !! Delay
 |-
-| 0, —, — || Boost aura vis regeneration by 1 || Chunk || Aura chunk || 20 ticks
+| 0, —, — || Add 1 to the chunk's [[Aura#Boost|aura boost]] (max. 100) || Chunk || Aura chunk || 20 ticks
 |-
-| 0, 0, — || Boost aura vis regeneration by 1 || Chunk || Aura chunk || 15 ticks
+| 0, 0, — || Add 1 to the chunk's [[Aura#Boost|aura boost]] (max. 100) || Chunk || Aura chunk || 15 ticks
 |-
-| 0, 0, 0 || Boost aura vis regeneration by 1 || Chunk || Aura chunk || 10 ticks
+| 0, 0, 0 || Add 1 to the chunk's [[Aura#Boost|aura boost]] (max. 100) || Chunk || Aura chunk || 10 ticks
 |-
 | 0, 1, 0–5 || Portal entry / exit (linked by rune 2 value) || 1 block || Entities at seal || Continuous while player present
 |-

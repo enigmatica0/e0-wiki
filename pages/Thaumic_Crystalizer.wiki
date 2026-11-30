@@ -31,7 +31,7 @@ Requires the research [[List of research#Thaumic Crystalizer|Thaumic Crystalizer
 
 == Usage ==
 
-The Crystalizer grows [[Crystals|vis crystals]] from [[Depleted Crystal|degraded crystals]] using vis from the local [[Aura]]. One input slot (slot 6) accepts degraded crystals; nine output slots (0-5, type-specific) receive fully grown crystals.
+The Crystalizer grows [[Crystals|vis crystals]] from [[Depleted Crystal|degraded crystals]] using [[vis]] supplied through [[Vis Conduit|vis conduits]]. One input slot (slot 6) accepts degraded crystals; nine output slots (0-5, type-specific) receive fully grown crystals.
 
 === Crystallization ===
 Base crystallization time: 30 ticks (with efficiency upgrade: 25 ticks). Degraded crystals require full time; other crystal types require 2/3 time. Growth consumes: 0.025 + 0.0025 * boost vis per tick (+ 0.025 with efficiency upgrade). Cannot proceed while powered by redstone.

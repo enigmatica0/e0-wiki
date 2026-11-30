@@ -31,28 +31,26 @@ The Arcane Furnace contains 19 inventory slots:
 * Slots 9–17: input (accessible from sides)
 * Slot 18: fuel (accessible from bottom)
 
-Each smelting operation takes 180 ticks (9 seconds) without boost, 100 ticks (5 seconds) with boost. The furnace does not consume fuel items; instead, it draws 0.25 vis per smelting to enable boost.
+The furnace burns ordinary fuel and smelts like a vanilla furnace. [[Vis]] is optional: it stores up to 5 vis, taken from [[Vis Conduit|vis conduits]] or other vis sources on any side, and spends it on the boosts below. It does not take vis from the [[aura]].
 
 === Fuel ===
-Fuel items are optional and consumed for burn time (up to 1600 ticks for coal). When furnace is not actively processing, fuel in slot 18 provides 1600 ticks (coal) or 300 ticks (wood) of burn time. Each fuel burn requires 0.25 vis if present, multiplying burn time by 1.25. Furnace will only burn fuel if there is a crucible above it or items to smelt.
+Fuel goes in slot 18 and burns for its normal burn time (coal 1,600 ticks). Fuel is only burned while there is something to smelt or a crucible above to heat. When a new fuel item is lit and the furnace holds at least (burn time ÷ 1,600) vis, that much vis is used and the fuel burns 25% longer (1 vis for a piece of coal, which then lasts 2,000 ticks).
 
 === Smelting speed ===
-Base cook time: 180 ticks. With 0.25 vis per item: 100 ticks. Each [[Arcane Bellows]] attached reduces cook time:
-* When initiating smelting: multiplied by (0.8 - bellows * 0.05)
-* During smelting: multiplied by (1.0 - bellows * 0.2)
+Each item takes 180 ticks (9 s). If the furnace holds at least 0.25 vis when an item starts, it uses 0.25 vis and the item takes 100 ticks (5 s) instead. Each [[Arcane Bellows]] pointed at the furnace shortens this further: by 10% per bellows for the first item after new fuel is lit, and by 20% per bellows for the following items.
 
 === Duplication ===
-5 + bellows * 7 out of 90 chance per smelt to duplicate with 0.5 vis cost (accumulates per bellows).
+After each item is smelted, there is a (5 + 7 × bellows) in 90 chance to produce a second copy, if the furnace holds at least 0.5 vis; this uses 0.5 vis and adds 2 [[flux]] to the chunk's aura.
 
 === Redstone ===
 Furnace stops working when powered. Does not emit redstone signals.
 
 == Mechanics ==
 
-Randomly selects output slot (0-8) for each smelted item. Only burns fuel when actually smelting or heating a crucible above. Aura flux increases by 2 when duplication occurs.
+Each smelted item goes into a random output slot (0–8).
 
 == Notes ==
 
-Unlike vanilla furnaces, the Arcane Furnace does not require fuel items; it draws energy from the surrounding aura.
+A [[Crucible]] placed on top of a burning Arcane Furnace works faster and more efficiently (see the crucible pages).
 
 [[Category:Machines]] 
