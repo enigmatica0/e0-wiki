@@ -16,7 +16,7 @@ and is logged.
 File layout: title "Foo bar/Baz" in namespace "Template" <-> pages/Template/Foo_bar%2FBaz.wiki
 Lua modules (namespace Module) use the .lua extension.
 
-Config via env: WIKI_API, WIKI_BOT_USER, WIKI_BOT_PASS, SYNC_STATE (json path).
+Config via env: WIKI_API (public https URL: session cookies are Secure), WIKI_BOT_USER, WIKI_BOT_PASS, SYNC_STATE (json path).
 Stdlib only.
 """
 import http.cookiejar
@@ -30,13 +30,12 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 PAGES = REPO / "pages"
-API = os.environ.get("WIKI_API", "http://127.0.0.1:8095/api.php")
+API = os.environ.get("WIKI_API", "https://tc2.wiki.varnaparna.fun/api.php")
 BOT_USER = os.environ["WIKI_BOT_USER"]  # "SyncBot@sync"
 BOT_PASS = os.environ["WIKI_BOT_PASS"]
 STATE = Path(os.environ.get("SYNC_STATE", "/srv/tc2-wiki/sync-state.json"))
 BOT_NAME = BOT_USER.split("@")[0]
-# The API is reached on loopback; MediaWiki still needs the public host name.
-HOST = os.environ.get("WIKI_HOST", "tc2.wiki.varnaparna.fun")
+HOST = urllib.parse.urlsplit(API).hostname
 
 
 def log(*a):
@@ -56,8 +55,6 @@ class Wiki:
             req = urllib.request.Request(API, data=data)
         else:
             req = urllib.request.Request(API + "?" + data.decode())
-        req.add_header("Host", HOST)
-        req.add_header("X-Forwarded-Proto", "https")
         req.add_header("User-Agent", "tc2-wiki-sync/1")
         with self.opener.open(req, timeout=60) as r:
             res = json.load(r)
