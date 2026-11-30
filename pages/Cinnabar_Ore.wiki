@@ -1,6 +1,7 @@
 The '''Cinnabar Ore''' is a naturally generated ore found deep underground. It is the primary source of [[Quicksilver]].
 
 {{Infobox
+| image      = Cinnabar Ore.png
 | type       = Block
 | id         = 246
 | hardness   = 1.5

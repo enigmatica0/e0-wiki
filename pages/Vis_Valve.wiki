@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Vis Valve.png
 | type       = Block / Machine
 | id         = 243:5
 | vis        = 4 max (pure + tainted)
@@ -12,10 +13,10 @@ The '''Vis Valve''' is a [[Vis]] transport block with a simple on/off gate contr
 <!-- generated:recipes begin -->
 === Crafting ===
 {{Crafting
-|A1={{Slot|Vis Conduit}}
+|A1={{Slot|Vis Conduit|icon=Vis Conduit.png}}
 |B1={{Slot|Lever|link=mcw:Lever|icon=MC Lever.png}}
-|C1={{Slot|Vis Conduit}}
-|Output={{Slot|Vis Valve}}
+|C1={{Slot|Vis Conduit|icon=Vis Conduit.png}}
+|Output={{Slot|Vis Valve|icon=Vis Valve.png}}
 }}
 <!-- generated:recipes end -->
 

@@ -1,6 +1,7 @@
 '''Vis Ore''' is a naturally generating ore block containing [[Vis]] or [[Taint]]-aligned [[Crystals]]. Individual ore blocks grow over time when exposed to positive aura.
 
 {{Infobox
+| image      = Vis Ore.png
 | type       = Block (tile entity)
 | id         = 245
 | hardness   = 0.75
@@ -24,7 +25,7 @@
 |A3={{Slot|Vis Crystal|icon=Vis Crystal.png}}
 |B3={{Slot|Vis Crystal|icon=Vis Crystal.png}}
 |C3={{Slot|Vis Crystal|icon=Vis Crystal.png}}
-|Output={{Slot|Vis Ore}}
+|Output={{Slot|Vis Ore|icon=Vis Ore.png}}
 }}
 <!-- generated:recipes end -->
 
@@ -41,7 +42,7 @@
 |A3={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
 |B3={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
 |C3={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
-|Output={{Slot|Aqueous Vis Ore}}
+|Output={{Slot|Aqueous Vis Ore|icon=Aqueous Vis Ore.png}}
 }}
 <!-- generated:recipes Aqueous Vis Ore end -->
 
@@ -58,7 +59,7 @@
 |A3={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
 |B3={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
 |C3={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
-|Output={{Slot|Earthen Vis Ore}}
+|Output={{Slot|Earthen Vis Ore|icon=Earthen Vis Ore.png}}
 }}
 <!-- generated:recipes Earthen Vis Ore end -->
 
@@ -75,7 +76,7 @@
 |A3={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
 |B3={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
 |C3={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
-|Output={{Slot|Fiery Vis Ore}}
+|Output={{Slot|Fiery Vis Ore|icon=Fiery Vis Ore.png}}
 }}
 <!-- generated:recipes Fiery Vis Ore end -->
 
@@ -92,7 +93,7 @@
 |A3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
 |B3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
 |C3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
-|Output={{Slot|Tainted Vis Ore}}
+|Output={{Slot|Tainted Vis Ore|icon=Tainted Vis Ore.png}}
 }}
 <!-- generated:recipes Tainted Vis Ore end -->
 
@@ -109,7 +110,7 @@
 |A3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
 |B3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
 |C3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
-|Output={{Slot|Vaporous Vis Ore}}
+|Output={{Slot|Vaporous Vis Ore|icon=Vaporous Vis Ore.png}}
 }}
 <!-- generated:recipes Vaporous Vis Ore end -->
 

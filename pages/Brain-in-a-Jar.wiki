@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Brain-in-a-Jar.png
 | type = Block
 | id = 243:0
 | stack = 64

@@ -28,7 +28,7 @@ Items not in the table below get a value from their recipe the first time they a
 |-
 | {{Item|Cinderpearl Pod|icon=Cinderpearl Pod.png|size=24px}} || 9
 |-
-| [[Cinnabar Ore]] || 16
+| {{Item|Cinnabar Ore|icon=Cinnabar Ore.png|size=24px}} || 16
 |-
 | {{Item|mcw:Clay|Clay|icon=MC Clay.png|size=24px}} || 1
 |-
@@ -94,7 +94,7 @@ Items not in the table below get a value from their recipe the first time they a
 |-
 | {{Item|mcw:Gravel|Gravel|icon=MC Gravel.png|size=24px}} || 1
 |-
-| [[Greatwood Log]] || 2.5
+| {{Item|Greatwood Log|icon=Greatwood Log.png|size=24px}} || 2.5
 |-
 | {{Item|mcw:Gunpowder|Gunpowder|icon=MC Gunpowder.png|size=24px}} || 10
 |-
@@ -192,7 +192,7 @@ Items not in the table below get a value from their recipe the first time they a
 |-
 | {{Item|mcw:Seeds|Seeds|icon=MC Seeds.png|size=24px}} || 4
 |-
-| [[Silverwood Log]] || 25
+| {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}} || 25
 |-
 | {{Item|mcw:Slimeball|Slimeball|icon=MC Slimeball.png|size=24px}} || 25
 |-
@@ -218,9 +218,9 @@ Items not in the table below get a value from their recipe the first time they a
 |-
 | {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}} || 9
 |-
-| [[Tainted Log]] || 10
+| {{Item|Tainted Log|icon=Tainted Log.png|size=24px}} || 10
 |-
-| [[Tainted Vis Ore]] || 9
+| {{Item|Tainted Vis Ore|icon=Tainted Vis Ore.png|size=24px}} || 9
 |-
 | {{Item|mcw:Tall Grass|Tall Grass|icon=MC Tall Grass.png|size=24px}} || 2
 |-

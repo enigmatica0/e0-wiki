@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Arcane Bellows.png
 | type       = Machine
 | id         = 243:2
 | made       = Crafting table
@@ -18,7 +19,7 @@ The '''Arcane Bellows''' is a small machine that accelerates adjacent machines w
 |C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
 |A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|Output={{Slot|Arcane Bellows}}
+|Output={{Slot|Arcane Bellows|icon=Arcane Bellows.png}}
 }}
 <!-- generated:recipes end -->
 

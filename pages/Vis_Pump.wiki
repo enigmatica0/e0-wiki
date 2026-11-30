@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Vis Pump.png
 | type       = Block / Machine
 | id         = 243:9
 | vis        = 4 max (pure + tainted)
@@ -16,12 +17,12 @@ The '''Vis Pump''' is a directional transport block that actively draws [[Vis]] 
 |B1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
 |C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|B2={{Slot|Vis Conduit}}
+|B2={{Slot|Vis Conduit|icon=Vis Conduit.png}}
 |C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|B3={{Slot|Arcane Bellows}}
+|B3={{Slot|Arcane Bellows|icon=Arcane Bellows.png}}
 |C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|Output={{Slot|Vis Pump}}
+|Output={{Slot|Vis Pump|icon=Vis Pump.png}}
 }}
 <!-- generated:recipes end -->
 

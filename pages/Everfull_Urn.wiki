@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Everfull Urn.png
 | type = Block
 | id = 244:8
 | stack = 64

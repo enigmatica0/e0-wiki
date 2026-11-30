@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Brazier of Souls.png
 | type = Block
 | id = 242:11
 | stack = 64
@@ -25,7 +26,7 @@ Requires the research [[List of research#Brazier of Souls|Brazier of Souls]].
 |B2={{Slot|Extract of Warmest Fire|icon=Extract of Warmest Fire.png}}
 |C2={{Slot|Void Ingot|icon=Void Ingot.png}}
 |B3={{Slot|Void Ingot|icon=Void Ingot.png}}
-|Output={{Slot|Brazier of Souls}}
+|Output={{Slot|Brazier of Souls|icon=Brazier of Souls.png}}
 }}
 <!-- generated:recipes end -->
 

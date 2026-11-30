@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Thaumic Duplicator.png
 | type       = Machine
 | id         = 241:1
 | made       = Crafting table
@@ -20,7 +21,7 @@ Requires the research [[List of research#Thaumic Duplicator|Thaumic Duplicator]]
 |A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
 |B3={{Slot|Animated Piston|icon=Animated Piston.png}}
 |C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|Output={{Slot|Thaumic Duplicator}}
+|Output={{Slot|Thaumic Duplicator|icon=Thaumic Duplicator.png}}
 }}
 <!-- generated:recipes end -->
 

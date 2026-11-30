@@ -1,6 +1,7 @@
 The '''Tainted Ground''' block (also called Taint block) represents corrupted terrain infused with [[Taint]]. It is hard to mine, emits dim light, and converts passive animals that walk on it into hostile [[Taint|tainted]] variants.
 
 {{Infobox
+| image      = Tainted Ground.png
 | type       = Block
 | id         = 250
 | hardness   = 5.0

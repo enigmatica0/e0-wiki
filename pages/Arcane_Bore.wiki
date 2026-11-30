@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Arcane Bore.png
 | type       = Block / Machine
 | id         = 242:7
 | stack      = Yes (64)
@@ -20,7 +21,7 @@ The '''Arcane Bore''' is a mining machine powered by [[Arcane Singularity|arcane
 |A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
 |B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|Output={{Slot|Arcane Bore}}
+|Output={{Slot|Arcane Bore|icon=Arcane Bore.png}}
 }}
 <!-- generated:recipes end -->
 

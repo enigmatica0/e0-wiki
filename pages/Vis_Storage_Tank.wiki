@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Vis Storage Tank.png
 | type       = Block / Machine
 | id         = 243:3
 | vis        = 500 max
@@ -20,7 +21,7 @@ The '''Vis Storage Tank''' is a large-capacity [[Vis]] storage and transport blo
 |A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |B3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
 |C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|Output={{Slot|Vis Storage Tank}}
+|Output={{Slot|Vis Storage Tank|icon=Vis Storage Tank.png}}
 }}
 <!-- generated:recipes end -->
 

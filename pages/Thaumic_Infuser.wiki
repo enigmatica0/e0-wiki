@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Thaumic Infuser.png
 | type       = Machine
 | id         = 244:1
 | made       = Crafting table
@@ -20,7 +21,7 @@ The '''Thaumic Infuser''' is a machine that infuses items by combining a central
 |A3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
 |B3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
 |C3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
-|Output={{Slot|Thaumic Infuser}}
+|Output={{Slot|Thaumic Infuser|icon=Thaumic Infuser.png}}
 }}
 <!-- generated:recipes end -->
 

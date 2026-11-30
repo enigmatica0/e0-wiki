@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Vis Condenser.png
 | type       = Block
 | id         = BlockApparatusMetal:5
 | made       = Crafting table
@@ -14,12 +15,12 @@ The '''Vis Condenser''' is a machine that generates [[Vis]] from ambient [[Aura]
 {{Crafting
 |B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
 |A2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
-|B2={{Slot|Vis Conduit}}
+|B2={{Slot|Vis Conduit|icon=Vis Conduit.png}}
 |C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
 |A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|Output={{Slot|Vis Condenser}}
+|Output={{Slot|Vis Condenser|icon=Vis Condenser.png}}
 }}
 <!-- generated:recipes end -->
 

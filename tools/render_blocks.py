@@ -18,7 +18,8 @@ BOX, entity-model-textured (ModelRenderer.addBox, for TileEntitySpecialRenderer 
   Faces use Minecraft's standard box unwrap starting at texture offset (u, v), box size
   (dx, dy, dz) = to - from.
 
-Optional per box: "shade": false (no face shading, e.g. for glowing parts).
+Optional per box: "shade": false (no face shading, e.g. for glowing parts);
+"tint": "RRGGBB" (colour multiplier, e.g. foliage colour 48B518 for grey leaf textures).
 
 usage: render_blocks.py <thaumcraft zip dir> <models dir> <out dir> [size]
 requires Pillow
@@ -133,7 +134,10 @@ def render(model, size):
                 continue
             pts = [project(p) for p in quad]
             depth = sum(p[2] for p in pts) / 4
-            faces.append((depth, pts, src, SHADE[face] if box.get("shade", True) else 1.0))
+            tint = box.get("tint")
+            rgb = tuple(int(tint[i:i + 2], 16) / 255 for i in (0, 2, 4)) if tint else (1, 1, 1)
+            sh = SHADE[face] if box.get("shade", True) else 1.0
+            faces.append((depth, pts, src, tuple(c * sh for c in rgb)))
     faces.sort(key=lambda x: x[0])
     for _, pts, (tex, rect), shade in faces:
         u1, v1, u2, v2 = rect
@@ -150,9 +154,9 @@ def render(model, size):
             tile = tile.transpose(Image.FLIP_TOP_BOTTOM)
         tw, th = tile.size
         tile = tile.resize((tw * 16, th * 16), Image.NEAREST)
-        if shade != 1.0:
+        if shade != (1, 1, 1):
             r_, g_, b_, a_ = tile.split()
-            r_, g_, b_ = (c.point(lambda q: int(q * shade)) for c in (r_, g_, b_))
+            r_, g_, b_ = (c.point(lambda q, k=k: int(q * k)) for c, k in zip((r_, g_, b_), shade))
             tile = Image.merge("RGBA", (r_, g_, b_, a_))
         W, H = tile.size
         dst = [(S / 2 + p[0] * scale, S / 2 + p[1] * scale) for p in pts]

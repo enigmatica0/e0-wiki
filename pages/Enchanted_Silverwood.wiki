@@ -10,15 +10,15 @@ The '''Enchanted Silverwood''' is a magically-treated wood material used in adva
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, [[Silverwood Log]], costing 25 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, costing 25 [[vis]].
 
-Made in the [[Thaumic Infuser]] from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, [[Silverwood Log]], costing 25 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, costing 25 [[vis]].
 
-Made in the [[Thaumic Infuser]] from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, [[Silverwood Log]], costing 25 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, costing 25 [[vis]].
 
-Made in the [[Thaumic Infuser]] from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, [[Silverwood Log]], costing 25 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, costing 25 [[vis]].
 
-Made in the [[Thaumic Infuser]] from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, [[Silverwood Log]], costing 25 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, costing 25 [[vis]].
 <!-- generated:recipes end -->
 
 Enchanted Silverwood is created by infusing [[Silverwood Log|Silverwood]] wood with magical essence or by extracting it from magical sources.

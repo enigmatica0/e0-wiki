@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Silverwood Log.png
 | type = Block
 | hardness = 2.5
 | tool = Axe

@@ -1,6 +1,7 @@
 The '''Crystals''' item (displayed as individual crystal types in inventory) are the fundamental building blocks of Thaumcraft's arcane system. Crystals hold [[Vis]] energy and are used in crafting and infusion recipes. Each crystal type corresponds to a different element or state: air, water, earth, fire, neutral, taint, or depleted.
 
 {{Infobox
+| image      = Vis Crystal.png
 | type       = Item
 | id         = 2400
 | rarity     = Uncommon

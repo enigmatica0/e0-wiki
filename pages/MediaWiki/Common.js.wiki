@@ -99,9 +99,10 @@
 				g.setAttribute( 'position', new THREE.Float32BufferAttribute( pos, 3 ) );
 				g.setAttribute( 'uv', new THREE.Float32BufferAttribute( uv, 2 ) );
 				var s = box.shade === false ? 1 : SHADE[ face ];
+				var tint = box.tint ? new THREE.Color( '#' + box.tint ) : new THREE.Color( 1, 1, 1 );
 				pending.push( texture( src[ 0 ] ).then( function ( tex ) {
 					var m = new THREE.MeshBasicMaterial( {
-						map: tex, color: new THREE.Color( s, s, s ),
+						map: tex, color: tint.clone().multiplyScalar( s ),
 						transparent: true, alphaTest: 0.1, side: THREE.DoubleSide
 					} );
 					group.add( new THREE.Mesh( g, m ) );

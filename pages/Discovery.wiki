@@ -1,6 +1,7 @@
 The '''Discovery''' is a one-time-use item that unlocks a research project recipe when right-clicked.
 
 {{Infobox
+| image      = Discovery (Lost).png
 | type       = Item
 | id         = 2437
 | stack      = 64

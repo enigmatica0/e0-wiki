@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Thaumium Crucible.png
 | type       = Block
 | id         = BlockApparatusMetal:2
 | made       = Crafting table
@@ -12,7 +13,7 @@ The '''Thaumium Crucible''' is a high-capacity crucible that dissolves items int
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Thaumium Crucible|Thaumium Crucible]].
-Made in the [[Thaumic Infuser]] from [[Crucible of Eyes]], {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}, {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}, costing 50 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}}, {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}, {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}, costing 50 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

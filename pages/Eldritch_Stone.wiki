@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Eldritch Stone.png
 | type = Block
 | id = 244:5
 | hardness = 10.0
@@ -20,7 +21,7 @@ Requires the research [[List of research#Eldritch Stone|Eldritch Stone]].
 |A2={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
 |B2={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
 |shapeless=1
-|Output={{Slot|Eldritch Stone|n=4}}
+|Output={{Slot|Eldritch Stone|icon=Eldritch Stone.png|n=4}}
 }}
 <!-- generated:recipes end -->
 

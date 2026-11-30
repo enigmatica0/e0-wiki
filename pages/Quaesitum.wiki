@@ -1,6 +1,7 @@
 The '''Quaesitum''' is the block in which [[research]] is done. It turns research items into [[Knowledge Fragment|knowledge fragments]] and [[Theory|theories]], and theories into [[Discovery|discoveries]].
 
 {{Infobox
+| image      = Quaesitum.png
 | type       = Machine
 | id         = 244:4
 | hardness   = 2.0
@@ -23,7 +24,7 @@ The '''Quaesitum''' is the block in which [[research]] is done. It turns researc
 |A3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
 |B3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
 |C3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
-|Output={{Slot|Quaesitum}}
+|Output={{Slot|Quaesitum|icon=Quaesitum.png}}
 }}
 <!-- generated:recipes end -->
 

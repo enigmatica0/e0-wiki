@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Vis Conduit.png
 | type       = Block / Machine
 | id         = 243:0
 | vis        = 4 max (pure + tainted)
@@ -21,7 +22,7 @@ The '''Vis Conduit''' is a basic transport block for [[Vis]] and [[Taint]]. It c
 |A3={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png}}
 |B3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
 |C3={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png}}
-|Output={{Slot|Vis Conduit|n=8}}
+|Output={{Slot|Vis Conduit|icon=Vis Conduit.png|n=8}}
 }}
 <!-- generated:recipes end -->
 

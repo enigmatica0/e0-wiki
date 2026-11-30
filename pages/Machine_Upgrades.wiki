@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Quicksilver Core.png
 | type       = Item
 | id         = 2401
 | made       = Various machines

@@ -1,0 +1,673 @@
+{
+ "Vis Ore": {
+  "boxes": [
+   {
+    "from": [
+     3.2,
+     3.2,
+     3.2
+    ],
+    "to": [
+     12.8,
+     12.8,
+     12.8
+    ],
+    "faces": {
+     "down": 193,
+     "up": 193,
+     "north": 193,
+     "south": 193,
+     "west": 193,
+     "east": 193
+    }
+   },
+   {
+    "from": [
+     6,
+     7,
+     6
+    ],
+    "to": [
+     9,
+     20,
+     9
+    ],
+    "texture": "crystal.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     16,
+     0
+    ],
+    "shade": false
+   },
+   {
+    "from": [
+     4,
+     7,
+     10
+    ],
+    "to": [
+     6,
+     14,
+     12
+    ],
+    "texture": "crystal.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     16,
+     0
+    ],
+    "shade": false
+   }
+  ]
+ },
+ "Vaporous Vis Ore": {
+  "boxes": [
+   {
+    "from": [
+     3.2,
+     3.2,
+     3.2
+    ],
+    "to": [
+     12.8,
+     12.8,
+     12.8
+    ],
+    "faces": {
+     "down": 194,
+     "up": 194,
+     "north": 194,
+     "south": 194,
+     "west": 194,
+     "east": 194
+    }
+   },
+   {
+    "from": [
+     6,
+     7,
+     6
+    ],
+    "to": [
+     9,
+     20,
+     9
+    ],
+    "texture": "crystaly.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     16,
+     0
+    ],
+    "shade": false
+   },
+   {
+    "from": [
+     4,
+     7,
+     10
+    ],
+    "to": [
+     6,
+     14,
+     12
+    ],
+    "texture": "crystaly.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     16,
+     0
+    ],
+    "shade": false
+   }
+  ]
+ },
+ "Aqueous Vis Ore": {
+  "boxes": [
+   {
+    "from": [
+     3.2,
+     3.2,
+     3.2
+    ],
+    "to": [
+     12.8,
+     12.8,
+     12.8
+    ],
+    "faces": {
+     "down": 195,
+     "up": 195,
+     "north": 195,
+     "south": 195,
+     "west": 195,
+     "east": 195
+    }
+   },
+   {
+    "from": [
+     6,
+     7,
+     6
+    ],
+    "to": [
+     9,
+     20,
+     9
+    ],
+    "texture": "crystalb.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     16,
+     0
+    ],
+    "shade": false
+   },
+   {
+    "from": [
+     4,
+     7,
+     10
+    ],
+    "to": [
+     6,
+     14,
+     12
+    ],
+    "texture": "crystalb.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     16,
+     0
+    ],
+    "shade": false
+   }
+  ]
+ },
+ "Earthen Vis Ore": {
+  "boxes": [
+   {
+    "from": [
+     3.2,
+     3.2,
+     3.2
+    ],
+    "to": [
+     12.8,
+     12.8,
+     12.8
+    ],
+    "faces": {
+     "down": 196,
+     "up": 196,
+     "north": 196,
+     "south": 196,
+     "west": 196,
+     "east": 196
+    }
+   },
+   {
+    "from": [
+     6,
+     7,
+     6
+    ],
+    "to": [
+     9,
+     20,
+     9
+    ],
+    "texture": "crystalg.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     16,
+     0
+    ],
+    "shade": false
+   },
+   {
+    "from": [
+     4,
+     7,
+     10
+    ],
+    "to": [
+     6,
+     14,
+     12
+    ],
+    "texture": "crystalg.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     16,
+     0
+    ],
+    "shade": false
+   }
+  ]
+ },
+ "Fiery Vis Ore": {
+  "boxes": [
+   {
+    "from": [
+     3.2,
+     3.2,
+     3.2
+    ],
+    "to": [
+     12.8,
+     12.8,
+     12.8
+    ],
+    "faces": {
+     "down": 197,
+     "up": 197,
+     "north": 197,
+     "south": 197,
+     "west": 197,
+     "east": 197
+    }
+   },
+   {
+    "from": [
+     6,
+     7,
+     6
+    ],
+    "to": [
+     9,
+     20,
+     9
+    ],
+    "texture": "crystalr.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     16,
+     0
+    ],
+    "shade": false
+   },
+   {
+    "from": [
+     4,
+     7,
+     10
+    ],
+    "to": [
+     6,
+     14,
+     12
+    ],
+    "texture": "crystalr.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     16,
+     0
+    ],
+    "shade": false
+   }
+  ]
+ },
+ "Tainted Vis Ore": {
+  "boxes": [
+   {
+    "from": [
+     3.2,
+     3.2,
+     3.2
+    ],
+    "to": [
+     12.8,
+     12.8,
+     12.8
+    ],
+    "faces": {
+     "down": 198,
+     "up": 198,
+     "north": 198,
+     "south": 198,
+     "west": 198,
+     "east": 198
+    }
+   },
+   {
+    "from": [
+     6,
+     7,
+     6
+    ],
+    "to": [
+     9,
+     20,
+     9
+    ],
+    "texture": "crystal.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     16,
+     0
+    ],
+    "shade": false
+   },
+   {
+    "from": [
+     4,
+     7,
+     10
+    ],
+    "to": [
+     6,
+     14,
+     12
+    ],
+    "texture": "crystal.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     16,
+     0
+    ],
+    "shade": false
+   }
+  ]
+ },
+ "Cinnabar Ore": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 192,
+     "up": 192,
+     "north": 192,
+     "south": 192,
+     "west": 192,
+     "east": 192
+    }
+   }
+  ]
+ },
+ "Silverwood Log": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 232,
+     "up": 232,
+     "north": 231,
+     "south": 231,
+     "west": 231,
+     "east": 231
+    }
+   }
+  ]
+ },
+ "Tainted Log": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 236,
+     "up": 236,
+     "north": 233,
+     "south": 233,
+     "west": 233,
+     "east": 233
+    }
+   }
+  ]
+ },
+ "Greatwood Log": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 237,
+     "up": 237,
+     "north": 224,
+     "south": 224,
+     "west": 224,
+     "east": 224
+    }
+   }
+  ]
+ },
+ "Petrified Log": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 239,
+     "up": 239,
+     "north": 238,
+     "south": 238,
+     "west": 238,
+     "east": 238
+    }
+   }
+  ]
+ },
+ "Greatwood Leaves": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 208,
+     "up": 208,
+     "north": 208,
+     "south": 208,
+     "west": 208,
+     "east": 208
+    },
+    "tint": "48B518"
+   }
+  ]
+ },
+ "Silverwood Leaves": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 210,
+     "up": 210,
+     "north": 210,
+     "south": 210,
+     "west": 210,
+     "east": 210
+    }
+   }
+  ]
+ },
+ "Tainted Leaves": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 212,
+     "up": 212,
+     "north": 212,
+     "south": 212,
+     "west": 212,
+     "east": 212
+    }
+   }
+  ]
+ },
+ "Intact Taintspore Pod": {
+  "boxes": [
+   {
+    "from": [
+     5,
+     0,
+     5
+    ],
+    "to": [
+     11,
+     2,
+     11
+    ],
+    "texture": "taintseed.png",
+    "texsize": [
+     128,
+     64
+    ],
+    "uv": [
+     0,
+     39
+    ]
+   },
+   {
+    "from": [
+     2,
+     2,
+     2
+    ],
+    "to": [
+     14,
+     14,
+     14
+    ],
+    "texture": "taintseed.png",
+    "texsize": [
+     128,
+     64
+    ],
+    "uv": [
+     0,
+     39
+    ]
+   }
+  ]
+ },
+ "Tainted Ground": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 204,
+     "up": 204,
+     "north": 204,
+     "south": 204,
+     "west": 204,
+     "east": 204
+    }
+   }
+  ]
+ }
+}

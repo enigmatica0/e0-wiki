@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Thaumic Generator.png
 | type       = Block
 | id         = BlockApparatusMetal:5
 | made       = Crafting table
@@ -21,7 +22,7 @@ Requires the research [[List of research#Thaumic Generator|Thaumic Generator]].
 |A3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
 |B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |C3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
-|Output={{Slot|Thaumic Generator}}
+|Output={{Slot|Thaumic Generator|icon=Thaumic Generator.png}}
 }}
 <!-- generated:recipes end -->
 

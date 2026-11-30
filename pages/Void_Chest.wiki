@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Void Chest.png
 | type = Block
 | id = 242:0
 | stack = 64
@@ -26,7 +27,7 @@ Requires the research [[List of research#Void Chest|Void Chest]].
 |A3={{Slot|Void Ingot|icon=Void Ingot.png}}
 |B3={{Slot|Void Ingot|icon=Void Ingot.png}}
 |C3={{Slot|Void Ingot|icon=Void Ingot.png}}
-|Output={{Slot|Void Chest}}
+|Output={{Slot|Void Chest|icon=Void Chest.png}}
 }}
 <!-- generated:recipes end -->
 

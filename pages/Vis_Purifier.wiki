@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Vis Purifier.png
 | type       = Block / Machine
 | id         = 243:6
 | vis        = 4 max (pure + tainted)
@@ -16,13 +17,13 @@ Requires the research [[List of research#Vis Purifier|Vis Purifier]].
 |A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
 |B1={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png}}
 |C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|A2={{Slot|Silverwood Log}}
+|A2={{Slot|Silverwood Log|icon=Silverwood Log.png}}
 |B2={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png}}
-|C2={{Slot|Silverwood Log}}
+|C2={{Slot|Silverwood Log|icon=Silverwood Log.png}}
 |A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
 |B3={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png}}
 |C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|Output={{Slot|Vis Purifier}}
+|Output={{Slot|Vis Purifier|icon=Vis Purifier.png}}
 }}
 <!-- generated:recipes end -->
 

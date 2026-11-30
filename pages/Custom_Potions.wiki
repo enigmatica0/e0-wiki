@@ -26,7 +26,7 @@ Made in the [[Thaumic Infuser]] from {{Item|mcw:Glass Bottle|Glass Bottle|icon=M
 === Potion of Purity ===
 ==== Infusion ====
 Requires the research [[List of research#Potion of Purity|Potion of Purity]].
-Made in the [[Thaumic Infuser]] from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, [[Silverwood Leaves]], costing 25 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Silverwood Leaves|icon=Silverwood Leaves.png|size=24px}}, costing 25 [[vis]].
 <!-- generated:recipes Potion of Purity end -->
 
 <!-- generated:recipes Concentrated Taint begin -->

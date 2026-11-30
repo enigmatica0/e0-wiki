@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Silverwood Leaves.png
 | type = Block
 | hardness = 0.2
 | light = 10

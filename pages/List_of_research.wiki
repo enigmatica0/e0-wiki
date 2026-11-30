@@ -9,9 +9,9 @@ Every research entry in Thaumcraft 2.1.6d. Research is started from a [[Theory]]
 |-
 | {{anchor|Goggles of Revealing}}[[Goggles of Revealing]] || Lost || Moderate || Crafting recipe || — || {{Item|mcw:Eye of Ender|Eye of Ender|icon=MC Eye of Ender.png|size=24px}}
 |-
-| {{anchor|Crucible of Eyes}}[[Crucible of Eyes]] || Lost || Moderate || Infusion (25 vis) || — || [[Crucible]]
+| {{anchor|Crucible of Eyes}}[[Crucible of Eyes]] || Lost || Moderate || Infusion (25 vis) || — || {{Item|Crucible|icon=Crucible.png|size=24px}}
 |-
-| {{anchor|Thaumium Crucible}}[[Thaumium Crucible]] || Lost || Hard || Infusion (50 vis) || Crucible of Eyes || [[Crucible of Eyes]]
+| {{anchor|Thaumium Crucible}}[[Thaumium Crucible]] || Lost || Hard || Infusion (50 vis) || Crucible of Eyes || {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}}
 |-
 | {{anchor|Crucible of Souls}}[[Crucible of Souls]] || Forbidden || Tricky || Dark infusion (50 vis) || Dark Infuser || {{Item|Inhuman Skull|icon=Inhuman Skull.png|size=24px}}, {{Item|Darkened Crystal Eye|icon=Darkened Crystal Eye.png|size=24px}}, {{Item|Tome of Forbidden Knowledge|icon=Tome of Forbidden Knowledge.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}, {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}
 |-
@@ -39,11 +39,11 @@ Every research entry in Thaumcraft 2.1.6d. Research is started from a [[Theory]]
 |-
 | {{anchor|Brain-in-a-Jar}}[[Brain-in-a-Jar]] (restricted) || Forbidden || Hard || Dark infusion (24 vis) || Dark Infuser || {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}
 |-
-| {{anchor|Vis Purifier}}[[Vis Purifier]] || Tainted || Tortuous || Crafting recipe || — || [[Silverwood Log]], [[Tainted Log]], [[Vis Filter]]
+| {{anchor|Vis Purifier}}[[Vis Purifier]] || Tainted || Tortuous || Crafting recipe || — || {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, {{Item|Tainted Log|icon=Tainted Log.png|size=24px}}, {{Item|Vis Filter|icon=Vis Filter.png|size=24px}}
 |-
-| {{anchor|Totem of Dawn}}[[Totem of Dawn]] || Tainted || Hard || Infusion (50 vis) || — || [[Silverwood Log]]
+| {{anchor|Totem of Dawn}}[[Totem of Dawn]] || Tainted || Hard || Infusion (50 vis) || — || {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}
 |-
-| {{anchor|Totem of Dusk}}[[Totem of Dusk]] || Tainted || Hard || Dark infusion (50 vis) || Dark Infuser || [[Tainted Log]]
+| {{anchor|Totem of Dusk}}[[Totem of Dusk]] || Tainted || Hard || Dark infusion (50 vis) || Dark Infuser || {{Item|Tainted Log|icon=Tainted Log.png|size=24px}}
 |-
 | {{anchor|Traveling Trunk}}[[Traveling Trunk]] || Lost || Moderate || Crafting recipe || — || {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}
 |-
@@ -53,7 +53,7 @@ Every research entry in Thaumcraft 2.1.6d. Research is started from a [[Theory]]
 |-
 | {{anchor|Thaumic Crystalizer}}[[Thaumic Crystalizer]] || Lost || Hard || Crafting recipe || — || {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|Depleted Crystal|icon=Depleted Crystal.png|size=24px}}
 |-
-| {{anchor|Void Chest}}[[Void Chest]] || Eldritch || Hard || Crafting recipe || — || [[Void Chest]]
+| {{anchor|Void Chest}}[[Void Chest]] || Eldritch || Hard || Crafting recipe || — || {{Item|Void Chest|icon=Void Chest.png|size=24px}}
 |-
 | {{anchor|Crystalline Bell}}[[Crystalline Bell]] (restricted) || Lost || Tricky || Infusion (150 vis) || — || {{Item|Arcane Tinkering Tool|icon=Arcane Tinkering Tool.png|size=24px}}, {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|Depleted Crystal|icon=Depleted Crystal.png|size=24px}}
 |-
@@ -69,7 +69,7 @@ Every research entry in Thaumcraft 2.1.6d. Research is started from a [[Theory]]
 |-
 | {{anchor|Wand of Reversal}}[[Wand of Reversal]] || Lost || Tricky || Infusion (50 vis) || — || —
 |-
-| {{anchor|Void Interface}}[[Void Interface]] || Eldritch || Tortuous || Crafting recipe || — || [[Void Interface]]
+| {{anchor|Void Interface}}[[Void Interface]] || Eldritch || Tortuous || Crafting recipe || — || {{Item|Void Interface|icon=Void Interface.png|size=24px}}
 |-
 | {{anchor|Void Ingot}}[[Void Ingot]] || Eldritch || Moderate || Dark infusion (25 vis) || Dark Infuser || {{Item|Void Crusher|icon=Void Crusher.png|size=24px}}, {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}, {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}, {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}, {{Item|Shard of strange metal|icon=Shard of strange metal.png|size=24px}}
 |-
@@ -87,7 +87,7 @@ Every research entry in Thaumcraft 2.1.6d. Research is started from a [[Theory]]
 |-
 | {{anchor|Concentrated Vis}}[[Concentrated Vis]] || Lost || Moderate || Infusion (140 vis) || — || —
 |-
-| {{anchor|Advanced Vis Valve}}[[Advanced Vis Valve]] || Tainted || Hard || Crafting recipe || — || [[Vis Valve]]
+| {{anchor|Advanced Vis Valve}}[[Advanced Vis Valve]] || Tainted || Hard || Crafting recipe || — || {{Item|Vis Valve|icon=Vis Valve.png|size=24px}}
 |-
 | {{anchor|Eldritch Mechanism}}[[Eldritch Mechanism]] || Eldritch || Hard || Crafting recipe || Void Ingot || {{Item|Void Crusher|icon=Void Crusher.png|size=24px}}, {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}
 |-
@@ -107,7 +107,7 @@ Every research entry in Thaumcraft 2.1.6d. Research is started from a [[Theory]]
 |-
 | {{anchor|Shovel of Renewal}}[[Shovel of Renewal]] || Lost || Hard || Crafting recipe || — || —
 |-
-| {{anchor|Thaumium Reinforced Tank}}[[Thaumium Reinforced Tank]] || Tainted || Moderate || Infusion (75 vis) || — || [[Vis Storage Tank]]
+| {{anchor|Thaumium Reinforced Tank}}[[Thaumium Reinforced Tank]] || Tainted || Moderate || Infusion (75 vis) || — || {{Item|Vis Storage Tank|icon=Vis Storage Tank.png|size=24px}}
 |-
 | {{anchor|Mask of Cruelty}}[[Mask of Cruelty]] || Forbidden || Tricky || Crafting recipe || Totem of Dusk || —
 |-
@@ -192,9 +192,9 @@ Any other item that can be melted in a [[Crucible]] has a research value of the 
 |-
 | {{Item|Cracked Wisp Shell|icon=Cracked Wisp Shell.png|size=24px}} || 10 || Forbidden || —
 |-
-| [[Crucible]] || 7 || Lost || Crucible of Eyes
+| {{Item|Crucible|icon=Crucible.png|size=24px}} || 7 || Lost || Crucible of Eyes
 |-
-| [[Crucible of Eyes]] || 12 || Lost || Thaumium Crucible
+| {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}} || 12 || Lost || Thaumium Crucible
 |-
 | {{Item|Darkened Crystal Eye|icon=Darkened Crystal Eye.png|size=24px}} || 20 || Forbidden || Crucible of Souls, Charm of the Dead
 |-
@@ -274,7 +274,7 @@ Any other item that can be melted in a [[Crucible]] has a research value of the 
 |-
 | {{Item|Shard of strange metal|icon=Shard of strange metal.png|size=24px}} || 10 || Eldritch || Void Ingot
 |-
-| [[Silverwood Log]] || from vis value || Lost || Vis Purifier, Totem of Dawn
+| {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}} || from vis value || Lost || Vis Purifier, Totem of Dawn
 |-
 | {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || 8 || random || —
 |-
@@ -290,11 +290,11 @@ Any other item that can be melted in a [[Crucible]] has a research value of the 
 |-
 | {{Item|Tainted Fruit|icon=Tainted Fruit.png|size=24px}} || 20 || Tainted || —
 |-
-| [[Tainted Leaves]] || 2 || Tainted || —
+| {{Item|Tainted Leaves|icon=Tainted Leaves.png|size=24px}} || 2 || Tainted || —
 |-
-| [[Tainted Log]] || from vis value || Tainted || Vis Purifier, Totem of Dusk
+| {{Item|Tainted Log|icon=Tainted Log.png|size=24px}} || from vis value || Tainted || Vis Purifier, Totem of Dusk
 |-
-| [[Tainted Log]] || 3 || Tainted || —
+| {{Item|Tainted Log|icon=Tainted Log.png|size=24px}} || 3 || Tainted || —
 |-
 | {{Item|Tainted Organ|icon=Tainted Organ.png|size=24px}} || 10 || Tainted || —
 |-
@@ -308,13 +308,13 @@ Any other item that can be melted in a [[Crucible]] has a research value of the 
 |-
 | {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}} || from vis value || Lost || Thaumic Crystalizer, Crystalline Bell
 |-
-| [[Vis Filter]] || 5 || Tainted || Vis Purifier
+| {{Item|Vis Filter|icon=Vis Filter.png|size=24px}} || 5 || Tainted || Vis Purifier
 |-
-| [[Vis Storage Tank]] || 4 || Tainted || Thaumium Reinforced Tank
+| {{Item|Vis Storage Tank|icon=Vis Storage Tank.png|size=24px}} || 4 || Tainted || Thaumium Reinforced Tank
 |-
-| [[Vis Valve]] || 15 || Tainted || Advanced Vis Valve
+| {{Item|Vis Valve|icon=Vis Valve.png|size=24px}} || 15 || Tainted || Advanced Vis Valve
 |-
-| [[Void Chest]] || 25 || Eldritch || Void Chest
+| {{Item|Void Chest|icon=Void Chest.png|size=24px}} || 25 || Eldritch || Void Chest
 |-
 | {{Item|Void Crusher|icon=Void Crusher.png|size=24px}} || 15 || Eldritch || Void Crusher, Void Ingot, Eldritch Mechanism
 |-
@@ -322,7 +322,7 @@ Any other item that can be melted in a [[Crucible]] has a research value of the 
 |-
 | {{Item|Void Ingot|icon=Void Ingot.png|size=24px}} || from vis value || Eldritch || Void Cutter, Void Crusher, Void Ingot, Darkness Generator
 |-
-| [[Void Interface]] || 25 || Eldritch || Void Interface
+| {{Item|Void Interface|icon=Void Interface.png|size=24px}} || 25 || Eldritch || Void Interface
 |-
 | {{Item|Worn Statuette|icon=Worn Statuette.png|size=24px}} || 20 || Lost || —
 |-

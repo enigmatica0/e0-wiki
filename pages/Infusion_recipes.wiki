@@ -15,7 +15,7 @@
 |-
 | {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}} || 10 || Arcane Focus: Water
 |-
-| [[Arcane Furnace]] || [[Thaumic Infuser]] || {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Furnace|Furnace|icon=MC Furnace.png|size=24px}}, {{Item|mcw:Block of Iron|Block of Iron|icon=MC Block of Iron.png|size=24px}} || 20 || —
+| {{Item|Arcane Furnace|icon=Arcane Furnace.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Furnace|Furnace|icon=MC Furnace.png|size=24px}}, {{Item|mcw:Block of Iron|Block of Iron|icon=MC Block of Iron.png|size=24px}} || 20 || —
 |-
 | {{Item|Arcane Seal|icon=Arcane Seal.png|size=24px}} || [[Thaumic Infuser]] || {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}} || 25 || —
 |-
@@ -25,7 +25,7 @@
 |-
 | {{Item|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}}, {{Item|mcw:Blaze Powder|Blaze Powder|icon=MC Blaze Powder.png|size=24px}} || 100 || Boots of the Meteor
 |-
-| [[Brain-in-a-Jar]] || [[Dark Infuser]] || {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || 24 || Brain-in-a-Jar
+| {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}} || [[Dark Infuser]] || {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || 24 || Brain-in-a-Jar
 |-
 | {{Item|Charm of Cleansing|icon=Charm of Cleansing.png|size=24px}} || [[Thaumic Infuser]] || {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, {{Item|Cinderpearl Pod|icon=Cinderpearl Pod.png|size=24px}} || 100 || Charm of Cleansing
 |-
@@ -47,9 +47,9 @@
 |-
 | {{Item|Contained Emptiness|icon=Contained Emptiness.png|size=24px}} || [[Thaumic Infuser]] || {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|Portable Hole|icon=Portable Hole.png|size=24px}}, {{Item|Depleted Crystal|icon=Depleted Crystal.png|size=24px}} || 75 || Contained Emptiness
 |-
-| [[Crucible of Eyes]] || [[Thaumic Infuser]] || [[Crucible]], {{Item|mcw:Spider Eye|Spider Eye|icon=MC Spider Eye.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}} || 25 || Crucible of Eyes
+| {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Crucible|icon=Crucible.png|size=24px}}, {{Item|mcw:Spider Eye|Spider Eye|icon=MC Spider Eye.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}} || 25 || Crucible of Eyes
 |-
-| [[Crucible of Souls]] || [[Dark Infuser]] || [[Crucible]], {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}, {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || 50 || Crucible of Souls
+| {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}} || [[Dark Infuser]] || {{Item|Crucible|icon=Crucible.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}, {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || 50 || Crucible of Souls
 |-
 | {{Item|Crystalline Bell|icon=Crystalline Bell.png|size=24px}} || [[Thaumic Infuser]] || {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Diamond|Diamond|icon=MC Diamond.png|size=24px}} || 150 || Crystalline Bell
 |-
@@ -71,37 +71,37 @@
 |-
 | {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any) || 25 || —
 |-
-| {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, [[Silverwood Log]] || 25 || —
+| {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}} || 25 || —
 |-
-| {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, [[Silverwood Log]] || 25 || —
+| {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}} || 25 || —
 |-
-| {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, [[Silverwood Log]] || 25 || —
+| {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}} || 25 || —
 |-
-| {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, [[Silverwood Log]] || 25 || —
+| {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}} || 25 || —
 |-
-| {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, [[Silverwood Log]] || 25 || —
+| {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}} || 25 || —
 |-
 | {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×4 || [[Thaumic Infuser]] || {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}} || 15 || —
 |-
-| {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×5 || [[Thaumic Infuser]] || {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, [[Greatwood Log]] || 15 || —
+| {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×5 || [[Thaumic Infuser]] || {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|Greatwood Log|icon=Greatwood Log.png|size=24px}} || 15 || —
 |-
 | {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×4 || [[Thaumic Infuser]] || {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}} || 15 || —
 |-
-| {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×5 || [[Thaumic Infuser]] || {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, [[Greatwood Log]] || 15 || —
+| {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×5 || [[Thaumic Infuser]] || {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Greatwood Log|icon=Greatwood Log.png|size=24px}} || 15 || —
 |-
 | {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×4 || [[Thaumic Infuser]] || {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}} || 15 || —
 |-
-| {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×5 || [[Thaumic Infuser]] || {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, [[Greatwood Log]] || 15 || —
+| {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×5 || [[Thaumic Infuser]] || {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Greatwood Log|icon=Greatwood Log.png|size=24px}} || 15 || —
 |-
 | {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×4 || [[Thaumic Infuser]] || {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}} || 15 || —
 |-
-| {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×5 || [[Thaumic Infuser]] || {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, [[Greatwood Log]] || 15 || —
+| {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×5 || [[Thaumic Infuser]] || {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Greatwood Log|icon=Greatwood Log.png|size=24px}} || 15 || —
 |-
 | {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×4 || [[Thaumic Infuser]] || {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}} || 15 || —
 |-
-| {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×5 || [[Thaumic Infuser]] || {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, [[Greatwood Log]] || 15 || —
+| {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} ×5 || [[Thaumic Infuser]] || {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Greatwood Log|icon=Greatwood Log.png|size=24px}} || 15 || —
 |-
-| [[Everfull Urn]] || [[Thaumic Infuser]] || {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Water Bucket|Water Bucket|icon=MC Water Bucket.png|size=24px}}, {{Item|mcw:Water Bucket|Water Bucket|icon=MC Water Bucket.png|size=24px}}, {{Item|mcw:Brick|Brick|icon=MC Brick.png|size=24px}}, {{Item|mcw:Brick|Brick|icon=MC Brick.png|size=24px}}, {{Item|mcw:Brick|Brick|icon=MC Brick.png|size=24px}} || 25 || Everfull Urn
+| {{Item|Everfull Urn|icon=Everfull Urn.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Water Bucket|Water Bucket|icon=MC Water Bucket.png|size=24px}}, {{Item|mcw:Water Bucket|Water Bucket|icon=MC Water Bucket.png|size=24px}}, {{Item|mcw:Brick|Brick|icon=MC Brick.png|size=24px}}, {{Item|mcw:Brick|Brick|icon=MC Brick.png|size=24px}}, {{Item|mcw:Brick|Brick|icon=MC Brick.png|size=24px}} || 25 || Everfull Urn
 |-
 | {{Item|Extract of Coolest Water|icon=Extract of Coolest Water.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}} || 250 || —
 |-
@@ -121,11 +121,11 @@
 |-
 | {{Item|Nitor|icon=Nitor.png|size=24px}} || [[Thaumic Infuser]] || {{Item|mcw:Glowstone Dust|Glowstone Dust|icon=MC Glowstone Dust.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}} || 10 || —
 |-
-| [[Occultic Enchanter]] || [[Thaumic Infuser]] || [[Thaumic Enchanter]], [[Brain-in-a-Jar]], {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}} || 200 || Occultic Enchanter
+| {{Item|Occultic Enchanter|icon=Occultic Enchanter.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}}, {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}} || 200 || Occultic Enchanter
 |-
 | {{Item|Portable Hole|icon=Portable Hole.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}, {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}}, {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}} || 50 || —
 |-
-| {{Item|Potion of Purity|icon=Potion of Purity.png|size=24px}} || [[Thaumic Infuser]] || {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, [[Silverwood Leaves]] || 25 || Potion of Purity
+| {{Item|Potion of Purity|icon=Potion of Purity.png|size=24px}} || [[Thaumic Infuser]] || {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Silverwood Leaves|icon=Silverwood Leaves.png|size=24px}} || 25 || Potion of Purity
 |-
 | {{Item|Quicksilver Core|icon=Quicksilver Core.png|size=24px}} || [[Thaumic Infuser]] || {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|Quicksilver|icon=Quicksilver.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}} || 50 || Quicksilver Core
 |-
@@ -149,9 +149,9 @@
 |-
 | {{Item|Taint Detector|icon=Taint Detector.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Compass|Compass|icon=MC Compass.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}} || 50 || —
 |-
-| [[Thaumic Enchanter]] || [[Thaumic Infuser]] || {{Item|mcw:Enchantment Table|Enchantment Table|icon=MC Enchantment Table.png|size=24px}}, [[Vis Conduit]], {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}} || 20 || Thaumic Enchanter
+| {{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}} || [[Thaumic Infuser]] || {{Item|mcw:Enchantment Table|Enchantment Table|icon=MC Enchantment Table.png|size=24px}}, {{Item|Vis Conduit|icon=Vis Conduit.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}} || 20 || Thaumic Enchanter
 |-
-| [[Thaumium Crucible]] || [[Thaumic Infuser]] || [[Crucible of Eyes]], {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}, {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}} || 50 || Thaumium Crucible
+| {{Item|Thaumium Crucible|icon=Thaumium Crucible.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}}, {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}, {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}} || 50 || Thaumium Crucible
 |-
 | {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}} || 5 || —
 |-
@@ -163,13 +163,13 @@
 |-
 | {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}} || 5 || —
 |-
-| [[Thaumium Reinforced Tank]] || [[Thaumic Infuser]] || [[Vis Storage Tank]], {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}} || 75 || Thaumium Reinforced Tank
+| {{Item|Thaumium Reinforced Tank|icon=Thaumium Reinforced Tank.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Vis Storage Tank|icon=Vis Storage Tank.png|size=24px}}, {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}} || 75 || Thaumium Reinforced Tank
 |-
 | {{Item|Thaumometer|icon=Thaumometer.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Vis Detector|icon=Vis Detector.png|size=24px}}, {{Item|Taint Detector|icon=Taint Detector.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}} || 50 || —
 |-
-| [[Totem of Dawn]] || [[Thaumic Infuser]] || {{Item|Nitor|icon=Nitor.png|size=24px}}, [[Silverwood Log]], {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}} || 50 || Totem of Dawn
+| {{Item|Totem of Dawn|icon=Totem of Dawn.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Nitor|icon=Nitor.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}} || 50 || Totem of Dawn
 |-
-| [[Totem of Dusk]] || [[Dark Infuser]] || {{Item|Alumentum|icon=Alumentum.png|size=24px}}, [[Tainted Log]], {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}} || 50 || Totem of Dusk
+| {{Item|Totem of Dusk|icon=Totem of Dusk.png|size=24px}} || [[Dark Infuser]] || {{Item|Alumentum|icon=Alumentum.png|size=24px}}, {{Item|Tainted Log|icon=Tainted Log.png|size=24px}}, {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}} || 50 || Totem of Dusk
 |-
 | {{Item|Vis Detector|icon=Vis Detector.png|size=24px}} || [[Thaumic Infuser]] || {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Compass|Compass|icon=MC Compass.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}} || 50 || —
 |-

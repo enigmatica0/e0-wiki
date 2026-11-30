@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Crucible of Eyes.png
 | type       = Block
 | id         = BlockApparatusMetal:1
 | made       = Crafting table
@@ -12,7 +13,7 @@ The '''Crucible (Tier 2)''' is an improved crucible that dissolves [[:Category:I
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Crucible of Eyes|Crucible of Eyes]].
-Made in the [[Thaumic Infuser]] from [[Crucible]], {{Item|mcw:Spider Eye|Spider Eye|icon=MC Spider Eye.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, costing 25 [[vis]].
+Made in the [[Thaumic Infuser]] from {{Item|Crucible|icon=Crucible.png|size=24px}}, {{Item|mcw:Spider Eye|Spider Eye|icon=MC Spider Eye.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, costing 25 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

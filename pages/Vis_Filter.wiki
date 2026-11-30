@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Vis Filter.png
 | type       = Block / Machine
 | id         = 243:1
 | vis        = 4 max (pure + tainted)
@@ -15,13 +16,13 @@ The '''Vis Filter''' is a [[Vis]] transport block that actively draws [[Taint]] 
 |A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |B1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
 |C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|A2={{Slot|Vis Conduit}}
+|A2={{Slot|Vis Conduit|icon=Vis Conduit.png}}
 |B2={{Slot|Alumentum|icon=Alumentum.png}}
-|C2={{Slot|Vis Conduit}}
+|C2={{Slot|Vis Conduit|icon=Vis Conduit.png}}
 |A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
 |C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|Output={{Slot|Vis Filter}}
+|Output={{Slot|Vis Filter|icon=Vis Filter.png}}
 }}
 <!-- generated:recipes end -->
 

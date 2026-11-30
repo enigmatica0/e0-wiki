@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Thaumic Crystalizer.png
 | type       = Block
 | id         = BlockApparatusMetal:6
 | made       = Crafting table
@@ -21,7 +22,7 @@ Requires the research [[List of research#Thaumic Crystalizer|Thaumic Crystalizer
 |A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
 |B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
 |C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|Output={{Slot|Thaumic Crystalizer}}
+|Output={{Slot|Thaumic Crystalizer|icon=Thaumic Crystalizer.png}}
 }}
 <!-- generated:recipes end -->
 

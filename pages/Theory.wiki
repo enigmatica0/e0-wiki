@@ -1,6 +1,7 @@
 The '''Theory''' is an incomplete research item used in the [[Quaesitum]]. Each Theory represents a single research project and progresses through five stages before converting to a [[Discovery]].
 
 {{Infobox
+| image      = Theory (Lost).png
 | type       = Item
 | id         = 2436
 | stack      = 1

@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Advanced Vis Valve.png
 | type       = Block / Machine
 | id         = 243:8
 | vis        = 4 max (pure + tainted)
@@ -15,10 +16,10 @@ Requires the research [[List of research#Advanced Vis Valve|Advanced Vis Valve]]
 {{Crafting
 |B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
 |A2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|B2={{Slot|Vis Valve}}
+|B2={{Slot|Vis Valve|icon=Vis Valve.png}}
 |C2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
 |B3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
-|Output={{Slot|Advanced Vis Valve}}
+|Output={{Slot|Advanced Vis Valve|icon=Advanced Vis Valve.png}}
 }}
 <!-- generated:recipes end -->
 

@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Dark Infuser.png
 | type       = Machine
 | id         = 244:2
 | made       = Crafting table
@@ -21,7 +22,7 @@ Requires the research [[List of research#Dark Infuser|Dark Infuser]].
 |A3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
 |B3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
 |C3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
-|Output={{Slot|Dark Infuser}}
+|Output={{Slot|Dark Infuser|icon=Dark Infuser.png}}
 }}
 <!-- generated:recipes end -->
 
