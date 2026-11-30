@@ -1,6 +1,6 @@
 # tc2-wiki
 
-Source of [tc2.wiki.varnaparna.fun](https://tc2.wiki.varnaparna.fun), the Thaumcraft 2 (2.1.6d, MC 1.2.5) wiki for the Enigmatica Zero modpack.
+Source of [tc2.wiki.varnaparna.fun](https://tc2.wiki.varnaparna.fun), a wiki for Thaumcraft 2 (2.1.6d, Minecraft 1.2.5).
 
 ## Two-way sync
 

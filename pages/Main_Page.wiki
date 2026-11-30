@@ -1,6 +1,6 @@
-'''Welcome to the Thaumcraft 2 Wiki''' — a detailed reference for [[Thaumcraft 2]] (2.1.6d, Minecraft 1.2.5), part of the [[Enigmatica Zero]] modpack.
+This wiki is a reference for [[Thaumcraft 2]] version 2.1.6d, a magic mod for Minecraft 1.2.5.
 
-Numbers on this wiki are taken from the mod's decompiled source wherever possible, and pages link to the code they describe.
+Values on this wiki are taken from the mod's source code.
 
 == Sections ==
 * [[Thaumcraft 2]] – overview

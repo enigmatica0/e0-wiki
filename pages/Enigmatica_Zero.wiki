@@ -1,3 +1,0 @@
-'''Enigmatica Zero''' is an expert-style modpack for Minecraft 1.2.5 built on Tekkit Classic, with [[Thaumcraft 2]], Battle Towers, Millénaire, Mo' Creatures, GregTech and Logistics Pipes. Progression tiers are marked by Equivalent Exchange fuel types.
-
-''This page is a stub.''
