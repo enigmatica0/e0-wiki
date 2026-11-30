@@ -49,4 +49,4 @@ $wgHooks['InterwikiLoadPrefix'][] = static function ( $prefix, &$iwData ) {
 };
 
 # Bump to invalidate all cached page renders after a settings change.
-$wgCacheEpoch = '20261130114635';
+$wgCacheEpoch = '20261130115149';

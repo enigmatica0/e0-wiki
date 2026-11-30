@@ -203,21 +203,7 @@ def main():
                 "commit", "--quiet", f"--author={author}", "-m", msg)
             log("wiki->repo:", title)
 
-    # repo -> wiki
-    subject = git("log", "-1", "--format=%s", head).strip() if last != head else ""
-    for title, st in repo_titles.items():
-        path = title_to_path(title, nsnames)
-        if st == "D" or not path.exists():
-            w.delete(title, f"Removed in git ({head[:8]})")
-            log("repo->wiki: delete", title)
-            continue
-        text = path.read_text()
-        if (w.content(title) or "").rstrip("\n") == text.rstrip("\n"):
-            continue
-        w.edit(title, text, f"git {head[:8]}: {subject}"[:250])
-        log("repo->wiki:", title)
-
-    # repo -> wiki: files. The state remembers the sha1 of each uploaded file, so this does not
+    # repo -> wiki: files first, so pages that use them render with the images. The state remembers the sha1 of each uploaded file, so this does not
     # depend on git history (and recovers from interrupted runs).
     uploaded = state.get("files", {})
     if FILES.is_dir():
@@ -232,6 +218,20 @@ def main():
                 w.upload(f.name, data, f"git {head[:8]}")
                 log("repo->wiki: file", f.name)
             uploaded[f.name] = sha
+
+    # repo -> wiki
+    subject = git("log", "-1", "--format=%s", head).strip() if last != head else ""
+    for title, st in repo_titles.items():
+        path = title_to_path(title, nsnames)
+        if st == "D" or not path.exists():
+            w.delete(title, f"Removed in git ({head[:8]})")
+            log("repo->wiki: delete", title)
+            continue
+        text = path.read_text()
+        if (w.content(title) or "").rstrip("\n") == text.rstrip("\n"):
+            continue
+        w.edit(title, text, f"git {head[:8]}: {subject}"[:250])
+        log("repo->wiki:", title)
 
     if git("rev-parse", "HEAD").strip() != head or git("status", "--porcelain", "-b").count("ahead"):
         git("push", "--quiet")
