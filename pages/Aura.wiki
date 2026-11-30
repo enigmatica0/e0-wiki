@@ -54,7 +54,7 @@ Conversely, when goodVibes are high and badVibes low, blocks gradually "greenify
 Aura is per-dimension: the Nether, End, and custom dimensions each maintain separate aura networks.
 
 == Boost ==
-Each aura chunk also has a '''boost''' value from 0 to 100. It does not affect vis or taint. [[Arcane Seal|Seals]] with a single magic rune (see [[List of seal combinations]]) add 1 to it each time they activate. On every aura update, a chunk whose neighbour has more boost (and more than 50) takes 1 point from that neighbour, so boost spreads slowly into surrounding chunks.
+Each aura chunk also has a '''boost''' value from 0 to 100. It does not affect vis or taint. [[Arcane Seal|Seals]] made only of Magic runes (one, two or three; see [[List of seal combinations]]) add 1 to it each time they activate, every 20, 15 or 10 ticks respectively. On every aura update, a chunk whose neighbour has more boost (and more than 50) takes 1 point from that neighbour, so boost spreads slowly into surrounding chunks.
 
 The [[Thaumic Infuser]], [[Thaumic Duplicator]], [[Thaumic Restorer]] and [[Thaumic Crystalizer]] take boost from their chunk, one point at a time, up to 10 each. Each point makes the machine draw vis and work faster; see the machine pages.
 
