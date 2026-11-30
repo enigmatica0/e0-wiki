@@ -1,4 +1,5 @@
 {{Infobox
+| image      = Traveling Trunk.png
 | type = Mob
 | health = 50
 | spawn = Not naturally spawned
@@ -22,7 +23,7 @@ Requires the research [[List of research#Traveling Trunk|Traveling Trunk]].
 |A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|Output={{Slot|Traveling Trunk}}
+|Output={{Slot|Traveling Trunk|icon=Traveling Trunk.png}}
 }}
 <!-- generated:recipes end -->
 

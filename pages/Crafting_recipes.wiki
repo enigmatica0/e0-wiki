@@ -460,7 +460,7 @@ The following items are made on a crafting table. Recipes marked with a research
 |Output={{Slot|Thaumonomicon|icon=Thaumonomicon.png}}
 }} || —
 |-
-| [[Traveling Trunk]] || {{Crafting
+| {{Item|Traveling Trunk|icon=Traveling Trunk.png|size=24px}} || {{Crafting
 |A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
@@ -470,7 +470,7 @@ The following items are made on a crafting table. Recipes marked with a research
 |A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|Output={{Slot|Traveling Trunk}}
+|Output={{Slot|Traveling Trunk|icon=Traveling Trunk.png}}
 }} || Traveling Trunk
 |-
 | {{Item|Vaporous Vis Ore|icon=Vaporous Vis Ore.png|size=24px}} || {{Crafting
