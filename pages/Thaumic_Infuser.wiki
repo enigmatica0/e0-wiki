@@ -38,7 +38,7 @@ Place ingredients in slots 2–7 and the base item in one of the remaining slots
 
 === Infusion Process ===
 
-The infuser draws pure vis from [[Vis Conduit|vis conduits]], tanks or other vis sources on any of its six sides (it never takes vis from the [[aura]]), at up to:
+The infuser draws pure vis from [[Vis Conduit|vis conduits]], tanks or other vis sources on any of its six sides, at up to:
 * Base rate: 0.5 vis per tick
 * Boost bonus: +0.05 vis per tick per boost level (up to 10 levels maximum)
 * With [[Quicksilver Core]] upgrade: +0.5 vis per tick

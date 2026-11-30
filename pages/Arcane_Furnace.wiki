@@ -31,7 +31,7 @@ The Arcane Furnace contains 19 inventory slots:
 * Slots 9–17: input (accessible from sides)
 * Slot 18: fuel (accessible from bottom)
 
-The furnace burns ordinary fuel and smelts like a vanilla furnace. [[Vis]] is optional: it stores up to 5 vis, taken from [[Vis Conduit|vis conduits]] or other vis sources on any side, and spends it on the boosts below. It does not take vis from the [[aura]].
+The furnace burns ordinary fuel and smelts like a vanilla furnace. [[Vis]] is optional: it stores up to 5 vis, taken from [[Vis Conduit|vis conduits]] or other vis sources on any side, and spends it on the boosts below.
 
 === Fuel ===
 Fuel goes in slot 18 and burns for its normal burn time (coal 1,600 ticks). Fuel is only burned while there is something to smelt or a crucible above to heat. When a new fuel item is lit and the furnace holds at least (burn time ÷ 1,600) vis, that much vis is used and the fuel burns 25% longer (1 vis for a piece of coal, which then lasts 2,000 ticks).

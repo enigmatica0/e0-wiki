@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Dark Infuser''' is a variant of the [[Thaumic Infuser]] that processes only dark infusion recipes. It draws both pure vis and tainted vis from [[Vis Conduit|vis conduits]] and other vis sources on its sides, not from the [[aura]]. While working it adds 2 [[flux]] to its chunk every 62 ticks.
+The '''Dark Infuser''' is a variant of the [[Thaumic Infuser]] that processes only dark infusion recipes. It draws both pure vis and tainted vis from [[Vis Conduit|vis conduits]] and other vis sources on its sides. While working it adds 2 [[flux]] to its chunk every 62 ticks.
 
 == Obtaining ==
 
