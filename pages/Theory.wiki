@@ -15,13 +15,13 @@ A '''Theory''' is placed as the primary item in a [[Quaesitum]] to progress towa
 {| class="wikitable"
 ! Icon !! Name
 |-
-| [[File:Theory (Eldritch).png|32px|link=Theory (Eldritch)|Theory (Eldritch)]] || [[Theory (Eldritch)]]
+| [[File:Theory (Eldritch).png|32px|link=|Theory (Eldritch)]] || Theory (Eldritch)
 |-
-| [[File:Theory (Forbidden).png|32px|link=Theory (Forbidden)|Theory (Forbidden)]] || [[Theory (Forbidden)]]
+| [[File:Theory (Forbidden).png|32px|link=|Theory (Forbidden)]] || Theory (Forbidden)
 |-
-| [[File:Theory (Lost).png|32px|link=Theory (Lost)|Theory (Lost)]] || [[Theory (Lost)]]
+| [[File:Theory (Lost).png|32px|link=|Theory (Lost)]] || Theory (Lost)
 |-
-| [[File:Theory (Tainted).png|32px|link=Theory (Tainted)|Theory (Tainted)]] || [[Theory (Tainted)]]
+| [[File:Theory (Tainted).png|32px|link=|Theory (Tainted)]] || Theory (Tainted)
 |}
 <!-- generated:variants end -->
 

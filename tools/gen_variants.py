@@ -48,8 +48,11 @@ for f in sorted(PAGES.glob("*.wiki")):
     meta = {v: ICONS.get(v, {}).get("meta") for v in vs}
     rows = ['{| class="wikitable"', "! Icon !! Name" + (" !! Metadata" if any(m is not None for m in meta.values()) else "")]
     for v in sorted(vs, key=lambda v: (meta[v] is None, meta[v] or 0, v)):
-        link = "" if v == t else v
-        cells = [f"[[File:{fname(v)}|32px|link={link}|{v}]]", f"'''{v}'''" if v == t else f"[[{v}]]"]
+        page = PAGES / (v.replace(" ", "_").replace(":", "%3A").replace("/", "%2F") + ".wiki")
+        is_page = v != t and page.exists()
+        link = v if is_page else ""
+        label = f"[[{v}]]" if is_page else (f"'''{v}'''" if v == t else v)
+        cells = [f"[[File:{fname(v)}|32px|link={link}|{v}]]", label]
         if any(m is not None for m in meta.values()):
             cells.append("" if meta[v] is None else str(meta[v]))
         rows.append("|-\n| " + " || ".join(cells))
