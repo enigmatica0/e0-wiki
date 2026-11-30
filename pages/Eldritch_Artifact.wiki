@@ -25,11 +25,38 @@
 "Leads to research" lists research entries the item can produce a [[Theory]] for directly when researched in the [[Quaesitum]] (1 in 33 chance per attempt; 12 in 33 for restricted research).
 
 == Obtaining ==
+<!-- generated:recipes Eldritch Mechanism begin -->
+=== Eldritch Mechanism ===
+==== Crafting ====
+Requires the research [[List of research#Eldritch Mechanism|Eldritch Mechanism]].
+{{Scroll
+|title=Eldritch Mechanism
+|type=craft
+|B1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|text=These strange mechanism are useful for many of the eldritch devices that can be found in the monoliths. They are also good sources of knowledge to learn more about this strange and arcane technology.
+}}
+<!-- generated:recipes Eldritch Mechanism end -->
+
 * Chests in [[Void Lock]] chambers: mostly variants 0–1, less often 2–3, rarely 4 and 5.
 * World generation chest loot: variants 0–3, rare (see [[Artifact#World generation chest loot]]).
 * [[Relic Hunter]]: variants 0–1 from level II, 2–3 from level III.
 
 == Usage ==
+<!-- generated:uses Eldritch Mechanism begin -->
+=== Used in ===
+==== Eldritch Mechanism ====
+* {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}} (crafting, research Darkness Generator)
+* {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}} (crafting, research Inert Eldritch Keystone)
+* {{Item|Void Chest|icon=Void Chest.png|size=24px}} (crafting, research Void Chest)
+* {{Item|Void Crusher|icon=Void Crusher.png|size=24px}} (crafting, research Void Crusher)
+* {{Item|Void Cutter|icon=Void Cutter.png|size=24px}} (crafting, research Void Cutter)
+* {{Item|Void Interface|icon=Void Interface.png|size=24px}} (crafting, research Void Interface)
+<!-- generated:uses Eldritch Mechanism end -->
+
 Artifacts are researched in the [[Quaesitum]], either in the main slot or in one of the two secondary slots. In the main slot, an artifact's research value sets how many [[Knowledge Fragment|Fragments of Eldritch Knowledge]] it yields per cycle. In a secondary slot, it adds its full value to the success chance when its category matches the item being researched, and half its value otherwise. Each cycle can consume the artifacts used; rarer artifacts are less likely to be consumed. The exact formulas are on the [[Quaesitum]] page.
 
 == See also ==

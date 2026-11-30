@@ -39,8 +39,8 @@ port source tree; `TC_ZIP_DIR` holds the extracted original ThaumCraft2.1.6d.zip
 ```sh
 python3 tools/extract_recipes.py $TC_SRC > build/recipes.json      # recipes, research, vis values
 TC_ZIP_DIR=... TC_SRC=... PY=<python with Pillow> sh tools/build_images.sh   # icons, block renders, viewer data
+python3 tools/gen_artifacts.py build/recipes.json # artifact pages (rewrites them whole: run first)
 python3 tools/gen_recipes.py build/recipes.json   # recipe and "used in" blocks, list pages
-python3 tools/gen_artifacts.py build/recipes.json # artifact pages
 python3 tools/add_table_icons.py            # icons in table cells naming items
 python3 tools/gen_variants.py               # variant tables on grouped pages
 python3 tools/lint.py && python3 tools/linkcheck.py
