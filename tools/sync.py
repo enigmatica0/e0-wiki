@@ -221,7 +221,10 @@ def main():
 
     # repo -> wiki
     subject = git("log", "-1", "--format=%s", head).strip() if last != head else ""
-    for title, st in repo_titles.items():
+    # templates, modules and site pages first, so content pages render with the new versions
+    order = sorted(repo_titles, key=lambda t: (not t.startswith(("Template:", "Module:", "MediaWiki:")), t))
+    for title in order:
+        st = repo_titles[title]
         path = title_to_path(title, nsnames)
         if st == "D" or not path.exists():
             w.delete(title, f"Removed in git ({head[:8]})")
