@@ -30,3 +30,20 @@ MediaWiki 1.43 LTS in Docker (SQLite) on `127.0.0.1:8095`, behind nginx + Let's 
 Secrets (generated `LocalSettings.php`, bot password, deploy key) live only in `/srv/tc2-wiki` on the host.
 Extensions: ParserFunctions, Scribunto, TemplateStyles, SyntaxHighlight, Cite, CategoryTree, WikiEditor, CodeEditor, TemplateData.
 Daily backups by `deploy/backup.sh` (14 days kept).
+
+## Generated content
+
+Run after changing the mod data, models or page structure (`TC_SRC` is the decompiled TC2
+port source tree; `TC_ZIP_DIR` holds the extracted original ThaumCraft2.1.6d.zip):
+
+```sh
+python3 tools/extract_recipes.py $TC_SRC > recipes.json      # recipes, research, vis values
+TC_ZIP_DIR=... TC_SRC=... PY=<python with Pillow> sh tools/build_images.sh   # icons, block renders, viewer data
+python3 tools/gen_recipes.py recipes.json   # recipe and "used in" blocks, list pages
+python3 tools/gen_artifacts.py recipes.json # artifact pages
+python3 tools/add_table_icons.py            # icons in table cells naming items
+python3 tools/gen_variants.py               # variant tables on grouped pages
+python3 tools/lint.py && python3 tools/linkcheck.py
+```
+
+Generated parts sit between `<!-- generated:... begin/end -->` markers; edit the text outside them.
