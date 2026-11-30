@@ -1,0 +1,12 @@
+services:
+  mediawiki:
+    build: .
+    image: tc2-wiki:latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8095:80"
+    volumes:
+      - /srv/tc2-wiki/data:/var/www/data            # SQLite database
+      - /srv/tc2-wiki/images:/var/www/html/images   # uploads
+      - /srv/tc2-wiki/LocalSettings.php:/var/www/html/LocalSettings.php:ro
+      - ./LocalSettings.extra.php:/var/www/extra/LocalSettings.extra.php:ro

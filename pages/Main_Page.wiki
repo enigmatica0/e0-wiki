@@ -1,0 +1,11 @@
+'''Welcome to the Thaumcraft 2 Wiki''' — a detailed reference for [[Thaumcraft 2]] (2.1.6d, Minecraft 1.2.5), part of the [[Enigmatica Zero]] modpack.
+
+Numbers on this wiki are taken from the mod's decompiled source wherever possible, and pages link to the code they describe.
+
+== Sections ==
+* [[Thaumcraft 2]] – overview
+* [[:Category:Blocks|Blocks]] · [[:Category:Items|Items]] · [[:Category:Aspects|Aspects]] · [[:Category:Research|Research]]
+* [[:Category:Mechanics|Mechanics]] – aura, vis, flux, taint
+
+== About this wiki ==
+Page sources live in the [https://github.com/koskja/tc2-wiki koskja/tc2-wiki] repository and are synced both ways every two minutes: edits made here are committed to git, and changes pushed to git appear here.

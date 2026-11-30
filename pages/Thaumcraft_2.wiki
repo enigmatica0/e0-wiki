@@ -1,0 +1,5 @@
+'''Thaumcraft 2''' is a magic mod by Azanor for Minecraft 1.2.5. This wiki documents version '''2.1.6d''' and its multiplayer port used in [[Enigmatica Zero]].
+
+''This page is a stub; detailed content is generated from the mod source.''
+
+[[Category:Thaumcraft 2]]
