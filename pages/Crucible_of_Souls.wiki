@@ -5,7 +5,7 @@
 | vis        = 750 (capacity)
 }}
 
-The '''Crucible (Tier 4)''' is a specialized crucible designed for extracting essence from living matter. It stores up to 750 vis and operates at reduced efficiency for life essence extraction.
+The '''Crucible of Souls''' is a specialized crucible that extracts essence from living entities within range. It stores up to 750 vis but cannot process items.
 
 == Obtaining ==
 
@@ -17,23 +17,26 @@ Made in the [[Dark Infuser]] from [[Crucible]], [[mcw:Bone|Bone]], [[mcw:Rotten 
 
 == Usage ==
 
-The Crucible (Tier 4) converts items at a base efficiency of 0.4 and processes at a base speed of 0.75 ticks per conversion. The reduced efficiency reflects the complexity of extracting essence from living sources.
+The crucible extracts essence from living entities within a 9x9x9 area centered on the block. Processing efficiency is 0.4 (40% pure, 60% tainted).
 
-=== Placement on Arcane Furnace ===
-When placed directly above an [[Arcane Furnace]], the crucible's conversion efficiency increases by 0.1 plus 0.025 for each attached bellows, up to a maximum of 1.0.
+=== Range ===
+Affects entities 4 blocks below, 4 blocks above, and 4 blocks in horizontal directions. Checks for valid targets every 20 - bellows * 2 ticks (minimum 20 ticks without bellows).
+
+=== Valid Targets ===
+Extracts from: all mobs except players, tamed animals, skeleton allies, and traveling trunks. Undead mobs yield 0.5 value instead of 1.0. [[mcw:Snow Golem|Snowmen]] explode instead. Targeted entities take 1 magic damage and receive [[mcw:Hunger|Hunger]] effect (150 seconds, level 0).
 
 === Bellows ===
-[[Bellows]] can be attached to the sides of the crucible to increase processing speed by 0.5 per bellows.
+Each [[Arcane Bellows]] attached reduces extraction interval by 2 ticks per bellows.
 
 === Overflow ===
-When the crucible exceeds its capacity, [[Vis|Pure Vis]] is ejected first at a rate of 1 per tick.
+When total vis exceeds capacity, pure vis is ejected first at 1 per tick.
 
 === Redstone ===
-The crucible does not emit redstone signals.
+No redstone output or input.
 
 == Mechanics ==
 
-The crucible consumes items according to its recipe list, converting them into vis. Processing speed and efficiency modifiers are applied multiplicatively when stacked.
+Face indicator on crucible shows extraction direction (cosmetic). Each successful extraction adds 1 to aura flux.
 
 == See also ==
 

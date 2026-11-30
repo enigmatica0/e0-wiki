@@ -4,53 +4,48 @@
 | made       = Various machines
 }}
 
-'''Machine Upgrades''' are items that enhance the performance of Thaumcraft machines. Each upgrade provides a specific benefit and can be installed in compatible machines using the [[Arcane Tinkering Tool]].
-
-== Overview ==
-
-Upgrades are installed directly into machines by right-clicking with the upgrade item. Each machine has a limited number of upgrade slots (typically 1–2) and will only accept specific upgrade types. Once installed, an upgrade cannot be removed without disassembling the machine.
+'''Machine Upgrades''' are items that enhance the performance of Thaumcraft machines. Each upgrade is installed into a compatible machine by right-clicking with the upgrade item in hand.
 
 == Upgrade Types ==
 
 {| class="wikitable"
-! Upgrade !! ID !! Machines !! Effect !! Notes
+! Upgrade !! ID !! Effect !! Machines
 |-
-| [[Quicksilver Core]] || 0 || [[Thaumic Infuser]], [[Dark Infuser]], [[Thaumic Duplicator]] || +50% processing speed || Base rate × 1.5
+| [[Quicksilver Core]] || 0 || Speed +50% || [[Thaumic Infuser]], [[Dark Infuser]]
 |-
-| [[Stabilized Singularity]] || 1 || [[Thaumic Infuser]], [[Dark Infuser]], [[Thaumic Duplicator]] || −20% vis cost || Cost × 0.8
+| [[Stabilized Singularity]] || 1 || Vis cost −20% || [[Thaumic Infuser]], [[Dark Infuser]]
 |-
-| [[Harnessed Rage]] || 2 || Crucibles, generators || Increases damage/aggression || Function unclear in TC 2.1.6d
+| [[Harnessed Rage]] || 2 || Unknown || None in TC 2.1.6d
 |-
-| [[Concentrated Evil]] || 3 || Certain machines || Unlocks taint functions || Function unclear in TC 2.1.6d
+| [[Concentrated Evil]] || 3 || Unknown || None in TC 2.1.6d
 |-
-| [[Infinite Sadness]] || 4 || Unknown || Unknown effect || Not present in standard recipes
+| [[Infinite Sadness]] || 4 || Unknown || None in TC 2.1.6d
 |-
-| [[Contained Emptiness]] || 5 || Possibly [[Thaumic Restorer]] || Increases capacity || Function unclear in TC 2.1.6d
+| [[Contained Emptiness]] || 5 || Unknown || None in TC 2.1.6d
 |-
-| [[Collected Wisdom]] || 6 || [[Thaumic Restorer]] || Increases mystical capacity || Affects vis storage per item
+| [[Collected Wisdom]] || 6 || Unknown || None in TC 2.1.6d
 |}
 
 == Installation ==
 
-To install an upgrade:
-1. Ensure you have an upgrade item in your inventory
-2. Right-click on a compatible machine with the upgrade in hand
-3. If the machine accepts the upgrade type and has an empty slot, the upgrade will be installed
-4. The machine will emit a sound confirmation and briefly disable the update marker
+To install an upgrade, right-click on a compatible machine with the upgrade item in hand. The machine must accept the upgrade type and have an empty upgrade slot. A sound plays when the upgrade installs successfully. The machine's upgrade limit determines the maximum number of upgrades it can hold. Most machines accept 1 upgrade slot.
 
-== Mechanics ==
+== Upgrade Effects ==
 
-Machines check upgrade compatibility before installation. Each machine type declares which upgrade IDs it will accept and how many upgrade slots it has. The upgrade system is designed to allow multiple different upgrades per machine, but current machines typically accept only 1–2 upgrade slots.
+=== Speed Upgrade (Quicksilver Core, ID 0) ===
 
-Upgrades are stored in the machine's NBT data and persist through save/load cycles. Removing an upgrade requires either:
-* Destroying and replacing the machine (losing the upgrade)
-* Using creative mode inventory manipulation
-* Specific mod tools designed for upgrade removal
+Increases the vis pull rate of the machine:
+* [[Thaumic Infuser]]: Base rate increases from 0.5 per tick to 1.0 per tick
+* [[Dark Infuser]]: Base rate increases from 0.25 per tick to 0.5 per tick (for both vis and taint components)
+
+=== Cost Reduction Upgrade (Stabilized Singularity, ID 1) ===
+
+Multiplies the total vis cost of a recipe by 0.8:
+* Original cost: 100 vis → Reduced cost: 80 vis
+* The reduction applies to the entire recipe cost before infusion begins
 
 == Notes ==
 
-The vis cost reduction upgrade (Stabilized Singularity) for infusers reduces the cost by 20% from the base cost of the recipe, stacking additively rather than multiplicatively if multiple infusers have it.
-
-Speed upgrades (Quicksilver Core) increase the vis pull rate and other processing speeds proportionally, allowing faster completion of recipes.
+Upgrades are stored in NBT data and persist through world saves. Installed upgrades cannot be removed without destroying the machine.
 
 [[Category:Items]]

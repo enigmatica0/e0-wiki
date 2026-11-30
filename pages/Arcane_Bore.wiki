@@ -26,60 +26,66 @@ The '''Arcane Bore''' is a mining machine powered by [[Arcane Singularity|arcane
 
 == Usage ==
 
-The Arcane Bore has two inventory slots: one for the [[Arcane Focus]] item (which also grants mining capability) and one for [[Arcane Singularity|arcane singularities]] (fuel). It requires redstone power to operate and mines blocks in front of it in a cone pattern determined by the focus type.
+The Arcane Bore is a mining machine with two inventory slots: one for an [[Arcane Focus]] item (which enables mining) and one for [[Arcane Singularity|singularities]] as fuel. It requires redstone power to operate.
 
 === Inventory ===
 
-* '''Slot 0 (top):''' Accepts [[Arcane Focus]] items or [[Arcane Singularity|singularities]].
+* '''Slot 0 (top):''' The only slot that accepts [[Arcane Focus]] items. Singularities placed here are treated as focus items and ejected.
 * '''Slot 1 (bottom):''' Accepts [[Arcane Singularity|singularities]] as fuel.
 
-The machine discards non-focus items and incompatible singularities into the world unless one slot can hold them.
+Non-focus, non-singularity items in slot 0 are ejected into the world. The bore will not operate without an [[Arcane Focus]] in slot 0.
 
-=== Fuel and Duration ===
+=== Fuel and Mining Duration ===
 
-One [[Arcane Singularity]] provides 250 ticks (12.5 seconds) of mining duration. During this time, the bore can mine up to 250 blocks if redstone power is provided. Without another singularity, mining halts when the duration expires.
+One [[Arcane Singularity]] provides 250 ticks (12.5 seconds) of mining time. When a [[Arcane Singularity|singularity]] in slot 1 is consumed with power and an active focus in slot 0, the bore's duration is set to 250 ticks. During this time, the bore can mine up to 250 blocks if power is maintained.
+
+When duration expires, mining halts until another [[Arcane Singularity|singularity]] is provided.
 
 === Redstone Control ===
 
-The bore requires redstone power to mine. With power supplied, it rotates its drill texture and mines one block per 1 to 4 ticks (depending on focus type). Without power, the rotation halts and no mining occurs.
+The bore requires redstone power to operate. When powered and duration is active, the bore's drill texture rotates and mining attempts occur. Without power, the drill halts and no mining occurs.
 
 === Rotation ===
 
-The bore faces one of six directions: up, down, north, south, east, or west. The direction of the bore determines where it mines. The bore's texture rotates to reflect the facing direction.
+The bore faces one of six directions (up, down, north, south, east, west) and mines in that direction. It can be rotated with the [[Arcane Tinkering Tool]] or by right-clicking with an empty hand.
 
 === Focus Types ===
 
-The [[Arcane Focus]] item placed in slot 0 determines the bore's mining behavior:
+The [[Arcane Focus]] in slot 0 determines mining behavior:
 
-* '''Arcane Focus (generic):''' Range 40 blocks, area 2×2, delay 4 ticks, standard durability.
-* '''Arcane Focus: Air:''' Range 40 blocks, area 3×3, delay 2 ticks, standard durability.
-* '''Arcane Focus: Water:''' Range 80 blocks, area 3×3, delay 4 ticks, standard durability.
-* '''Arcane Focus: Earth:''' Range 40 blocks, area 5×5, delay 4 ticks, standard durability.
-* '''Arcane Focus: Fire:''' Range 40 blocks, area 3×3, delay 4 ticks, consumes low-value items for efficiency.
-
-Different foci provide different range, area, and speed. Fire focus can consume items from slot 0 to extend mining duration or improve efficiency.
+{| class="wikitable"
+! Focus Type !! Range !! Area !! Delay (ticks) !! Special
+|-
+| [[Arcane Focus|Generic]] || 40 || 2×2 || 4 || —
+|-
+| [[Arcane Focus: Air]] || 40 || 3×3 || 2 || —
+|-
+| [[Arcane Focus: Water]] || 80 || 3×3 || 4 || —
+|-
+| [[Arcane Focus: Earth]] || 40 || 5×5 || 4 || —
+|-
+| [[Arcane Focus: Fire]] || 40 || 3×3 || 4 || Consumes items
+|}
 
 === Mining Mechanics ===
 
-Each powered tick, the bore selects a random block in its mining cone and attempts to mine it. The mining area is determined by:
-- **Range:** How far in front of the bore to look (measured in blocks).
-- **Area:** The cross-sectional radius of the mining cone perpendicular to the facing direction.
+The bore selects blocks in a cone pattern extending from its front face. The cone is determined by:
+* '''Range:''' Distance in blocks from the bore to the far end of the mining area.
+* '''Area:''' Radius of the cone perpendicular to the facing direction (2×2 means a 4-block-wide cross-section, 3×3 means 6 blocks wide, etc.).
 
-The bore mines once per ''delay'' ticks when powered. With delay 4, it mines every 4 ticks; with delay 2, every 2 ticks.
+One mining attempt occurs per ''delay'' ticks when powered. With delay 4, the bore mines every 4 ticks (5 blocks per second). With delay 2, it mines every 2 ticks (10 blocks per second).
+
+The bore searches for the first non-air block in a vertical line toward its target, respecting block hardness and stopping at bedrock, water, or unbreakable blocks.
 
 === Item Collection ===
 
-Mined items within the mining range are pulled toward the bore and stored. The bore has an affinity for items in its mining area, pulling them through noclip and fire resistance effects.
+Mined items are pulled toward the bore's output face with an acceleration of 0.3 blocks per tick, capped at 0.35 blocks per tick movement speed. Items within the mining range are pulled through collision and affected by fire resistance while being collected.
 
-The Fire focus variant can consume some mined items to improve efficiency.
+The [[Arcane Focus: Fire]] focus has a special property: items that smelt for 0 to 2 vis in the [[Crucible]] (such as dirt or stone) are consumed to extend mining duration. Each consumed item adds its smelting value directly to the remaining duration.
 
 === Focus Durability ===
 
-The [[Arcane Focus]] item in slot 0 takes damage with each block mined. When damage equals the item's maximum durability (2500 for the basic focus, 2000 for typed foci), the focus is destroyed and removed.
-
-=== GUI ===
-
-The bore has a GUI showing mining progress and current settings. Right-clicking the bore opens the inventory interface.
+Each block mined damages the [[Arcane Focus]] by 1 durability. The [[Arcane Focus|generic focus]] has 2500 durability; typed foci have 2000. When durability reaches maximum, the focus is destroyed.
 
 == See also ==
 

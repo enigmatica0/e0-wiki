@@ -1,9 +1,10 @@
 {{Infobox
 | type       = Item
+| stack      = 1
 | made       = Infuser
 }}
 
-The '''Vis Detector''' is a tool that displays the current [[Vis]] levels in the local [[Aura|aura]].
+The '''Vis Detector''' is a tool that measures [[Vis]] levels in [[Thaumcraft]] machines and storage blocks.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -25,16 +26,26 @@ Made in the [[Thaumic Infuser]] from [[Vis Detector]], [[Taint Detector]], [[Vap
 
 == Usage ==
 
-When right-clicked, the Vis Detector opens a GUI showing the current vis level and other aura information for the current chunk. This is useful for locating areas of high vis concentration or detecting depleted aura.
+The Vis Detector has three variants, each showing different information when right-clicked on a [[Thaumcraft]] block or machine:
 
-=== Material properties ===
+; Vis Detector (damage 0)
+: Shows the amount of pure [[Vis]] stored and the vis transfer rate.
 
-The Vis Detector is crafted from alchemical materials.
+; Taint Detector (damage 1)
+: Shows the amount of [[Taint]] stored and the taint transfer rate.
+
+; Thaumometer (damage 2)
+: Shows the amounts of pure [[Vis]] and [[Taint]], both as absolute values and as percentages of maximum capacity. Also shows the transfer rates for both.
+
+== Properties ==
+
+* Stack size: 1
+* Rarity: Uncommon
 
 == See also ==
 
 * [[Goggles of Revealing]]
-* [[Taint Detector]]
 * [[Vis]]
+* [[Taint]]
 
 [[Category:Items]]

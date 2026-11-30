@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Pickaxe of the Core''' is an elemental tool imbued with fire magic. It automatically smelts ores as they are mined.
+The '''Pickaxe of the Core''' is a pickaxe crafted from [[Thaumium Ingot|Thaumium]] that auto-smelts ores when mined and sets targets on fire.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -22,22 +22,19 @@ Requires the research [[List of research#Pickaxe of the Core|Pickaxe of the Core
 
 == Usage ==
 
-=== Mining ===
+When breaking ores, the pickaxe automatically smelts them and drops the smelted result instead of the raw ore, costing 1 durability per ore. When striking an entity, the target is set on fire for 3 seconds (60 ticks).
 
-When breaking ore blocks (metal ores and stone ores), the Pickaxe of the Core automatically smelts them and drops the smelted result instead of the raw ore. This behavior can be toggled with sneak (the toggle behavior is controlled by the config option tools.shift.enables).
+The pickaxe has 400 maximum durability, mining efficiency of 8.0 (1.0 above normal), and costs 0.7 vis per durability point to repair.
 
-Each ore mined this way uses 1 durability.
+== Mechanics ==
 
-=== Combat ===
-
-When striking an entity with the Pickaxe of the Core, the target is set on fire for 3 seconds.
-
-== Material properties ==
-
-The tool is crafted from Thaumium materials with:
-* Durability: 400
-* Mining efficiency: +1 above normal (7.0 + 1 = 8.0)
-* Vis repair cost: 0.7 per point of damage
+| Stat | Value |
+|-
+| Max durability | 400 |
+| Mining efficiency | 8.0 |
+| Fire duration | 3 seconds (60 ticks) |
+| Durability per ore | 1 |
+| Vis per durability point | 0.7 |
 
 == See also ==
 

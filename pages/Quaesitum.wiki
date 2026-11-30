@@ -1,16 +1,13 @@
-The '''Quaesitum''' is the machine used to conduct [[Research]]. Players place research items and booster items into the machine to generate new Theories, Knowledge Fragments, and Discoveries.
+The '''Quaesitum''' is the block in which [[research]] is done. It turns research items into [[Knowledge Fragment|knowledge fragments]] and [[Theory|theories]], and theories into [[Discovery|discoveries]].
 
 {{Infobox
 | type       = Machine
-| id         = 234 (default)
+| id         = 244:4
 | hardness   = 2.0
-| resistance = 10.0
+| resistance = 15.0
 | stack      = 64
 | made       = Crafting table
-| research   = The first research project (category 0, difficulty 2)
 }}
-
-The '''Quaesitum''' is a wooden block used to progress research by processing [[Theory]], [[Discovery]], and [[Artifact]] items alongside booster items and paper. The machine displays real-time success, failure, and loss percentages based on the items loaded into it.
 
 == Obtaining ==
 
@@ -31,152 +28,83 @@ The '''Quaesitum''' is a wooden block used to progress research by processing [[
 <!-- generated:recipes end -->
 
 == Usage ==
+=== Slots ===
+{| class="wikitable"
+! Slot !! Contents
+|-
+| Main || The item being researched: any item, a [[Knowledge Fragment]], or a [[Theory]]
+|-
+| Two secondary slots || Optional items that add to the chance of success
+|-
+| Paper || [[mcw:Paper|Paper]]. Required; one sheet is used for each fragment, theory or discovery produced
+|-
+| Nine output slots || Results
+|}
 
-=== Inventory Slots ===
+The Quaesitum only works while there is paper in the paper slot and an item in the main slot. Removing either resets progress.
 
-The Quaesitum has 13 inventory slots arranged in a 3×4 grid plus one special slot:
+=== Time ===
+A cycle takes 130 ticks (6.5 s). For a theory, it takes 130 + 30 × (difficulty − 2) ticks: 70 ticks for a Trivial theory up to 220 ticks for a Tortuous one. Boosters shorten this (see below), to a minimum of 20 ticks. When the cycle finishes, the result is rolled and the next cycle starts.
 
-; Primary Research Item (Slot 0, top-left)
-: Accepts [[Theory]], [[Discovery]], [[Artifact]], or [[Knowledge Fragment]] items. Only one item can be placed in this slot. The type of primary item determines the research outcome. Placing an item here triggers research progress.
+=== Boosters ===
+[[mcw:Bookshelf|Bookshelves]] and [[Brain-in-a-Jar|Brains-in-a-Jar]] act as boosters when placed like bookshelves around a vanilla enchantment table: two blocks away from the Quaesitum, at its level or one block higher, with air in the two blocks between them and the Quaesitum. Up to 32 positions are counted.
 
-; Booster Items (Slots 1 and 2, middle and bottom-left)
-: Optional items that increase the success rate and reduce loss chance. Can be any research-value item (see [[Research#getResearchValue|Research Value]]). Booster items are not consumed unless lost (see below).
+{| class="wikitable"
+! Booster !! Cycle time !! Success bonus !! Item loss
+|-
+| Bookshelf || −2 ticks || +1 || —
+|-
+| Brain-in-a-Jar || −4 ticks || +2 || −1%
+|}
 
-; Paper Slot (Slot 3, top-right)
-: Must contain a single [[mcw:Paper|Paper]] item for research to proceed. One paper is consumed each time a research cycle completes (every 130+ ticks).
-
-; Output Slots (Slots 4–12, right side, 3×3 grid)
-: Nine slots that collect completed [[Discovery]] items, generated [[Theory]] items, and [[Knowledge Fragment]] items as research progresses.
-
-=== Research Processing ===
-
-When a research item and paper are present in the table:
-
-1. Each game tick (1/20 of a second), the research timer increments by one.
-2. When the timer reaches a threshold (the research max time), one research cycle completes.
-3. The base research time is 130 ticks for artifacts or 160–340 ticks for Theories (depending on difficulty).
-4. Research boosters (booster blocks in nearby chunks) reduce the max time by 2–4 ticks each.
-5. When a cycle completes, the table generates an outcome (see [[Research#Research Outcomes|Research Outcomes]]) and consumes one paper.
-6. The timer resets, and the next cycle begins if paper and a research item remain.
-
-=== GUI Display ===
-
-The Research Table GUI shows four key metrics in real time:
-
-; Success Rate
-: Displayed as a horizontal bar in green. This percentage determines the chance of progressing a Theory or generating a byproduct item.
-
-; Failure Rate
-: Displayed when a Theory is loaded. This percentage determines the chance of losing progress on a Theory instead of advancing it.
-
-; Loss Rate
-: Displayed as a horizontal bar in red. This percentage determines the chance that booster items will be consumed during the cycle.
-
-; Progress Meter
-: When a Theory is loaded, a vertical bar on the left side of the GUI shows the Theory's current progress (0–5 stages).
+The success bonus is a percentage multiplier, applied differently per mode (below).
 
 == Mechanics ==
+Each cycle works in one of three modes, depending on the main item. "Value" is the item's research value and "category" its research category (see [[List of research#Research items]]); items without fixed values use the square root of their [[Item vis values|vis value]] and a random category.
 
-=== Success, Failure, and Loss Calculations ===
+=== Researching an item ===
+For any item that is not a fragment or theory:
+* Chance pool = value of the main item × (100 + success bonus) / 100, plus for each secondary item its value if its category matches the main item's, or half its value (minimum 1) otherwise.
+* The Quaesitum then repeatedly rolls a number from 0 to 99, lowered by 2 for each rare and by 4 for each epic item in the main and secondary slots. If the roll is below the pool:
+** If the main item can lead to specific research (artifacts and similar items) that is not yet known and whose prerequisites are met, it has a 1 in 33 chance (12 in 33 for restricted research) to produce a [[Theory]] for that research, costing 50 from the pool.
+** Otherwise, if the roll was 0 or more, it produces a [[Knowledge Fragment]] of the main item's category, costing the roll from the pool.
+** If the roll was negative (possible only with rare or epic items), it produces a theory for a random available research of that category, costing 25 from the pool.
+* This repeats until a roll is not below the remaining pool, so high-value items can produce several results per cycle.
+* Afterwards, each item in the main and secondary slots is consumed with a chance of 75%, minus 1% per Brain-in-a-Jar, minus 5% for each uncommon, 10% for each rare and 15% for each epic item checked so far. The slots are checked in order and the reductions accumulate, so a rare item in the main slot also protects the secondary items.
 
-Success, failure, and loss rates depend on the primary research item and the booster items present:
+=== Researching a knowledge fragment ===
+* Chance = 12.5 × (100 + success bonus) / 50 (25% without boosters), plus for each secondary item half its value if its category matches the fragment's, or a third (minimum 1) otherwise.
+* On success, it produces a theory for a random research of the fragment's category that is not restricted, not yet known, and whose prerequisites are met. If no such research is left, it produces a fragment of the same category instead, plus a 50% chance of a fragment of a random category.
+* Each item in the main and secondary slots is then consumed with a chance of 80%, with the same reductions as above.
 
-; Theory (Slot 0 is a Theory)
-: Success = 50 − difficulty² × 2, modified by booster item research value. Each booster in a matching category adds its research value to success; otherwise, adds value/2. Boosters add 50–90% base success rate after modifiers. Failure = 5 + difficulty² − bonus loss. Loss = 100 − bonus loss.
+=== Researching a theory ===
+A theory has a difficulty from Trivial (0) to Tortuous (5) and a progress from 0 to 5.
+* Success chance = (50 − 2 × difficulty²) × (100 + success bonus) / 80, limited to 5–90%, plus for each secondary item its value if its category matches the theory's, or half its value (minimum 1) otherwise.
+* On success, progress increases by 1. At progress 5 the theory and one paper are used up and a [[Discovery]] for that research is produced.
+* On failure, a second roll against the failure chance, 5 + difficulty² − (number of Brains-in-a-Jar) (minimum 5%), decides whether there is a setback: progress drops by 1, or, at progress 0, there is a 1 in 20 chance that the theory becomes one difficulty level harder (a Tortuous theory is destroyed instead).
+* Secondary items are consumed with a chance of 100%, minus 1% per Brain-in-a-Jar and the rarity reductions above. The theory itself is not consumed by this roll.
 
-; Knowledge Fragment (Slot 0 is a Knowledge Fragment)
-: Success = 12.5 (base, modified by booster items). Booster items in matching category add value/2; otherwise add value/3. Loss = 80 − bonus loss.
+{| class="wikitable"
+! Difficulty !! Cycle time !! Base success !! Base failure
+|-
+| Trivial (0) || 70 ticks || 63% || 5%
+|-
+| Easy (1) || 100 ticks || 60% || 6%
+|-
+| Moderate (2) || 130 ticks || 53% || 9%
+|-
+| Hard (3) || 160 ticks || 40% || 14%
+|-
+| Tricky (4) || 190 ticks || 23% || 21%
+|-
+| Tortuous (5) || 220 ticks || 5% || 30%
+|}
+Base values are without boosters or secondary items.
 
-; Artifact/Discovery (Slot 0 is an Artifact or Discovery)
-: Success = Research value of the item (based on crucible smelting value), modified by boosters. Booster items add their full research value if matching category, or value/2 otherwise. Loss = 75 − bonus loss. Each success point can generate multiple byproducts.
-
-=== Booster Item Rarity Bonuses ===
-
-When an item in a booster slot is consumed during loss, the loss chance is reduced based on the item's rarity:
-
-; Uncommon (green)
-: Loss −5%
-
-; Rare (blue)
-: Loss −10%
-
-; Epic (purple/magenta)
-: Loss −15%
-
-=== Booster Blocks ===
-
-The Research Table detects certain blocks in the world within 1 tile (adjacent) in any direction:
-
-; [[Crucible]] (each)
-: +4 ticks of research speed, +2 success modifier.
-
-The bonuses stack. No more than two booster blocks can be used to calculate bonuses.
-
-=== Paper Consumption ===
-
-One paper is consumed from Slot 3 at the end of each research cycle, regardless of outcome. If no paper is available, research pauses. The timer resets when paper is removed or when the cycle completes.
-
-=== Item Loss Mechanics ===
-
-Each research cycle, the loss percentage is calculated. The table then checks booster items in Slots 1 and 2:
-
-1. For each booster item present, a random number 0–99 is generated.
-2. If the random number is less than the loss rate, the item's stack size is reduced by one.
-3. If the stack size reaches zero, the item is removed from the slot.
-
-Rarer booster items reduce the loss rate before this check (Uncommon −5%, Rare −10%, Epic −15%).
-
-=== Theory Progression ===
-
-When a Theory completes (progress reaches 5):
-
-1. A [[Discovery]] item is generated for the same research project.
-2. The Theory is consumed from Slot 0.
-3. The Discovery is placed in an available output slot.
-4. One paper is consumed from Slot 3.
-
-If a Theory fails to progress and has no progress points, it may lose one difficulty stage or be destroyed entirely (1 in 20 chance at minimum progress).
-
-== Redstone Behavior ==
-
-The Research Table does not respond to or emit redstone signals.
-
-== Orientation ==
-
-The Research Table can be rotated using a Thaumcraft rotation tool or by right-clicking with an empty hand while sneaking (depending on configuration). The table has four orientations (0–3), but orientation does not affect functionality only visuals.
-
-== Crafting ==
-
-The Research Table itself is obtained as the first research project. To unlock it:
-
-1. Create a [[Theory]] item through other means (e.g., from artifact research).
-2. Place the Theory in a Research Table (see circular dependency note below).
-3. Progress the Theory to Discovery.
-4. Right-click the Discovery to unlock the Research Table recipe.
-
-Alternatively, the Research Table recipe can be unlocked through [[Knowledge Fragment]] research or by finding a [[Discovery]] item in the world.
+When a new theory is created, its difficulty is the research's listed difficulty adjusted by a random roll: −2 (10%), −1 (20%), unchanged (40%), +1 (20%), +2 (10%), limited to 0–5.
 
 == Notes ==
-
-=== Inventory Management ===
-
-Output slots (Slots 4–12) accept only research items. Items placed in these slots from the player's inventory are automatically moved back to the player's inventory or dropped if slots 4–12 are full.
-
-=== Circular Dependency ===
-
-The first Research Table can be problematic to obtain due to its requirement for prior research. This is intentionally bypassed by either:
-
-* Finding a [[Discovery]] item in world structures.
-* Using Creative mode to place the first Research Table.
-* Using a [[Theory]] obtained from artifact research as the primary item.
-
-=== Performance ===
-
-The Research Table performs calculations every game tick, so placing many Research Tables in a world may impact performance.
-
-=== Multiplayer ===
-
-The Research Table stores NBT data for each player's research progress. In multiplayer, research progress is per-player, not per-world. Each player must conduct their own research independently.
+* The Quaesitum does not respond to redstone.
 
 [[Category:Machines]]
 [[Category:Research]]

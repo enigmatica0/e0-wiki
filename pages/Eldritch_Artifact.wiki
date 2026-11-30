@@ -109,7 +109,7 @@ The tooltip on Eldritch Artifacts includes "Eldritch Artifact" to distinguish th
 
 * [[Artifact]]
 * [[Lost Artifact]]
-* [[Ancient Artifact]]
+* Ancient Artifact
 * [[Forbidden Artifact]]
 * [[Tainted Artifact]]
 * Void (mechanic)

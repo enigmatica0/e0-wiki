@@ -21,24 +21,24 @@ The '''Vis Valve''' is a [[Vis]] transport block with a simple on/off gate contr
 
 == Usage ==
 
-The Vis Valve stores up to 4 units of vis and permits or blocks vis flow based on redstone power. When unpowered, the valve is open and vis flows freely. When powered, the valve closes and blocks all vis transfer.
+The Vis Valve stores up to 4 units of vis and permits or blocks vis flow based on redstone power. It toggles between open and closed on power state changes.
 
 === Redstone Control ===
 
-* '''Unpowered (open):''' Vis flows freely through the valve to and from adjacent connected blocks.
+* '''Unpowered (open):''' Vis flows freely through the valve. The valve inherits suction from the network.
 * '''Powered (closed):''' The valve blocks all vis transfer. Suction becomes 0.
 
-The valve checks for redstone power directly above it as well as power from adjacent blocks.
+The valve detects redstone power directly above it and from adjacent blocks (indirect power).
 
 === Connection Rules ===
 
-The valve connects to adjacent IConnection blocks on all sides. It has the same connection properties as a standard [[Vis Conduit]].
+The valve connects to [[Vis#Vis Transfer|IConnection]] blocks on all six sides without restriction, like a standard [[Vis Conduit]].
 
 == Mechanics ==
 
-The valve works by toggling its suction when it receives or loses power. When closing (receiving power), any pending suction is immediately set to 0. The valve remembers its state and toggles only on power changes, not every tick.
+When powered, the valve sets <code>open = false</code> and suction to 0, blocking all transfer. When power is removed, it sets <code>open = true</code> and resumes normal operation. The state change triggers a block update, which allows the valve to participate in suction propagation again.
 
-The valve itself has no intrinsic suction; it adopts suction values from neighbors or maintains the suction of a network it is part of.
+The valve stores suction from network neighbors only when open.
 
 == See also ==
 

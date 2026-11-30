@@ -1,44 +1,43 @@
-The '''Tainted Pig''' is a corrupted pig that spawns when normal pigs walk on [[Taint]] blocks. It is hostile and attacks players and other creatures.
+The '''Tainted Pig''' is a corrupted pig monster that spawns naturally in the overworld. It is hostile and attacks players, villagers, and animals.
 
 {{Infobox
 | type       = Mob
-| health     = 20
-| armor      = 1
-| spawn      = When converting vanilla [[mcw:Pig|Pig]] on taint
+| health     = 20 (10 hearts)
+| armor      = 2
+| experience = 0
+| spawn      = Natural spawn
 | drops      = [[Tainted Artifact]]
 }}
 
 == Spawning ==
-
-Tainted Pigs do not spawn naturally. They are created only when a vanilla pig walks on a [[Taint]] block and is converted. The chance of conversion depends on local [[Taint]] aura levels.
+Tainted Pigs do not spawn naturally. A [[mcw:Pig|pig]] that walks on [[Tainted Ground]] is replaced by one with a chance of (1 + ''taint'' ÷ 500)% per step, where ''taint'' is the taint in that chunk's [[aura]] (with the default aura maximum of 15,000). They do not despawn.
 
 == Behavior ==
 
 Tainted Pigs are hostile and actively attack:
-* Players (within 16 blocks)
-* Villagers (within 16 blocks)
-* Other animals (within 16 blocks)
+* Players within 16 blocks
+* [[mcw:Villager|Villagers]] within 16 blocks
+* Other animals within 16 blocks
 
-They pursue targets with melee attacks and can leap at targets. Tainted Pigs emit purple taint particles every 5 ticks.
-
-Move speed is 0.3 blocks per second (0.4 attack speed).
+They pursue targets with melee attacks at speed 0.4 blocks per tick. Tainted Pigs emit purple taint particles every 5 ticks.
 
 == Combat ==
 
-Tainted Pigs have 20 health and 1 armor point (0.5 armor damage reduction). They deal 3 damage per melee attack.
+Tainted Pigs have 20 health (10 hearts) and 2 armor points. They deal 4 damage per melee attack.
 
-They are roughly equivalent in threat level to Tainted Cows.
+They grant 0 experience when defeated.
 
 == Drops ==
 
-* 1 in 3 chance: 1 [[Tainted Artifact]] (Taint Spores)
-* 2 in 9 chance: 1 [[Tainted Artifact]] (Tainted Organ)
-* ~1 in 50 chance: 1 [[Tainted Artifact]] (Writhing Taint Tendrils)
+Tainted Pigs have a fixed drop pattern:
+* 1 in 3 chance: 1 [[Tainted Artifact]] (type 0)
+* 1 in 3 chance (if first fails): 1 [[Tainted Artifact]] (type 1)
+* 1 in 50 chance: 1 [[Tainted Artifact]] (type 5)
 
-They grant no experience when defeated.
+The 1 in 3 chances are mutually exclusive checks.
 
 == Notes ==
 
-Tainted Pigs cannot be lured with carrots or befriended like vanilla pigs. Once converted, they remain hostile indefinitely.
+Tainted Pigs are standalone hostile mobs and cannot be lured with carrots or befriended like vanilla [[mcw:Pig|Pigs]].
 
 [[Category:Mobs]]

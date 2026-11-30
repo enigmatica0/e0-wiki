@@ -5,7 +5,7 @@
 | made       = Infuser
 }}
 
-The '''Boots of the Meteor''' are enchanted footwear that allow the wearer to perform ground slam attacks.
+The '''Boots of the Meteor''' are enchanted boots that enhance movement and allow the wearer to perform a devastating ground stomp attack.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -16,13 +16,34 @@ Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[Seven League Boots]], 
 
 == Usage ==
 
-The Boots of the Meteor grant the wearer the ability to stomp the ground, creating a shockwave that damages nearby enemies.
+=== Movement ===
 
-== Material properties ==
+The Boots of the Meteor enhance movement similarly to [[Seven League Boots]]:
 
-The boots have the following properties:
+* Increases base movement speed
+* Increases air movement speed
+* Allows stepping up 1-block high obstacles without jumping
+* Jump boost: When jumping, adds 0.8 to vertical motion (maximum 1.6)
+* Reduces fall damage by two-thirds (divides fall distance by 3)
+* Increases hunger consumption by 0.15 per jump
+
+=== Meteor Stomp ===
+
+The boots enable a ground stomp ability when the following conditions are met:
+
+* Player is sneaking (holding sneak key)
+* Player is falling (motionY < 0)
+* Player lands after falling more than 3 blocks
+* 50-tick (2.5 second) cooldown between stomps
+
+When activated, the stomp creates an explosion with radius 2.0 blocks, sets all nearby entities on fire for 3 ticks, and damages the boots by 1 durability. While falling while sneaking, fire particles and ignition sounds emit from the player.
+
+== Properties ==
+
 * Armor: 2 points
 * Durability: 25
+* Rarity: Rare
+* Stack size: 1
 
 == See also ==
 

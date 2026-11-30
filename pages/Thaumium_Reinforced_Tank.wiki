@@ -17,14 +17,19 @@ Made in the [[Thaumic Infuser]] from [[Vis Storage Tank]], [[Thaumium Ingot]], c
 
 == Usage ==
 
-The Thaumium Reinforced Tank stores vis (both pure and tainted) up to a maximum of 1000 units. Multiple tanks stacked vertically equalize their vis levels and act as a single storage unit with combined capacity. The tank connects to vis conduits and other vis-handling machinery, drawing vis from connected sources based on suction values.
+The Thaumium Reinforced Tank stores up to 1000 units of vis (pure and/or tainted, combined). It acts as both a storage vessel and a transport block, connecting to vis-connecting blocks on all six sides.
 
-The tank accepts suction ratings of 10 from both pure and tainted vis sources by default. It can be boosted by [[Arcane Bellows]] connected to it, increasing the suction by 10 for each bellows that is actively pumping.
+=== Stacking ===
 
-== Mechanics ==
+Multiple Thaumium Reinforced Tanks can be placed vertically, one directly above another. When stacked, they form a single connected unit that shares vis across the entire stack, distributing it proportionally based on capacity and the ratio of pure to tainted vis. The stack transfers vis to and from adjacent sources on all faces.
 
-When tainted vis exceeds 90% of maximum capacity (900 units), the tank becomes unstable. At full taint saturation, the tank may undergo a taint explosion with a small chance (1 in 3333 per tick), destroying the block and creating a taint effect in the area. If the tank is a [[Vis Storage Tank]] (smaller version), the explosion chance is higher (1 in 999).
+When the stacked tanks are completely full, the suction becomes 0.
 
-Vertically adjacent tanks automatically equalize their vis contents. When multiple tanks are stacked, they distribute total vis based on each tank's maximum capacity and the ratio of pure to tainted vis across the entire stack.
+=== Connection and Suction ===
+
+The tank connects on all six sides to adjacent vis-connecting blocks (including other tanks above and below). The tank has a base suction of 10 for both pure and tainted vis. Each adjacent [[Arcane Bellows]] actively boosting the tank increases suction by 10.
+
+=== Overfill ===
+When [[Taint|tainted vis]] in the tank exceeds 90% of its capacity (900), it creaks with a 1 in 416 chance per check (every 10 ticks). Unlike the [[Vis Storage Tank]], it never explodes.
 
 [[Category:Blocks]] [[Category:Machines]]

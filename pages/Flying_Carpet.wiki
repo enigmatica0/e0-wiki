@@ -7,7 +7,7 @@
 | research =
 }}
 
-The '''Flying Carpet''' is a magical transportation item that spawns a ridable flying entity. Players can mount it and fly through the air.
+The '''Flying Carpet''' is an epic-rarity ridable entity for transportation. It has 601 durability and costs 1.25 vis per point to repair.
 
 == Obtaining ==
 
@@ -17,69 +17,38 @@ Requires the research [[List of research#Inert Carpet|Inert Carpet]].
 Made in the [[Thaumic Infuser]] from [[Inert Carpet]], [[Extract of Lightest Air]], costing 300 [[vis]].
 <!-- generated:recipes end -->
 
-The Flying Carpet is obtained through [[Infusion]] crafting.
-
-== Usage ==
-
-Right-click in the air or on a block to place a Flying Carpet entity at the targeted location. The carpet will appear as a large flying entity that can be ridden.
-
-=== Mounting ===
-
-Right-click the carpet entity to mount it. While mounted, the player can control the carpet's movement:
-* Forward/Backward: Move the carpet horizontally
-* Jump/Ascend: Hold jump to move upward
-* Sneak/Descend: Hold sneak to move downward
-* Mouse: Look around to steer the carpet's direction
-
-=== Flight Mechanics ===
-
-* Max horizontal velocity: ±0.5 blocks per tick
-* Max vertical velocity: Unlimited (controlled by input)
-* Acceleration: 2.3× rider movement input
-* Friction in air: 0.91× per axis per tick
-* Friction on ground: 0.5× velocity
-
-The carpet has bobbing animation that uses sine wave oscillation to create smooth vertical movement (height variation up to 0.0725 blocks per tick).
-
-=== Endurance System ===
-
-The carpet has an endurance meter that tracks flight time:
-* Endurance increases: 1 point per 20 ticks of active movement
-* Maximum endurance: 600 ticks (~30 seconds of continuous flight)
-* At max endurance: Carpet takes cumulative damage until it breaks
-* Break point: 40+ total damage taken
-
-When a carpet breaks:
-* If endurance < 600: Drops [[Flying Carpet]] item with damage value = endurance
-* If endurance >= 600: Drops [[Inert Carpet]] item
-
-=== Repair ===
-
-Flying Carpets can be repaired with [[Vis]] at a cost of 1.25F vis per durability point.
-
-=== Special Features ===
-
-* Snow melting: The carpet melts snow blocks directly beneath it
-* No fall damage: Player and carpet are immune to fall damage
-* Particle effects: Leaves a trail of sparkle particles based on velocity
-* Max particles: 1.0 + velocity × 60 particles per tick at high speed
+Right-click with the item to place the carpet (cannot be placed if durability >= 600).
 
 == Mechanics ==
 
-=== Damage System ===
+=== Flight ===
 
-The carpet accumulates damage from two sources:
-1. Each 10 damage multiplies damage resistance by 11 (exponential damage scaling)
-2. Water exposure: 1 damage per tick when recently hit (timeSinceHit < 6 ticks)
+The carpet hovers 1 block above the ground and can be ridden. Control:
+* Player movement: Accelerates carpet at 2.3× rider input
+* Jump/Sneak: +0.0275 (jump) or -0.0275 (sneak) vertical velocity
+* Max horizontal velocity: ±0.5 blocks per tick
+* Friction: 0.91× per tick in air, 0.5× on ground
 
-Damage repairs naturally at -1 per tick when not in water.
+Mount by right-clicking. The carpet continues to move in the last input direction, fading to a stop.
 
-=== Collision ===
+=== Endurance and Durability ===
 
-The carpet is 1.5 blocks wide and 0.6 blocks tall, with a rideable hitbox. When colliding with other carpets, they push against each other.
+Endurance starts at the item's durability value (0-600). While moving faster than 0.15 blocks per tick, endurance increases 1 per tick. At max endurance (600), the carpet takes damage (10 damage triggers breakage).
+
+When broken:
+* Endurance < 600: Drops Flying Carpet with damage = endurance
+* Endurance >= 600: Drops [[Inert Carpet]]
+
+=== Properties ===
+
+* Size: 1.5 blocks wide, 0.6 blocks tall
+* Melts snow blocks below
+* Rider and carpet immune to fall damage
+* Leaves sparkle particle trail proportional to velocity
+* Player maintains ridden state across server/client sync
 
 == Notes ==
 
-The Flying Carpet is an epic-rarity item with a relatively short endurance. Players must manage the endurance meter by landing and resting to avoid breaking the carpet. The carpet cannot be used if it has accumulated 600+ damage already.
+Carpets take damage from water (1 per tick when recently in contact). Damage recovers at 1 per tick when not in water. Multiple carpets can be used together; they push against each other on collision.
 
 [[Category:Items]] [[Category:Void]]

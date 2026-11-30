@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Axe of the Stream''' is an elemental tool imbued with water magic. It harvests wood and liquid with enhanced efficiency.
+The '''Axe of the Stream''' is an axe crafted from [[Thaumium Ingot|Thaumium]] that automatically fells trees and pulls items.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -22,21 +22,19 @@ Requires the research [[List of research#Axe of the Stream|Axe of the Stream]].
 
 == Usage ==
 
-=== Wood harvesting ===
+When breaking a log, the axe automatically fells all connected logs of the same type, costing 1 durability per 3 logs. Right-clicking pulls all items within 8 blocks toward the player, with motion capped at 0.35 blocks per second on each axis. The right-click ability costs 1 durability per use.
 
-When the Axe of the Stream is used to break a wood block, it automatically fells all connected wood of the same type (creates a hidden chopper entity that breaks connected blocks). This behavior can be toggled with sneak (the toggle behavior is controlled by the config option tools.shift.enables).
+The axe has 400 maximum durability and costs 0.7 vis per durability point to repair.
 
-=== Special abilities ===
+== Mechanics ==
 
-* '''Right-click:''' Pulls all items within 8 blocks toward the player. Each item's motion is capped at 0.35 blocks per second on each axis.
-
-Right-click ability costs 1 durability per use.
-
-== Material properties ==
-
-The tool is crafted from Thaumium materials with:
-* Durability: 400
-* Vis repair cost: 0.7 per point of damage
+| Stat | Value |
+|-
+| Max durability | 400 |
+| Auto-chop cost | 1 durability per 3 logs |
+| Item pull range | 8 blocks |
+| Item pull speed cap | 0.35 blocks/sec per axis |
+| Vis per durability point | 0.7 |
 
 == See also ==
 

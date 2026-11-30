@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Wand of Water''' is a magical wand that fires a continuous spray of water orbs when held down.
+The '''Wand of Water''' is a wand that fires a continuous spray of water while held.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -14,21 +14,18 @@ Made in the [[Thaumic Infuser]] from [[Aqueous Crystal]], [[Enchanted Wood]], co
 
 == Usage ==
 
-The Wand of Water fires a continuous spray of water when the player holds right-click. The wand costs 1 durability every 500 milliseconds (0.5 seconds).
+When right-clicked, the wand fires continuously while held, consuming 1 durability per 500 ms (10 ticks). It has 200 maximum durability, allowing 100 seconds of continuous use. The wand does not benefit from Potency enchantment.
 
-The water spray can be used to damage enemies or to interact with the environment.
+The wand accepts two types of enchantments: [[Self Repair]] and [[mcw:Unbreaking|Durability]]. Each point of damage costs 0.5 vis to repair.
 
-== Enchantments ==
+== Mechanics ==
 
-The Wand of Water supports the following enchantments:
-* '''Self Repair:''' automatically repairs damage over time using [[Vis]]
-* '''Durability:''' increases maximum uses
-
-== Material properties ==
-
-The wand is crafted from Thaumium materials with:
-* Durability: 200
-* Vis repair cost: 0.5 per point of damage
+| Stat | Value |
+|-
+| Max durability | 200 |
+| Durability cost interval | 500 ms (10 ticks) |
+| Max continuous use time | 100 seconds |
+| Vis per durability point | 0.5 |
 
 == See also ==
 

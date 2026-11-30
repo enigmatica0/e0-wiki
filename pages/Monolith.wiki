@@ -1,52 +1,47 @@
-The '''Monolith''' is a large naturally generated stone structure found in the overworld. Monoliths emit deep, rumbling sounds and subtly increase the local [[Taint]] and [[Vis]] aura.
+The '''Monolith''' is a naturally generated stone structure found in the overworld. Monoliths silently increase the local [[Aura]] and modify the landscape by generating a central stone spike surrounded by terrain blocks.
 
 {{Infobox
 | type       = Structure
-| height     = 2-7 blocks (core) + surrounding terrain
-| rarity     = Approximately 1 in 50 chunks
+| height     = 2–7 blocks (core) + 0–4 blocks (surrounding)
+| rarity     = Approximately 1 in 50 chunks per chunk generation attempt
 | minimum_height = Y-level 20
-| aura_effects = +6.66% [[Vis]], +3.33% [[Taint]]
+| aura_effects = Vis +1,000 (6.66%), Taint +500 (3.33%)
 }}
 
 == Generation ==
 
-Monoliths generate randomly during world creation in the overworld dimension. Each chunk has approximately a 1 in 50 chance to generate a monolith, provided:
+Monoliths generate during chunk creation in the overworld only. Each chunk has a 1 in 50 chance to generate one, subject to:
 
-* The generation location is at least Y-level 20 (minimum height requirement)
-* No other monolith exists within 300 blocks of the new location (spacing requirement)
-* The 3-block validation radius around the generation point contains only valid terrain blocks (dirt, stone, grass, or sand)
+* Location must be at Y-level ≥ 20
+* Surrounding 7×7 area (from x ± 3, z ± 3) must contain only valid terrain: dirt, stone, grass, or sand
+* Only one monolith per chunk
 
-The structure generates once per chunk maximum.
+Generation fails if validation checks do not pass.
 
 == Structure ==
 
-Monoliths consist of:
+Each monolith consists of:
 
-* A central core: 2-7 blocks of solid block material (metadata 2, appears as stone)
-* Surrounding terrain: 75 blocks forming a ring around the core
-  * Desert biomes: Sandstone blocks
-  * Swampland biomes: Mossy cobblestone blocks
-  * All other biomes: Stone brick blocks
+* '''Central core''': 5 blocks (hidden block metadata 2) stacked from y + 3 to y + 7
+* '''Surrounding terrain''': 75 blocks placed randomly at y (ground level) within a ~4-block radius
+  * Desert, Desert Hills, Beach biomes: Sandstone
+  * Swampland: Mossy Cobblestone
+  * All other biomes: Stone Brick (metadata varies)
+* '''Cardinal pillars''': 4 structures at ±2 offset in cardinal directions, each 0–4 blocks tall
 
-The total structure height is 1 block plus the height of the surrounding terrain blocks (typically 3-8 blocks total).
-
-== Sounds ==
-
-Monoliths emit deep, rumbling sounds at irregular intervals:
-* Sound delay: 450 to 600 ticks between sounds (22.5-30 seconds)
-* Sound: A deep "thaumcraft.monolith" rumble at volume 0.4
-
-The sounds create an ominous atmosphere in the surrounding area.
+Total height above ground: typically 3–8 blocks.
 
 == Aura Effects ==
 
-When a monolith is first generated, it modifies the local [[Aura]]:
-* Increases local [[Vis]] by 6.66% of the aura chunk's maximum capacity
-* Increases local [[Taint]] by 3.33% of the aura chunk's maximum capacity
+Upon generation, the chunk's aura is modified:
+* Vis increases by +1,000 (6.66% of 15,000)
+* Taint increases by +500 (3.33% of 15,000)
+
+These modifications occur once at generation and do not repeat.
 
 == Notes ==
 
-Monoliths are passive structures that do not spread corruption or create special effects other than sound generation and aura influence.
+Monoliths are entirely passive. They generate no particles, sounds, or hostile effects. They serve as ambient markers of Thaumcraft presence in the world.
 
 [[Category:Structures]]
 [[Category:World generation]]

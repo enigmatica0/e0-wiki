@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Charm of Cleansing''' is a charm that removes harmful potion effects from the wearer.
+The '''Charm of Cleansing''' is a charm that removes harmful potion effects from the player when carried.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -15,23 +15,21 @@ Made in the [[Thaumic Infuser]] from [[mcw:Iron Ingot|Iron Ingot]], [[Cinderpear
 
 == Usage ==
 
-The Charm of Cleansing must be placed in the player's inventory to take effect. While carried, it automatically removes the following harmful potion effects:
-* Fire
+When carried in the inventory, the Charm of Cleansing checks every 1 second for harmful effects on the player and removes one per check, in the following order:
+* Fire (extinguishes the player)
 * Blindness
 * Confusion
 * Poison
 * Weakness
 
-Each removal costs 1 durability.
+Each removal costs 1 durability. The charm is destroyed when durability reaches 50.
 
-== Material properties ==
+== Properties ==
 
-The charm has the following properties:
 * Durability: 50
 * Stack size: 1
 * Vis repair cost: 1.0 per point of damage
-
-The Charm of Cleansing supports [[Enchantments|Self Repair]] enchantment for automatic repair using [[Vis]].
+* Enchantment: Can be enchanted with [[Enchantments|Self Repair]]
 
 == See also ==
 

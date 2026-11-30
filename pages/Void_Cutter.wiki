@@ -11,7 +11,7 @@
 | research =
 }}
 
-The '''Void Cutter''' is an axe-like tool made from void metal. It inflicts weakness when striking entities and is particularly effective against web blocks and tainted wood.
+The '''Void Cutter''' is an axe crafted from [[Void Ingot|void metal]] that applies weakness to struck entities.
 
 == Obtaining ==
 
@@ -28,31 +28,20 @@ Requires the research [[List of research#Void Cutter|Void Cutter]].
 
 == Usage ==
 
-The Void Cutter functions as an axe. It has a tool material with:
-* Durability: 2000 uses
-* Efficiency: 8.0
-* Enchantability: 17
-* Damage vs entity: 7 (4 base + 3 from void material)
+The cutter mines [[mcw:Cobweb|web]] 15 times faster than normal and [[Taint|tainted]] blocks 10 times faster than normal. When striking an entity, it applies Weakness I for 3 seconds (60 ticks). Each entity hit costs 1 durability.
 
-The tool is effective against:
-* Wood and wooden blocks (1.5x speed)
-* [[mcw:Cobweb|Web]] blocks (15x effective speed)
-* [[Taint|Tainted]] wood and blocks (10x effective speed)
-
-=== Special Attack ===
-
-When the Void Cutter strikes an entity, it applies [[mcw:Weakness|Weakness]] status (Weakness I) for 3 seconds (60 ticks). The tool takes 1 durability per hit against an entity.
-
-=== Full 3D ===
-
-The Void Cutter renders in full 3D and can be held up defensively by the player (block action on right-click).
+The cutter has 2000 maximum durability, mining efficiency of 8.0, and enchantability of 17.
 
 == Mechanics ==
 
-The Void Cutter has an enchantability of 17, allowing it to accept enchantments, but only those compatible with axes.
-
-== Notes ==
-
-The Void Cutter is a rare item and cannot be repaired in a standard crafting grid. It is classified as an axe for tool compatibility purposes.
+| Stat | Value |
+|-
+| Max durability | 2000 |
+| Mining efficiency | 8.0 |
+| Web mining speed | 15x |
+| Taint block mining speed | 10x |
+| Weakness duration | 3 seconds (60 ticks) |
+| Weakness level | I |
+| Enchantability | 17 |
 
 [[Category:Items]] [[Category:Tools]] [[Category:Void]]

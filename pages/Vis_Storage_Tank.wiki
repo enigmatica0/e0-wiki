@@ -26,27 +26,22 @@ The '''Vis Storage Tank''' is a large-capacity [[Vis]] storage and transport blo
 
 == Usage ==
 
-The Vis Storage Tank stores up to 500 units of vis (pure and/or tainted, combined). It acts as both a storage vessel and a transport block, connecting to other IConnection blocks on all sides.
+The Vis Storage Tank stores up to 500 units of vis (pure and/or tainted, combined). It acts as both a storage vessel and a transport block, connecting to other [[Vis#Vis Transfer|IConnection]] blocks on all six sides.
 
 === Stacking ===
 
-Multiple storage tanks can be placed vertically one above another to form a stack. When stacked, the tanks share vis across the entire stack. Vis is distributed proportionally based on each tank's total capacity. The stack transfers vis to and from adjacent sources at all faces.
+Multiple storage tanks can be placed vertically, one directly above another. When stacked, tanks form a single connected unit that shares vis across the entire stack. Vis distributes proportionally based on each tank's capacity and the ratio of pure to tainted vis across all tanks. The stack transfers vis to and from adjacent sources at all faces.
 
-Adjacent tanks in a vertical stack are considered a single unit for transfer purposes. If the stack is full, suction becomes 0, preventing further inflow.
+If the stacked tanks are completely full, the suction becomes 0, preventing further inflow.
 
-=== Connection Rules ===
+=== Connection and Suction ===
 
-The tank connects on all six sides to adjacent IConnection blocks (including other tanks below and above). It has a suction value of 10 on all sides, drawing vis from connected sources.
+The tank connects on all six sides to adjacent [[Vis#Vis Transfer|IConnection]] blocks (including other tanks above and below). The tank has a base suction of 10 for both pure and tainted vis. Each adjacent [[Arcane Bellows]] actively boosting the tank increases suction by 10.
 
-The top and bottom faces can connect horizontally to other machines.
+=== Overfill ===
+Every 10 ticks, if [[Taint|tainted vis]] in the tank exceeds 90% of its capacity (450), the tank has a 1 in 999 chance to cause a taint explosion and destroy itself. If it does not explode, it creaks with a 1 in 124 chance.
 
-=== Overfill Penalty ===
-
-If tainted vis exceeds 90% of the tank's capacity (450 units on a standard tank):
-- A standard tank has a 1 in 3333 chance per tick to trigger a [[Taint#Taint Explosion|taint explosion]] and be destroyed.
-- A tank that is part of a stack has a 1 in 999 chance per tick.
-
-The check occurs every 10 ticks, not every tick.
+The [[Thaumium Reinforced Tank]] does not explode when overfilled.
 
 == See also ==
 

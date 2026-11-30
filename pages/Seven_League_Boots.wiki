@@ -1,9 +1,11 @@
 {{Infobox
 | type       = Armor
+| armor      = 2
+| durability = 25
 | made       = Infuser
 }}
 
-The '''Seven League Boots''' are enchanted boots that enhance the wearer's movement speed.
+The '''Seven League Boots''' are enchanted boots that significantly enhance movement and jumping abilities.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -12,11 +14,25 @@ Requires the research [[List of research#Seven League Boots|Seven League Boots]]
 Made in the [[Thaumic Infuser]] from [[Vaporous Crystal]], [[Boots of Striding]], [[mcw:Feather|Feather]], costing 75 [[vis]].
 <!-- generated:recipes end -->
 
-== Material properties ==
+== Usage ==
 
-The boots have the following properties:
-* Durability: Determined by base armor durability
-* Made from Thaumcraft materials
+When worn, the Seven League Boots enhance the wearer's movement in multiple ways:
+
+* Increases base movement speed
+* Increases air movement speed
+* Allows stepping up 1-block high obstacles without jumping
+* Jump boost: When jumping, adds 0.75 to vertical motion (maximum 1.55)
+* Reduces fall damage by two-thirds (divides fall distance by 3)
+* Increases hunger consumption by 0.15 per jump
+
+The effects are automatically applied while the boots are equipped in the armor slot and the player is not mounted on a [[Flying Carpet]]. The Seven League Boots offer enhanced movement compared to the [[Boots of Striding]].
+
+== Properties ==
+
+* Armor: 2 points
+* Durability: 25
+* Rarity: Rare
+* Stack size: 1
 
 == See also ==
 

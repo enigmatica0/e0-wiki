@@ -21,23 +21,24 @@ The '''Crucible (Tier 1)''' is a machine that dissolves items into [[Vis]] for u
 
 == Usage ==
 
-The Crucible dissolves compatible items placed inside into vis. It converts items at a base efficiency of 0.5 and processes at a base speed of 0.25 ticks per conversion.
+Items dropped into the crucible are processed into vis every 5 ticks. Each item yields both pure and tainted vis; conversion efficiency (0.5 or 50%) determines the split.
 
-=== Placement on Arcane Furnace ===
-When placed directly above an [[Arcane Furnace]], the crucible's conversion efficiency increases by 0.1 plus 0.025 for each attached bellows, up to a maximum of 1.0.
+=== Processing ===
+Processing delay: 10 + round(item_value / 5.0 / speed) ticks, where speed = 0.25 by default.
 
-=== Bellows ===
-[[Bellows]] can be attached to the sides of the crucible to increase processing speed by 0.5 per bellows.
+When placed directly above a burning [[Arcane Furnace]], efficiency increases by 0.1 plus 0.025 per attached bellows (maximum 1.0 total). Above a furnace, processing delay is multiplied by (0.8 - bellows * 0.05).
+
+Each bellows attached to the sides increases speed by 0.1 per bellows.
 
 === Overflow ===
-When the crucible exceeds its capacity, [[Vis|Pure Vis]] is ejected first at a rate of 1 per tick.
+When total vis exceeds capacity, pure vis is ejected first at 1 per tick. Tainted vis that overflows is released to the aura as flux.
 
 === Redstone ===
-The crucible does not emit redstone signals.
+No redstone output or input.
 
 == Mechanics ==
 
-The crucible consumes items according to its recipe list, converting them into vis. Processing speed and efficiency modifiers are applied multiplicatively when stacked (e.g., with multiple bellows and furnace placement).
+Items are selected randomly from those inside. Invalid items bounce and emit a pop sound. Furnace boost applies only when furnace is actively burning.
 
 == See also ==
 

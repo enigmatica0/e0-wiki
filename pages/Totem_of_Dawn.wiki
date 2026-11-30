@@ -18,10 +18,17 @@ Made in the [[Thaumic Infuser]] from [[Nitor]], [[Silverwood Log]], [[Vis Crysta
 
 == Usage ==
 
-The Totem of Dawn serves as a cosmetic and decorative element. When placed in the world, it periodically spawns white wisps that float around it, creating a magical atmosphere. Its light emission of level 5 provides moderate illumination.
+The Totem of Dawn is a cosmetic block that provides moderate light (level 5) and benefits the local [[Aura]].
+
+=== Aura effects ===
+Every random tick (average 20 ticks):
+* Increases goodVibes by 1-2
+* Decreases tainted plants within 2 blocks
+
+Positive magical influence: reduces tainted plant spread and increases purity in the area. No inventory required; benefit applies passively.
 
 == Mechanics ==
 
-The Totem of Dawn generates particles (FXWisp) with a 1 in 10 chance each random tick, creating the characteristic white sparkle effect. These wisps have a speed of 0.5 and are colored white (color index 0).
+Updates approximately every 20 ticks on average. Checks local aura chunk and applies goodVibes boost. Coordinates floor-divided by 16 to find aura chunk. Removes (burns) tainted plants up to 2 blocks away if aura is present. No particle effects or animations.
 
 [[Category:Blocks]]

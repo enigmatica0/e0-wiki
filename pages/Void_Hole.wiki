@@ -9,44 +9,24 @@
 | research =
 }}
 
-The '''Void Hole''' is a temporary placeholder block created when using a [[Portable Hole]] to bore tunnels. It automatically restores the original blocks after a set time.
+The '''Void Hole''' is a temporary hidden block created when using a [[Portable Hole]] to bore tunnels through solid blocks. It automatically restores the original block after a set duration.
 
 == Obtaining ==
 
-Void Holes are created by using a [[Portable Hole]] on solid blocks, not by crafting or mining.
+Void Holes are created only by using a [[Portable Hole]] to bore tunnels; they cannot be crafted or mined.
 
 == Mechanics ==
 
-When the [[Portable Hole]] creates a tunnel, the void blocks created are temporary placeholder blocks that store information about the original blocks they replaced.
+A Void Hole stores the original block ID, metadata, and tile entity, then remains for a set duration before restoring them.
 
-=== Countdown ===
+Duration: max(20 × tunnel_length, 50) ticks, where tunnel_length is the number of blocks drilled (1–32).
+* Minimum: 50 ticks (2.5 seconds)
+* Maximum: 640 ticks (32 seconds) for a 32-block tunnel
 
-Each Void Hole has a countdown timer that determines how long it remains before reverting to the original block:
-* Minimum duration: 50 ticks (2.5 seconds)
-* Duration scaling: Maximum(20 × tunnel_length, 50) ticks
-
-This allows longer tunnels to remain visible for a proportionally longer time.
-
-=== Restoration ===
-
-When the countdown expires, the Void Hole automatically:
-* Restores the original block ID
-* Restores the original metadata
-* Restores the original tile entity if present
-* Removes itself from the world
-
-=== Memory System ===
-
-The Void Hole extends the TileMemory class, which stores:
-* Original blockID
-* Original metadata
-* Original position coordinates
-* Original tile entity (if any)
-
-This allows for perfect restoration of complex blocks like containers or machines.
+When the duration expires, the original block is restored exactly as it was before drilling.
 
 == Notes ==
 
-Void Holes are temporary and cannot be harvested. They serve as visual feedback that the tunnel will be temporary. The timeout ensures that portals and tunnel effects don't persist indefinitely if abandoned.
+Void Holes cannot be harvested or interacted with. They are hidden blocks that temporarily displace solid matter during tunnel creation.
 
 [[Category:Blocks]] [[Category:Void]]

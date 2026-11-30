@@ -3,7 +3,7 @@
 | made       = Infuser
 }}
 
-The '''Elemental Crusher''' is a specialized tool that excels at mining stone and ore blocks while dealing devastating knockback in combat.
+The '''Elemental Crusher''' is a hammer that mines stone and ores efficiently and applies strong knockback in combat.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -14,21 +14,19 @@ Made in the [[Thaumic Infuser]] from [[Void Crusher]], [[Pickaxe of the Core]], 
 
 == Usage ==
 
-=== Mining ===
+The crusher mines stone, dirt, and ore blocks. It has enhanced mining speeds: obsidian 40 times faster than normal, tainted blocks 20 times faster than normal. When striking an entity, it applies knockback power 6.
 
-The Elemental Crusher is effective against stone and dirt blocks, as well as a wide variety of ores and stone variants. It has enhanced mining speeds against:
-* '''Obsidian:''' 40 times faster than normal
-* '''Tainted blocks:''' 20 times faster than normal
-* '''Iron and rock materials:''' normal efficiency
+Right-clicking searches for ores suitable for smelting within an 8-block radius. The crusher costs 1.0 vis per durability point to repair.
 
-=== Combat ===
+== Mechanics ==
 
-When striking an entity, the Elemental Crusher applies strong knockback (knockback power 6).
-
-== Material properties ==
-
-The tool is crafted from Thaumium materials with:
-* Vis repair cost: 1.0 per point of damage
+| Stat | Value |
+|-
+| Obsidian mining speed | 40x |
+| Taint block mining speed | 20x |
+| Knockback power | 6 |
+| Smelting search radius | 8 blocks |
+| Vis per durability point | 1.0 |
 
 == See also ==
 

@@ -10,7 +10,7 @@
 | research =
 }}
 
-The '''Brazier of Souls''' is a magical apparatus that burns special fuel and manipulates the [[Aura]] by transferring [[Vis]] and [[Taint]] between adjacent chunks.
+The '''Brazier of Souls''' is a magical apparatus that burns fuel and transfers [[Vis]] and [[Taint]] between adjacent [[Aura]] chunks.
 
 == Obtaining ==
 
@@ -33,50 +33,42 @@ Requires the research [[List of research#Brazier of Souls|Brazier of Souls]].
 
 === Fuel ===
 
-The brazier requires Soul Fragments (itemComponents metadata 19) as fuel. Each fuel item burns for 6000 ticks (5 minutes).
+The brazier accepts [[Soul Fragment|Soul Fragments]] (1 slot, stack limit 64). Each fuel item burns for 6000 ticks (5 minutes).
 
-=== Fuel Slots ===
+=== Redstone ===
 
-The brazier has 1 input slot with a stack limit of 64 items.
-
-=== Light Emission ===
-
-When actively burning, the brazier emits light. The light level updates every 10 ticks and varies based on burn state.
-
-=== Redstone Interaction ===
-
-The brazier does not function when powered by redstone. If a redstone signal is applied, it will not burn fuel or manipulate the aura.
+The brazier does not function when powered by redstone. A redstone signal disables burning and aura manipulation.
 
 == Mechanics ==
 
-=== Aura Manipulation ===
+=== Operation Cycle ===
 
-The brazier operates on a cycle that varies based on moon phase:
-* Base cycle: 90 ticks
-* Modifier: -(3 + |moonPhase - 4| × 10) ticks
-* Effective range: 70-110 ticks per operation
+The brazier operates on a cycle determined by moon phase:
+* Cycle time: 90 − (3 + |moonPhase − 4|) × 10 ticks
+* Effective range: 70–110 ticks
 
-During each cycle, the brazier:
-1. Searches all 16-block radius chunks around it (aura chunks)
-2. Randomly selects an adjacent chunk
-3. Transfers up to 1 [[Vis]] from the adjacent chunk if available
-4. Transfers up to 1 [[Taint]] from the adjacent chunk if available
+Each cycle:
+1. Selects a random adjacent aura chunk
+2. Transfers up to 1 [[Vis]] from that chunk (if available)
+3. Transfers up to 1 [[Taint]] from that chunk (if available)
 
-This slowly spreads aura between adjacent chunks, mixing the aura content.
+This spreads aura content between chunks over time.
+
+=== Moon Phase Effect ===
+
+Moon phase directly affects cycle speed:
+* Full moon (phase 4): 70 ticks per cycle (fastest)
+* New moon (phases 0 or 8): 110 ticks per cycle (slowest)
 
 === Particle Effects ===
 
-The brazier generates visual effects while burning:
-* FXWisp particles (color 5, gravity -0.03F) every 5 ticks (or 10 with low graphics)
-* FXWisp particles (color 6, gravity -0.015F) for variation
-* FXSparkle particles (color 6, gravity -0.03F)
-
-=== Storage ===
-
-The brazier's burn time is saved to NBT and persists through world resets.
+While burning, the brazier spawns wisps:
+* Every 5 ticks (normal graphics) or 10 ticks (fast graphics)
+* Gravity: −0.03 to −0.015 per tick (upward)
+* Color: varies from yellow to orange
 
 == Notes ==
 
-The Brazier of Souls is primarily used for [[Aura]] manipulation in multiplayer or during specific Thaumcraft rituals. The cycle-based operation means it continuously moves aura content, potentially spreading taint or vis across the landscape. The redstone lock prevents accidental triggering in automated systems.
+The brazier persists its burn time through saves. It is useful for redistributing aura content in multiplayer worlds or controlled taint/vis spreading.
 
-[[Category:Blocks]] [[Category:Machines]] [[Category:Void]]
+[[Category:Blocks]] [[Category:Machines]]

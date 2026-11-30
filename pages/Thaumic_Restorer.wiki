@@ -27,22 +27,30 @@ Requires the research [[List of research#Thaumic Restorer|Thaumic Restorer]].
 
 == Usage ==
 
-The Thaumic Restorer has 12 inventory slots for damaged items. It stores up to 5 vis per item being repaired and draws vis from the [[Aura]] as needed. The machine accepts 1 upgrade:
+The Thaumic Restorer has 12 inventory slots:
+* Slots 0-5: input (damaged items)
+* Slots 6-11: output (fully repaired items)
 
-* [[Collected Wisdom]] (upgrade 6): Increases repair capacity
+Place damaged items in slots 0-5. The restorer automatically repairs them, moving fully repaired items to slots 6-11.
 
-Each item in the restorer stores its own vis accumulation, allowing multiple items to be repaired simultaneously or sequentially.
+=== Repair mechanics ===
+Maximum stored vis: 5.0. Repair cost per point of damage: 0.25 vis (IVisRepairable items use item-specific cost). Enchanted items cost 1.5x normal. With efficiency upgrade: cost * 0.8.
+
+Repairs 1 damage point per tick when vis available. Checks only the first occupied input slot each tick, so only one item repairs at a time (but input priority ensures consistent progression).
+
+=== Vis consumption ===
+Checks for available vis once per slot when damaged item present: 0.5 + 0.05 * boost per tick (+ 0.5 with efficiency upgrade). Boosts cap at 10, drain at 1 per 20 ticks when not accumulating.
+
+=== Upgrades ===
+One slot accepts:
+* Efficiency (0): cost * 0.8, + 0.5 vis/tick to consumption
+* Speed (1): (unused, slot reserved)
+
+=== Redstone ===
+No response. Repairs continue when powered.
 
 == Mechanics ==
 
-The restorer checks each item slot for items that implement the <code>IVisRepairable</code> interface. Items that have this interface receive vis-based durability restoration without consuming the item. The process is continuous and passive; the machine automatically repairs any compatible items as long as vis is available.
-
-The restorer does not require redstone power and operates on a standing basis, consuming vis whenever damaged items are present.
-
-== Notes ==
-
-Only items that are explicitly marked as vis-repairable can be repaired by this machine. Standard minecraft tools generally require the Self Repair enchantment for this compatibility, while Thaumcraft tools may have native support.
-
-The restorer does not remove items or eject them when repaired; they remain in slots until manually removed.
+Fully repaired items move to output slots (6-11) automatically. Sound plays every 50 ticks while repairing. Damage reduction adds 1 to aura flux per item repaired. Only items implementing IVisRepairable or with vanilla repairable flag can be restored.
 
 [[Category:Machines]]

@@ -9,7 +9,7 @@
 | research =
 }}
 
-The '''Void Chest''' is a large storage block that can hold 72 items. It is part of the Void network storage system and can be linked to [[Void Interface]] blocks for networked access.
+The '''Void Chest''' is a large storage block with 72 inventory slots (stack limit 64). It can be linked to [[Void Interface]] blocks for networked access.
 
 == Obtaining ==
 
@@ -32,16 +32,12 @@ Requires the research [[List of research#Void Chest|Void Chest]].
 
 == Usage ==
 
-The Void Chest provides 72 inventory slots with a stack limit of 64 items per slot. [[Void Interface]] blocks can link to Void Chests placed directly below them, allowing access to the chest's inventory from up to 8 blocks away. The chest provides inventory access from all sides for use with hoppers and other mechanical systems.
+72 slots with 64-item stack limit. Right-click to open. Can be accessed from up to 64 blocks away through a [[Void Interface]].
 
-== Mechanics ==
-
-When placed in the world, the Void Chest registers itself in the Void network. [[Void Interface]] blocks scan for Void Chests below them and automatically link to any they find, sorting them by distance from the interface block.
-
-Multiple Void Chests can be linked to a single Void Interface, creating a multiplexed storage system where the interface can access any linked chest's inventory.
+Place directly below a Void Interface to link them. The Interface automatically discovers linked Chests and can access their inventories from a single GUI, sorted by distance.
 
 == Notes ==
 
-The Void Chest is the fundamental storage block of the Void network. It must be directly below a Void Interface to be part of the network. Destroying either the chest or the interface will sever the network connection.
+The chest plays a sound effect on open and close. Destroying the chest or the Interface above it severs the link.
 
 [[Category:Blocks]] [[Category:Machines]] [[Category:Void]]

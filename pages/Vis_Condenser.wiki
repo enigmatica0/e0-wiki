@@ -25,20 +25,24 @@ The '''Vis Condenser''' is a machine that generates [[Vis]] from ambient [[Aura]
 
 == Usage ==
 
-The Vis Condenser converts ambient aura into vis using crystals placed in its two inventory slots. The rate of conversion depends on the type of crystal used and the local aura level.
+The Vis Condenser extracts [[Vis]] from the local [[Aura]] using [[Crystals]]. One crystal slot accepts input crystals (slot 0), one slot receives degraded crystals (slot 1).
+
+=== Condensation ===
+Base speed: 0 to 1.0 normally, 0 to 1.25 with speed upgrade. Each update (100 milliseconds), speed increases by 0.01 (or 0.005 without upgrade) until reaching maximum. Speed decreases by 0.005 when idle.
+
+Progress threshold: 25 progress points (20 with efficiency upgrade). When met and both slots have space, extracts 1 vis from local aura. Moon phase modifier: (3 + abs(moonPhase - 4)) * 0.2, ranges 0.2 to 1.0. Final progress per update: speed * moon.
+
+Crystal type determines what is condensed: type 0-4 (normal), type 5 (tainted, requires taint upgrade). Degraded crystals (type 6) produced as byproduct.
 
 === Inventory ===
-The machine has two inventory slots for crystals. Both slots can be used simultaneously.
-
-=== Output ===
-Generated vis is stored internally up to the 10 vis capacity. When full, excess vis is lost.
+Slot 0: input crystal (0-5, max 64). Slot 1: output degraded crystal (type 6, max 64). Neighboring condensers equalize vis storage every 100 ms.
 
 === Redstone ===
-The machine does not respond to redstone signals or emit redstone output.
+No redstone response or output.
 
 == Mechanics ==
 
-The condenser consumes vis from the ambient aura according to available crystals and local aura density. Processing speed and efficiency vary based on crystal type and biome.
+Moon phases cycle every 8 days (160000 ticks). Full moon favors condensing. Condensing causes degradation; when complete (threshold met), vis crystal produced. Tainted upgrade required to condense type 5 (tainted).
 
 == See also ==
 

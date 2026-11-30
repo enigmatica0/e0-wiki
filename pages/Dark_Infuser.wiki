@@ -4,7 +4,7 @@
 | made       = Crafting table
 }}
 
-The '''Dark Infuser''' is a variant of the [[Thaumic Infuser]] that processes only dark infusion recipes. It functions identically to the standard infuser but filters recipes to those marked as dark-only, allowing access to tainted or forbidden infusions.
+The '''Dark Infuser''' is a variant of the [[Thaumic Infuser]] that processes only dark infusion recipes. It draws both regular vis and tainted vis from the [[Aura]].
 
 == Obtaining ==
 
@@ -27,12 +27,38 @@ Requires the research [[List of research#Dark Infuser|Dark Infuser]].
 
 == Usage ==
 
-The Dark Infuser is mechanically identical to the Thaumic Infuser, with eight inventory slots and the ability to accept one upgrade. Its sole difference is that it only processes recipes explicitly marked as dark infusions in the recipe database, excluding all standard infuser recipes.
+=== Inventory ===
 
-The Dark Infuser pulls vis, displays progress, produces void fragments, and responds to upgrades in exactly the same manner as its standard counterpart.
+The infuser has 6 slots:
+* Slot 0: Output slot
+* Slot 1: Void fragment slot
+* Slots 2–7: Ingredient slots (up to 6 ingredients)
+
+The Dark Infuser only accepts recipes marked as dark infusions. All other recipes are rejected.
+
+=== Infusion Process ===
+
+Dark infusion recipes require two separate vis costs: a regular cost and a tainted cost. The Dark Infuser draws both simultaneously from the aura until both costs are fully paid.
+
+Vis pull rates:
+* Regular vis: 0.25 per tick base + 0.025 per boost level
+* Tainted vis: 0.25 per tick base + 0.025 per boost level
+
+Boost levels are determined by moon phase: 3 + |moonPhase − 4|.
+
+The [[Quicksilver Core]] upgrade increases both rates by 0.25 per tick.
+The [[Stabilized Singularity]] upgrade multiplies the total cost by 0.8.
+
+=== Redstone ===
+
+The Dark Infuser ignores redstone signals.
+
+== Mechanics ==
+
+Moon phase affects boost levels. At full moon (phase 4), boost equals 3. At new moon (phases 0 and 8), boost equals 13.
 
 == Notes ==
 
-The Dark Infuser is not part of the standard Thaumcraft progression and is intended for advanced players working with tainted or forbidden vis sources.
+Both vis and taint costs must be satisfied before infusion completes. If either resource becomes insufficient, infusion pauses.
 
 [[Category:Machines]]

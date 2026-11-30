@@ -3,7 +3,7 @@
 | made       = Infuser
 }}
 
-The '''Mask of Cruelty''' is a mask that inflicts harm on entities the wearer looks at.
+The '''Mask of Cruelty''' is a mask that inflicts random harmful effects on targeted entities when worn.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -25,19 +25,20 @@ Requires the research [[List of research#Mask of Cruelty|Mask of Cruelty]].
 
 == Usage ==
 
-When worn, the Mask of Cruelty inflicts random harmful effects on entities the wearer looks at within 24 blocks. Each targeted entity receives one effect:
-* Slowness, level 6 (100 ticks)
-* Poison, level 0 (100 ticks)
-* Weakness, level 6 (100 ticks)
+When worn, the Mask of Cruelty inflicts a random harmful effect on entities the wearer looks at within 24 blocks. Each targeted entity receives one effect:
+* [[mcw:Slowness|Slowness]] VI (100 ticks)
+* [[mcw:Poison|Poison]] I (100 ticks)
+* [[mcw:Weakness|Weakness]] VI (100 ticks)
 * 1 point direct damage
 
-Each use damages the mask by 1 durability.
+Each effect inflicted costs 1 durability. The mask is destroyed when durability is exhausted.
 
-=== Material properties ===
+== Properties ==
 
-The mask is crafted from special Thaumcraft materials and supports [[Enchantments|Self Repair]] enchantment for automatic repair using [[Vis]].
-
-The vis repair cost is 0.75 per point of damage.
+* Armor piece: Helmet
+* Rarity: Rare
+* Vis repair cost: 0.75 per point of damage
+* Enchantment: Can be enchanted with [[Enchantments|Self Repair]]
 
 == See also ==
 

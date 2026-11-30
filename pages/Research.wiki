@@ -1,145 +1,39 @@
-The '''Research''' system is the core progression mechanic of Thaumcraft. It allows players to unlock new crafting recipes, blocks, and enchantments by conducting research with the [[Quaesitum]].
-
-== Overview ==
-
-Research projects represent different technologies, devices, and techniques available within Thaumcraft. Each project, when completed, unlocks a recipe for a new item or modifies existing recipes through [[Crucible]], [[Infuser]], or [[Enchantment]] mechanics. Research is conducted using a [[Quaesitum]] block and requires three types of items: a primary research item (Theory or Discovery), two optional booster items, and paper.
-
-Research projects are organized into four categories: Aer (yellow, 0), Ignis/Necromancy (red, 1), Entropy/Poisoning (purple, 2), and Void (dark blue, 3).
-
-== Research Items ==
-
-Research items drive the research process:
-
-; [[Theory]]
-: Incomplete research items with a progress meter. Theories have a difficulty level and must be progressed through five stages of research before converting to a [[Discovery]]. Each Theory represents a single research project.
-
-; [[Discovery]]
-: Completed research items that unlock a recipe when right-clicked by the player. Discoveries are obtained either from Theories that complete in the Research Table or directly from [[Knowledge Fragment]] research.
-
-; [[Knowledge Fragment]]
-: Intermediate research byproducts. Each Knowledge Fragment represents one of the four research categories. When placed as a primary item in the Research Table, Fragments generate random Theories in the matching category.
-
-; [[Thaumonomicon]]
-: The player's research guide. The Thaumonomicon contains all discovered recipes and research projects and can be opened by right-clicking the item.
-
-== Research Artifacts ==
-
-Five types of artifacts can serve as booster items or be used as primary research items in the Research Table:
-
-; [[Lost Artifact]]
-: Ancient items found through exploration or generated as research byproducts. Six variants exist with varying rarity.
-
-; [[Ancient Artifact]]
-: Specialized ancient artifacts with higher research value than Lost Artifacts.
-
-; [[Eldritch Artifact]]
-: Mysterious alien artifacts associated with void magic. Eldritch Artifacts provide strong research bonuses.
-
-; [[Forbidden Artifact]]
-: Dark artifacts associated with forbidden knowledge. Forbidden Artifacts boost research in forbidden and tainted categories.
-
-; [[Tainted Artifact]]
-: Corrupted artifacts associated with the Taint. Tainted Artifacts are byproducts of dangerous research and provide research bonuses in evil categories.
-
-== Research Table Mechanics ==
-
-The [[Quaesitum]] is the machine where research takes place. It has 13 inventory slots:
-
-; Slots 0–2: Research items
-: Slot 0 is the primary research item (a Theory, Discovery, or Knowledge Fragment). Slots 1 and 2 are optional booster items that increase success chance and reduce loss chance.
-
-; Slot 3: Paper
-: A single sheet of paper must be present in this slot for research to progress. Paper is consumed when a research cycle completes.
-
-; Slots 4–12: Output
-: Nine slots that collect completed Discoveries, Theories, and Knowledge Fragments produced by research.
-
-The [[Quaesitum]] processes items every game tick when paper is present and a research item is loaded in slot 0. Each cycle has a base duration of 130 ticks (6.5 seconds) for artifacts, modified by the difficulty and research category of the Theory being researched.
-
-== Research Outcomes ==
-
-Depending on the primary item in the Research Table, different outcomes occur:
-
-=== Theory Research ===
-
-When a Theory is in slot 0, the success, failure, and loss rates depend on the Theory's difficulty, category, and booster items:
-
-; Success
-: Progress the Theory by one stage (increases the progress meter). When a Theory reaches five stages of progress, it converts to a [[Discovery]] and is placed in the output slots.
-
-; Failure
-: Decreases the Theory's progress by one stage (or increases difficulty if progress is already at zero). At difficulty 5 with 1 in 20 chance, the Theory is destroyed instead.
-
-; Loss
-: Based on a randomized percentage, booster items (slots 1 and 2) may be consumed. Rarer booster items reduce loss chance (Uncommon −5%, Rare −10%, Epic −15%).
-
-=== Discovery Research ===
-
-When a Discovery or other artifact is in slot 0 as a primary item, the table generates byproduct Theories and Knowledge Fragments. Each research cycle may produce a Knowledge Fragment in the matching category or a random Theory in the same category.
-
-=== Knowledge Fragment Research ===
-
-When a Knowledge Fragment is in slot 0, the table generates random Theories in that Fragment's category, with a lower success rate than Theory or Discovery research.
-
-== Research Booster Blocks ==
-
-The [[Quaesitum]] can detect certain blocks in the world around it and apply bonuses. These booster blocks increase success chance and reduce loss:
-
-; [[Crucible]]
-: Provides research bonuses when placed near the [[Quaesitum]] (1 tile radius).
+'''Research''' is how most [[Thaumcraft 2]] recipes are unlocked. Items are studied in the [[Quaesitum]] to produce [[Knowledge Fragment|knowledge fragments]] and [[Theory|theories]]; a theory is worked on until it becomes a [[Discovery]], and using the discovery unlocks its recipe.
 
 == Categories ==
+Every research entry, research item and knowledge fragment belongs to one of four categories:
 
-Research is organized into four categories:
+{| class="wikitable"
+! # !! Category !! Knowledge fragment !! Artifacts
+|-
+| 0 || Lost || [[Knowledge Fragment|Fragment of Lost Knowledge]] || [[Lost Artifact]]s
+|-
+| 1 || Forbidden || [[Knowledge Fragment|Fragment of Forbidden Knowledge]] || [[Forbidden Artifact]]s
+|-
+| 2 || Tainted || [[Knowledge Fragment|Fragment of Tainted Knowledge]] || [[Tainted Artifact]]s
+|-
+| 3 || Eldritch || [[Knowledge Fragment|Fragment of Eldritch Knowledge]] || [[Eldritch Artifact]]s
+|}
 
-; Aer (0)
-: Yellow category. Contains research related to air, flight, and speed.
+Items without a fixed category (most ordinary items) are assigned one at random each time they are researched: Lost 94%, Forbidden 3%, Tainted 2%, Eldritch 1%. Fixed values are listed under [[List of research#Research items|research items]].
 
-; Ignis / Necromancy (1)
-: Red category. Contains research related to fire, necromancy, death, and dark power.
+== Process ==
+# '''Researching items.''' Any item that can be melted in a [[Crucible]] can be put in the Quaesitum's main slot. Its research value (the square root of its [[Item vis values|vis value]], or a fixed value for artifacts and other research items) decides how many knowledge fragments it yields per cycle. Some items, mainly artifacts, can also produce a theory for specific research directly.
+# '''Researching fragments.''' A knowledge fragment in the main slot has a chance each cycle to produce a theory for a random research entry of its category that is not yet known, not restricted, and whose prerequisites are known.
+# '''Researching theories.''' A theory has a difficulty (Trivial to Tortuous) and a progress of 0–5. Each successful cycle adds one progress; failures can remove progress or raise the difficulty. At progress 5 it becomes a discovery.
+# '''Using the discovery.''' Right-clicking a [[Discovery]] adds the research to the list of known research and unlocks its recipe; the chat shows "You can now make a ''name''!". The discovery is not used up and opens a page showing the recipe. Discoveries can be bound into a [[Thaumonomicon]].
 
-; Entropy / Poisoning (2)
-: Purple category. Contains research related to poison, decay, and entropy.
+Every step uses one sheet of [[mcw:Paper|paper]] per result. Success chances, timings, boosters and item loss are described on the [[Quaesitum]] page.
 
-; Void (3)
-: Dark blue category. Contains research related to void magic, dimensional storage, and eldritch knowledge. Void research is typically more difficult and may have restrictions.
-
-== Difficulty Levels ==
-
-Each Theory has a difficulty level from 0 to 5:
-
-; Trivial (0)
-: Easiest to research, highest success rate, fastest to complete.
-
-; Easy (1)
-: Standard difficulty.
-
-; Moderate (2)
-: Harder research.
-
-; Hard (3)
-: Significantly harder.
-
-; Tricky (4)
-: Very difficult research.
-
-; Tortuous (5)
-: Most difficult research available.
-
-The base research time increases by 30 ticks for each difficulty level above Trivial. A Theory at difficulty 5 requires a base time of 260 ticks (13 seconds).
-
-== Research Restrictions ==
-
-Some research projects are restricted and cannot be found as random research byproducts. Restricted research can only be obtained through specific means, such as finding [[Discovery]] items in world structures or through directed booster item use in the Research Table.
+== Restrictions and prerequisites ==
+* Some research entries require other research to be known first (see the ''Prerequisites'' column of the [[List of research]]). Theories for them are not produced until the prerequisites are met.
+* ''Restricted'' entries are never produced from knowledge fragments. They can only be reached through specific research items, which have a 12 in 33 chance per attempt for restricted entries instead of 1 in 33.
+* Research that is already known is not offered again.
+* Known research is stored per world.
 
 == See also ==
-
-* [[Quaesitum]]
-* [[Thaumonomicon]]
-* [[Theory]]
-* [[Discovery]]
-* [[Knowledge Fragment]]
-* [[Artifact]]
+* [[List of research]] – every entry with its category, difficulty, prerequisites and unlock
+* [[Crafting recipes]] · [[Infusion recipes]]
 
 [[Category:Mechanics]]
 [[Category:Research]]

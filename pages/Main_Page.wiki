@@ -1,11 +1,49 @@
-This wiki is a reference for [[Thaumcraft 2]] version 2.1.6d, a magic mod for Minecraft 1.2.5.
+This wiki is a reference for [[Thaumcraft 2]] version 2.1.6d, a magic mod for Minecraft 1.2.5 by Azanor. Values on this wiki are taken from the mod's source code.
 
-Values on this wiki are taken from the mod's source code.
+== Mechanics ==
+* [[Aura]] – per-chunk vis and taint storage, regeneration, biome effects
+* [[Vis]] – how vis is produced, moved and consumed
+* [[Flux]] – what happens when an aura is overloaded or drained
+* [[Taint]] – spread, effects on blocks and mobs, purification
+* [[Research]] – theories, discoveries and the [[Quaesitum]]; [[List of research]]
+* [[Arcane Seal|Seals]] – runes, effects and portals; [[List of seal combinations]]
+* [[Item vis values]] – how much vis each item gives in a crucible
 
-== Sections ==
-* [[Thaumcraft 2]] – overview
-* [[:Category:Blocks|Blocks]] · [[:Category:Items|Items]] · [[:Category:Aspects|Aspects]] · [[:Category:Research|Research]]
-* [[:Category:Mechanics|Mechanics]] – aura, vis, flux, taint
+== Machines ==
+; Alchemy
+: [[Crucible]] · [[Crucible of Eyes]] · [[Thaumium Crucible]] · [[Crucible of Souls]] · [[Arcane Furnace]] · [[Arcane Bellows]]
+; Vis production and storage
+: [[Vis Condenser]] · [[Thaumic Generator]] · [[Thaumic Crystalizer]] · [[Vis Storage Tank]] · [[Thaumium Reinforced Tank]]
+; Vis transport
+: [[Vis Conduit]] · [[Vis Pump]] · [[Vis Valve]] · [[Advanced Vis Valve]] · [[Vis Filter]] · [[Vis Purifier]]
+; Infusion and enchanting
+: [[Thaumic Infuser]] · [[Dark Infuser]] · [[Thaumic Enchanter]] · [[Occultic Enchanter]] · [[Infusion recipes]]
+; Other
+: [[Arcane Bore]] · [[Thaumic Duplicator]] · [[Thaumic Restorer]] · [[Darkness Generator]] · [[Brain-in-a-Jar]] · [[Everfull Urn]] · [[Brazier of Souls]] · [[Totem of Dawn]] · [[Totem of Dusk]] · [[Machine Upgrades]]
 
-== About this wiki ==
-Page sources live in the [https://github.com/koskja/tc2-wiki koskja/tc2-wiki] repository and are synced both ways every two minutes: edits made here are committed to git, and changes pushed to git appear here.
+== Items ==
+; Materials
+: [[Quicksilver]] · [[Thaumium Ingot]] · [[Void Ingot]] · [[Crystals]] · [[Nitor]] · [[Alumentum]] · [[Runic Essence]] · [[Enchanted Wood]] · [[Enchanted Silverwood]] · [[Enchanted Fabric]] · [[Animated Piston]]
+; Tools and weapons
+: [[Thaumium Pickaxe|Thaumium tools]] · [[Sword of the Zephyr]] · [[Axe of the Stream]] · [[Pickaxe of the Core]] · [[Shovel of Renewal]] · [[Hoe of the Mystic]] · [[Bow of Bone]] · [[Elemental Crusher]] · [[Elemental Cutter]] · [[Void Crusher]] · [[Void Cutter]]
+; Wands
+: [[Wand of Fire]] · [[Wand of Lightning]] · [[Wand of Water]] · [[Wand of Reversal]] · [[Wand of Bone]] · [[Wand of Equal Trade]]
+; Armor
+: [[Thaumium Helm|Thaumium armor]] · [[Void Metal Helm|Void metal armor]] · [[Boots of Striding]] · [[Boots of the Meteor]] · [[Seven League Boots]] · [[Goggles of Revealing]] · [[Mask of Cruelty]]
+; Charms and devices
+: [[Charm of Life]] · [[Charm of Vigor]] · [[Charm of the Dead]] · [[Charm of Cleansing]] · [[Charm of Souls]] · [[Vis Detector]] · [[Crystal Ball]] · [[Crystalline Bell]] · [[Dawnstone]] · [[Custom Potions|Potions]]
+; Void
+: [[Void Chest]] · [[Void Interface]] · [[Portable Hole]] · [[Arcane Singularity]] · [[Void Bracelet]] · [[Void Compass]] · [[Eldritch Keystone]] · [[Traveling Trunk]] · [[Flying Carpet]]
+; Research
+: [[Thaumonomicon]] · [[Theory]] · [[Discovery]] · [[Knowledge Fragment]] · [[Artifact]]s
+* [[Enchantments]] · [[Crafting recipes]]
+
+== World ==
+* [[World generation]] – [[Vis Ore]], [[Cinnabar Ore]], [[Greatwood Log|Greatwood]] and [[Silverwood Log|Silverwood]] trees, [[Shimmerleaf]], [[Cinderpearl]], [[Monolith]]s
+* Taint: [[Tainted Ground]] · [[Tainted Log]] · [[Taintweed]] · [[Glowing Taintweed]]
+* Mobs: [[Wisp]] · [[Thaumic Slime]] · [[Brainy Zombie]] · [[Grub]] · [[Skeleton Ally]] · [[Tainted Tree]] · [[Tainted Chicken]] · [[Tainted Cow]] · [[Tainted Pig]] · [[Tainted Sheep]] · [[Tainted Creeper]] · [[Tainted Villager]]
+
+== About ==
+Page sources are kept in the [https://github.com/koskja/tc2-wiki koskja/tc2-wiki] repository and synced both ways every two minutes: edits made here are committed to git, and changes pushed to git appear here. Recipe sections and the recipe, research and vis value lists are generated from the mod's code.
+
+__NOTOC__

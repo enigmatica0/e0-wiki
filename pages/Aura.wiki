@@ -1,70 +1,56 @@
-The '''aura''' is an invisible per-chunk magical field that fluctuates based on biome type, player activity, and machine usage. The aura value determines the success of certain crafting operations and the rate at which [[Taint]] spreads or is purified.
+The '''aura''' is an invisible per-chunk magical field containing [[Vis]] and [[Taint]]. The aura's vis value determines the success of crafting recipes; its taint value drives corruption of blocks and entities. Each chunk maintains two values on a 0–15,000 scale (configurable, default maximum 15,000).
+
+== Update rate ==
+The aura is simulated in steps. Each step processes max(1, ''N''/200) chunks of the current dimension, where ''N'' is the number of aura chunks stored, skipping chunks already processed in the current round; when every chunk has been processed, a new round starts. A chunk is therefore updated once every ''N'' steps while fewer than 200 chunks are stored, and about once every 200 steps after that.
+
+In single-player the step runs once per rendered frame, so the rate depends on the frame rate: at 60 frames per second with 200 or more chunks stored, each chunk is updated about every 3.3 seconds. On this wiki, "per update" means one update of one chunk.
 
 == Aura Strength ==
 
-Each chunk maintains two separate aura values: vis (pure magical essence) and taint (corruption). Both are measured on a scale from 0 to a configurable maximum (15,000 by default).
-
-When a chunk is first loaded, its aura is generated based on its biome:
+Aura generates once per chunk on loading, based on biome. All vis and taint values range 0–15,000 and are clamped on every update.
 
 {| class="wikitable"
-! Biome Category !! Vis Range !! Taint Range !! Notes
+! Biome Category !! Vis Range !! Taint at Generation
 |-
-| Low Aura (Desert, Nether, Desert Hills) || 750–1,875 || baseline || Nether starts with extra taint
+| Low Aura (Desert, Desert Hills, Nether) || 750–1,875 || vis ÷ 3; Nether: ×1.5
 |-
-| Standard (Plains, most others) || 3,000–5,000 || baseline || Default for unspecified biomes
+| Standard (Plains, most others) || 3,000–5,000 || vis ÷ 3
 |-
-| High Aura (Taiga, Forest, Taiga/Forest Hills) || 5,000–9,000 || baseline ||
+| High Aura (Taiga, Forest) || 5,000–9,000 || vis ÷ 3
 |-
-| Extreme Aura (Mushroom Island, Jungle) || 7,500–10,500 || baseline ||
+| Extreme Aura (Mushroom Island, Jungle) || 7,500–10,500 || vis ÷ 3
 |-
-| High Aura + Taint (Swamp) || 5,000–7,500 || +50% higher baseline || Extra taint at generation
+| High Aura + Taint (Swamp) || 5,000–7,500 || (vis ÷ 3) × 1.5
 |}
 
-Baseline taint when a chunk generates is one-third of its vis value. Certain biomes may spawn high-taint zones as special structures.
+Initial taint = vis ÷ 3. The Config setting taintSpawn controls high-taint zone spawning: setting 0 = none, 1 = default (1 in 2,200 chunks with 50–70% taint), 2 = common (1 in 300 chunks with 80–105% taint). Within a seeded taint zone, up to 500 adjacent chunks are infected with elevated taint.
 
 == Regeneration ==
 
-The aura does not naturally restore to full strength. Instead, it maintains two internal counters called "good vibes" and "bad vibes" (each 0–100) that determine whether vis or taint increase each game tick:
+Each chunk maintains two 0–100 counters: goodVibes (promoting vis) and badVibes (promoting taint). Both are capped at 100 on every update. Each update (see [[#Update rate|update rate]]) runs in this order:
 
-* If good vibes > 0, there is a (good vibes)% chance per tick that vis increases by 1
-* If bad vibes > 50 and good vibes = 0, there is a (bad vibes − 5)% chance per tick that vis decreases by 1
-* If bad vibes > 0 and good vibes > 0, both counters decrease by 1 each tick
+1. If badVibes > 50 and goodVibes == 0: vis decreases by 1; badVibes decreases by 5
+2. If badVibes > 0 and goodVibes > 0: each decreases by 1 (they cancel each other)
+3. If goodVibes > 0: (goodVibes)% random chance that vis increases by 1; if so, goodVibes decreases by max(1, vis ÷ 1,500)
+4. If badVibes > 0: (badVibes)% random chance that taint increases by 1; if so, badVibes decreases by max(1, taint ÷ 1,500)
 
-When vis or taint increases from these counters, the respective counter decreases by 1 or more, proportional to the aura's current strength (minimum 1). Both counters are capped at 100 and reset each update cycle.
+After all calculations, vis and taint are clamped to 0–15,000.
 
-== Chunk Interaction ==
+== Chunk-to-Chunk Spread ==
 
-Aura spreads passively between adjacent chunks when one chunk has significantly more vis or taint than its neighbor. Each tick, if a neighboring chunk's vis is at least 1/7.5 of the maximum above the current chunk's vis and the current chunk has room to grow, the difference is transferred at a rate of roughly 1/10 of the gap per tick.
+Aura spreads on every update between orthogonally adjacent chunks (north/south/east/west only, no vertical spread):
 
-Taint spreads similarly but at 75% the rate, with a minimum transfer of 1 unit per tick when conditions are met.
+* '''Vis spread''': If neighbor.vis > current.vis + margin, transfer occurs. Margin = auraMax ÷ 7.5 = 2,000 (default). Transfer amount = max(1, (neighbor.vis − current.vis) × 10 ÷ auraMax) per update.
+* '''Taint spread''': Taint spreads at 75% the vis rate. If neighbor.taint > current.taint + (margin × 0.75), transfer = max(1, (neighbor.taint − current.taint) × 7.5 ÷ auraMax) per update.
 
-== Biome Effects ==
+Receiving chunks are clamped to auraMax; sending chunks lose the transferred amount.
 
-Biome-based aura categories affect not only initial generation but also which blocks can naturally generate:
+== Chunk Taintification ==
 
-* '''Low Aura biomes''' produce weaker auras and are resistant to vis growth
-* '''High Aura biomes''' naturally regenerate vis more readily if good vibes are present
-* '''Tainted biomes''' start with higher baseline taint and may generate high-taint zones
-* '''Magic biomes''' (Plains, Mushroom Island, Jungle) have special properties and may contain rare plants
+When taint > 7,500 (50% of maximum), one random block in the chunk per update has a chance to transform into [[Tainted Ground]] or related taint variants. Taintification continues until taint drops below the threshold.
 
-Thaumcraft treats some biomes as sources of specific elements (Air, Water, Fire, Earth, Magic) which affects natural world generation and what plants appear in those biomes.
+Conversely, when goodVibes are high and badVibes low, blocks gradually "greenify": dirt becomes grass, sand becomes dirt, grass grows tall grass and flowers, and trees spawn near wood.
 
-== Aura and Machines ==
-
-Machines and apparatus interact with the aura's good vibes and bad vibes counters:
-
-* '''Crucibles and purification apparatus''' increase good vibes (typically 1–3 per tick), enabling vis regeneration
-* '''Flux-producing machines''' (like tainted crucibles or void holes) increase bad vibes, suppressing vis growth and promoting taint
-* '''Advanced apparatus''' (such as infusers and special variants) also contribute bad vibes when operating, though at varying rates depending on their recipe
-
-Certain machines with specific recipes (such as purifiers) actively decrease tainted plants in their vicinity while increasing good vibes, allowing a chunk to recover from taint.
-
-== Mechanics ==
-
-When taint in a chunk exceeds 50% of the aura maximum (7,500 by default), the chunk "taintifies": a random block within that chunk has a chance to become a tainted variant each tick. This process continues until taint is reduced below the threshold through purification.
-
-Conversely, areas with high good vibes and low taint (or low badVibes when good vibes are high) gradually "greenify": grass spreads, trees grow, and the landscape heals naturally.
-
-The aura is tracked per dimension, so the Nether and other dimensions maintain separate aura networks.
+Aura is per-dimension: the Nether, End, and custom dimensions each maintain separate aura networks.
 
 [[Category:Mechanics]]

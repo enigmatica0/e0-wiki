@@ -2,23 +2,17 @@
 | type       = Enchantment
 }}
 
-'''Relic Hunter''' is a weapon enchantment that increases the chance of rare drops from special mobs.
+'''Relic Hunter''' is a weapon enchantment that harvests rare relics from killed mobs.
 
 == Effect ==
 
-When a weapon enchanted with Relic Hunter kills a special mob, it has an increased chance of dropping rare items and loot that would otherwise be uncommon.
+On hit, marks the target for 2000 ticks (100 seconds). When a marked entity dies (health <= 0) with max health >= 10, drops 1 rare relic item. Dragons drop additional guaranteed relics (6 at enchantment_level + 1).
 
-== Levels ==
-
-Relic Hunter has a maximum of 3 levels. Higher levels increase the rarity of items found.
+Higher levels increase rarity.
 
 == Enchanting ==
 
-Relic Hunter can be applied to weapons. The enchantment has the following characteristics:
-* Minimum enchanting level for level 1: 15
-* Minimum enchanting level for level 2: 35
-* Minimum enchanting level for level 3: 55
-* Maximum enchanting level: 75
+Weapon enchantment.
 
 == See also ==
 

@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Hoe of the Mystic''' is an elemental tool that automatically tills large areas of soil.
+The '''Hoe of the Mystic''' is a hoe crafted from [[Thaumium Ingot|Thaumium]] that tills large areas of soil.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -21,14 +21,14 @@ Requires the research [[List of research#Hoe of the Mystic|Hoe of the Mystic]].
 
 == Usage ==
 
-When right-clicked on grass or dirt with nothing above it, the Hoe of the Mystic spawns a hidden tiller that automatically tills soil in a large area.
+When right-clicked on grass or dirt with nothing above it, the hoe tills a large area of soil. The hoe has 400 maximum durability, does not benefit from Potency enchantment, and costs 0.5 vis per durability point to repair. It accepts [[Self Repair]] and [[mcw:Unbreaking|Durability]] enchantments.
 
-== Material properties ==
+== Mechanics ==
 
-The tool is crafted from Thaumium materials with:
-* Durability: 400
-
-The hoe supports [[Enchantments|Repair]] and [[Enchantments|Durability]] enchantments.
+| Stat | Value |
+|-
+| Max durability | 400 |
+| Vis per durability point | 0.5 |
 
 == See also ==
 

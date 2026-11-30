@@ -1,37 +1,28 @@
-'''Vis''' is the pure magical essence contained within the [[Aura]]. It represents the fundamental resource that powers magical machines and enchanted items. Vis is abstract and invisible; it flows through networks but has no physical form that players can see or hold directly.
+'''Vis''' is pure magical essence stored in each chunk's [[Aura]] on a 0–15,000 scale. Crafting recipes require minimum vis thresholds; insufficient vis causes failure or slow completion.
 
-== Aura Vis ==
+== Regeneration ==
 
-Vis is stored as a numeric value in each chunk's aura (ranging from 0 to the aura maximum, 15,000 by default). The aura's vis value determines whether players in that chunk can successfully complete certain magical crafting recipes—most recipes require the aura to have a minimum vis value.
+Vis regenerates through the aura's goodVibes counter (0–100). On each [[Aura#Update rate|aura update]]:
+* If goodVibes > 0, there is a (goodVibes)% chance vis increases by 1
+* When vis increases, goodVibes decreases by max(1, vis ÷ 1,500)
 
-When the aura's vis value is low or depleted, crafting may fail or complete at a slower rate. Players can accelerate vis regeneration by increasing the aura's "good vibes" counter through the use of purification apparatus.
+Vis regenerates naturally only while goodVibes remain active. When badVibes > 50 and goodVibes == 0, vis decreases instead at 1 per update (minus 5 from badVibes).
 
-== Vis Flow ==
+Machines and purification apparatus increase goodVibes to accelerate vis recovery.
 
-Vis spreads passively between adjacent chunks to reach equilibrium. Each tick, if one chunk has significantly more vis than a neighbor (at least 1/7.5 of the aura maximum above), vis flows from the richer to the poorer chunk. The transfer rate is roughly 1/10 of the difference per tick, with a minimum of 1 unit per transfer.
+== Chunk-to-Chunk Transfer ==
 
-This passive flow ensures that aura spreads naturally across the world over time, though high-demand areas may deplete local vis faster than it can regenerate or flow in from neighbors.
+Vis spreads passively between orthogonally adjacent chunks per update when conditions are met:
+* Spreads if neighbor.vis > current.vis + margin (margin = auraMax ÷ 7.5 = 2,000 by default)
+* Transfer rate: max(1, (neighbor.vis − current.vis) × 10 ÷ auraMax) per update
+* No transfer if current chunk is already at maximum
 
-== Vis Conduits ==
+Adjacent chunks to north, south, east, and west are checked. Vertical spread and cross-dimension transfer do not occur.
 
-Vis conduits are block network that transport vis from storage nodes to machines that consume it. A vis source (a block storing vis, such as a conduit or crystalline structure) connects to a machine through one of six cardinal directions.
+== Relationship to Flux and Taint ==
 
-Machines that need vis are classified as vis users. When a vis user is adjacent to a vis source (whether a conduit or the source block itself), it can draw vis directly. The transfer rate and amount drawn depends on the specific machine's design.
+When [[Flux]] dominates (badVibes > goodVibes), vis growth slows and taint accumulates instead. Flux-producing machines suppress vis regeneration and promote taint increase. Purification apparatus increase goodVibes to counteract flux and restore vis growth.
 
-Vis transfer does not occur over long distances; the user and source must be orthogonally adjacent (up/down/left/right/forward/backward).
-
-== Vis and Machines ==
-
-Machines consume vis at different rates depending on their operation:
-
-* Machines that require vis will not operate without it and must be connected to vis sources via conduits or directly to blocks that provide vis
-* Some machines operate at reduced efficiency or speed if vis is unavailable
-* High-tier machines consume vis more rapidly than basic apparatus
-
-The specific vis cost and consumption rate for each machine is documented on the machine's individual page.
-
-== Purity ==
-
-Vis drawn from the aura is inherently pure. Some advanced crafting may distinguish between pure and tainted vis, though both types flow through conduits identically.
+Taint converts vis into corruption within the aura: as badVibes increase, there is a (badVibes)% chance per update that taint increases by 1 instead of vis.
 
 [[Category:Mechanics]]

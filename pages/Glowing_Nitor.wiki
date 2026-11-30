@@ -11,8 +11,12 @@ The '''Glowing Nitor''' is a non-solid, light-emitting decorative block. It prov
 
 == Usage ==
 
-The Glowing Nitor emits light level 14, the maximum in Minecraft, making it ideal for illuminating dark areas. Because it has zero hardness and is non-solid, it cannot be stood on and entities pass through it. It may be passed through by water and other fluids.
+The Glowing Nitor is a non-solid block that emits light level 14. Players can pass through it. It updates every 5-7 ticks, spawning particle effects.
 
-The block has a collision box of zero dimensions, making it invisible for collision purposes while still emitting light and rendering visually.
+=== Light and particles ===
+Emits maximum light (14). Displays blue-white sparkle particles and rising wisps with gravity. No collision box; entities pass through freely.
+
+=== Placement ===
+Can be placed by right-click like any block. No inventory pickup required due to zero hardness. Drops as item when broken (with difficulty 0 drop chance).
 
 [[Category:Blocks]]

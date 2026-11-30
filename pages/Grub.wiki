@@ -1,26 +1,27 @@
-The '''Grub''' is a small burrowing monster similar in size to a [[mcw:Silverfish|Silverfish]]. Grubs spawn from [[Tainted Tree|Tainted Trees]] when they are attacked. They are weak individually but dangerous in swarms.
+The '''Grub''' is a small burrowing monster similar in size to a [[mcw:Silverfish|Silverfish]]. Grubs are spawned from [[Tainted Tree|Tainted Trees]] when attacked and are weak individually but dangerous in swarms.
 
 {{Infobox
 | type       = Mob
-| health     = 8
+| health     = 8 (4 hearts)
 | armor      = 0
-| drops      = [[Tainted Artifact|Artifact: Tainted]]
+| experience = 0
+| drops      = [[Tainted Artifact]] (type 2)
 }}
 
 == Spawning ==
 
-Grubs do not spawn naturally. They are spawned only by [[Tainted Tree|Tainted Trees]] when attacked. Each time a Tainted Tree is hit, there is a 33% chance it will spawn 1 Grub.
+Grubs do not spawn naturally. They are spawned exclusively by [[Tainted Tree|Tainted Trees]]: when a Tainted Tree is attacked, there is a 1 in 3 chance it spawns 1 Grub nearby.
 
-Grubs despawn over time like most hostile monsters.
+Grubs can despawn normally, unlike their parent Tainted Trees.
 
 == Behavior ==
 
-Grubs attack nearby entities with a 2-damage melee attack. They must approach within 2 blocks to strike. After attacking, they cannot attack again for 20 ticks (1 second).
+Grubs inherit from [[mcw:Silverfish|Silverfish]] AI with custom attack behavior. They attack nearby entities with 2 damage at a range of 2 blocks. After attacking, they cannot attack again for 20 ticks.
 
-Grubs cannot take fall damage for the first 10 ticks of their existence (a spawn protection mechanic). They are ground-crawling creatures with minimal knockback resistance.
+Grubs have no fall damage for the first 10 ticks after spawning, providing spawn protection. They grant 0 experience when defeated.
 
 == Drops ==
 
-Grubs have a 10% chance to drop 1 [[Tainted Artifact|Artifact: Tainted]] (type 2).
+Grubs have a 1 in 10 chance to drop 1 [[Tainted Artifact]] (type 2).
 
 [[Category:Mobs]]

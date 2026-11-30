@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Bow of Bone''' is an elemental bow that fires special bone arrows instead of regular arrows.
+The '''Bow of Bone''' is a bow that fires bone arrows with damage that scales with charge time.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -23,25 +23,27 @@ Requires the research [[List of research#Bow of Bone|Bow of Bone]].
 
 == Usage ==
 
-The Bow of Bone fires custom bone arrows and charges up over 18 ticks (0.9 seconds) maximum. The arrow damage scales with charge time:
-* Damage = (charge/10)^2 / 3 + charge/15, multiplied by 2.5
-* Fully charged damage: 5.7
+The bow charges over 18 ticks (0.9 seconds) maximum. Arrow damage scales with charge time according to a formula. The bow has 440 maximum durability and costs 0.6 vis per durability point to repair.
 
-The bow has 440 durability before breaking.
+The bow supports [[Enchantments|Power]], [[Enchantments|Punch]], [[Enchantments|Flame]], and [[Enchantments|Infinity]] enchantments.
 
-== Enchantments ==
+== Mechanics ==
 
-The Bow of Bone supports the following enchantments:
-* '''Power:''' adds 0.5 × level + 0.5 damage per level
-* '''Punch:''' adds knockback
-* '''Flame:''' sets arrows on fire for 100 ticks (5 seconds)
-* '''Infinity:''' provides infinite arrows (for creative mode)
+Arrow damage scales with charge time:
 
-== Material properties ==
+<syntaxhighlight lang="java">damage = ((charge / 10) ^ (2/3) + charge / 15) * 2.5</syntaxhighlight>
 
-The tool is crafted from Thaumium materials with:
-* Durability: 440
-* Vis repair cost: 0.6 per point of damage
+| Charge time | Damage |
+|-
+| 0 ticks | 0 |
+| 9 ticks (0.45 sec) | ~2.5 |
+| 18 ticks (0.9 sec, fully charged) | ~5.7 |
+
+| Stat | Value |
+|-
+| Max durability | 440 |
+| Charge time | 18 ticks (0.9 seconds) |
+| Vis per durability point | 0.6 |
 
 == See also ==
 

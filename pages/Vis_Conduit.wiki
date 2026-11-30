@@ -28,23 +28,21 @@ The '''Vis Conduit''' is a basic transport block for [[Vis]] and [[Taint]]. It c
 
 == Usage ==
 
-The Vis Conduit stores up to 4 units of vis (pure or tainted, combined) and transmits vis between adjacent blocks that implement the [[Vis#Vis Transfer|IConnection interface]]. It connects on all six sides.
+The Vis Conduit stores up to 4 units of vis (pure or tainted, combined) and transmits vis between adjacent [[Vis#Vis Transfer|IConnection]] blocks. It connects on all six sides without restriction.
 
-The conduit automatically equalizes vis with connected sources and other conduits based on suction values. Sources with higher suction values draw vis from lower suction sources. Conduits have 0 suction by default.
+The conduit automatically equalizes vis with connected sources and other conduits based on suction values. When the conduit has suction greater than zero, it draws vis from adjacent blocks each tick.
+
+=== Transfer Rate ===
+
+The conduit draws up to 4 units of vis per transfer tick when it has suction. Vis is split 50/50 between pure and tainted when both are available. If one type is depleted, the conduit takes more of the remaining type, up to the total amount requested.
 
 === Display ===
 
-The conduit shows a colored fill level in its texture: blue for pure vis, purple for tainted vis. The display updates only when the actual stored amounts change.
+The conduit displays a fill level: blue for pure vis, purple for tainted vis. The display lingers and only updates when the actual stored amounts change.
 
-=== Mechanics ===
+=== Suction ===
 
-Vis transfer happens per-tick when the conduit has suction greater than zero. The conduit:
-- Accepts 4 units of fill per transfer attempt
-- Attempts to transfer equally, taking half pure and half tainted when available
-- Distributes excess to other connected IConnection blocks if one type runs out
-- Shows display colors that linger until amounts change significantly
-
-Adjacent machines can connect in any direction unless their connection rules restrict it (see individual machine pages).
+Conduits have 0 suction by default. During each tick, they check all adjacent IConnection blocks and copy suction from the highest-suction neighbor minus 1. If multiple neighbors have suction, the conduit takes the highest value minus 1.
 
 == See also ==
 

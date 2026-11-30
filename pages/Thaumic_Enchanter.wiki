@@ -4,7 +4,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumic Enchanter''' is a machine that applies enchantments to items using [[Vis]]. It presents three randomly generated enchantment options and allows players to select one to apply, consuming vis and processing time.
+The '''Thaumic Enchanter''' is a machine that generates random enchantments for items and applies them using [[Vis]] from the [[Aura]].
 
 == Obtaining ==
 
@@ -16,20 +16,26 @@ Made in the [[Thaumic Infuser]] from [[mcw:Enchantment Table|Enchantment Table]]
 
 == Usage ==
 
-The Thaumic Enchanter has a single item slot where enchantable items are placed. When an item is placed, the machine generates three enchantment options and displays them in the GUI with their vis costs. Players click one of the three options to apply that enchantment.
+=== Inventory ===
 
-The enchanter draws up to 10 vis per tick from the [[Aura]] as the enchantment progresses. The enchantment completes when sufficient vis has been accumulated, and the machine applies the selected enchantment to the item.
+The enchanter has 1 slot that accepts any enchantable item.
 
-The enchanter displays an animated book in its interface, rotating to face nearby players. When no players are nearby, the book rotates freely.
+=== Enchantment Selection ===
 
-== Mechanics ==
+When an item is placed, the enchanter generates three random enchantment options with their associated vis costs. Click one of the three options to apply that enchantment. The costs are based on the item's enchantability and nearby [[Crucible|research boosters]].
 
-Enchantment options are generated randomly based on the item type and current enchantment levels. Each enchantment has a cost and can only be applied if the item is not already at maximum enchantment for that level.
+Enchantment cost formula: enchantmentLevel × 2 × (enchantmentLevel ÷ 2).
 
-The enchanter maintains three enchantment level slots internally, tracking what enchantments are currently available and at what levels.
+=== Enchantment Application ===
+
+The enchanter draws 10 vis per tick from the aura to apply the selected enchantment. When accumulated vis equals the enchantment cost, the enchantment applies and three new options generate.
+
+=== Display ===
+
+An animated book rotates to face nearby players within 3 blocks. When no players are nearby, the book rotates slowly on its own.
 
 == Notes ==
 
-The enchanter requires vis to function; if the aura is depleted, enchanting will slow and eventually stop. The machine does not prevent invalid enchantments from being displayed but will refuse to apply them if they would exceed item limits.
+If the aura becomes depleted, enchantment application slows and eventually stops.
 
 [[Category:Machines]]

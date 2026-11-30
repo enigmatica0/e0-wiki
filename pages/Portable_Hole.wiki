@@ -7,7 +7,7 @@
 | research =
 }}
 
-The '''Portable Hole''' is a rare enchantable tool used to create temporary tunnels through solid ground. It can bore holes up to 32 blocks deep.
+The '''Portable Hole''' is a rare enchantable item used to create temporary tunnels through solid ground. It has 500 max durability and costs 0.75 vis per durability point to repair.
 
 == Obtaining ==
 
@@ -16,54 +16,37 @@ The '''Portable Hole''' is a rare enchantable tool used to create temporary tunn
 Made in the [[Thaumic Infuser]] from [[Arcane Singularity]], [[Enchanted Fabric]], [[mcw:Ender Pearl|Ender Pearl]], costing 50 [[vis]].
 <!-- generated:recipes end -->
 
-The Portable Hole is obtained through [[Infusion]] crafting.
-
 == Usage ==
 
-Right-click on a solid block to create a tunnel in the direction the block face is facing. The tunnel is created by converting solid blocks to air, displacing the previously solid blocks downward if vertical.
+Right-click on a solid block to drill a tunnel in the direction the block is facing. The tunnel penetrates solid blocks in that direction, up to 32 blocks long.
 
-=== Tunnel Creation ===
+=== Tunnel Mechanics ===
 
-The Portable Hole searches outward from the clicked block in the specified direction up to 32 blocks away:
-* If horizontal direction (facing left/right/forward/backward): requires 2 blocks of air height for the tunnel
-* If vertical direction (facing up/down): creates a 1-block-tall tunnel
+Drilling scans forward up to 32 blocks away:
+* For horizontal directions (east, west, north, south): requires 2 consecutive air blocks of height to place the tunnel
+* For vertical directions (up, down): requires 1 air block
 
-The tool scans forward until it finds 2 consecutive air blocks (or at world height boundary), then creates the tunnel there.
+When a suitable space is found, the tunnel is placed at that location by replacing existing blocks with air. When drilling horizontally, two rows of blocks are removed (ground level). When drilling vertically, only one block is removed.
 
-=== Durability ===
+=== Durability and Restrictions ===
 
-The tool consumes durability equal to the tunnel length created:
-* 1-block tunnel: 1 durability
-* 32-block tunnel: 32 durability
-* Max durability: 500
+Drilling costs durability equal to the tunnel length in blocks (1 durability per block). The tool rejects drilling if remaining durability is less than the required cost.
 
-The tool will reject tunnel creation if remaining durability is less than the required length.
-
-=== Restrictions ===
-
-The Portable Hole cannot create tunnels through:
+The tool cannot drill through:
 * [[mcw:Bedrock|Bedrock]]
-* [[Void Cube]] blocks or [[Void Lock]] blocks
-* Blocks containing tile entities (like chests or machines)
+* Hidden blocks (such as [[Void Cube]] structure blocks and [[Void Lock]] blocks)
+* [[mcw:Tile Entity|Tile entities]] (chests, machines, etc.)
 
-=== Repair ===
-
-The Portable Hole can be repaired with [[Vis]] at a cost of 0.75 vis per durability point.
+Tunnels last 50 to 640 ticks (2.5 to 32 seconds) depending on length: approximately 20 ticks per block of tunnel length, with a minimum of 50 ticks.
 
 === Enchantments ===
 
-The tool has an enchantability of 5 and can accept:
-* Repair enchantment
-* Durability (Unbreaking) enchantment
-
-== Mechanics ==
-
-The tool casts a ray in the direction of the targeted block face, checking air blocks until a solid block barrier is found, then counts backward to find the depth of empty space for tunnel creation. The tool respects height boundaries and will reject tunnels that would reach below Y=0 or above the world height.
-
-Portal particles spawn along the tunnel creation path, and an Endermen portal sound effect plays when the tunnel is created.
+Enchantability: 5. Accepts:
+* [[Self Repair]] enchantment
+* [[mcw:Durability|Durability]] enchantment
 
 == Notes ==
 
-The Portable Hole can only create visible tunnels; it cannot be used to silently hollow out areas. The tool's limitation of horizontal 2-block-height tunnels ensures mobs cannot use the holes for unintended purposes.
+Holes automatically collapse when their duration expires. The tool plays a portal sound effect and spawns portal particles when a tunnel is created.
 
 [[Category:Items]] [[Category:Tools]] [[Category:Void]]

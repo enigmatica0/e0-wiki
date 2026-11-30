@@ -9,7 +9,7 @@
 | research =
 }}
 
-The '''Void Interface''' is a networking block that links multiple [[Void Chest]] blocks into a single accessible inventory. It automatically detects and manages connected chests.
+The '''Void Interface''' is a networking block that links multiple [[Void Chest]] blocks into a single unified inventory. Each linked chest is independently accessible but appears as a single large inventory through the interface.
 
 == Obtaining ==
 
@@ -28,41 +28,18 @@ Requires the research [[List of research#Void Interface|Void Interface]].
 }}
 <!-- generated:recipes end -->
 
-The Void Interface is obtained through [[Infusion]] crafting.
-
 == Usage ==
 
-=== Network Linking ===
+Place directly above a [[Void Chest]] to link it. Multiple chests can be linked by placing them below the interface on the same network. The interface displays all chests as a single inventory, sorted by distance.
 
-Place a Void Interface above one or more [[Void Chest]] blocks. The interface automatically searches for and links to all Void Chests directly below it and adjacent to those chests in a chain. Chests are sorted by distance from the interface.
-
-=== Multiplexed Storage ===
-
-The interface provides virtual inventory access to all linked chests as a single storage system. The effective inventory size is 72 × number of linked chests. When accessing items, the interface tracks a "current" chest index for primary item access.
-
-=== Rune Network ===
-
-Each Void Interface is assigned a network rune ID (stored as byte "network"), which allows for future expansion and network segregation if multiple interfaces are used.
-
-=== Range and Access ===
-
-* Interaction range: 8 blocks (64.0 distance squared)
-* Stack limit: 64 items per slot
-* Virtual slots: 72 per linked chest
-* Sided inventory support: Full access from all directions
-
-=== Network Management ===
-
-The interface tracks all linked chest positions in an ArrayList. When an interface is destroyed, it removes itself from the network and invalidates the links. Chests are searchable by the interface as long as they remain in the world.
+Effective inventory size: 72 slots × number of linked chests. Stack limit 64 per slot.
 
 == Mechanics ==
 
-Chests are detected by searching for TileVoidChest instances below and adjacent to other chests. The interface creates a chain of discovered chests and can access any of them. If a chest is destroyed, the interface automatically removes it from the linked list on next update.
-
-The interface supports both individual chest access (getStackInSlotVirtual) and global inventory size calculation based on the number of linked chests.
+Linked chests are accessed through a "current" chest index, allowing access to any linked chest's inventory through a single GUI. The interface automatically discovers chests on its rune network (byte "network" ID) and manages the connection list.
 
 == Notes ==
 
-The Void Interface must be placed directly above at least one Void Chest to function. It automatically expands its network as new chests are placed adjacent to existing linked chests, creating a scalable storage system.
+Destroying the interface or a linked chest severs the connection. The interface must be placed directly above at least one Void Chest to initialize.
 
 [[Category:Blocks]] [[Category:Machines]] [[Category:Void]]

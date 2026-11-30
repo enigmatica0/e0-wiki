@@ -8,7 +8,7 @@
 | research =
 }}
 
-The '''Arcane Singularity''' is a throwable item that creates a temporary destructive vortex when used. It spawns an entity that destroys blocks and items in an expanding area.
+The '''Arcane Singularity''' is a throwable item that creates a temporary destructive vortex. It spawns an entity that destroys blocks and items over a large area.
 
 == Obtaining ==
 
@@ -17,49 +17,30 @@ The '''Arcane Singularity''' is a throwable item that creates a temporary destru
 Made in the [[Thaumic Infuser]] from [[Alumentum]], [[Nitor]], costing 10 [[vis]].
 <!-- generated:recipes end -->
 
-The Arcane Singularity is obtained through [[Infusion]] crafting. It can be stacked up to 64 and has an enchanted glow effect.
+Stackable up to 64. Has enchanted glow effect.
 
 == Usage ==
 
-Right-click while holding the Arcane Singularity to throw it. The singularity will travel through the air and begin its destructive phase after 60 ticks (3 seconds).
+Right-click to throw. The singularity travels through the air for 60 ticks (3 seconds), bouncing with a 0.25 bounce factor. It then explodes and enters a suction phase for 170 ticks (8.5 seconds), despawning after 230 ticks total (11.5 seconds).
 
-=== Explosion Phase ===
+=== Explosion ===
 
-When the fuse reaches zero, the singularity detonates in an explosion:
-* Explosion radius: 4 blocks
-* Deals explosion damage to entities within range (8 times the singularity size per distance ratio, with resistance calculations)
-* Destroys blocks based on their blast resistance
-* Knockback radius: approximately 8 blocks (double the explosion radius)
-* Drops items from destroyed blocks with 90% chance
+Explosion radius: 4 blocks, expanding to 8 blocks after block destruction calculations. Destroys blocks based on blast resistance with 90% drop chance. Deals explosion damage to entities scaled by distance.
 
 === Suction Phase ===
 
-After exploding, the singularity enters a 170-tick (8.5 seconds) suction phase where it:
-* Pulls nearby blocks into itself (within 10 block radius)
-* Pulls entities and items within 10 blocks toward the center
-* Absorbs nearby items and converts them to [[Vis]]
-* Damages living entities within melee range (3 magic damage per hit)
-* Consumes items based on their smelting [[Vis]] value
-* Pulls items toward the singularity with weaker force
+Pulls in blocks, items, and entities within 10 blocks radius. Single nearest non-air block is destroyed each tick (if not bedrock or obsidian-level). Collects items, smelt them for vis values, and pulls living entities toward the singularity, dealing 3 magic damage per tick to creatures in contact.
 
-=== Aura Effect ===
+=== Aura Deposit ===
 
-After the suction phase ends, the singularity converts accumulated [[Vis]] into aura changes:
-* 25% of collected vis becomes [[Flux]] (badVibes)
-* 33% of collected vis becomes good aura (goodVibes)
+Upon despawn, adds accumulated vis to the aura chunk as:
+* Badvibes: 25% of collected vis
+* Goodvibes: 33% of collected vis
 
-The singularity automatically despawns after approximately 230 ticks (11.5 seconds) total.
-
-== Mechanics ==
-
-The singularity travels at 0.75 blocks per second initially in the direction the player was facing. It bounces off surfaces with a 0.25 bounce factor and applies gravity. Its behavior changes at tick 60:
-* Phase 1 (ticks 0-60): Flying, bouncing, visual effects
-* Phase 2 (ticks 60-230): Stationary, block/item absorption, entity pulling
-
-Blocks are selected based on distance and durability. The entity has 10 blocks of reach for item collection and pulls items with velocity proportional to their distance from center. Any damage to the singularity triggers immediate explosion.
+Triggered immediately by damage (entity.attackEntityFrom).
 
 == Notes ==
 
-The Arcane Singularity destroys blocks in a large area and pulls in nearby items. It has an enchanted glow effect.
+The singularity is affected by gravity, bounces off surfaces, and cannot distinguish between player-placed and naturally generated blocks. It affects undead creatures normally.
 
 [[Category:Items]] [[Category:Void]]

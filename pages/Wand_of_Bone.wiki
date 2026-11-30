@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Wand of Bone''' is a magical wand that summons skeleton allies to aid the user.
+The '''Wand of Bone''' is a wand that summons skeleton allies.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -15,14 +15,15 @@ Made in the [[Dark Infuser]] from [[Tainted Crystal]], [[mcw:Bone|Bone]], costin
 
 == Usage ==
 
-When right-clicked on grass blocks, the Wand of Bone summons [[Skeleton Ally|Skeleton Allies]] to fight alongside the player. Each summon costs 1 durability.
+When right-clicked, the wand summons a skeleton ally. Each summon costs 1 durability, with 25 maximum durability. The wand does not benefit from Potency enchantment and only accepts [[Self Repair]] and [[mcw:Unbreaking|Durability]] enchantments. Each point of damage costs 1.0 vis to repair.
 
-The summoned skeletons will attack hostile entities and aid the player in combat.
+== Mechanics ==
 
-== Material properties ==
-
-The wand is crafted from Thaumium materials with:
-* Durability: 25
+| Stat | Value |
+|-
+| Max durability | 25 |
+| Summons per wand | 25 |
+| Vis per durability point | 1.0 |
 
 == See also ==
 

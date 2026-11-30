@@ -10,11 +10,11 @@ The '''Tainted Ground''' block (also called Taint block) represents corrupted te
 | drops      = Components (Taint) - metadata 5-9 only
 }}
 
-== Characteristics ==
+== Properties ==
 
-Tainted Ground has significant durability (hardness 5.0, same as Obsidian) and blast resistance (10.0), making it difficult to destroy. It emits dim purple light (level 0.15).
+Tainted Ground has hardness 5.0 (matches [[mcw:Obsidian|Obsidian]]) and blast resistance 10.0. It emits light level 0.15 (1/7 normal brightness), visible even in complete darkness.
 
-The block has 16 metadata variants (0-15), representing different stages and types of corruption. Most metadata values (0-9) are variations of tainted ground; metadata 10 is the [[Intact Taintspore Pod|Taint Spore Pod]]; metadata 15 is a corrupted/spent state.
+The block has 16 metadata states (0–15) representing corruption variants. Metadata states 0–9 are ground variants; metadata 10 is a [[Intact Taintspore Pod|Taint Spore Pod]]; metadata 15 is a spent state.
 
 === Drops ===
 
@@ -27,9 +27,11 @@ Mining fortune affects drop quantity for metadata 5-9 blocks.
 
 === Entity Conversion ===
 
-When living creatures walk on Tainted Ground (all metadata except 10), there is a chance they convert to their tainted variant. The conversion chance is based on local [[Taint]] aura:
+When living creatures walk on Tainted Ground (all metadata except 10), there is a per-tick chance they convert to their tainted variant based on local [[Taint]] aura:
 
-Conversion Chance = (Local Taint / (auraMax / 30)) out of 100
+Conversion Chance = (Local Taint ÷ (auraMax ÷ 30)) out of 100
+
+With default auraMax = 15,000, this is (Local Taint ÷ 500) out of 100.
 
 Creatures that can be converted:
 * [[mcw:Pig|Pig]] → [[Tainted Pig]]

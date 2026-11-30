@@ -28,34 +28,24 @@ Requires the research [[List of research#Vis Purifier|Vis Purifier]].
 
 == Usage ==
 
-The Vis Purifier stores up to 4 units of vis and has a minimum taint suction of 5, making it weakly attractive to tainted vis. The purifier removes 0.01 tainted vis per tick, gradually purifying its contents.
+The Vis Purifier stores up to 4 units of vis and has a minimum taint suction of 5, making it weakly attractive to tainted vis. It automatically removes 0.01 tainted vis per tick.
 
 === Orientation ===
 
-The purifier can be rotated to face four directions (north, south, east, west) but not up or down. The orientation determines which sides accept connections:
+The purifier rotates through four orientations (0, 1, 2, 3), corresponding to N-S and E-W alignment pairs. The orientation determines which sides accept connections:
 
-* '''Orientation 0 or 2 (facing north-south):''' Connects on the north and south sides (Z-axis faces).
-* '''Orientation 1 or 3 (facing east-west):''' Connects on the east and west sides (X-axis faces).
+* '''Orientation 0 or 2:''' Connects on north and south faces only (Z-axis).
+* '''Orientation 1 or 3:''' Connects on east and west faces only (X-axis).
 
-The purifier can connect to any IConnection block on its permissible sides.
+The purifier does not connect on the top or bottom, regardless of orientation.
 
 === Purification Rate ===
 
-The purifier removes 0.01 [[Vis|tainted vis]] per tick (0.5 per second). This means a fully charged purifier (4 units) with 100% taint takes about 400 ticks (20 seconds) to become completely pure.
-
-The purification process is automatic and constant; it cannot be disabled or accelerated.
-
-=== Connection Rules ===
-
-Based on its orientation, the purifier restricts its connections to only two opposite sides:
-- Orientation 0, 2: North-south connections only
-- Orientation 1, 3: East-west connections only
-
-This restriction prevents backflow in one direction while allowing directional control of vis networks.
+The purifier removes 0.01 [[Vis|tainted vis]] per tick, or 0.5 per second. A fully charged purifier (4 units of pure vis, 0 tainted) with 4 units of tainted vis takes 400 ticks (20 seconds) to purify completely.
 
 === Rotation ===
 
-The purifier can be rotated by right-clicking it with an empty hand, cycling through its four allowed orientations.
+The purifier can be rotated with the [[Arcane Tinkering Tool]] or by right-clicking it with an empty hand, cycling through its four allowed orientations.
 
 == See also ==
 

@@ -5,7 +5,7 @@ The '''Taintweed''' is a poisonous plant that grows on [[Taint]] blocks in corru
 | id         = Block 249 (metadata 4), Item 2405 (metadata 4)
 | hardness   = 0.0
 | light      = 0
-| drops      = [[Tainted Artifact|Artifact: Tainted]] (10% chance)
+| drops      = [[Tainted Artifact]] (10% chance)
 }}
 
 == Spawning ==
@@ -14,7 +14,7 @@ Taintweed plants generate naturally only on [[Taint]] blocks in areas with high 
 
 == Harvesting ==
 
-Taintweed blocks break instantly to any tool or punch. They have a 10% chance to drop an [[Artifact: Tainted]] when broken; otherwise they drop nothing.
+Taintweed blocks break instantly to any tool or punch. They have a 10% chance to drop an [[Tainted Artifact|Artifact: Tainted]] when broken; otherwise they drop nothing.
 
 Shearing Taintweed with shears produces the item form (guaranteed drop) without triggering the random artifact drop.
 

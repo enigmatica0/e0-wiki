@@ -27,30 +27,28 @@ The '''Vis Filter''' is a [[Vis]] transport block that actively draws [[Taint]] 
 
 == Usage ==
 
-The Vis Filter stores up to 4 units of vis and has a minimum taint suction of 15, making it very attractive to tainted vis sources. It continuously accumulates and converts tainted vis into regional [[Aura|aura taint]] accumulation.
+The Vis Filter stores up to 4 units of vis and has a minimum taint suction of 15, making it strongly attractive to tainted vis sources. It continuously accumulates tainted vis and converts it to regional [[Aura|aura taint]].
 
 === Connection Rules ===
 
-The filter connects on all sides except the top. If a filter is placed directly below it, the lower filter cannot connect upward, preventing the vertical chain from connecting above.
-
-This restriction allows stacking filters vertically without upper filters connecting downward through lower ones, creating independent filtering chains.
+The filter connects on five sides: all faces except the top. This prevents filters stacked vertically from connecting upward through the stack below. Filters can connect below and to the sides without restriction.
 
 === Taint Accumulation ===
 
-The filter converts 0.025 [[Vis]] of tainted vis per tick into aura taint. As it accumulates tainted vis:
-- When it stores 40 + (stack_height × 4) units of taint, it transfers the accumulated taint to the regional [[Aura|aura chunk]], incrementing the taint counter by 1.
-- The counter resets after the transfer.
-- Each additional stacked filter above allows up to 4 more units to accumulate before triggering the aura transfer.
+Each tick, if tainted vis is present in the filter (≥ 0.025), the filter:
+1. Increments its internal taint counter by 1
+2. Removes 0.025 tainted vis
+3. Counts how many filters are stacked above it (stack height)
 
-Every 16 taint accumulations (at every 16th unit), a wisp particle effect appears at the top of the filter stack.
+When the counter reaches 40 + (stack_height × 4):
+* The filter transfers 1 taint to the regional [[Aura|aura chunk]]
+* The counter resets to 0
 
-=== Stack Height ===
+Every time the counter reaches a multiple of 16, a wisp particle effect spawns at the top of the filter stack (or at this filter if it is the topmost in its column).
 
-Filters count adjacent filters above them in the same column. This stack height affects the capacity before aura transfer is triggered. With a stack height of ''s'', the filter can hold up to 40 + 4''s'' units before transferring.
+=== Stack Effect ===
 
-=== Redstone Behavior ===
-
-The filter has no redstone interaction; it continuously processes tainted vis as long as it is present.
+Each filter stacked above increases the accumulation threshold by 4 units. A single filter needs 40 units of tainted vis; two stacked filters allow 44 units total before the first transfer.
 
 == See also ==
 

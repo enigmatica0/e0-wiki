@@ -1,10 +1,12 @@
-The '''Portal Seal''' is a specialized [[Seal|seal]] configuration that allows teleportation between two linked locations. Portal seals are created using the rune combination (Magic, Air, [Rune 2]).
+The '''Portal Seal''' is a specialized [[Seal|seal]] configuration using Magic (rune 0) and Air (rune 1) runes, allowing bidirectional teleportation between two linked seals. The tertiary rune determines the portal network: seals with the same tertiary rune (0–5) can teleport between each other.
 
 == Overview ==
 
-A portal seal creates a temporary warp gate that can transport entities and players between two linked seals. Unlike other seals, portal seals ignore redstone power suppression and activate continuously while entities are present. The link between two portals is determined by the tertiary rune value.
-
-Rune combination: (0, 1, 0–5) where the tertiary rune (0–5) specifies the portal link ID.
+A portal seal creates a warp gate transporting entities between two locations. Unlike other seals, portal seals:
+* Activate regardless of redstone power (Magic + Air always overrides redstone suppression)
+* Trigger when any entity is on the seal block
+* Add +1 or +4 badVibes to auras at both ends, depending on entity type
+* Have a 40-tick cooldown after each teleport
 
 == Creation ==
 
@@ -19,37 +21,41 @@ All seals with the same tertiary rune type (e.g., all using Fire as the tertiary
 
 == Mechanics ==
 
-=== Linking ===
+=== Linking and Portal Networks ===
 
-When a tertiary rune is placed in a portal seal, the seal registers itself in the special tile system. The seal searches for other portal seals with the same tertiary rune value in the same dimension. If found, they form a link. Each activation cycle, the seal rotates through the list of available portals (using an internal portal window counter).
+When a tertiary rune (0–5) is placed in a portal seal, it creates a special tile entry. All seals with the same tertiary rune in the same dimension form a network. The seal maintains a portal window counter; each teleport advances this counter to cycle through available destination seals (or wraps around).
+
+Linked seals must both be:
+* Portal seals (Magic + Air)
+* Have matching tertiary rune values (0–5)
+* In the same dimension
+
+If a destination seal is destroyed or deactivated, it is automatically removed from the network.
 
 === Activation ===
 
-Portal seals activate when an entity (usually a player) is within 1 block of the seal face, regardless of redstone power. When activated with an entity on the seal:
-
-1. The seal finds the next linked portal in its network.
-2. It renders a visual portal preview at the destination.
-3. It waits for the entity to remain on the seal.
+Portal seals activate when an entity (excluding visual effects) is directly on the seal block (within the block's boundaries: x, y, z to x+1, y+1, z+1). The portal window cycles through networks on each right-click.
 
 === Teleportation ===
 
-When an entity is on the seal block itself:
+When an entity is detected on a portal seal:
 
-1. The seal teleports the entity to the linked portal seal.
-2. The entity's motion is rotated or reversed based on orientation differences between the two seals.
-3. The entity is placed 0.5 blocks away from the destination seal face in the direction the seal faces.
-4. The destination seal receives a 40-tick delay before it can be used again (preventing rapid reteleportation).
-5. Both seals and the aura chunks at both locations increase their ''badVibes'' counter by 4 (or 1 for item entities).
+1. The seal locates the next linked seal using the portal window counter.
+2. The entity is teleported to the destination seal.
+3. Entity placement: 0.5 blocks away from destination seal center (shifted by xm, ym, zm based on seal orientation).
+4. The destination seal delay is set to 40 ticks, preventing immediate reteleportation.
+5. Both source and destination chunks receive badVibes: +4 for living entities, +1 for item entities.
+6. Motion adjustment: based on orientation difference, entity velocity is rotated or negated appropriately.
 
 === Motion Adjustment ===
 
-When teleporting, the entity's velocity is adjusted based on the relative orientations of the entry and exit seals:
+Entity velocity is adjusted based on orientation difference (dest.orientation − src.orientation):
 
-* Same orientation: Velocity is reversed (180°).
-* Perpendicular orientations (90° difference): Velocity is rotated 90°.
-* Opposite orientations: Velocity X/Z is negated; for vertical seals (orientations 0–1), velocity Y is also negated.
+* Difference = 0 (same orientation): Reverse velocity on X/Z; reverse Y if seal is horizontal (0–1)
+* Difference = ±1 and sum ≠ 5, 9: Negate velocity X/Z; reverse Y for vertical seals
+* Difference = ±2 or ±3: Rotate velocity 90° (swap and negate: new X = −old Z, new Z = old X)
 
-This ensures entities exit the destination seal in the appropriate direction relative to the portal seal's facing.
+This ensures entities exit facing the correct direction relative to the destination seal.
 
 == Requirements ==
 

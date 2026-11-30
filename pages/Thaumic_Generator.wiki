@@ -27,17 +27,23 @@ Requires the research [[List of research#Thaumic Generator|Thaumic Generator]].
 
 == Usage ==
 
-The Vis Generator accepts vis as input and converts it into Buildcraft Energy (MJ) or IC2 Energy (EU) depending on which power system is connected to its sides. The machine emits power to any adjacent machines that accept power.
+The generator extracts [[Vis]] from adjacent [[Vis Conduit|conduits]] and other [[Vis]] sources, converting it to energy for Buildcraft and IC2 machines. Only pure vis is used; tainted vis is ignored.
 
-=== Energy output ===
-The machine stores up to 5000 energy units internally. Power output occurs automatically when adjacent machines can accept power.
+=== Energy storage ===
+Stores up to 5000 energy (10000 with capacity upgrade). Conversion: 1 vis = 150 energy. Each tick, while not powered by redstone and not full, it draws 0.000667 × min(75 × moon, free capacity) pure vis (×0.8 with the efficiency upgrade) and adds 150 energy per vis drawn, so it gains up to 7.5 × moon energy per tick. Moon = (2 + |moon phase − 4|) × 0.2, which is 0.4 at new moon and 1.2 at full moon (+0.2 with the lunar upgrade). It does not draw if the amount would be below 0.00667 vis.
+
+=== Power output ===
+Buildcraft: 2 energy per tick to any adjacent machine. IC2: 15 EU per tick via EnergyNet. RedPower 2 blutricity (if installed): up to 8 energy per tick. Output stops if powered by redstone.
+
+=== Upgrades ===
+Lunar upgrade: moon value + 0.2. Efficiency upgrade: consumption * 0.8. Capacity upgrade: storage * 2 (10000 max).
 
 === Redstone ===
-The machine does not respond to redstone signals or emit redstone output.
+Stops accepting and emitting when powered. Output does not drive redstone, but arc particles indicate active output.
 
 == Mechanics ==
 
-Conversion efficiency between vis and power output depends on the connected power system. The machine prioritizes power output to adjacent machines at a steady rate.
+Highest priority output is Buildcraft first, then IC2, then RedPower 2 blutricity. Lightning arc particles scale with output (1 arc per 2 or 3 energy on fancy graphics). Aura flux increases by 1 when emitting power (every 70 ticks).
 
 == See also ==
 

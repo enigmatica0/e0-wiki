@@ -20,15 +20,12 @@ Place this focus in the top inventory slot of the [[Arcane Bore]]. The bore will
 == Specifications ==
 
 * Range: 40 blocks
-* Area: 3×3 (radius 3 perpendicular to mining direction)
+* Area: 3×3 (a 6-block-wide cross-section perpendicular to mining direction)
 * Delay: 2 ticks between mining attempts (10 blocks per second when powered)
-* Durability: 2000
+* Durability: 2000 points
+* Repair cost: 0.05 vis per damage point
 
-The focus mines twice as fast as the [[Arcane Focus|generic focus]] (every 2 ticks vs. every 4 ticks), making it effective for bulk mining operations.
-
-== Repair ==
-
-This focus can be repaired with [[Vis]] at a cost of 0.05 vis per point of damage.
+The Air focus mines twice as fast as the [[Arcane Focus|generic focus]] (every 2 ticks vs. every 4), making it ideal for rapid area clearing. The wider 3×3 area combined with fast speed makes it efficient for bulk mining.
 
 == See also ==
 

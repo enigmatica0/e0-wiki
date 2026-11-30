@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Charm of the Dead''' is a charm that creates an aura of confusion around undead mobs.
+The '''Charm of the Dead''' is a charm that confuses nearby undead mobs when carried.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -15,18 +15,14 @@ Made in the [[Dark Infuser]] from [[Distorted Skull]], [[Zombie Brain]], costing
 
 == Usage ==
 
-The Charm of the Dead must be placed in the player's inventory to take effect. While carried, it emits an aura with an 8-block radius that confuses nearby undead creatures, making them unable to attack the player.
+When carried in the inventory, the Charm of the Dead checks every 1 second for undead mobs (zombies, skeletons, etc.) within 8 blocks horizontally and 3 blocks vertically that are currently attacking the player. When such a mob is found, the charm confuses it and costs 1 durability. The charm stops checking after confusing the first mob. The charm is destroyed when durability reaches 50.
 
-The charm degrades as the aura is maintained.
+== Properties ==
 
-== Material properties ==
-
-The charm has the following properties:
 * Durability: 50
 * Stack size: 1
 * Vis repair cost: 4.0 per point of damage
-
-The Charm of the Dead supports [[Enchantments|Self Repair]] enchantment for automatic repair using [[Vis]].
+* Enchantment: Can be enchanted with [[Enchantments|Self Repair]]
 
 == See also ==
 

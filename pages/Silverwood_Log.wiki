@@ -1,34 +1,35 @@
 {{Infobox
 | type = Block
-| id = 247:0
 | hardness = 2.5
 | tool = Axe
+| flammability = 75
+| fire spread = 2
 }}
 
-The '''Silverwood Log''' is a magical wood infused with positive aura that grows in [[Silverwood]] trees. It has benevolent magical properties and is moderately flammable.
+The '''Silverwood Log''' is magical wood that grows in [[Silverwood Log|Silverwood]] trees. It is moderately flammable and interacts with the local aura.
 
 == Obtaining ==
 
 === Natural generation ===
 
-Silverwood Logs generate naturally as part of Silverwood trees during world generation. These trees spawn in certain biomes as part of the Thaumcraft world generation system.
+Silverwood Logs generate naturally as part of Silverwood trees during world generation.
 
 === Breaking ===
 
 Silverwood Logs drop themselves when broken by hand or with an axe.
 
-== Usage ==
+== Properties ==
 
-Silverwood Logs can be used as building material or fuel. They are flammable with a base flammability of 75 and fire spread speed of 2, making them moderately fire-hazardous in structures.
+* Hardness: 2.5
+* Material: Wood
+* Flammability: 75
+* Fire spread speed: 2
 
 == Mechanics ==
-
-Silverwood Logs have positive magical properties. When a Silverwood Log updates (every 4 ticks on average), it checks the local aura and decreases the badVibes counter if positive. If badVibes are depleted, it increases goodVibes instead. This interaction helps maintain positive magical conditions in the surrounding area.
-
-The log is a solid, opaque block that provides full collision support.
+On each random block tick, a Silverwood Log improves the [[aura]] of its chunk: if the chunk has any flux (bad vibes), it removes 1; otherwise it adds 1 good vibe, which helps the aura regenerate [[vis]].
 
 == Notes ==
 
-Silverwood represents a more advanced form of magical wood compared to Greatwood. The beneficial aura effects of Silverwood make it useful for maintaining peaceful magical zones. Silverwood trees are rarer and more valuable than Greatwood.
+Silverwood Logs are part of the Silverwood tree generation system within Thaumcraft.
 
 [[Category:Blocks]] [[Category:World generation]]

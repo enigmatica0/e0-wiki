@@ -17,10 +17,17 @@ Made in the [[Dark Infuser]] from [[Alumentum]], [[Tainted Log]], [[Tainted Crys
 
 == Usage ==
 
-The Totem of Dusk serves as a cosmetic and decorative element associated with darker magical forces. When placed in the world, it periodically spawns dark wisps that float around it, creating an eerie atmosphere.
+The Totem of Dusk is a cosmetic block that generates ominous aura effects and corrupts the local [[Aura]].
+
+=== Aura effects ===
+Every random tick (average 20 ticks):
+* Increases badVibes by 1-3
+* Increases tainted plants within 2 blocks
+
+Negative magical influence: promotes tainted growth and spreads corruption in the area. No inventory required; effects apply passively.
 
 == Mechanics ==
 
-The Totem of Dusk generates particles (FXWisp) with a 1 in 10 chance each random tick, creating the characteristic dark sparkle effect. These wisps have a speed of 0.5 and are colored dark (color index 5).
+Updates approximately every 20 ticks on average. Checks local aura chunk and applies badVibes boost. Coordinates floor-divided by 16 to find aura chunk. Increases (grows) tainted plants up to 2 blocks away if aura is present. No particle effects or animations.
 
 [[Category:Blocks]]

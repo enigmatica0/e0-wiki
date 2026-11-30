@@ -22,21 +22,26 @@ The '''Arcane Tinkering Tool''' is a utility item used to rotate and interact wi
 
 == Usage ==
 
-The Arcane Tinkering Tool is held and used by right-clicking on compatible blocks. It rotates machines that implement the <code>IRotatable</code> interface, allowing control over their facing direction without destroying and replacing them.
+The Arcane Tinkering Tool is a utility item used by right-clicking on compatible blocks. It rotates machines that implement the [[Arcane Tinkering Tool#IRotatable|IRotatable]] interface and interacts with certain tile entities.
 
-The tool can interact with:
-* [[Arcane Bellows]] - rotates to change which direction it faces and boosts
-* [[Thaumic Duplicator]] - rotates to change output orientation
-* [[Crucible]] - cycles through facing direction
-* [[Crucible|Crucibles]] of all types - ejects their contents when right-clicked
-* [[Arcane Seal]] and [[Void Interface]] - toggles chunk display overlay (cosmetic)
+=== Compatible Blocks ===
 
-Each use consumes 1 durability. The tool has a repair tool flag set, allowing it to be repaired with the Self Repair enchantment or via the [[Thaumic Restorer]].
+* '''Rotatable machines''' (any block with IRotatable): rotates the block through its available orientations.
+  * [[Arcane Bore]] - cycles through 6 directions (up, down, north, south, east, west)
+  * [[Arcane Bellows]] - rotates to face a direction
+  * [[Thaumic Duplicator]] - cycles output orientation
+  * [[Vis Pump]] - cycles through 6 directions
+  * [[Vis Purifier]] - cycles through 4 orientations (N-S or E-W pairs)
+* '''Crucibles''': ejects their current contents as entities in the world (all [[Crucible]] variants)
+* '''[[Arcane Seal]]''' and '''[[Void Interface]]''': toggles the chunk display overlay (cosmetic feature)
 
-== Notes ==
+=== Durability and Repair ===
 
-The tool plays a sound each time it successfully interacts with a compatible block.
+Each successful interaction costs 1 durability. The tool has 250 durability total. It can be repaired with:
+* The [[mcw:Unbreaking|enchantment.durability]] enchantment (increases durability)
+* The [[Self Repair]] enchantment
+* The [[Thaumic Restorer]] machine
 
-The tool's display name in item form does not reflect that it has subtype metadata, though only one type (metadata 0) is used in the current version.
+The tool plays a distinctive sound each time it successfully rotates or interacts with a compatible block.
 
 [[Category:Tools]] [[Category:Thaumcraft]]

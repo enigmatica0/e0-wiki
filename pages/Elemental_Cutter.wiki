@@ -3,7 +3,7 @@
 | made       = Infuser
 }}
 
-The '''Elemental Cutter''' is a specialized axe that strikes multiple enemies with lightning and excels at cutting through webs.
+The '''Elemental Cutter''' is an axe that strikes multiple enemies with lightning when swung.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -14,27 +14,19 @@ Made in the [[Thaumic Infuser]] from [[Void Cutter]], [[Sword of the Zephyr]], [
 
 == Usage ==
 
-=== Combat ===
+When striking an entity, the cutter strikes all living entities within 4 blocks with lightning bolts dealing 4 damage each. While held, the cutter pulls nearby entities toward the player and can be held defensively.
 
-When striking an entity, the Elemental Cutter strikes all living entities within 4 blocks of the target with lightning bolts dealing 4 damage each.
+The cutter has enhanced mining speeds: spider webs 15 times faster than normal, tainted blocks 10 times faster than normal. The cutter costs 1.0 vis per durability point to repair.
 
-=== Mining ===
+== Mechanics ==
 
-The Elemental Cutter has enhanced mining speeds against:
-* '''Spider webs:''' 15 times faster than normal
-* '''Tainted blocks:''' 10 times faster than normal
-* '''Wood:''' normal efficiency
-* '''Other blocks:''' 1.5 times normal speed
-
-=== Weapon damage ===
-
-The Elemental Cutter has a base damage bonus of 4 plus the tool material's damage modifier.
-
-== Material properties ==
-
-The tool is crafted from Thaumium materials with:
-* Durability: 400 (standard Thaumium durability)
-* Vis repair cost: estimated 0.7-1.0 per point of damage (exact value varies)
+| Stat | Value |
+|-
+| Lightning damage radius | 4 blocks |
+| Lightning damage per hit | 4 |
+| Web mining speed | 15x |
+| Taint block mining speed | 10x |
+| Vis per durability point | 1.0 |
 
 == See also ==
 

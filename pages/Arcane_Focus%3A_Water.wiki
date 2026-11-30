@@ -19,16 +19,13 @@ Place this focus in the top inventory slot of the [[Arcane Bore]]. The bore will
 
 == Specifications ==
 
-* Range: 80 blocks (double the generic focus)
-* Area: 3×3 (radius 3 perpendicular to mining direction)
+* Range: 80 blocks (double most other foci)
+* Area: 3×3 (a 6-block-wide cross-section perpendicular to mining direction)
 * Delay: 4 ticks between mining attempts (5 blocks per second when powered)
-* Durability: 2000
+* Durability: 2000 points
+* Repair cost: 0.05 vis per damage point
 
-The focus can reach blocks twice as far away as most other foci, allowing deep mining from a single bore location.
-
-== Repair ==
-
-This focus can be repaired with [[Vis]] at a cost of 0.05 vis per point of damage.
+The Water focus can reach blocks twice as far away as most other foci, allowing deep mining shafts to be operated from a single bore location. The 3×3 area provides moderate width while the extended range prioritizes depth.
 
 == See also ==
 

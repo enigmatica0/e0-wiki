@@ -1,4 +1,4 @@
-The '''Forbidden Artifact''' is a type of [[Artifact]] associated with forbidden and tainted knowledge. Forbidden Artifacts have high research value and are specifically valuable for forbidden and evil research categories.
+The '''Forbidden Artifact''' is a type of [[Artifact]] associated with dark magic and forbidden knowledge. Research category 1.
 
 {{Infobox
 | type       = Item
@@ -7,99 +7,69 @@ The '''Forbidden Artifact''' is a type of [[Artifact]] associated with forbidden
 | rarity     = Common to Epic
 }}
 
-Forbidden Artifacts represent items associated with dark, forbidden magic and eldritch corruption. Six variants exist with different names and rarities. These artifacts can be used as booster items in the [[Quaesitum]] or placed as the main research item to generate [[Theory]] items. Forbidden Artifacts are valuable for progressing evil and tainted research projects.
+Forbidden Artifacts represent items associated with dark, forbidden magic. Six variants exist with display names and research values from 10 (Common) to 80 (Epic). These artifacts can be used as booster items in the [[Quaesitum]] or placed as the primary research item to generate [[Theory]] and [[Knowledge Fragment]] items.
 
 == Variants ==
 
 {| class="wikitable"
-! Metadata !! Name !! Rarity !! Description
+! Metadata !! Name !! Rarity !! Research Value
 |-
-| 0 || Cracked Wisp Shell || Common || A broken crystalline shell
+| 0 || Cracked Wisp Shell || Common || 10
 |-
-| 1 || Distorted Skull || Common || A deformed skeletal fragment
+| 1 || Distorted Skull || Common || 10
 |-
-| 2 || Inhuman Skull || Uncommon || A skull of non-human origin
+| 2 || Inhuman Skull || Uncommon || 20
 |-
-| 3 || Darkened Crystal Eye || Uncommon || A dark crystal in eye shape
+| 3 || Darkened Crystal Eye || Uncommon || 20
 |-
-| 4 || Knotted Spite || Rare || A twisted dark artifact
+| 4 || Knotted Spite || Rare || 40
 |-
-| 5 || Tome of Forbidden Knowledge || Exceptional (Epic) || A book of dark magic
+| 5 || Tome of Forbidden Knowledge || Exceptional (Epic) || 80
 |}
 
 == Obtaining ==
 
-Forbidden Artifacts are found as loot in world structures associated with dark or corrupted areas, such as:
+Forbidden Artifacts are found as drops from certain mobs and blocks. They are obtained by:
 
-* Nether structures
-* Dark caves
-* Corrupted or tainted biomes
-* Structures with evil themes
+* Killing specific mobs in dark or corrupted areas
+* Breaking blocks associated with forbidden structures
+* Finding them as research byproducts from the [[Quaesitum]] (see [[Quaesitum#Researching an item|Quaesitum]])
 
-Forbidden Artifacts are less common than Lost or Ancient Artifacts but more common than [[Eldritch Artifact|Eldritch Artifacts]]. They may also be generated as research byproducts when researching forbidden or tainted projects.
+Some Forbidden Artifact variants have specific research requirements to generate as byproducts (metadata 2 and 3 require Dark Infuser).
 
 == Usage ==
 
-=== Booster Items ===
-
-Forbidden Artifacts can be placed in Slots 1 or 2 of a [[Quaesitum]]:
-
-* Each Forbidden Artifact adds its research value to the success rate.
-* Rarer variants have higher research values.
-* Rarer artifacts reduce loss chance (Uncommon −5%, Rare −10%, Epic −15%).
-* Forbidden Artifacts are not consumed unless lost due to the loss mechanic.
-* Forbidden Artifacts boost forbidden and evil research most effectively.
+Forbidden Artifacts are used in the [[Quaesitum]] as either primary research items or booster items (see [[Quaesitum#Researching an item|Quaesitum]] for detailed formulas).
 
 === Primary Research Item ===
 
-A Forbidden Artifact can be placed in Slot 0 of a [[Quaesitum]]:
+Place a Forbidden Artifact in the main slot of a [[Quaesitum]]:
 
-* Each research cycle generates byproduct [[Theory]] and [[Knowledge Fragment]] items.
-* Theories are more likely to be generated in forbidden or evil research categories.
-* The artifact remains in Slot 0 and is not consumed.
-* Success rate is higher than Lost Artifacts due to increased research value.
+* Each cycle generates [[Theory]] and [[Knowledge Fragment]] items as byproducts.
+* The artifact is not consumed; it can be reused indefinitely.
+* Success rate is based on the artifact's research value (10–80).
+* Booster items in matching category (Forbidden research category 1) contribute their full value; non-matching contribute half value (minimum 1).
 
-=== Research Value ===
+=== Booster Items ===
 
-Forbidden Artifacts have high research values, comparable to or exceeding Eldritch Artifacts:
+Place a Forbidden Artifact in Slots 1 or 2 of a [[Quaesitum]]:
 
-* Common (metadata 0–1): 10–15 value
-* Uncommon (metadata 2–3): 15–22 value
-* Rare (metadata 4): 22–35 value
-* Exceptional (metadata 5): 35–55 value
-
-Forbidden Artifacts provide a significant boost to research success rates, especially for forbidden and evil research projects.
-
-== Display Names ==
-
-Forbidden Artifacts have unique names reflecting their dark nature:
-
-* Cracked Wisp Shell (common)
-* Distorted Skull (common)
-* Inhuman Skull (uncommon)
-* Darkened Crystal Eye (uncommon)
-* Knotted Spite (rare)
-* Tome of Forbidden Knowledge (exceptional)
-
-The tooltip on Forbidden Artifacts includes "Forbidden Artifact" to distinguish them from other artifact types.
+* If the main item is category 1 (Forbidden), the artifact contributes its full research value to the chance pool.
+* If the main item is a different category, the artifact contributes half its research value (minimum 1).
+* Rarer artifacts reduce the item loss chance: Uncommon −5%, Rare −10%, Epic −15%.
+* Artifacts may be consumed based on the loss roll.
 
 == Notes ==
 
-* Forbidden Artifacts are valuable for mid-to-late game research in forbidden and evil categories.
-* The Tome of Forbidden Knowledge is the rarest Forbidden Artifact to find.
-* Forbidden Artifacts are more common than Eldritch Artifacts but rarer than Lost or Ancient Artifacts.
-* Finding Forbidden Artifacts is particularly useful for researching dark-themed technologies.
-* In multiplayer, Forbidden Artifacts are independent items per player.
-* Forbidden Artifacts are associated with research category 2 (Entropy/Poisoning) and category 1 (Ignis/Necromancy).
+* Forbidden Artifacts stack up to 64 per inventory stack.
+* In multiplayer, each player tracks their own artifact collection independently.
 
 == See also ==
 
 * [[Artifact]]
 * [[Lost Artifact]]
-* [[Ancient Artifact]]
-* [[Eldritch Artifact]]
 * [[Tainted Artifact]]
-* [[Taint]] (mechanic)
+* [[Eldritch Artifact]]
 * [[Quaesitum]]
 
 [[Category:Items]]

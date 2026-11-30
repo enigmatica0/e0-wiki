@@ -24,21 +24,27 @@ The '''Arcane Bellows''' is a small machine that accelerates adjacent machines w
 
 == Usage ==
 
-The Arcane Bellows face one of four horizontal directions. When placed, they face the direction the player is facing. The bellows can be rotated with the [[Arcane Tinkering Tool]].
+The Arcane Bellows face one of four horizontal directions (north, south, east, west). Placement orients them in the direction the player faces. Use [[Arcane Tinkering Tool]] to rotate; each use cycles to next direction (4 total).
 
-When powered by redstone (either directly or indirectly), the bellows pump air toward the adjacent machine in the direction they face. This accelerates processing in:
-* [[Crucible|Crucibles]] (all tiers)
-* [[Arcane Furnace]]
-* Vis [[Vis Conduit|Conduits]], vis pumps, and vis tanks (only when not powered by redstone)
+Bellows passively boost the one machine block directly in front of them. No redstone input required. Suction (vis pumping suction) = 10 when not powered, 0 when powered by redstone.
+
+=== Supported machines ===
+Boosts: [[Crucible]] (all tiers), [[Arcane Furnace]], [[Vis Conduit]], [[Vis Pump]], [[Vis Storage Tank|Vis Tank]]. Does not boost itself or other adjacent machines; only the single block directly ahead.
+
+=== Boost mechanics ===
+Scale animation: 0.35–1.0 (cosmetic). When boosting target, counts as 1 attached bellows to that machine. Effects vary by machine:
+* Crucible: +0.1 speed per bellows (additive with furnace)
+* Furnace: cooking time reduced by bellows factor; fuel burn time reduced by bellows factor
+* Conduit/pump/tank: each bellows increases suction when not redstone-powered
+
+Bellows continue operating passively; they do not require active state or consume resources.
 
 == Mechanics ==
 
-The bellows operate on a scaling system: when first activated, their scale animates from 1.0 down to 0.35, then back up to 1.0. The animation continues while power is applied. Each boost cycle applies one boost level to the adjacent machine, stacking up to 10 total.
-
-The bellows maintain no internal state and transmit no signal themselves; they are purely mechanical devices that require external redstone power to function.
+Bellows apply suction which increases vis flow through adjacent pipes. Each bellows facing a machine increments its bellows counter by 1. Scale cycles 0.075 per tick (compression) down to 0.35, then 0.025 per tick (expansion) up to 1.0.
 
 == Notes ==
 
-The bellows do not boost when the adjacent machine is not of a supported type. They must face directly adjacent to the target block; diagonal placement does not work.
+Bellows detect supported machine types on each tick. Repositioning a bellows or placing/breaking an adjacent machine updates immediately. Only the single block directly ahead is affected.
 
 [[Category:Machines]] [[Category:Thaumcraft]]

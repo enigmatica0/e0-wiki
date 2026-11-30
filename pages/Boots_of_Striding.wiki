@@ -5,7 +5,7 @@
 | made       = Infuser
 }}
 
-The '''Boots of Striding''' are enchanted footwear that enhance the wearer's movement speed.
+The '''Boots of Striding''' are enchanted boots that enhance movement and jumping abilities.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -15,15 +15,23 @@ Made in the [[Thaumic Infuser]] from [[Earthen Crystal]], [[mcw:Leather Boots|Le
 
 == Usage ==
 
-The Boots of Striding increase the wearer's movement speed, allowing faster traversal of the world.
+When worn, the Boots of Striding enhance the wearer's movement in multiple ways:
 
-The boots can be enchanted with the [[Enchantments|Striding]] enchantment to further enhance their effectiveness.
+* Increases base movement speed
+* Increases air movement speed
+* Allows stepping up 1-block high obstacles without jumping
+* Jump boost: When jumping, adds 0.3 to vertical motion (maximum 0.85)
+* Reduces fall damage by half (divides fall distance by 2)
+* Increases hunger consumption by 0.1 per jump
 
-== Material properties ==
+The effects are automatically applied while the boots are equipped in the armor slot and the player is not mounted on a [[Flying Carpet]].
 
-The boots have the following properties:
+== Properties ==
+
 * Armor: 2 points
 * Durability: 25
+* Rarity: Uncommon
+* Stack size: 1
 
 == See also ==
 

@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Wand of Equal Trade''' is a magical wand that swaps blocks with items in the player's inventory.
+The '''Wand of Equal Trade''' is a wand that swaps blocks with items in the player's inventory.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -14,13 +14,15 @@ Made in the [[Thaumic Infuser]] from [[Earthen Crystal]], [[Enchanted Wood]], co
 
 == Usage ==
 
-The Wand of Equal Trade allows the player to exchange blocks in the world with blocks or items in their inventory.
+When right-clicked on a block, the wand swaps it with a matching item from the player's inventory. Each swap costs 1 durability, with 500 maximum durability. The wand accepts [[Self Repair]], [[mcw:Unbreaking|Durability]], and [[Potency]] enchantments. Each point of damage costs 0.2 vis to repair.
 
-=== Setup ===
+== Mechanics ==
 
-While holding the wand and sneaking, right-click a block to set it as the target block. Then, right-click another block to swap it with a matching item or block from the player's inventory, if available. Each swap costs 1 durability.
-
-The wand has 500 durability before breaking.
+| Stat | Value |
+|-
+| Max durability | 500 |
+| Durability per swap | 1 |
+| Vis per durability point | 0.2 |
 
 == See also ==
 

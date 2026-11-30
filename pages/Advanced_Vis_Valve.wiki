@@ -24,38 +24,27 @@ Requires the research [[List of research#Advanced Vis Valve|Advanced Vis Valve]]
 
 == Usage ==
 
-The Advanced Vis Valve stores up to 4 units of vis and allows three distinct operating modes controlled by redstone power, toggled by redstone pulses.
+The Advanced Vis Valve stores up to 4 units of vis and allows three distinct operating modes controlled by redstone power pulses.
 
 === Modes ===
 
-* '''Mode 0 (all blocked):''' No vis flows. Suction is 0.
-* '''Mode 1 (pure only):''' Only pure [[Vis]] flows. Tainted vis cannot transfer; taint suction is set to 0.
-* '''Mode 2 (tainted only):''' Only [[Taint]] flows. Pure vis cannot transfer; pure vis suction is set to 0.
-
-The mode cycles: unpowered → mode 0 → mode 1 → mode 2 → mode 0 when power is reapplied.
+* '''Mode 0 (blocked):''' All vis is blocked. Both suctions set to 0.
+* '''Mode 1 (pure only):''' Pure [[Vis]] flows; tainted vis is blocked. Taint suction set to 0.
+* '''Mode 2 (tainted only):''' Tainted vis flows; pure vis is blocked. Pure suction set to 0.
 
 === Redstone Control ===
 
-The valve remembers which mode it is in. When redstone power is applied, it stores the current mode and disables to mode 0. When power is removed:
-- If the stored mode is 0, it stays at 0.
-- If the stored mode is 1 or 2, it restores to that mode.
+When redstone power is applied, the valve stores its current mode and sets <code>setting = 0</code>, blocking all vis. When power is removed, it restores to the stored mode. Each power pulse (application followed by removal) cycles through the three modes in sequence: 0 → 1 → 2 → 0.
 
-Each power pulse (power loss followed by reapplication) advances the mode by one, cycling through all three settings.
-
-The valve checks for redstone power directly above it as well as power from adjacent blocks.
+The valve detects redstone power directly above it and from adjacent blocks (indirect power).
 
 === Connection Rules ===
 
-The valve connects to adjacent IConnection blocks on all sides. It has the same connection properties as a standard [[Vis Conduit]].
+The valve connects to [[Vis#Vis Transfer|IConnection]] blocks on all six sides without restriction, like a standard [[Vis Conduit]].
 
 == Mechanics ==
 
-The Advanced Vis Valve controls suction independently for pure and tainted vis:
-- When blocking a type, its suction is set to 0.
-- When allowing a type, suction behaves normally based on network demand.
-- The valve itself has no intrinsic suction; it passes through suction from neighbors when that type is allowed.
-
-The state is preserved in NBT data.
+The Advanced Vis Valve independently controls suction for pure and tainted vis types. When a mode disables a type, that type's suction is set to 0. When enabled, it inherits suction from the network. The valve stores mode state in NBT data.
 
 == See also ==
 

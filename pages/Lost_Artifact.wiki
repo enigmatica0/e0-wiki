@@ -1,4 +1,4 @@
-The '''Lost Artifact''' is a type of [[Artifact]] associated with ancient, lost civilizations. Lost Artifacts are the most common artifact type and have moderate research value.
+The '''Lost Artifact''' is a type of [[Artifact]] associated with ancient, lost civilizations. Research category 0.
 
 {{Infobox
 | type       = Item
@@ -7,83 +7,65 @@ The '''Lost Artifact''' is a type of [[Artifact]] associated with ancient, lost 
 | rarity     = Common to Epic
 }}
 
-Lost Artifacts represent items from forgotten civilizations. Six variants exist with different names and rarities, from common pottery to rare stone tablets. These artifacts can be used as booster items in the [[Quaesitum]] or placed as the main research item to generate [[Theory]] items.
+Lost Artifacts represent items from forgotten civilizations. Six variants exist with display names and research values from 10 (Common) to 80 (Epic). These artifacts can be used as booster items in the [[Quaesitum]] or placed as the primary research item to generate [[Theory]] and [[Knowledge Fragment]] items.
 
 == Variants ==
 
 {| class="wikitable"
-! Metadata !! Name !! Rarity !! Description
+! Metadata !! Name !! Rarity !! Research Value
 |-
-| 0 || Ancient Pottery || Common || The most common Lost Artifact variant
+| 0 || Ancient Pottery || Common || 10
 |-
-| 1 || Tarnished Chalice || Common || An old ceremonial cup
+| 1 || Tarnished Chalice || Common || 10
 |-
-| 2 || Worn Statuette || Uncommon || A weathered figurine
+| 2 || Worn Statuette || Uncommon || 20
 |-
-| 3 || Ancient Weapon || Uncommon || A tool or weapon from ancient times
+| 3 || Ancient Weapon || Uncommon || 20
 |-
-| 4 || Ancient Seal || Rare || An official seal or stamp
+| 4 || Ancient Seal || Rare || 40
 |-
-| 5 || Ancient Stone Tablet || Exceptional (Epic) || A preserved stone tablet with writing
+| 5 || Ancient Stone Tablet || Exceptional (Epic) || 80
 |}
 
 == Obtaining ==
 
-Lost Artifacts are found as loot in world structures or underground caves. They appear naturally in the world during terrain generation and are typically found in:
+Lost Artifacts are found as drops from certain mobs and blocks. They are obtained by:
 
-* Cave systems
-* Dungeon structures
-* Abandoned settlements
-* Buried underground
+* Killing specific mobs in the world (mobs that drop artifacts appear in multiple biomes)
+* Breaking blocks associated with ancient or mystical structures
+* Finding them as rare loot in structures
 
 == Usage ==
 
-=== Booster Items ===
-
-Lost Artifacts can be placed in Slots 1 or 2 of a [[Quaesitum]]:
-
-* Each Lost Artifact adds its research value to the success rate.
-* Rarer variants have higher research values.
-* Rarer artifacts reduce loss chance (Uncommon −5%, Rare −10%, Epic −15%).
-* Lost Artifacts are not consumed unless lost due to the loss mechanic.
+Lost Artifacts are used in the [[Quaesitum]] as either primary research items or booster items (see [[Quaesitum#Researching an item|Quaesitum]] for detailed formulas).
 
 === Primary Research Item ===
 
-A Lost Artifact can be placed in Slot 0 of a [[Quaesitum]]:
+Place a Lost Artifact in the main slot of a [[Quaesitum]]:
 
-* Each research cycle generates byproduct [[Theory]] and [[Knowledge Fragment]] items.
-* Theories are generated in a random research category (may not match artifact category).
-* The artifact remains in Slot 0 and is not consumed.
-* Success rate depends on the artifact's rarity and research value.
+* Each cycle generates [[Theory]] and [[Knowledge Fragment]] items as byproducts.
+* The artifact is not consumed; it can be reused indefinitely.
+* Success rate is based on the artifact's research value (10–80).
+* Booster items in matching category (Lost research category 0) contribute their full value; non-matching contribute half value (minimum 1).
 
-=== Research Value ===
+=== Booster Items ===
 
-The research value for each Lost Artifact variant ranges from low (common variants) to high (exceptional variants). The exact values are:
+Place a Lost Artifact in Slots 1 or 2 of a [[Quaesitum]]:
 
-* Common (metadata 0–1): 5–10 value
-* Uncommon (metadata 2–3): 10–15 value
-* Rare (metadata 4): 15–25 value
-* Exceptional (metadata 5): 25–40 value
-
-These values are used in research calculations to determine the success rate and booster effectiveness.
-
-== Crafting ==
-
-Lost Artifacts cannot be crafted; they are only found in the world.
+* If the main item is category 0 (Lost), the artifact contributes its full research value to the chance pool.
+* If the main item is a different category, the artifact contributes half its research value (minimum 1).
+* Rarer artifacts reduce the item loss chance: Uncommon −5%, Rare −10%, Epic −15%.
+* Artifacts may be consumed based on the loss roll.
 
 == Notes ==
 
-* Lost Artifacts are the most commonly found artifact type.
-* They are suitable for early-game research when other artifact types are scarce.
-* Finding a rare or exceptional Lost Artifact is valuable for boosting research success rates.
-* In multiplayer, Lost Artifacts are independent items; each player must find their own.
-* Ancient Pottery and Tarnished Chalice are equally common as the most basic variants.
-* The Ancient Stone Tablet is the rarest Lost Artifact variant to find.
+* Lost Artifacts stack up to 64 per inventory stack.
+* In multiplayer, each player tracks their own artifact collection independently.
 
 == See also ==
 
+* [[Artifact]]
 * [[Quaesitum]]
-* [[Research]]
 
 [[Category:Items]]
 [[Category:Research]]

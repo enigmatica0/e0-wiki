@@ -1,34 +1,37 @@
 {{Infobox
 | type = Block
-| id = 247:5
 | hardness = 2.5
 | tool = Axe
+| flammability = 75
+| fire spread = 2
 }}
 
-The '''Greatwood Log''' is a sturdy magical wood that grows in [[Greatwood]] trees. It is moderately flammable and can be used in crafting.
+The '''Greatwood Log''' is magical wood that grows in [[Greatwood Log|Greatwood]] trees. It is moderately flammable and interacts with the local aura.
 
 == Obtaining ==
 
 === Natural generation ===
 
-Greatwood Logs generate naturally as part of Greatwood trees during world generation. These trees spawn in certain biomes as part of the Thaumcraft world generation system.
+Greatwood Logs generate naturally as part of Greatwood trees during world generation.
 
 === Breaking ===
 
 Greatwood Logs drop themselves when broken by hand or with an axe.
 
-== Usage ==
+== Properties ==
 
-Greatwood Logs can be used as building material or fuel. They are flammable with a base flammability of 75 and fire spread speed of 2, making them moderately fire-hazardous in structures.
+* Hardness: 2.5
+* Material: Wood
+* Flammability: 75
+* Fire spread speed: 2
 
 == Mechanics ==
+Greatwood Logs have no effect on the aura.
 
-When placed, Greatwood Logs rotate to align with the player's facing direction. All rotation variants (metadata 5-9) represent the same log type with different orientations and drop as the base Greatwood Log (metadata 5) when broken.
-
-The log is a solid, opaque block that provides full collision support.
+When placed, a Greatwood Log takes one of four orientations (metadata 6–9) from the direction the player is facing. Logs with metadata 6–9 always drop the same item (metadata 9), so all placed orientations stack together.
 
 == Notes ==
 
-Greatwood trees are a natural source of Greatwood Logs and Greatwood Leaves, which together form the foundation of early magical forests. The wood itself has no special aura properties, unlike Silverwood logs.
+Greatwood trees are a natural source of Greatwood Logs and Greatwood Leaves. The wood has beneficial aura properties, unlike other magical wood variants.
 
 [[Category:Blocks]] [[Category:World generation]]

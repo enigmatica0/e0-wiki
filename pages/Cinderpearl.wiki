@@ -26,7 +26,7 @@ Cinderpearl emits light level 10. The light is bright orange-red, matching the p
 
 Cinderpearls display smoke and flame particles continuously, creating a burning visual effect. The particles indicate the plant's fiery nature.
 
-## Notes ==
+== Notes ==
 
 Cinderpearls are valuable because they yield Quicksilver directly when broken, making them more useful than purely decorative plants. However, they generate only in specific biome conditions, limiting their availability.
 

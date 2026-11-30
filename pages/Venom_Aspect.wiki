@@ -6,23 +6,21 @@
 
 == Effect ==
 
-When a weapon enchanted with Venom Aspect hits an enemy, it inflicts poison damage over time, weakening the target and reducing their health gradually.
+On hit, applies poison effect for 80 ticks (4 seconds) with amplifier equal to the enchantment level. Poison damage increases with level.
 
-== Levels ==
-
-Venom Aspect has a maximum of 2 levels.
+Applies only to EntityLiving targets.
 
 == Enchanting ==
 
-Venom Aspect can be applied to any weapon or tool. The enchantment has the following characteristics:
-* Minimum enchanting level for level 1: 10
-* Minimum enchanting level for level 2: 30
-* Maximum enchanting level: 60
+Weapon enchantment. Maximum level 2.
+
+Enchanting requirements:
+* Level 1: min 10, max 60
+* Level 2: min 30, max 80
 
 == See also ==
 
 * [[Ice Aspect]]
-* [[Vampiric]]
 * [[Enchantments]]
 
 [[Category:Enchantments]]

@@ -1,104 +1,86 @@
-An '''Artifact''' is a special item found in the world or generated through [[Research]]. Five types of artifacts exist, each associated with a different aspect of Thaumcraft lore. Artifacts can be used as booster items in the [[Quaesitum]] to increase research success rates, or as primary research items to generate [[Theory]] and [[Discovery]] items.
+An '''Artifact''' is an item used as research material in the [[Quaesitum]]. Four types of artifacts exist (Lost, Forbidden, Tainted, Eldritch), each with six variants of varying rarity. Artifacts increase research success rates when used as booster items, or generate [[Theory]] and [[Knowledge Fragment]] items when used as the primary research item.
 
 == Artifact Types ==
 
-Five artifact types exist, each with six variants of increasing rarity:
+Four artifact types exist, each with six variants (metadata 0–5) of increasing rarity:
 
 ; [[Lost Artifact]]
-: Ancient items from lost civilizations. Six variants with varying rarity and research value.
-
-; [[Ancient Artifact]]
-: Specialized ancient artifacts with higher research value than Lost Artifacts.
-
-; [[Eldritch Artifact]]
-: Mysterious alien artifacts associated with void magic. Have the highest research values and boost void research.
+: Category 0. Ancient items from lost civilizations. Research value 10–80.
 
 ; [[Forbidden Artifact]]
-: Dark artifacts associated with forbidden knowledge and forbidden/tainted research.
+: Category 1. Dark artifacts associated with forbidden magic. Research value 10–80.
 
 ; [[Tainted Artifact]]
-: Corrupted artifacts associated with the [[Taint]]. Often generated as research byproducts.
+: Category 2. Corrupted items associated with the [[Taint]]. Research value 10–80.
+
+; [[Eldritch Artifact]]
+: Category 3. Alien artifacts associated with void magic. Research value 10–80.
 
 == Variants ==
 
-Each artifact type has six variants (metadata 0–5), each with a different display name and rarity:
+Each artifact type has six variants (metadata 0–5):
 
-; Metadata 0
-: Common artifact (rarity: common)
-
-; Metadata 1
-: Common variant (rarity: common), second unique item
-
-; Metadata 2
-: Uncommon variant (rarity: uncommon)
-
-; Metadata 3
-: Uncommon variant (rarity: uncommon), second uncommon item
-
-; Metadata 4
-: Rare variant (rarity: rare)
-
-; Metadata 5
-: Exceptional variant (rarity: epic)
+{| class="wikitable"
+! Metadata !! Rarity !! Research Value
+|-
+| 0 || Common || 10
+|-
+| 1 || Common || 10
+|-
+| 2 || Uncommon || 20
+|-
+| 3 || Uncommon || 20
+|-
+| 4 || Rare || 40
+|-
+| 5 || Exceptional (Epic) || 80
+|}
 
 == Usage ==
 
-=== Booster Items ===
-
-Artifacts can be placed in Slots 1 or 2 of a [[Quaesitum]] as booster items:
-
-1. The artifact's research value is added to the success rate based on category matching.
-2. The artifact is not consumed unless lost due to the loss mechanic.
-3. Rarer artifacts reduce loss chance (Uncommon −5%, Rare −10%, Epic −15%).
-4. If lost, the artifact is removed from the booster slot.
+Artifacts are used in the [[Quaesitum]] as either primary research items or booster items. See [[Quaesitum#Researching an item|Quaesitum]] for detailed formulas.
 
 === Primary Research Item ===
 
-Artifacts can be placed in Slot 0 of a [[Quaesitum]] as the main research item:
+Place an artifact in the main slot of a [[Quaesitum]]:
 
-1. Each research cycle generates byproduct [[Theory]] and [[Knowledge Fragment]] items.
-2. The artifact itself is not consumed; it can be reused indefinitely for research.
-3. The artifact's research value and category determine which Theories are generated.
-4. High-rarity artifacts produce better results.
+* Each cycle generates [[Theory]] and [[Knowledge Fragment]] items as byproducts.
+* The artifact is not consumed; it can be reused indefinitely.
+* Success rate is based on the artifact's research value.
+* Category matching between booster items and the artifact increases their contribution.
+
+=== Booster Items ===
+
+Place an artifact in Slots 1 or 2 of a [[Quaesitum]]:
+
+* The artifact's research value is added to the chance pool if its category matches the main item, or half its value otherwise (minimum 1).
+* Rarer artifacts reduce the item loss chance: Uncommon −5%, Rare −10%, Epic −15%.
+* Artifacts may be consumed based on the loss roll (see [[Quaesitum#Researching an item|Quaesitum]]).
 
 == Research Value ==
 
-Each artifact has a research value used in calculations. The value is determined by the artifact's rarity:
+Research value determines the artifact's effectiveness:
 
-* Common: low value
-* Uncommon: moderate value
-* Rare: high value
-* Epic: very high value
+* Metadata 0–1 (Common): 10
+* Metadata 2–3 (Uncommon): 20
+* Metadata 4 (Rare): 40
+* Metadata 5 (Epic): 80
 
-Research value affects:
-
-; Success Rate
-: Higher value increases the success rate in the Research Table.
-
-; Booster Effectiveness
-: Artifacts with matching research category add their full value to success; non-matching artifacts add half their value.
-
-== Finding Artifacts ==
-
-Artifacts can be found as loot in world structures or generated during exploration. Different artifact types appear in different biomes or structures based on the world generation seed.
+Higher values increase success rates and protect booster items from consumption.
 
 == Notes ==
 
 * Artifacts stack up to 64 per inventory stack.
-* Artifacts are always listed in a specific icon order in the creative inventory.
-* In multiplayer, artifacts are per-player items; they don't sync across players.
-* Some artifacts are more common than others depending on world seed and biome.
-* The rarest artifacts (epic rarity) are most valuable for research boosting.
+* In multiplayer, each player tracks their own artifact collection independently.
 
 == See also ==
 
 * [[Lost Artifact]]
-* [[Ancient Artifact]]
-* [[Eldritch Artifact]]
 * [[Forbidden Artifact]]
 * [[Tainted Artifact]]
-* [[Research]]
+* [[Eldritch Artifact]]
 * [[Quaesitum]]
+* [[Research]]
 
 [[Category:Items]]
 [[Category:Research]]

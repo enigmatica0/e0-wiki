@@ -37,16 +37,13 @@ The generic [[Arcane Focus]] has 2500 durability. Typed foci have 2000 durabilit
 
 == Specifications ==
 
-=== Generic Focus ===
-
 * Range: 40 blocks
-* Area: 2×2 (radius 2 perpendicular to mining direction)
-* Delay: 4 ticks between mining attempts (5 blocks per second)
-* Durability: 2500
+* Area: 2×2 (a 4-block-wide cross-section perpendicular to mining direction)
+* Delay: 4 ticks between mining attempts (5 blocks per second when powered)
+* Durability: 2500 points
+* Repair cost: 0.05 vis per damage point
 
-=== Repair ===
-
-Foci can be repaired with [[Vis]] at a cost of 0.05 vis per point of damage (5 points cost 0.25 vis).
+The generic focus provides baseline mining speed and range, with slightly improved durability compared to the specialized foci.
 
 == See also ==
 

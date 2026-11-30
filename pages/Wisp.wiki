@@ -3,41 +3,40 @@ The '''Wisp''' is a flying monster that spawns in areas of high [[Vis]] or [[Tai
 {{Infobox
 | type       = Mob
 | health     = 22
-| spawn      = Varies by type (see below)
-| drops      = [[Crystals]] or [[Forbidden Artifact|Artifact: Forbidden]]
+| spawn      = Difficulty 1+, 1 in 2 chance
+| drops      = [[Crystals]] or [[Forbidden Artifact]]
 }}
 
 == Spawning ==
 
-Wisps spawn naturally when difficulty is not set to peaceful. They can spawn at higher rates in areas with high concentrations of [[Vis]] or [[Taint]] aura, and their type is determined by biome and local aura state:
+Wisps spawn only on difficulties above peaceful. Base spawn rate is 1 in 2 chance per entity spawn attempt. Max spawned per chunk is 1.
 
-* Type 0 (Blue): Spawns in areas of high [[Vis]], neutral biomes
-* Type 1 (Green): Air biomes, cool/snowy weather
-* Type 2 (Cyan): Water biomes or rainy weather
-* Type 3 (Brown): Earth/dirt biomes
-* Type 4 (Red): Fire biomes or near lava
-* Type 5 (Purple): Areas of high [[Taint]]
-
-Wisp spawning uses a 1 in 2 chance base rate, with final spawning dependent on aura conditions and biome. The spawn weights are set to 4 (default weight on 1.2.5 vanilla mobs).
+Wisp type is determined at spawn and remains fixed for that individual:
+* Type 0 (Blue): High [[Vis]] aura (>50% aura max) or neutral biomes
+* Type 1 (Green): Air biomes (vanilla BIOME_AIR)
+* Type 2 (Cyan): Water biomes (vanilla BIOME_WATER) or rainy weather
+* Type 3 (Brown): Earth/dirt biomes (vanilla BIOME_EARTH)
+* Type 4 (Red): Fire biomes (vanilla BIOME_FIRE) or near lava; immune to fire
+* Type 5 (Purple): High [[Taint]] aura (>50% aura max)
 
 == Behavior ==
 
-Wisps wander flying randomly within 60 blocks of their current position. Only Type 5 (purple, tainted) Wisps actively hunt players within 16 blocks. They maintain a 12-block attack range.
+Wisps wander flying randomly within 60 blocks of their current position. Only Type 5 Wisps actively hunt players; they search for the nearest player within 16 blocks every 50 ticks while aggro.
 
-When within attack range, a Wisp charges for 20 ticks, then fires a lightning bolt dealing 1 damage to the target. After firing, the Wisp must recharge for 30 ticks before attacking again.
+Wisps maintain a 12-block attack range. Within range, a Wisp charges for exactly 20 ticks, then fires a lightning bolt dealing 1 damage. After firing, recharge time is -30 + rand(30) ticks, averaging 30 ticks.
 
-Wisps emit wisp particle effects from their position constantly. They are immune to despawning under most conditions, but will immediately die if the difficulty is set to peaceful.
+Wisps emit wisp particle effects constantly from their position. They resist despawning, but immediately die if difficulty is set to peaceful.
 
 == Drops ==
 
-Wisps have a 56% chance to drop 1-3 [[Crystals]] of the same color as their type (matching their type number 0-4). Otherwise, they drop an [[Artifact: Forbidden]].
+Wisps have a 5 in 9 chance (≈56%) to drop 1-3 [[Crystals]] of the same color as their type (types 0-4 correspond to Crystal types 0-4), plus any looting bonus. Otherwise, they drop 1 [[Forbidden Artifact]].
 
 Wisps grant 5 experience points when defeated.
 
 == Notes ==
 
-Type 5 (tainted) Wisps are the only Wisps that actively hunt players. All other types are passive.
+Type 5 (purple, tainted) Wisps are the only ones that actively hunt players. All other types are passive and will not attack unless Type 5 is defeated nearby (changing aggro target).
 
-The wisp type remains fixed for the individual Wisp's lifetime after spawning.
+Type 4 (red) Wisps are immune to fire damage.
 
 [[Category:Mobs]]

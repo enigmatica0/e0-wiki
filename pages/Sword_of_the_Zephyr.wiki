@@ -5,7 +5,7 @@
 | made       = Infuser
 }}
 
-The '''Sword of the Zephyr''' is an elemental weapon imbued with air magic.
+The '''Sword of the Zephyr''' is a sword crafted from [[Thaumium Ingot|Thaumium]] that deals lightning damage in a radius.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -23,23 +23,22 @@ Requires the research [[List of research#Sword of the Zephyr|Sword of the Zephyr
 
 == Usage ==
 
-=== Combat ===
+When striking an entity, all entities within 2 blocks receive 4 lightning damage. Right-clicking on an entity knocks it backward with force equal to distance ÷ 8. Right-clicking in air launches the player upward and forward with a 1.5 second cooldown (0.5 upward motion plus 3 times horizontal motion in the facing direction) and resets fall distance.
 
-When striking an entity with the Sword of the Zephyr, all living entities within 2 blocks of the target are struck with lightning bolts dealing 4 damage each.
+While held, the sword reduces fall damage to 75% (multiplies by 0.75) and reduces falling speed (motionY multiplied by 0.9). Special ability uses cost 1 durability.
 
-=== Special abilities ===
+== Mechanics ==
 
-* '''Right-click on entity:''' Knocks the targeted entity backward with force proportional to distance (distance divided by 8).
-* '''Right-click in air:''' Launches the player upward and forward with 1500 millisecond cooldown. Provides 0.5 upward motion plus 3 times horizontal motion in the direction looking. Resets fall distance.
-* '''Passive effect:''' While held, reduces fall damage to 75% (multiplies fall damage by 0.75) and reduces falling speed (motionY multiplied by 0.9).
-
-Each special ability use costs 1 durability.
-
-== Material properties ==
-
-The tool is crafted from Thaumium materials with:
-* Durability: 400
-* Vis repair cost: 0.7 per point of damage
+| Stat | Value |
+|-
+| Max durability | 400 |
+| AOE radius | 2 blocks |
+| Lightning damage | 4 |
+| Knockback formula | distance ÷ 8 |
+| Fall damage multiplier | 0.75 |
+| Motion Y multiplier | 0.9 |
+| Cooldown | 1.5 seconds |
+| Vis per durability point | 0.7 |
 
 == See also ==
 

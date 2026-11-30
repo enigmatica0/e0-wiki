@@ -20,21 +20,20 @@ Place this focus in the top inventory slot of the [[Arcane Bore]]. The bore will
 == Specifications ==
 
 * Range: 40 blocks
-* Area: 3×3 (radius 3 perpendicular to mining direction)
+* Area: 3×3 (a 6-block-wide cross-section perpendicular to mining direction)
 * Delay: 4 ticks between mining attempts (5 blocks per second when powered)
-* Durability: 2000
+* Durability: 2000 points
+* Repair cost: 0.05 vis per damage point
 
-The focus operates identically to the [[Arcane Focus|generic focus]] in speed and area, but its unique property allows consumption of items for efficiency bonuses.
+The Fire focus has identical speed and range to the [[Arcane Focus|generic focus]], but adds a unique item consumption mechanic.
 
-== Efficiency Mechanic ==
+== Item Consumption (Conservation) ==
 
-The Fire focus can consume low-value items (such as dirt, stone, or other common blocks' drops) from the top inventory slot to improve mining performance. Items are consumed automatically as the bore mines, reducing the effective damage to the focus or potentially extending mining duration.
+The Fire focus can consume low-value items placed in the [[Arcane Bore]]'s top inventory slot alongside the focus itself. Items that smelt for 0 to 2 [[Vis]] in the [[Crucible]] (such as dirt, stone, gravel, and other common blocks) are consumed automatically as the bore mines.
 
-Specific items and their efficiency bonuses are determined by the focus's consumption logic.
+When an item is consumed, its smelting value is added directly to the bore's remaining mining duration. For example, an item worth 1 vis adds 1 tick to the duration counter.
 
-== Repair ==
-
-This focus can be repaired with [[Vis]] at a cost of 0.05 vis per point of damage.
+This allows the bore to extend mining operations indefinitely if a supply of low-value items is available, trading ore-like materials for extended mining time.
 
 == See also ==
 

@@ -10,57 +10,35 @@
 | research =
 }}
 
-The '''Void Lock''' is a gate mechanism that seals sections of Eldritch structures. It must be unlocked with an [[Eldritch Keystone: Tlhutlh]] to reveal the adjacent structure section.
+The '''Void Lock''' is a gate mechanism that generates Eldritch structure sections when unlocked with an [[Eldritch Keystone: Tlhutlh]].
 
 == Obtaining ==
 
-The Void Lock is generated as part of Eldritch structures during [[Void Cube]] activation.
+Generated as part of Eldritch structures by other [[Void Lock]] mechanisms.
 
 == Usage ==
 
-=== Unlocking ===
-
-Right-click a Void Lock with an [[Eldritch Keystone: Tlhutlh]] to unlock it. This triggers structure generation in the adjacent chamber based on the lock's orientation.
+Right-click with an active Eldritch Keystone: Tlhutlh to unlock. The lock generates a 15×15×7 chamber in its oriented direction and clears the immediate area.
 
 === Orientation ===
 
-Each Void Lock has a specific orientation determining which direction the structure extends:
-* Orientation 0: West (-X direction)
-* Orientation 1: East (+X direction)
-* Orientation 2: North (-Z direction)
-* Orientation 3: South (+Z direction)
+Orientation determines structure direction:
+* 0: West (-X)
+* 1: East (+X)
+* 2: North (-Z)
+* 3: South (+Z)
 
-== Mechanics ==
+== Generation ==
 
-=== Structure Generation ===
+When unlocked, generates a 15×15×7 structure consisting of:
+* Arcane Stone blocks (metadata 5) for walls
+* Air blocks
+* Random Void Chests with 25% chance each for [[Void Compass]], [[Void Crusher]], or [[Void Cutter]]
 
-When unlocked, a 15×15×7 block area extends from the lock in its oriented direction. This area is populated with:
-* Eldritch Stone (25% of slots)
-* Eldritch Chests with loot (25% chance)
-* Air blocks filling the remaining space
-
-=== Chest Loot ===
-
-Generated chests have a 25% chance to contain each of:
-* [[Void Compass]]
-* [[Void Crusher]]
-* [[Void Cutter]]
-
-Additionally, all chests contain a mix of random items and components.
-
-=== Seal Creation ===
-
-When activated, the lock creates a 5×5 seal around itself using Arcane Stone (metadata 5). This prevents further modification of the locked area.
-
-=== Barrier Clearance ===
-
-A 3×3×3 area around the lock center is cleared with air blocks, creating an accessible passage. The lock produces:
-* "thaumcraft.rumble" sound effect (volume 4.0F)
-* "poof" particle effects for visual feedback
-* All blockHidden blocks nearby are revealed (converted to metadata 14)
+A 3×3×3 passage is cleared around the lock. Sound effect: "thaumcraft.rumble" (volume 4.0). Creates a 5×5 seal of Arcane Stone around the lock.
 
 == Notes ==
 
-Each Void Lock can only be unlocked once. The key must be specifically an [[Eldritch Keystone: Tlhutlh]]; the inert variant will not work. Void Locks are integral to the Eldritch structure access control system.
+Unlocks only once. The [[Eldritch Keystone]] variant must be metadata 1 (Tlhutlh); inert keystones do not work.
 
 [[Category:Blocks]] [[Category:Void]]

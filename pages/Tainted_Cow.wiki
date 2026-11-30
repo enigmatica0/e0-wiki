@@ -1,40 +1,43 @@
-The '''Tainted Cow''' is a corrupted cow that spawns when normal cows walk on [[Taint]] blocks. It is hostile and attacks players and other creatures.
+The '''Tainted Cow''' is a corrupted cow monster that spawns naturally in the overworld. It is hostile and attacks players, villagers, and animals.
 
 {{Infobox
 | type       = Mob
-| health     = 40
+| health     = 40 (20 hearts)
 | armor      = 0
-| spawn      = When converting vanilla [[mcw:Cow|Cow]] on taint
-| drops      = [[Tainted Artifact|Artifact: Tainted]]
+| experience = 0
+| spawn      = Natural spawn
+| drops      = [[Tainted Artifact]]
 }}
 
 == Spawning ==
-
-Tainted Cows do not spawn naturally. They are created only when a vanilla cow walks on a [[Taint]] block and is converted. The chance of conversion depends on local [[Taint]] aura levels.
+Tainted Cows do not spawn naturally. A [[mcw:Cow|cow]] that walks on [[Tainted Ground]] is replaced by one with a chance of (1 + ''taint'' ÷ 500)% per step, where ''taint'' is the taint in that chunk's [[aura]] (with the default aura maximum of 15,000). They do not despawn.
 
 == Behavior ==
 
 Tainted Cows are hostile and actively attack:
-* Players (within 16 blocks)
-* Villagers (within 16 blocks)
-* Other animals (within 16 blocks)
+* Players within 16 blocks
+* [[mcw:Villager|Villagers]] within 16 blocks
+* Other animals within 16 blocks
 
-They pursue targets with melee attacks. Tainted Cows emit purple taint particles every 5 ticks.
+They pursue targets with melee attacks at speed 0.4 blocks per tick. Tainted Cows emit purple taint particles every 5 ticks.
 
 == Combat ==
 
-Tainted Cows have 40 health and deal 3 damage per melee attack.
+Tainted Cows have 40 health (20 hearts). They deal 6 damage per melee attack.
+
+They grant 0 experience when defeated.
 
 == Drops ==
 
-* 1 in 3 chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type 0, Fang)
-* 2 in 9 chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type 1, Claw)
-* Approximately 1 in 113 chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type 5, Tentacle)
+Tainted Cows have a fixed drop pattern:
+* 1 in 3 chance: 1 [[Tainted Artifact]] (type 0)
+* 1 in 3 chance (if first fails): 1 [[Tainted Artifact]] (type 1)
+* 1 in 50 chance: 1 [[Tainted Artifact]] (type 5)
 
-Tainted Cows grant no experience when defeated.
+The 1 in 3 chances are mutually exclusive checks.
 
 == Notes ==
 
-Tainted Cows cannot be lured with wheat or befriended like vanilla cows. Once converted, they remain hostile indefinitely.
+Tainted Cows are standalone hostile mobs and cannot be lured with wheat or befriended like vanilla [[mcw:Cow|Cows]].
 
 [[Category:Mobs]]

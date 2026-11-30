@@ -2,27 +2,18 @@
 | type       = Enchantment
 }}
 
-'''Self Repair''' is an enchantment that automatically repairs damaged vis-repairable items using [[Vis]] from the aura.
+'''Self Repair''' is an enchantment that automatically repairs damaged items using [[Vis]].
 
 == Effect ==
 
-When an item enchanted with Self Repair takes damage, it automatically repairs itself over time by consuming [[Vis]] from the aura.
-
-== Levels ==
-
-Self Repair has a maximum of 1 level.
+Repairs armor and held items in inventory every 2000 ticks (100 seconds), reducing damage by 1 point and consuming 1 vis per 2 damage points repaired. Only applies to items that are vis-repairable (IVisRepairable interface or repairable) and have damage > 0. Requires aura vis to be available.
 
 == Enchanting ==
 
-Self Repair can only be applied to items that implement the IVisRepairable interface, such as wands, charms, and elemental tools.
-
-The enchantment has the following characteristics:
-* Minimum enchanting level: 35
-* Maximum enchanting level: 85
+Applied to vis-repairable items only (wands, Portable Hole, etc.).
 
 == See also ==
 
 * [[Enchantments]]
-* [[Vis]]
 
 [[Category:Enchantments]]

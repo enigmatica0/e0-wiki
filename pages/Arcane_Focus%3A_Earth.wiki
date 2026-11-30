@@ -20,15 +20,12 @@ Place this focus in the top inventory slot of the [[Arcane Bore]]. The bore will
 == Specifications ==
 
 * Range: 40 blocks
-* Area: 5×5 (radius 5 perpendicular to mining direction)
+* Area: 5×5 (a 10-block-wide cross-section perpendicular to mining direction)
 * Delay: 4 ticks between mining attempts (5 blocks per second when powered)
-* Durability: 2000
+* Durability: 2000 points
+* Repair cost: 0.05 vis per damage point
 
-The focus's wide 5×5 area makes it ideal for clearing large chambers or excavating wide mining tunnels. It mines up to 25 blocks per successful attempt (at maximum efficiency).
-
-== Repair ==
-
-This focus can be repaired with [[Vis]] at a cost of 0.05 vis per point of damage.
+The Earth focus has the widest mining area of all foci, allowing it to clear large volumes in a single direction. The 5×5 area makes it ideal for rapid excavation of tunnels or large chambers, though it covers the same distance as the generic focus per tick.
 
 == See also ==
 

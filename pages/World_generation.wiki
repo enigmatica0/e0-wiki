@@ -1,102 +1,55 @@
-The '''World generation''' system for Thaumcraft creates natural features throughout the Minecraft world, including rare trees, valuable ores, and corrupted landmarks. World generation is entirely dependent on local [[Aura]] conditions.
-
-== Overview ==
-
-Thaumcraft world generation is integrated into the standard Minecraft chunk generation system. Each chunk has a chance to generate one or more Thaumcraft features based on the chunk's [[Aura]] state and biome classification.
-
-Generation attempts occur only in the overworld dimension (dimension 0). The Nether and other dimensions are not affected.
+The '''World generation''' system creates Thaumcraft features during chunk creation in the overworld only. All features depend on local [[Aura]] conditions and biome classification.
 
 == Generation Sequence ==
 
-For each chunk, the system attempts the following in order, stopping when one succeeds:
+For each chunk, features attempt to generate in this order. The first success prevents later attempts:
 
-1. Generate [[Monolith]] (1 in 50 chance if conditions met)
-2. Generate [[Silverwood Log|Silverwood]] tree (if aura > 58.5% threshold and proper biome)
-3. Generate [[Greatwood Log|Greatwood]] tree (if aura > 53% threshold and proper biome)
-4. Generate [[Shimmerleaf]] flowers (fallback if trees fail)
-5. Generate [[Cinnabar Ore]] veins (always attempted)
-6. Generate [[Crystals|Crystal Ore]] veins (always attempted)
+1. '''[[Monolith]]''': 1 in 50 chance if terrain is valid (see [[Monolith]])
+2. '''[[Silverwood Log|Silverwood]] tree''': if vis > 8,775 (58.5%) and biome is Silverwood
+3. '''[[Greatwood Log|Greatwood]] tree''': if vis > 7,950 (53%) and biome is Greatwood
+4. '''[[Shimmerleaf]]''': 18 attempts per chunk (fallback if trees fail); requires air above grass/dirt/sand
 
-Additionally, [[Aura]] chunks are always initialized during generation.
+After tree/flower attempts, all chunks also receive:
+* '''[[Cinnabar Ore]]''': 15 vein attempts; Y = 0 to world height ÷ 5; yields [[Quicksilver]]
+* '''[[Vis Ore|Crystal Ore]]''': 25 vein attempts; Y = 0 to world height ÷ 3; crystal type determined by biome
 
-== Specific Features ==
+Nether and other dimensions do not generate Thaumcraft features.
+
+== Feature Requirements ==
+
+=== Silverwood Trees ===
+* Vis ≥ 8,775 (58.5% of 15,000)
+* Biome: Taiga, Taiga Hills, Jungle, Jungle Hills, or Mushroom Island
+* Height: 5–13 blocks, 1×1 trunk
+* Spawns [[Shimmerleaf]] flowers around base
+
+=== Greatwood Trees ===
+* Vis ≥ 7,950 (53% of 15,000)
+* Biome: Forest, Forest Hills, or modded Greatwood-class biomes
+* Height: 10–19 blocks, 2×2 trunk
+* Spawns [[Shimmerleaf]] flowers around base
 
 === Crystal Ore ===
-
-[[Crystals|Crystal Ore]] generates with 25 attempts per chunk. Each ore spawns at random depths (Y = 0 to world height ÷ 3) and contains 1-4 crystals inside. The crystal type is determined by the local biome's aura alignment.
-
-See [[Crystal Ore]] for details.
+* 25 placement attempts per chunk
+* Random Y from 0 to world height ÷ 3
+* Crystal type: Fire (nether-like), Water (ocean/river), Earth (normal)
 
 === Cinnabar Ore ===
-
-[[Cinnabar Ore]] generates with 15 attempts per chunk at shallower depths (Y = 0 to world height ÷ 5). Each ore spawns independently and yields 1 [[Quicksilver]] when smelted.
-
-See [[Cinnabar Ore]] for details.
-
-=== Trees ===
-
-==== Greatwood ====
-
-[[Greatwood Log|Greatwood]] trees require:
-* Local [[Vis]] aura > 53% of maximum
-* Biome classification as "Greatwood biome"
-* Successful generation attempt by WorldGenGreatwood
-
-Trees are 10-19 blocks tall with a 2×2 trunk and spreading canopy of custom leaves.
-
-Greatwood trees spawn [[Shimmerleaf]] flowers around their base during generation.
-
-See [[Greatwood Log]] and [[Greatwood Leaves]] for details.
-
-==== Silverwood ====
-
-[[Silverwood Log|Silverwood]] trees require:
-* Local [[Vis]] aura > 58.5% of maximum
-* Biome classification as "Silverwood biome"
-* Successful generation attempt by WorldGenSilverwood
-
-Trees are 5-13 blocks tall with a 1×1 trunk and compact canopy of custom leaves.
-
-Silverwood trees spawn [[Shimmerleaf]] flowers around their base during generation.
-
-See [[Silverwood Log]] and [[Silverwood Leaves]] for details.
-
-==== Custom Flowers ====
-
-[[Shimmerleaf]] flowers generate as a fallback when trees fail to generate but conditions are marginally met. WorldGenCustomFlowers makes 18 attempts per chunk to place flowers in random locations.
-
-Flowers require air blocks above grass, sand, or dirt.
-
-=== Monolith ===
-
-[[Monolith|Monoliths]] generate with ~1 in 50 chance per chunk if:
-* No other monolith exists within 300 blocks
-* The generation location is at least Y-level 20
-* Validation zone contains only valid terrain
-
-See [[Monolith]] for details.
-
-=== Aura Initialization ===
-
-Each chunk is assigned an [[Aura]] chunk during generation. This aura value determines which features will generate and what types of crystals will appear.
+* 15 placement attempts per chunk
+* Random Y from 0 to world height ÷ 5
+* Smelts to [[Quicksilver]]
 
 == Biome Classifications ==
 
-Thaumcraft classifies Minecraft biomes into several categories:
+Thaumcraft classifies Minecraft biomes as:
 
-* '''Greatwood Biomes''': Temperate forests and similar environments
-* '''Silverwood Biomes''': High-altitude, sparse, or special biomes
-* '''Fire Biomes''': Nether-like hot biomes (Cinderlands, etc. if present)
-* '''Water Biomes''': Oceans, rivers
-* '''Earth Biomes''': Underground, caves, specific terrain types
-* '''Air Biomes''': High-altitude biomes
-* '''Fireflower Biomes''': Hot biomes where fire-aligned plants spawn
+* '''Greatwood Biomes''': Forest, Forest Hills
+* '''Silverwood Biomes''': Taiga, Taiga Hills, Jungle, Jungle Hills, Mushroom Island
+* Other biomes default to Standard (see [[Aura]])
 
 == Notes ==
 
-Generation can be heavily modified by the Configuration file and aura customization, allowing for custom world generation parameters.
-
-The generation is seed-dependent, meaning the same seed will always generate the same structures in the same locations.
+World generation is seed-deterministic: identical seeds generate identical structures. Config changes affect generation parameters and can be customized per world.
 
 [[Category:World generation]]
 [[Category:Mechanics]]

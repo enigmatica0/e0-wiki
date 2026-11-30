@@ -15,18 +15,30 @@ Made in the [[Thaumic Infuser]] from [[Fiery Crystal]], [[mcw:Furnace|Furnace]],
 
 == Usage ==
 
-The Arcane Furnace contains 19 inventory slots accessed through different sides of the block:
-* The top side provides access to 9 slots (0–8)
-* The bottom side provides access to 1 output slot (18)
-* The four sides provide access to 9 slots (9–17)
+The Arcane Furnace contains 19 inventory slots:
+* Slots 0–8: output (accessible from top)
+* Slots 9–17: input (accessible from sides)
+* Slot 18: fuel (accessible from bottom)
 
-Each smelting operation takes 180 ticks (9 seconds) to complete. The furnace processes standard Minecraft furnace recipes without consuming fuel; instead, it consumes vis from the [[Aura]].
+Each smelting operation takes 180 ticks (9 seconds) without boost, 100 ticks (5 seconds) with boost. The furnace does not consume fuel items; instead, it draws 0.25 vis per smelting to enable boost.
+
+=== Fuel ===
+Fuel items are optional and consumed for burn time (up to 1600 ticks for coal). When furnace is not actively processing, fuel in slot 18 provides 1600 ticks (coal) or 300 ticks (wood) of burn time. Each fuel burn requires 0.25 vis if present, multiplying burn time by 1.25. Furnace will only burn fuel if there is a crucible above it or items to smelt.
+
+=== Smelting speed ===
+Base cook time: 180 ticks. With 0.25 vis per item: 100 ticks. Each [[Arcane Bellows]] attached reduces cook time:
+* When initiating smelting: multiplied by (0.8 - bellows * 0.05)
+* During smelting: multiplied by (1.0 - bellows * 0.2)
+
+=== Duplication ===
+5 + bellows * 7 out of 90 chance per smelt to duplicate with 0.5 vis cost (accumulates per bellows).
+
+=== Redstone ===
+Furnace stops working when powered. Does not emit redstone signals.
 
 == Mechanics ==
 
-The Arcane Furnace can be accelerated by placing [[Arcane Bellows]] adjacent to it. When the bellows are powered by redstone, the furnace processes faster. The furnace maintains a boost counter that increments when bellows are actively boosting it, allowing for cumulative acceleration effects.
-
-The furnace does not require redstone power to operate; it processes items passively as they are placed in input slots and can receive both fuel and input items through any accessible side.
+Randomly selects output slot (0-8) for each smelted item. Only burns fuel when actually smelting or heating a crucible above. Aura flux increases by 2 when duplication occurs.
 
 == Notes ==
 

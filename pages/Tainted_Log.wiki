@@ -1,34 +1,39 @@
 {{Infobox
 | type = Block
-| id = 247:1
 | hardness = 2.5
 | tool = Axe
+| flammability = 0
+| fire spread = 0
 }}
 
-The '''Tainted Log''' is corrupted magical wood that spreads taint to surrounding areas. It has malevolent properties and is moderately flammable.
+The '''Tainted Log''' is corrupted magical wood that is completely non-flammable. It is associated with areas of high taint.
 
 == Obtaining ==
 
 === Natural generation ===
 
-Tainted Logs generate naturally as part of Tainted trees during world generation. These trees spawn in areas with high taint saturation.
+Tainted Logs may generate in highly tainted areas. These blocks are part of the Tainted biome structure.
 
 === Breaking ===
 
 Tainted Logs drop themselves when broken by hand or with an axe.
 
-== Usage ==
+== Properties ==
 
-Tainted Logs can be used as building material or fuel. They are flammable with a base flammability of 75 and fire spread speed of 2, making them moderately fire-hazardous in structures.
+* Hardness: 2.5
+* Material: Wood
+* Flammability: 0 - NOT flammable
+* Fire spread speed: 0 - cannot spread fire
+
+Tainted Logs are immune to fire and cannot be set ablaze, unlike other wood types.
 
 == Mechanics ==
+On each random block tick, a Tainted Log spreads taint to nearby plants (the same routine used by other tainted blocks; see [[Taint]]). In addition, with a 1 in 10 chance it worsens the [[aura]] of its chunk: if the chunk has good vibes, it removes 1; otherwise it adds 1 flux (bad vibe).
 
-Tainted Logs have corrupting properties. When a Tainted Log updates, it handles tainted plant growth in the surrounding area. It increases badVibes in the local aura chunk, promoting taint growth and unhealthy magical conditions.
-
-The log features animated block sides, with varying textures depending on the Y-coordinate and surrounding blocks. It drips a purple fluid-like particle when air is present below, creating a poisonous appearance.
+Tainted Logs do not burn: fire does not spread to them.
 
 == Notes ==
 
-Tainted Logs are dangerous to have near valued magical constructs or living areas, as their presence promotes the spread of taint and corruption. They should be avoided or contained in controlled areas.
+Tainted Logs are the only wood variant that is completely non-flammable. This distinguishes them from Greatwood and Silverwood logs.
 
 [[Category:Blocks]] [[Category:World generation]]

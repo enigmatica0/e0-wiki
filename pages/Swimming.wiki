@@ -2,24 +2,20 @@
 | type       = Enchantment
 }}
 
-'''Swimming''' is an enchantment for leggings that improves the wearer's underwater movement and breathing.
+'''Swimming''' is an enchantment for leggings that improves underwater movement.
 
 == Effect ==
 
-When leggings are enchanted with Swimming, the wearer moves faster underwater and can breathe more efficiently, allowing extended underwater exploration and combat.
-
-== Levels ==
-
-Swimming has a maximum of 3 levels. Higher levels provide greater underwater advantages.
+Increases the wearer's underwater movement speed. Higher levels provide greater increases.
 
 == Enchanting ==
 
-Swimming can only be applied to leggings. The enchantment has the following characteristics:
-* Armor type: Legs only
-* Minimum enchanting level for level 1: 15
-* Minimum enchanting level for level 2: 30
-* Minimum enchanting level for level 3: 45
-* Maximum enchanting level: 75
+Leggings only. Maximum level 3.
+
+Enchanting requirements:
+* Level 1: min 15, max 65
+* Level 2: min 30, max 80
+* Level 3: min 45, max 95
 
 == See also ==
 

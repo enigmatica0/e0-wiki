@@ -4,10 +4,10 @@
 | made       = Infuser
 }}
 
-'''Custom Potions''' are throwable splash potions crafted from various magical materials.
+'''Custom Potions''' are throwable splash potions that affect [[Vis]], [[Taint]], and the environment when they impact.
 
 == Obtaining ==
-<!-- generated:recipes Concentrated Taint begin -->
+<!-- generated:recipes begin -->
 === Concentrated Taint ===
 ==== Infusion ====
 Requires the research [[List of research#Concentrated Taint|Concentrated Taint]].
@@ -28,34 +28,38 @@ Requires the research [[List of research#Potion of Purity|Potion of Purity]].
 Made in the [[Thaumic Infuser]] from [[mcw:Glass Bottle|Glass Bottle]], [[Silverwood Leaves]], costing 25 [[vis]].
 <!-- generated:recipes Potion of Purity end -->
 
+<!-- generated:recipes Concentrated Taint begin -->
+=== Concentrated Taint ===
+==== Infusion ====
+Requires the research [[List of research#Concentrated Taint|Concentrated Taint]].
+Made in the [[Dark Infuser]] from [[mcw:Glass Bottle|Glass Bottle]], [[Congealed Taint]], costing 10 [[vis]].
+<!-- generated:recipes Concentrated Taint end -->
+
+== Usage ==
+
+Custom potions are thrown like splash potions by right-clicking. When a potion impacts a surface or entity, it creates a splash effect and applies its unique effect to the area.
+
 == Variants ==
 
-There are three types of custom potions:
+; Concentrated Vis (damage 0)
+: When thrown, adds 150 [[Vis]] to the local [[Aura|aura]].
 
-=== Concentrated Vis ===
+; Concentrated Taint (damage 1)
+: When thrown, adds 25 to the aura's badVibes. Also taintifies plants within a 3-block radius of the impact location.
 
-Concentrated Vis potions restore [[Vis]] to nearby Thaumcraft devices when thrown. They are useful for charging crucibles and other vis-consuming machines remotely.
+; Potion of Purity (damage 2)
+: When thrown, adds 25 to the aura's goodVibes. Also cleansifies (removes taint from) plants within a 4-block radius of the impact location.
 
-=== Concentrated Taint ===
+== Properties ==
 
-Concentrated Taint potions spread [[Taint]] when thrown. These are primarily used in controlled experiments or by players studying taint mechanics.
-
-=== Potion of Purity ===
-
-Potion of Purity cleanses [[Taint]] from the environment when thrown. These potions are essential for reversing taint contamination and protecting areas from corruption.
-
-=== Usage ===
-
-Custom potions are thrown like splash potions. When right-clicked, they are thrown and create a splash effect upon impact, applying their effects to nearby areas.
-
-=== Material properties ===
-
-All custom potions are crafted from Thaumcraft materials:
 * Stack size: 16
+* Rarity: Varies
+* Durability: None
 
-=== See also ===
+== See also ==
 
 * [[Vis]]
 * [[Taint]]
+* [[Aura]]
 
 [[Category:Items]] [[Category:Potions]]

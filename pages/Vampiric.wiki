@@ -2,31 +2,21 @@
 | type       = Enchantment
 }}
 
-'''Vampiric''' is a weapon enchantment that heals the wielder from damage dealt.
+'''Vampiric''' is a weapon enchantment that heals the wielder on hit.
 
 == Effect ==
 
-When a weapon enchanted with Vampiric hits an enemy, the wielder recovers health equal to a portion of the damage dealt. This allows the player to sustain themselves in combat.
+On hit, heals the wielder 1 health point with a chance of 12.5% × enchantment level per hit. Only applies to living, non-undead targets (EntityLiving that are not undead).
 
-== Levels ==
-
-Vampiric has a maximum of 3 levels. Higher levels increase the healing amount per hit.
+Higher levels increase the chance of healing.
 
 == Enchanting ==
 
-Vampiric can be applied to weapons and tools. The enchantment has the following characteristics:
-* Minimum enchanting level for level 1: 25
-* Minimum enchanting level for level 2: 45
-* Minimum enchanting level for level 3: 65
-* Maximum enchanting level: 75
-
-Vampiric can be applied to weapons alongside other enchantments.
+Weapon enchantment.
 
 == See also ==
 
 * [[Soulstealer]]
-* [[Ice Aspect]]
-* [[Venom Aspect]]
 * [[Enchantments]]
 
 [[Category:Enchantments]]

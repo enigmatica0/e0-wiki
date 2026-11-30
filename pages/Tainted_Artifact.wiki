@@ -1,4 +1,4 @@
-The '''Tainted Artifact''' is a type of [[Artifact]] associated with the [[Taint]] and corrupted nature. Tainted Artifacts are often generated as research byproducts and can be used as booster items in the [[Quaesitum]].
+The '''Tainted Artifact''' is a type of [[Artifact]] associated with the [[Taint]] and corruption. Research category 2.
 
 {{Infobox
 | type       = Item
@@ -7,35 +7,36 @@ The '''Tainted Artifact''' is a type of [[Artifact]] associated with the [[Taint
 | rarity     = Common to Epic
 }}
 
-Tainted Artifacts represent items corrupted by the Taint or other corrupting forces. Six variants exist with different names and rarities. These artifacts are frequently obtained as research byproducts from evil and poisoning research projects. Tainted Artifacts can be used as booster items in the [[Quaesitum]] or placed as the main research item to generate [[Theory]] items.
+Tainted Artifacts represent items corrupted by the Taint. Six variants exist with display names and research values from 10 (Common) to 80 (Epic). These artifacts are obtained from tainted mobs and blocks, or as research byproducts from the [[Quaesitum]]. They can be used as booster items or as the primary research item to generate [[Theory]] and [[Knowledge Fragment]] items.
 
 == Variants ==
 
 {| class="wikitable"
-! Metadata !! Name !! Rarity !! Description
+! Metadata !! Name !! Rarity !! Research Value
 |-
-| 0 || Taint Spores || Common || A collection of corrupted spores
+| 0 || Taint Spores || Common || 10
 |-
-| 1 || Tainted Organ || Common || An organ corrupted by taint
+| 1 || Tainted Organ || Common || 10
 |-
-| 2 || Tainted Fruit || Uncommon || A fruit grown from corrupted plants
+| 2 || Tainted Fruit || Uncommon || 20
 |-
-| 3 || Tainted Branch || Uncommon || A branch from tainted vegetation
+| 3 || Tainted Branch || Uncommon || 20
 |-
-| 4 || Intact Taintspore Pod || Rare || An intact pod containing spores
+| 4 || Intact Taintspore Pod || Rare || 40
 |-
-| 5 || Writhing Taint Tendrils || Exceptional (Epic) || Active taint matter
+| 5 || Writhing Taint Tendrils || Exceptional (Epic) || 80
 |}
 
 == Obtaining ==
 
-Tainted Artifacts are primarily obtained as research byproducts from the [[Quaesitum]] when:
+Tainted Artifacts are obtained from tainted mobs and blocks:
 
-* Researching evil or poisoning projects
-* Using Forbidden Artifacts or other evil items as primary research items
-* Researching in areas with high Taint levels
+* [[Tainted Tree]] (50% drop chance per attempt, 2–3 attempts; Metadata 3: Tainted Branch)
+* Tainted Grubs (10% drop chance; Metadata 2: Tainted Fruit)
+* [[Taint|Tainted Plants]] when broken (10% drop chance; Metadata 0: Taint Spores)
+* Taint blocks with metadata 10 (variable drop chance based on fortune level; Metadata 4: Intact Taintspore Pod)
 
-Tainted Artifacts may also be found in the world in areas of extreme Taint corruption.
+They may also be generated as research byproducts from the [[Quaesitum]] (see [[Quaesitum#Researching an item|Quaesitum]]).
 
 == Usage ==
 
@@ -109,7 +110,7 @@ Tainted Artifacts cannot be crafted; they are only found in the world or generat
 
 * [[Artifact]]
 * [[Lost Artifact]]
-* [[Ancient Artifact]]
+* Ancient Artifact
 * [[Eldritch Artifact]]
 * [[Forbidden Artifact]]
 * [[Taint]] (mechanic)
