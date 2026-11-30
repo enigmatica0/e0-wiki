@@ -23,6 +23,11 @@ The '''Thaumium Hoe''' is a tool made from [[Thaumium Ingot]]. It is used for ti
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Hoe of the Mystic|icon=Hoe of the Mystic.png|size=24px}} (crafting, research Hoe of the Mystic)
+<!-- generated:uses end -->
+
 The Thaumium Hoe is used to till soil and harvest crops. It has 400 uses before breaking.
 
 == Material properties ==

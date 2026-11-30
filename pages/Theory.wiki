@@ -10,6 +10,21 @@ The '''Theory''' is an incomplete research item used in the [[Quaesitum]]. Each 
 
 A '''Theory''' is placed as the primary item in a [[Quaesitum]] to progress toward a [[Discovery]]. Each Theory has a difficulty level (Trivial to Tortuous), a current progress value (0–5), and represents a specific research project. When progress reaches 5, the Theory is consumed and a Discovery is produced.
 
+<!-- generated:variants begin -->
+== Variants ==
+{| class="wikitable"
+! Icon !! Name
+|-
+| [[File:Theory (Eldritch).png|32px|link=Theory (Eldritch)|Theory (Eldritch)]] || [[Theory (Eldritch)]]
+|-
+| [[File:Theory (Forbidden).png|32px|link=Theory (Forbidden)|Theory (Forbidden)]] || [[Theory (Forbidden)]]
+|-
+| [[File:Theory (Lost).png|32px|link=Theory (Lost)|Theory (Lost)]] || [[Theory (Lost)]]
+|-
+| [[File:Theory (Tainted).png|32px|link=Theory (Tainted)|Theory (Tainted)]] || [[Theory (Tainted)]]
+|}
+<!-- generated:variants end -->
+
 == Obtaining ==
 
 Theories are generated as byproducts from the [[Quaesitum]] when researching [[Artifact|artifacts]] or [[Knowledge Fragment|knowledge fragments]]. See [[Quaesitum#Researching an item|Quaesitum]] for detailed formulas.

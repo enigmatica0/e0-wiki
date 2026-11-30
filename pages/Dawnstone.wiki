@@ -11,7 +11,7 @@ The '''Dawnstone''' is a magical artifact that advances the world time when used
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Dawnstone|Dawnstone]].
-Made in the [[Thaumic Infuser]] from {{Item|mcw:Blaze Powder|Blaze Powder|icon=MC Blaze Powder.png|size=24px}}, {{Item|mcw:Glowstone Dust|Glowstone Dust|icon=MC Glowstone Dust.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, costing 10 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Blaze Powder|Blaze Powder|icon=MC Blaze Powder.png|size=24px}}, {{Item|mcw:Glowstone Dust|Glowstone Dust|icon=MC Glowstone Dust.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, costing 10 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

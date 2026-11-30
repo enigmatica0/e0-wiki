@@ -11,10 +11,15 @@ The '''Wand of Bone''' is a wand that summons skeleton allies.
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Wand of Bone|Wand of Bone]].
-Made in the [[Dark Infuser]] from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, costing 75 [[vis]].
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, costing 75 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Bow of Bone|icon=Bow of Bone.png|size=24px}} (crafting, research Bow of Bone)
+<!-- generated:uses end -->
 
 When right-clicked, the wand summons a skeleton ally. Each summon costs 1 durability, with 25 maximum durability. The wand does not benefit from Potency enchantment and only accepts [[Self Repair]] and [[mcw:Unbreaking|Durability]] enchantments. Each point of damage costs 1.0 vis to repair.
 

@@ -16,28 +16,13 @@ Knowledge Fragments are generated as byproducts from the [[Quaesitum]] when rese
 
 == Usage ==
 
-=== Primary Research Item ===
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Thaumonomicon|icon=Thaumonomicon.png|size=24px}} (crafting)
+<!-- generated:uses end -->
 
-Place a Knowledge Fragment in Slot 0 of a [[Quaesitum]]:
-
-* Each cycle generates [[Theory]] items in the fragment's category as byproducts.
-* The fragment is not consumed; it can be reused indefinitely.
-* Success rate is 12.5% (before booster modifications).
-* Booster items in matching category add their research value ÷ 2; non-matching add value ÷ 3 (minimum 1).
-
-=== Crafting ===
-
-Knowledge Fragments can be combined with other items:
-
-{{Crafting
-|A1=[[Knowledge Fragment]] |B1=[[Knowledge Fragment]] |C1=[[Knowledge Fragment]]
-|A2=[[Knowledge Fragment]] |B2=[[mcw:Book|Book]] |C2=[[Knowledge Fragment]]
-|A3=[[Knowledge Fragment]] |B3=[[Knowledge Fragment]] |C3=[[Knowledge Fragment]]
-|Output=[[Thaumonomicon]]
-|Amount=1
-}}
-
-Nine Knowledge Fragments and one Book are combined to create a [[Thaumonomicon]].
+=== Research ===
+A knowledge fragment in the [[Quaesitum]]'s main slot has a 25% chance per cycle (before boosters and secondary items) to produce a [[Theory]] for a random available research entry of its category. Each cycle, the fragment is consumed with an 80% chance (lower with Brains-in-a-Jar and rarer items). See [[Quaesitum#Researching a knowledge fragment]] for the formulas.
 
 == Mechanics ==
 
@@ -46,13 +31,13 @@ Each Knowledge Fragment is associated with one of the four research categories b
 {| class="wikitable"
 ! Metadata !! Display Name !! Category
 |-
-| 0 || Fragment of Lost Knowledge || Lost
+| 0 || [[File:Fragment of Lost Knowledge.png|32px|link=|Fragment of Lost Knowledge]] Fragment of Lost Knowledge || Lost
 |-
-| 1 || Fragment of Forbidden Knowledge || Forbidden
+| 1 || [[File:Fragment of Forbidden Knowledge.png|32px|link=|Fragment of Forbidden Knowledge]] Fragment of Forbidden Knowledge || Forbidden
 |-
-| 2 || Fragment of Tainted Knowledge || Tainted
+| 2 || [[File:Fragment of Tainted Knowledge.png|32px|link=|Fragment of Tainted Knowledge]] Fragment of Tainted Knowledge || Tainted
 |-
-| 3 || Fragment of Eldritch Knowledge || Eldritch
+| 3 || [[File:Fragment of Eldritch Knowledge.png|32px|link=|Fragment of Eldritch Knowledge]] Fragment of Eldritch Knowledge || Eldritch
 |}
 
 When a Knowledge Fragment is the primary research item in a [[Quaesitum]], the base success rate is 12.5%. Booster items in matching category add their research value ÷ 2; non-matching add value ÷ 3 (minimum 1). Loss chance is 80% (before booster modifications), reduced by rarity (Uncommon −5%, Rare −10%, Epic −15%).

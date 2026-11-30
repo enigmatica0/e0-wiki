@@ -12,10 +12,15 @@ The '''Thaumic Enchanter''' is a machine that generates random enchantments for 
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Thaumic Enchanter|Thaumic Enchanter]].
-Made in the [[Thaumic Infuser]] from {{Item|mcw:Enchantment Table|Enchantment Table|icon=MC Enchantment Table.png|size=24px}}, {{Item|Vis Conduit|icon=Vis Conduit.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}, costing 20 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Enchantment Table|Enchantment Table|icon=MC Enchantment Table.png|size=24px}}, {{Item|Vis Conduit|icon=Vis Conduit.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}, costing 20 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Occultic Enchanter|icon=Occultic Enchanter.png|size=24px}} (infusion, research Occultic Enchanter)
+<!-- generated:uses end -->
 
 === Inventory ===
 

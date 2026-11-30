@@ -25,6 +25,11 @@ The '''Arcane Bellows''' is a small machine that accelerates adjacent machines w
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Vis Pump|icon=Vis Pump.png|size=24px}} (crafting)
+<!-- generated:uses end -->
+
 The Arcane Bellows face one of four horizontal directions (north, south, east, west). Placement orients them in the direction the player faces. Use [[Arcane Tinkering Tool]] to rotate; each use cycles to next direction (4 total).
 
 Bellows passively boost the one machine block directly in front of them. No redstone input required. Suction (vis pumping suction) = 10 when not powered, 0 when powered by redstone.

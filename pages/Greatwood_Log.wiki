@@ -26,6 +26,13 @@ Greatwood Logs drop themselves when broken by hand or with an axe.
 * Flammability: 75
 * Fire spread speed: 2
 
+== Usage ==
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} (infusion)
+* {{Item|mcw:Wooden Planks|Wooden Planks|icon=MC Wooden Planks.png|size=24px}} (crafting)
+<!-- generated:uses end -->
+
 == Mechanics ==
 Greatwood Logs have no effect on the aura.
 

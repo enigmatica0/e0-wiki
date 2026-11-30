@@ -24,6 +24,11 @@ The '''Thaumium Axe''' is a tool made from [[Thaumium Ingot]]. It is as effectiv
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Axe of the Stream|icon=Axe of the Stream.png|size=24px}} (crafting, research Axe of the Stream)
+<!-- generated:uses end -->
+
 The Thaumium Axe is used to cut wood and mine wood-type blocks faster than pickaxes. It has a harvest level of 3, equal to diamond tools in vanilla Minecraft, and has 400 uses before breaking.
 
 == Material properties ==

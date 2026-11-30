@@ -14,6 +14,25 @@ Fiery Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory s
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}} (infusion, research Arcane Focus: Fire)
+* {{Item|Arcane Furnace|icon=Arcane Furnace.png|size=24px}} (infusion)
+* {{Item|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}} (infusion, research Boots of the Meteor)
+* {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}} (infusion)
+* {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} (infusion)
+* {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} (infusion)
+* {{Item|Extract of Warmest Fire|icon=Extract of Warmest Fire.png|size=24px}} (infusion)
+* {{Item|Fiery Vis Ore|icon=Fiery Vis Ore.png|size=24px}} (crafting)
+* {{Item|Harnessed Rage|icon=Harnessed Rage.png|size=24px}} (dark infusion, research Harnessed Rage)
+* {{Item|Pickaxe of the Core|icon=Pickaxe of the Core.png|size=24px}} (crafting, research Pickaxe of the Core)
+* {{Item|Runic Essence: Fire|icon=Runic Essence- Fire.png|size=24px}} (infusion)
+* {{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}} (crafting, research Thaumic Crystalizer)
+* {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}} (infusion)
+* {{Item|Thaumometer|icon=Thaumometer.png|size=24px}} (infusion)
+* {{Item|Wand of Fire|icon=Wand of Fire.png|size=24px}} (infusion)
+<!-- generated:uses end -->
+
 Fiery Crystals are consumed in the [[Crucible]] for 25 vis each. They are used as components in various crafting recipes.
 
 == See also ==

@@ -18,6 +18,7 @@ D = json.load(open(sys.argv[1]))
 CATEGORY = ["Lost", "Forbidden", "Tainted", "Eldritch"]
 DIFFICULTY = ["Trivial", "Easy", "Moderate", "Hard", "Tricky", "Tortuous"]
 BEGIN, END = "<!-- generated:recipes begin -->", "<!-- generated:recipes end -->"
+UBEGIN, UEND = "<!-- generated:uses begin -->", "<!-- generated:uses end -->"
 PROJECTS = {r["index"]: r for r in D["research"]}
 VANILLA = set(D.get("vanilla_names", []))
 FILES = Path(__file__).resolve().parent.parent / "files"
@@ -96,13 +97,14 @@ def grid(rec):
 
 
 def infusion_line(rec):
-    kind = "[[Dark Infuser]]" if rec["dark"] else "[[Thaumic Infuser]]"
+    kind = link({"item": "Dark Infuser" if rec["dark"] else "Thaumic Infuser"})
     ings = ", ".join(link(x) for x in rec["ingredients"])
     return kind, ings
 
 
 def requisite_names(idx):
-    return [PROJECTS[r]["name"] for r in D["requisites"].get(str(idx), []) if r in PROJECTS]
+    return [link({"item": PROJECTS[r]["name"]}) if PROJECTS[r]["type"] != 4 else PROJECTS[r]["name"]
+            for r in D["requisites"].get(str(idx), []) if r in PROJECTS]
 
 
 # ------------------------------------------------------------ collect per result
@@ -195,6 +197,79 @@ def insert_block(title, block):
     return True
 
 
+def ingredients(rec):
+    if "key" in rec:
+        return list(rec["key"].values())
+    return list(rec.get("ingredients", []))
+
+
+def redirect_target(title):
+    path = page_path(title)
+    if path.exists():
+        m = re.match(r"#REDIRECT \[\[([^\]#|]+)", path.read_text())
+        if m:
+            return m.group(1).strip()
+    return None
+
+
+uses = defaultdict(dict)  # ingredient title -> {result title: (kind, project)}
+for title, entries in by_result.items():
+    for kind, rec, p in entries:
+        for ing in ingredients(rec):
+            if isinstance(ing, dict):
+                k = "crafting" if kind == "craft" else ("dark infusion" if rec.get("dark") else "infusion")
+                key = name(ing)
+                if ing.get("anymeta") and redirect_target(key):  # any variant: list on the group page
+                    key = redirect_target(key)
+                uses[key].setdefault(title, (k, p))
+
+
+def uses_block(ing):
+    rows = []
+    for res, (kind, p) in sorted(uses[ing].items()):
+        rows.append(f"* {link({'item': res})} ({kind}{', research ' + p['name'] if p else ''})")
+    return "=== Used in ===\n" + "\n".join(rows)
+
+
+def insert_uses(title, block):
+    path = page_path(title)
+    if not path.exists() or title in VANILLA:
+        return False
+    text = path.read_text()
+    m = re.match(r"#REDIRECT \[\[([^\]#|]+)", text)
+    heading = ""
+    if m:
+        path = page_path(m.group(1))
+        if not path.exists():
+            return False
+        text = path.read_text()
+        heading = f"==== {title} ====\n"
+        block = block.replace("=== Used in ===\n", "")
+    begin = UBEGIN.replace("begin", f"{title} begin") if heading else UBEGIN
+    end = UEND.replace("end", f"{title} end") if heading else UEND
+    if heading:
+        block = ("=== Used in ===\n" if f"<!-- generated:uses " not in text else "") + heading + block
+    gen = f"{begin}\n{block}\n{end}"
+    if begin in text:
+        text = re.sub(re.escape(begin) + ".*?" + re.escape(end), lambda _: gen, text, flags=re.S)
+    else:
+        m = re.search(r"^== ?Usage ?==\s*\n", text, re.M)
+        if m:
+            pos = m.end()
+            while True:
+                n = re.match(r"<!-- generated:uses .*?end -->\n*", text[pos:], re.S)
+                if not n:
+                    break
+                pos += n.end()
+            text = text[:pos] + gen + "\n\n" + text[pos:]
+        else:
+            m = re.search(r"^== ?(Mechanics|Notes|See also) ?==", text, re.M) or re.search(r"^\[\[Category:", text, re.M)
+            pos = m.start() if m else len(text)
+            text = text[:pos] + "== Usage ==\n" + gen + "\n\n" + text[pos:]
+    path.write_text(re.sub(r"\n{3,}", "\n\n", text))
+    return True
+
+
 # ------------------------------------------------------------ list pages
 def crafting_list():
     rows = ["The following items are made on a crafting table. Recipes marked with a research entry become available once that research is completed (see [[Research]]).",
@@ -224,7 +299,7 @@ def infusion_list():
         seen.add(key)
         where, ings = infusion_line(rec)
         rows.append("|-")
-        rows.append(f"| {link(rec['result'])} || {where} || {ings} || {rec['vis']} || {p['name'] if p else '—'}")
+        rows.append(f"| {link(rec['result'])} || {where} || {ings} || {rec['vis']} || {link({'item': p['name']}) if p and p['type'] != 4 else (p['name'] if p else '—')}")
     rows.append("|}")
     return "\n".join(rows) + "\n\n[[Category:Lists]]\n"
 
@@ -266,7 +341,7 @@ def research_list():
             unlock = ("Dark infusion" if p["type"] == 3 else "Infusion") + f" ({rec.get('vis')} vis)"
         reqs = ", ".join(requisite_names(p["index"])) or "—"
         items = ", ".join(link(ri["item"], count=False) for ri in unlockers.get(p["index"], [])) or "—"
-        title = p["name"] if p["type"] == 4 else f"[[{p['name']}]]"
+        title = p["name"] if p["type"] == 4 else link({"item": p["name"]})
         anchor = '{{anchor|' + p["name"] + '}}'
         rows.append("|-")
         rows.append(f"| {anchor}{title}{' (restricted)' if p['restricted'] else ''} || {CATEGORY[p['category']]} || "
@@ -280,7 +355,8 @@ def research_list():
     for ri in sorted(D["research_items"], key=lambda r: name(r["item"])):
         val = "from vis value" if ri["value"] == -1 else ri["value"]
         cat = CATEGORY[ri["category"]] if 0 <= ri["category"] < 4 else "random"
-        spec = ", ".join(PROJECTS[i]["name"] for i in (ri["projects"] or []) if i in PROJECTS) or "—"
+        spec = ", ".join(link({"item": PROJECTS[i]["name"]}) if PROJECTS[i]["type"] != 4 else PROJECTS[i]["name"]
+                         for i in (ri["projects"] or []) if i in PROJECTS) or "—"
         rows.append(f"|-\n| {link(ri['item'], count=False)} || {val} || {cat} || {spec}")
     rows.append("|}")
     return "\n".join(rows) + "\n\n[[Category:Research]] [[Category:Lists]]\n"
@@ -301,3 +377,5 @@ for title in sorted(by_result):
     else:
         missing.append(title)
 print(f"recipe blocks: {done} pages; no page for: {missing}", file=sys.stderr)
+u = sum(insert_uses(t, uses_block(t)) for t in sorted(uses))
+print(f"'used in' blocks: {u}", file=sys.stderr)

@@ -27,6 +27,11 @@ The '''Vis Storage Tank''' is a large-capacity [[Vis]] storage and transport blo
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Thaumium Reinforced Tank|icon=Thaumium Reinforced Tank.png|size=24px}} (infusion, research Thaumium Reinforced Tank)
+<!-- generated:uses end -->
+
 The Vis Storage Tank stores up to 500 units of vis (pure and/or tainted, combined). It acts as both a storage vessel and a transport block, connecting to other [[Vis#Vis Transfer|IConnection]] blocks on all six sides.
 
 === Stacking ===

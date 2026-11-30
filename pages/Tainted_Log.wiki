@@ -28,6 +28,12 @@ Tainted Logs drop themselves when broken by hand or with an axe.
 
 Tainted Logs are immune to fire and cannot be set ablaze, unlike other wood types.
 
+== Usage ==
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Totem of Dusk|icon=Totem of Dusk.png|size=24px}} (dark infusion, research Totem of Dusk)
+<!-- generated:uses end -->
+
 == Mechanics ==
 On each random block tick, a Tainted Log spreads taint to nearby plants (the same routine used by other tainted blocks; see [[Taint]]). In addition, with a 1 in 10 chance it worsens the [[aura]] of its chunk: if the chunk has good vibes, it removes 1; otherwise it adds 1 flux (bad vibe).
 

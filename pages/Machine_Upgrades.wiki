@@ -12,19 +12,19 @@
 {| class="wikitable"
 ! Upgrade !! ID !! Effect !! Machines
 |-
-| [[Quicksilver Core]] || 0 || Speed +50% || [[Thaumic Infuser]], [[Dark Infuser]]
+| [[File:Quicksilver Core.png|32px|link=Quicksilver Core|Quicksilver Core]] [[Quicksilver Core]] || 0 || Speed +50% || [[Thaumic Infuser]], [[Dark Infuser]]
 |-
-| [[Stabilized Singularity]] || 1 || Vis cost −20% || [[Thaumic Infuser]], [[Dark Infuser]]
+| [[File:Stabilized Singularity.png|32px|link=Stabilized Singularity|Stabilized Singularity]] [[Stabilized Singularity]] || 1 || Vis cost −20% || [[Thaumic Infuser]], [[Dark Infuser]]
 |-
-| [[Harnessed Rage]] || 2 || Unknown || None in TC 2.1.6d
+| [[File:Harnessed Rage.png|32px|link=Harnessed Rage|Harnessed Rage]] [[Harnessed Rage]] || 2 || Unknown || None in TC 2.1.6d
 |-
-| [[Concentrated Evil]] || 3 || Unknown || None in TC 2.1.6d
+| [[File:Concentrated Evil.png|32px|link=Concentrated Evil|Concentrated Evil]] [[Concentrated Evil]] || 3 || Unknown || None in TC 2.1.6d
 |-
-| [[Infinite Sadness]] || 4 || Unknown || None in TC 2.1.6d
+| [[File:Infinite Sadness.png|32px|link=Infinite Sadness|Infinite Sadness]] [[Infinite Sadness]] || 4 || Unknown || None in TC 2.1.6d
 |-
-| [[Contained Emptiness]] || 5 || Unknown || None in TC 2.1.6d
+| [[File:Contained Emptiness.png|32px|link=Contained Emptiness|Contained Emptiness]] [[Contained Emptiness]] || 5 || Unknown || None in TC 2.1.6d
 |-
-| [[Collected Wisdom]] || 6 || Unknown || None in TC 2.1.6d
+| [[File:Collected Wisdom.png|32px|link=Collected Wisdom|Collected Wisdom]] [[Collected Wisdom]] || 6 || Unknown || None in TC 2.1.6d
 |}
 
 == Installation ==

@@ -11,21 +11,37 @@ The '''Thaumium Ingot''' is an alchemical metal created through transmutation. I
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
 
-Made in the [[Thaumic Infuser]] from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
 
-Made in the [[Thaumic Infuser]] from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
 
-Made in the [[Thaumic Infuser]] from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
 
-Made in the [[Thaumic Infuser]] from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
 <!-- generated:recipes end -->
 
 === Crucible ===
 Thaumium Ingots are obtained by dissolving pure thaumium materials or transmuting materials in a [[Crucible]] for 35 vis each.
 
 == Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Arcane Tinkering Tool|icon=Arcane Tinkering Tool.png|size=24px}} (crafting)
+* {{Item|Thaumium Axe|icon=Thaumium Axe.png|size=24px}} (crafting)
+* {{Item|Thaumium Boots|icon=Thaumium Boots.png|size=24px}} (crafting)
+* {{Item|Thaumium Chestplate|icon=Thaumium Chestplate.png|size=24px}} (crafting)
+* {{Item|Thaumium Crucible|icon=Thaumium Crucible.png|size=24px}} (infusion, research Thaumium Crucible)
+* {{Item|Thaumium Helm|icon=Thaumium Helm.png|size=24px}} (crafting)
+* {{Item|Thaumium Hoe|icon=Thaumium Hoe.png|size=24px}} (crafting)
+* {{Item|Thaumium Leggings|icon=Thaumium Leggings.png|size=24px}} (crafting)
+* {{Item|Thaumium Pickaxe|icon=Thaumium Pickaxe.png|size=24px}} (crafting)
+* {{Item|Thaumium Reinforced Tank|icon=Thaumium Reinforced Tank.png|size=24px}} (infusion, research Thaumium Reinforced Tank)
+* {{Item|Thaumium Shovel|icon=Thaumium Shovel.png|size=24px}} (crafting)
+* {{Item|Thaumium Sword|icon=Thaumium Sword.png|size=24px}} (crafting)
+<!-- generated:uses end -->
 
 Thaumium Ingots are consumed in the [[Crucible]] for 35 vis per unit. They are used as components in advanced recipes and can be crafted into tools and machines.
 

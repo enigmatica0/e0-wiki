@@ -1,0 +1,872 @@
+{
+ "Vis Crystal": {
+  "field": "itemCrystals",
+  "meta": 0,
+  "sheet": "items",
+  "index": 16
+ },
+ "Vaporous Crystal": {
+  "field": "itemCrystals",
+  "meta": 1,
+  "sheet": "items",
+  "index": 17
+ },
+ "Aqueous Crystal": {
+  "field": "itemCrystals",
+  "meta": 2,
+  "sheet": "items",
+  "index": 18
+ },
+ "Earthen Crystal": {
+  "field": "itemCrystals",
+  "meta": 3,
+  "sheet": "items",
+  "index": 19
+ },
+ "Fiery Crystal": {
+  "field": "itemCrystals",
+  "meta": 4,
+  "sheet": "items",
+  "index": 20
+ },
+ "Tainted Crystal": {
+  "field": "itemCrystals",
+  "meta": 5,
+  "sheet": "items",
+  "index": 21
+ },
+ "Depleted Crystal": {
+  "field": "itemCrystals",
+  "meta": 6,
+  "sheet": "items",
+  "index": 22
+ },
+ "Quicksilver Core": {
+  "field": "itemUpgrades",
+  "meta": 0,
+  "sheet": "items",
+  "index": 32
+ },
+ "Stabilized Singularity": {
+  "field": "itemUpgrades",
+  "meta": 1,
+  "sheet": "items",
+  "index": 33
+ },
+ "Harnessed Rage": {
+  "field": "itemUpgrades",
+  "meta": 2,
+  "sheet": "items",
+  "index": 34
+ },
+ "Concentrated Evil": {
+  "field": "itemUpgrades",
+  "meta": 3,
+  "sheet": "items",
+  "index": 35
+ },
+ "Infinite Sadness": {
+  "field": "itemUpgrades",
+  "meta": 4,
+  "sheet": "items",
+  "index": 36
+ },
+ "Contained Emptiness": {
+  "field": "itemUpgrades",
+  "meta": 5,
+  "sheet": "items",
+  "index": 37
+ },
+ "Collected Wisdom": {
+  "field": "itemUpgrades",
+  "meta": 6,
+  "sheet": "items",
+  "index": 38
+ },
+ "Arcane Seal": {
+  "field": "itemSeal",
+  "meta": 0,
+  "sheet": "blocks",
+  "index": 46
+ },
+ "Runic Essence: Magic": {
+  "field": "itemRunicEssence",
+  "meta": 0,
+  "sheet": "items",
+  "index": 24
+ },
+ "Runic Essence: Air": {
+  "field": "itemRunicEssence",
+  "meta": 1,
+  "sheet": "items",
+  "index": 25
+ },
+ "Runic Essence: Water": {
+  "field": "itemRunicEssence",
+  "meta": 2,
+  "sheet": "items",
+  "index": 26
+ },
+ "Runic Essence: Earth": {
+  "field": "itemRunicEssence",
+  "meta": 3,
+  "sheet": "items",
+  "index": 27
+ },
+ "Runic Essence: Fire": {
+  "field": "itemRunicEssence",
+  "meta": 4,
+  "sheet": "items",
+  "index": 28
+ },
+ "Runic Essence: Dark": {
+  "field": "itemRunicEssence",
+  "meta": 5,
+  "sheet": "items",
+  "index": 29
+ },
+ "Quicksilver": {
+  "field": "itemComponents",
+  "meta": 0,
+  "sheet": "items",
+  "index": 64
+ },
+ "Zombie Brain": {
+  "field": "itemComponents",
+  "meta": 1,
+  "sheet": "items",
+  "index": 65
+ },
+ "Cinderpearl Pod": {
+  "field": "itemComponents",
+  "meta": 2,
+  "sheet": "items",
+  "index": 66
+ },
+ "Enchanted Silverwood": {
+  "field": "itemComponents",
+  "meta": 3,
+  "sheet": "items",
+  "index": 67
+ },
+ "Enchanted Wood": {
+  "field": "itemComponents",
+  "meta": 4,
+  "sheet": "items",
+  "index": 68
+ },
+ "Enchanted Fabric": {
+  "field": "itemComponents",
+  "meta": 5,
+  "sheet": "items",
+  "index": 69
+ },
+ "Thaumium Ingot": {
+  "field": "itemComponents",
+  "meta": 6,
+  "sheet": "items",
+  "index": 70
+ },
+ "Animated Piston": {
+  "field": "itemComponents",
+  "meta": 7,
+  "sheet": "items",
+  "index": 71
+ },
+ "Seed of Darkness": {
+  "field": "itemComponents",
+  "meta": 8,
+  "sheet": "items",
+  "index": 72
+ },
+ "Alumentum": {
+  "field": "itemComponents",
+  "meta": 9,
+  "sheet": "items",
+  "index": 73
+ },
+ "Nitor": {
+  "field": "itemComponents",
+  "meta": 10,
+  "sheet": "items",
+  "index": 74
+ },
+ "Void Ingot": {
+  "field": "itemComponents",
+  "meta": 11,
+  "sheet": "items",
+  "index": 75
+ },
+ "Congealed Taint": {
+  "field": "itemComponents",
+  "meta": 12,
+  "sheet": "items",
+  "index": 76
+ },
+ "Extract of Purest Magic": {
+  "field": "itemComponents",
+  "meta": 13,
+  "sheet": "items",
+  "index": 77
+ },
+ "Extract of Lightest Air": {
+  "field": "itemComponents",
+  "meta": 14,
+  "sheet": "items",
+  "index": 78
+ },
+ "Extract of Coolest Water": {
+  "field": "itemComponents",
+  "meta": 15,
+  "sheet": "items",
+  "index": 79
+ },
+ "Extract of Deepest Earth": {
+  "field": "itemComponents",
+  "meta": 16,
+  "sheet": "items",
+  "index": 80
+ },
+ "Extract of Warmest Fire": {
+  "field": "itemComponents",
+  "meta": 17,
+  "sheet": "items",
+  "index": 81
+ },
+ "Extract of Foulest Taint": {
+  "field": "itemComponents",
+  "meta": 18,
+  "sheet": "items",
+  "index": 82
+ },
+ "Soul Fragment": {
+  "field": "itemComponents",
+  "meta": 19,
+  "sheet": "items",
+  "index": 83
+ },
+ "Shimmerleaf": {
+  "field": "itemPlants",
+  "meta": 0,
+  "sheet": "blocks",
+  "index": 216
+ },
+ "Cinderpearl": {
+  "field": "itemPlants",
+  "meta": 1,
+  "sheet": "blocks",
+  "index": 217
+ },
+ "Glowing Taintweed": {
+  "field": "itemPlants",
+  "meta": 2,
+  "sheet": "blocks",
+  "index": 218
+ },
+ "Greatwood Sapling": {
+  "field": "itemPlants",
+  "meta": 3,
+  "sheet": "blocks",
+  "index": 219
+ },
+ "Taintweed": {
+  "field": "itemPlants",
+  "meta": 4,
+  "sheet": "blocks",
+  "index": 220
+ },
+ "Wand of Fire": {
+  "field": "itemWandFire",
+  "meta": 0,
+  "sheet": "items",
+  "index": 0
+ },
+ "Wand of Lightning": {
+  "field": "itemWandLightning",
+  "meta": 0,
+  "sheet": "items",
+  "index": 1
+ },
+ "Wand of Reversal": {
+  "field": "itemWandReversal",
+  "meta": 0,
+  "sheet": "items",
+  "index": 2
+ },
+ "Void Bracelet": {
+  "field": "itemVoidBracelet",
+  "meta": 0,
+  "sheet": "items",
+  "index": 48
+ },
+ "Vis Detector": {
+  "field": "itemVisDetector",
+  "meta": 0,
+  "sheet": "items",
+  "index": 55
+ },
+ "Taint Detector": {
+  "field": "itemVisDetector",
+  "meta": 1,
+  "sheet": "items",
+  "index": 56
+ },
+ "Thaumometer": {
+  "field": "itemVisDetector",
+  "meta": 2,
+  "sheet": "items",
+  "index": 57
+ },
+ "Goggles of Revealing": {
+  "field": "itemVisGoggles",
+  "meta": 0,
+  "sheet": "items",
+  "index": 58
+ },
+ "Crystal Ball": {
+  "field": "itemCrystalBall",
+  "meta": 0,
+  "sheet": "items",
+  "index": 59
+ },
+ "Arcane Tinkering Tool": {
+  "field": "itemTool",
+  "meta": 0,
+  "sheet": "items",
+  "index": 5
+ },
+ "Arcane Singularity": {
+  "field": "itemSingularity",
+  "meta": 0,
+  "sheet": "items",
+  "index": 99
+ },
+ "Crystalline Bell": {
+  "field": "itemCrystallineBell",
+  "meta": 0,
+  "sheet": "items",
+  "index": 3
+ },
+ "Portable Hole": {
+  "field": "itemPortableHole",
+  "meta": 0,
+  "sheet": "items",
+  "index": 100
+ },
+ "Arcane Focus": {
+  "field": "itemFocus0",
+  "meta": 0,
+  "sheet": "items",
+  "index": 43
+ },
+ "Arcane Focus: Air": {
+  "field": "itemFocus1",
+  "meta": 0,
+  "sheet": "items",
+  "index": 44
+ },
+ "Arcane Focus: Water": {
+  "field": "itemFocus2",
+  "meta": 0,
+  "sheet": "items",
+  "index": 45
+ },
+ "Arcane Focus: Earth": {
+  "field": "itemFocus3",
+  "meta": 0,
+  "sheet": "items",
+  "index": 46
+ },
+ "Arcane Focus: Fire": {
+  "field": "itemFocus4",
+  "meta": 0,
+  "sheet": "items",
+  "index": 47
+ },
+ "Charm of Life": {
+  "field": "itemCharmLife",
+  "meta": 0,
+  "sheet": "items",
+  "index": 110
+ },
+ "Charm of Vigor": {
+  "field": "itemCharmVigor",
+  "meta": 0,
+  "sheet": "items",
+  "index": 111
+ },
+ "Charm of the Dead": {
+  "field": "itemCharmNecro",
+  "meta": 0,
+  "sheet": "items",
+  "index": 108
+ },
+ "Charm of Cleansing": {
+  "field": "itemCharmCleansing",
+  "meta": 0,
+  "sheet": "items",
+  "index": 109
+ },
+ "Ancient Pottery": {
+  "field": "itemArtifactLost",
+  "meta": 0,
+  "sheet": "items",
+  "index": 144
+ },
+ "Tarnished Chalice": {
+  "field": "itemArtifactLost",
+  "meta": 1,
+  "sheet": "items",
+  "index": 145
+ },
+ "Worn Statuette": {
+  "field": "itemArtifactLost",
+  "meta": 2,
+  "sheet": "items",
+  "index": 146
+ },
+ "Ancient Weapon": {
+  "field": "itemArtifactLost",
+  "meta": 3,
+  "sheet": "items",
+  "index": 147
+ },
+ "Ancient Seal": {
+  "field": "itemArtifactLost",
+  "meta": 4,
+  "sheet": "items",
+  "index": 148
+ },
+ "Ancient Stone Tablet": {
+  "field": "itemArtifactLost",
+  "meta": 5,
+  "sheet": "items",
+  "index": 149
+ },
+ "Cracked Wisp Shell": {
+  "field": "itemArtifactForbidden",
+  "meta": 0,
+  "sheet": "items",
+  "index": 160
+ },
+ "Distorted Skull": {
+  "field": "itemArtifactForbidden",
+  "meta": 1,
+  "sheet": "items",
+  "index": 161
+ },
+ "Inhuman Skull": {
+  "field": "itemArtifactForbidden",
+  "meta": 2,
+  "sheet": "items",
+  "index": 162
+ },
+ "Darkened Crystal Eye": {
+  "field": "itemArtifactForbidden",
+  "meta": 3,
+  "sheet": "items",
+  "index": 163
+ },
+ "Knotted Spite": {
+  "field": "itemArtifactForbidden",
+  "meta": 4,
+  "sheet": "items",
+  "index": 164
+ },
+ "Tome of Forbidden Knowledge": {
+  "field": "itemArtifactForbidden",
+  "meta": 5,
+  "sheet": "items",
+  "index": 165
+ },
+ "Taint Spores": {
+  "field": "itemArtifactTainted",
+  "meta": 0,
+  "sheet": "items",
+  "index": 176
+ },
+ "Tainted Organ": {
+  "field": "itemArtifactTainted",
+  "meta": 1,
+  "sheet": "items",
+  "index": 177
+ },
+ "Tainted Fruit": {
+  "field": "itemArtifactTainted",
+  "meta": 2,
+  "sheet": "items",
+  "index": 178
+ },
+ "Tainted Branch": {
+  "field": "itemArtifactTainted",
+  "meta": 3,
+  "sheet": "items",
+  "index": 179
+ },
+ "Intact Taintspore Pod": {
+  "field": "itemArtifactTainted",
+  "meta": 4,
+  "sheet": "items",
+  "index": 180
+ },
+ "Writhing Taint Tendrils": {
+  "field": "itemArtifactTainted",
+  "meta": 5,
+  "sheet": "items",
+  "index": 181
+ },
+ "Shard of strange metal": {
+  "field": "itemArtifactEldritch",
+  "meta": 0,
+  "sheet": "items",
+  "index": 192
+ },
+ "Eldritch Mechanism": {
+  "field": "itemArtifactEldritch",
+  "meta": 1,
+  "sheet": "items",
+  "index": 193
+ },
+ "Opalescent Eye": {
+  "field": "itemArtifactEldritch",
+  "meta": 2,
+  "sheet": "items",
+  "index": 194
+ },
+ "Disturbing Mirror": {
+  "field": "itemArtifactEldritch",
+  "meta": 3,
+  "sheet": "items",
+  "index": 195
+ },
+ "Glowing Eldritch Device": {
+  "field": "itemArtifactEldritch",
+  "meta": 4,
+  "sheet": "items",
+  "index": 196
+ },
+ "Eldritch Repository": {
+  "field": "itemArtifactEldritch",
+  "meta": 5,
+  "sheet": "items",
+  "index": 197
+ },
+ "Fragment of Lost Knowledge": {
+  "field": "itemKnowledgeFragment",
+  "meta": 0,
+  "sheet": "items",
+  "index": 153
+ },
+ "Fragment of Forbidden Knowledge": {
+  "field": "itemKnowledgeFragment",
+  "meta": 1,
+  "sheet": "items",
+  "index": 169
+ },
+ "Fragment of Tainted Knowledge": {
+  "field": "itemKnowledgeFragment",
+  "meta": 2,
+  "sheet": "items",
+  "index": 185
+ },
+ "Fragment of Eldritch Knowledge": {
+  "field": "itemKnowledgeFragment",
+  "meta": 3,
+  "sheet": "items",
+  "index": 201
+ },
+ "Thaumonomicon": {
+  "field": "itemDiscoveryTome",
+  "meta": 0,
+  "sheet": "items",
+  "index": 60
+ },
+ "Thaumium Helm": {
+  "field": "itemHelmetThaumium",
+  "meta": 0,
+  "sheet": "items",
+  "index": 112
+ },
+ "Thaumium Chestplate": {
+  "field": "itemPlateThaumium",
+  "meta": 0,
+  "sheet": "items",
+  "index": 113
+ },
+ "Thaumium Leggings": {
+  "field": "itemLegsThaumium",
+  "meta": 0,
+  "sheet": "items",
+  "index": 114
+ },
+ "Thaumium Boots": {
+  "field": "itemBootsThaumium",
+  "meta": 0,
+  "sheet": "items",
+  "index": 115
+ },
+ "Boots of Striding": {
+  "field": "itemBootsStriding",
+  "meta": 0,
+  "sheet": "items",
+  "index": 96
+ },
+ "Seven League Boots": {
+  "field": "itemBootsSeven",
+  "meta": 0,
+  "sheet": "items",
+  "index": 97
+ },
+ "Boots of the Meteor": {
+  "field": "itemBootsStomp",
+  "meta": 0,
+  "sheet": "items",
+  "index": 98
+ },
+ "Thaumium Shovel": {
+  "field": "itemShovelThaumium",
+  "meta": 0,
+  "sheet": "items",
+  "index": 117
+ },
+ "Thaumium Pickaxe": {
+  "field": "itemPickThaumium",
+  "meta": 0,
+  "sheet": "items",
+  "index": 118
+ },
+ "Thaumium Axe": {
+  "field": "itemAxeThaumium",
+  "meta": 0,
+  "sheet": "items",
+  "index": 119
+ },
+ "Thaumium Sword": {
+  "field": "itemSwordThaumium",
+  "meta": 0,
+  "sheet": "items",
+  "index": 116
+ },
+ "Thaumium Hoe": {
+  "field": "itemHoeThaumium",
+  "meta": 0,
+  "sheet": "items",
+  "index": 120
+ },
+ "Axe of the Stream": {
+  "field": "itemElementalAxeWater",
+  "meta": 0,
+  "sheet": "items",
+  "index": 122
+ },
+ "Sword of the Zephyr": {
+  "field": "itemElementalSwordAir",
+  "meta": 0,
+  "sheet": "items",
+  "index": 121
+ },
+ "Pickaxe of the Core": {
+  "field": "itemElementalPickFire",
+  "meta": 0,
+  "sheet": "items",
+  "index": 124
+ },
+ "Void Metal Helm": {
+  "field": "itemHelmetVoid",
+  "meta": 0,
+  "sheet": "items",
+  "index": 138
+ },
+ "Void Metal Chestplate": {
+  "field": "itemPlateVoid",
+  "meta": 0,
+  "sheet": "items",
+  "index": 139
+ },
+ "Void Metal Leggings": {
+  "field": "itemLegsVoid",
+  "meta": 0,
+  "sheet": "items",
+  "index": 140
+ },
+ "Void Metal Boots": {
+  "field": "itemBootsVoid",
+  "meta": 0,
+  "sheet": "items",
+  "index": 141
+ },
+ "Void Crusher": {
+  "field": "itemVoidCrusher",
+  "meta": 0,
+  "sheet": "items",
+  "index": 142
+ },
+ "Void Cutter": {
+  "field": "itemVoidCutter",
+  "meta": 0,
+  "sheet": "items",
+  "index": 143
+ },
+ "Shovel of Renewal": {
+  "field": "itemElementalShovelEarth",
+  "meta": 0,
+  "sheet": "items",
+  "index": 123
+ },
+ "Hoe of the Mystic": {
+  "field": "itemElementalHoeMagic",
+  "meta": 0,
+  "sheet": "items",
+  "index": 125
+ },
+ "Bow of Bone": {
+  "field": "itemElementalBowBone",
+  "meta": 0,
+  "sheet": "items",
+  "index": 158
+ },
+ "Elemental Crusher": {
+  "field": "itemElementalCrusher",
+  "meta": 0,
+  "sheet": "items",
+  "index": 126
+ },
+ "Elemental Cutter": {
+  "field": "itemElementalCutter",
+  "meta": 0,
+  "sheet": "items",
+  "index": 127
+ },
+ "Concentrated Vis": {
+  "field": "itemPotion",
+  "meta": 0,
+  "sheet": "items",
+  "index": 159
+ },
+ "Concentrated Taint": {
+  "field": "itemPotion",
+  "meta": 1,
+  "sheet": "items",
+  "index": 175
+ },
+ "Potion of Purity": {
+  "field": "itemPotion",
+  "meta": 2,
+  "sheet": "items",
+  "index": 191
+ },
+ "Inert Eldritch Keystone": {
+  "field": "itemEldritchKeystone",
+  "meta": 0,
+  "sheet": "items",
+  "index": 128
+ },
+ "Eldritch Keystone: Tlhutlh": {
+  "field": "itemEldritchKeystone",
+  "meta": 1,
+  "sheet": "items",
+  "index": 129
+ },
+ "Wand of Bone": {
+  "field": "itemWandBone",
+  "meta": 0,
+  "sheet": "items",
+  "index": 7
+ },
+ "Void Compass": {
+  "field": "itemVoidCompass",
+  "meta": 0,
+  "sheet": "items",
+  "index": 61
+ },
+ "Mask of Cruelty": {
+  "field": "itemMaskCruelty",
+  "meta": 0,
+  "sheet": "items",
+  "index": 101
+ },
+ "Flying Carpet": {
+  "field": "itemCarpet",
+  "meta": 0,
+  "sheet": "items",
+  "index": 102
+ },
+ "Inert Carpet": {
+  "field": "itemCarpetInert",
+  "meta": 0,
+  "sheet": "items",
+  "index": 103
+ },
+ "Charm of Souls": {
+  "field": "itemCharmSouls",
+  "meta": 0,
+  "sheet": "items",
+  "index": 107
+ },
+ "Wand of Equal Trade": {
+  "field": "itemWandEqualTrade",
+  "meta": 0,
+  "sheet": "items",
+  "index": 6
+ },
+ "Wand of Water": {
+  "field": "itemWandWater",
+  "meta": 0,
+  "sheet": "items",
+  "index": 4
+ },
+ "Dawnstone": {
+  "field": "itemDawnStone",
+  "meta": 0,
+  "sheet": "items",
+  "index": 224
+ },
+ "Discovery (Lost)": {
+  "field": "itemDiscovery",
+  "category": 0,
+  "sheet": "items",
+  "index": 155
+ },
+ "Discovery (Forbidden)": {
+  "field": "itemDiscovery",
+  "category": 1,
+  "sheet": "items",
+  "index": 171
+ },
+ "Discovery (Tainted)": {
+  "field": "itemDiscovery",
+  "category": 2,
+  "sheet": "items",
+  "index": 187
+ },
+ "Discovery (Eldritch)": {
+  "field": "itemDiscovery",
+  "category": 3,
+  "sheet": "items",
+  "index": 203
+ },
+ "Theory (Lost)": {
+  "field": "itemTheory",
+  "category": 0,
+  "sheet": "items",
+  "index": 154
+ },
+ "Theory (Forbidden)": {
+  "field": "itemTheory",
+  "category": 1,
+  "sheet": "items",
+  "index": 170
+ },
+ "Theory (Tainted)": {
+  "field": "itemTheory",
+  "category": 2,
+  "sheet": "items",
+  "index": 186
+ },
+ "Theory (Eldritch)": {
+  "field": "itemTheory",
+  "category": 3,
+  "sheet": "items",
+  "index": 202
+ }
+}

@@ -10,12 +10,18 @@ The '''Extract of Warmest Fire''' is a concentrated essence of flame and heat us
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}}, costing 250 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}}, costing 250 [[vis]].
 <!-- generated:recipes end -->
 
 Extract of Warmest Fire is obtained through extraction processes or extraction magic from fire sources.
 
 == Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Brazier of Souls|icon=Brazier of Souls.png|size=24px}} (crafting, research Brazier of Souls)
+* {{Item|Elemental Crusher|icon=Elemental Crusher.png|size=24px}} (infusion, research Elemental Crusher)
+<!-- generated:uses end -->
 
 Extract of Warmest Fire is used as a component in various crafting recipes.
 

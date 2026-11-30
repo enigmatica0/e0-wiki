@@ -28,6 +28,11 @@ The Inert Eldritch Keystone is obtained through crafting.
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Eldritch Keystone: Tlhutlh|icon=Eldritch Keystone- Tlhutlh.png|size=24px}} (infusion, research Eldritch Keystone: Tlhutlh)
+<!-- generated:uses end -->
+
 The Inert Eldritch Keystone (metadata 0) cannot unlock [[Void Lock|Void Locks]]. Right-clicking on a lock with this item has no effect. It is used as a crafting component.
 
 == Variants ==

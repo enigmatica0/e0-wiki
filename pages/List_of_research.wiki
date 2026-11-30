@@ -3,119 +3,119 @@ Every research entry in Thaumcraft 2.1.6d. Research is started from a [[Theory]]
 {| class="wikitable sortable"
 ! Research !! Category !! Difficulty !! Unlocks !! Prerequisites !! Specific items
 |-
-| {{anchor|Thaumic Restorer}}[[Thaumic Restorer]] || Lost || Moderate || Crafting recipe || — || {{Item|Arcane Tinkering Tool|icon=Arcane Tinkering Tool.png|size=24px}}
+| {{anchor|Thaumic Restorer}}{{Item|Thaumic Restorer|icon=Thaumic Restorer.png|size=24px}} || Lost || Moderate || Crafting recipe || — || {{Item|Arcane Tinkering Tool|icon=Arcane Tinkering Tool.png|size=24px}}
 |-
-| {{anchor|Thaumic Duplicator}}[[Thaumic Duplicator]] || Lost || Hard || Crafting recipe || — || {{Item|Arcane Tinkering Tool|icon=Arcane Tinkering Tool.png|size=24px}}
+| {{anchor|Thaumic Duplicator}}{{Item|Thaumic Duplicator|icon=Thaumic Duplicator.png|size=24px}} || Lost || Hard || Crafting recipe || — || {{Item|Arcane Tinkering Tool|icon=Arcane Tinkering Tool.png|size=24px}}
 |-
-| {{anchor|Goggles of Revealing}}[[Goggles of Revealing]] || Lost || Moderate || Crafting recipe || — || {{Item|mcw:Eye of Ender|Eye of Ender|icon=MC Eye of Ender.png|size=24px}}
+| {{anchor|Goggles of Revealing}}{{Item|Goggles of Revealing|icon=Goggles of Revealing.png|size=24px}} || Lost || Moderate || Crafting recipe || — || {{Item|mcw:Eye of Ender|Eye of Ender|icon=MC Eye of Ender.png|size=24px}}
 |-
-| {{anchor|Crucible of Eyes}}[[Crucible of Eyes]] || Lost || Moderate || Infusion (25 vis) || — || {{Item|Crucible|icon=Crucible.png|size=24px}}
+| {{anchor|Crucible of Eyes}}{{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}} || Lost || Moderate || Infusion (25 vis) || — || {{Item|Crucible|icon=Crucible.png|size=24px}}
 |-
-| {{anchor|Thaumium Crucible}}[[Thaumium Crucible]] || Lost || Hard || Infusion (50 vis) || Crucible of Eyes || {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}}
+| {{anchor|Thaumium Crucible}}{{Item|Thaumium Crucible|icon=Thaumium Crucible.png|size=24px}} || Lost || Hard || Infusion (50 vis) || {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}} || {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}}
 |-
-| {{anchor|Crucible of Souls}}[[Crucible of Souls]] || Forbidden || Tricky || Dark infusion (50 vis) || Dark Infuser || {{Item|Inhuman Skull|icon=Inhuman Skull.png|size=24px}}, {{Item|Darkened Crystal Eye|icon=Darkened Crystal Eye.png|size=24px}}, {{Item|Tome of Forbidden Knowledge|icon=Tome of Forbidden Knowledge.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}, {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}
+| {{anchor|Crucible of Souls}}{{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}} || Forbidden || Tricky || Dark infusion (50 vis) || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Inhuman Skull|icon=Inhuman Skull.png|size=24px}}, {{Item|Darkened Crystal Eye|icon=Darkened Crystal Eye.png|size=24px}}, {{Item|Tome of Forbidden Knowledge|icon=Tome of Forbidden Knowledge.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}, {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}
 |-
-| {{anchor|Seven League Boots}}[[Seven League Boots]] || Lost || Hard || Infusion (75 vis) || — || {{Item|Boots of Striding|icon=Boots of Striding.png|size=24px}}, {{Item|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}}
+| {{anchor|Seven League Boots}}{{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}} || Lost || Hard || Infusion (75 vis) || — || {{Item|Boots of Striding|icon=Boots of Striding.png|size=24px}}, {{Item|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}}
 |-
-| {{anchor|Boots of the Meteor}}[[Boots of the Meteor]] || Lost || Tricky || Infusion (100 vis) || Seven League Boots || {{Item|Boots of Striding|icon=Boots of Striding.png|size=24px}}, {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}}
+| {{anchor|Boots of the Meteor}}{{Item|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}} || Lost || Tricky || Infusion (100 vis) || {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}} || {{Item|Boots of Striding|icon=Boots of Striding.png|size=24px}}, {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}}
 |-
-| {{anchor|Quicksilver Core}}[[Quicksilver Core]] || Lost || Moderate || Infusion (50 vis) || — || —
+| {{anchor|Quicksilver Core}}{{Item|Quicksilver Core|icon=Quicksilver Core.png|size=24px}} || Lost || Moderate || Infusion (50 vis) || — || —
 |-
-| {{anchor|Stabilized Singularity}}[[Stabilized Singularity]] || Lost || Moderate || Infusion (50 vis) || — || —
+| {{anchor|Stabilized Singularity}}{{Item|Stabilized Singularity|icon=Stabilized Singularity.png|size=24px}} || Lost || Moderate || Infusion (50 vis) || — || —
 |-
-| {{anchor|Harnessed Rage}}[[Harnessed Rage]] || Forbidden || Hard || Dark infusion (50 vis) || Dark Infuser || —
+| {{anchor|Harnessed Rage}}{{Item|Harnessed Rage|icon=Harnessed Rage.png|size=24px}} || Forbidden || Hard || Dark infusion (50 vis) || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || —
 |-
-| {{anchor|Concentrated Evil}}[[Concentrated Evil]] || Tainted || Hard || Dark infusion (75 vis) || Dark Infuser || —
+| {{anchor|Concentrated Evil}}{{Item|Concentrated Evil|icon=Concentrated Evil.png|size=24px}} || Tainted || Hard || Dark infusion (75 vis) || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || —
 |-
-| {{anchor|Contained Emptiness}}[[Contained Emptiness]] || Eldritch || Hard || Infusion (75 vis) || — || —
+| {{anchor|Contained Emptiness}}{{Item|Contained Emptiness|icon=Contained Emptiness.png|size=24px}} || Eldritch || Hard || Infusion (75 vis) || — || —
 |-
-| {{anchor|Arcane Focus: Air}}[[Arcane Focus: Air]] || Lost || Moderate || Infusion (10 vis) || — || {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}}, {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}}, {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}}
+| {{anchor|Arcane Focus: Air}}{{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}} || Lost || Moderate || Infusion (10 vis) || — || {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}}, {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}}, {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}}
 |-
-| {{anchor|Arcane Focus: Water}}[[Arcane Focus: Water]] || Lost || Moderate || Infusion (10 vis) || — || {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}}, {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}}, {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}}
+| {{anchor|Arcane Focus: Water}}{{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}} || Lost || Moderate || Infusion (10 vis) || — || {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}}, {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}}, {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}}
 |-
-| {{anchor|Arcane Focus: Earth}}[[Arcane Focus: Earth]] || Lost || Moderate || Infusion (10 vis) || — || {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}}, {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}}, {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}}
+| {{anchor|Arcane Focus: Earth}}{{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}} || Lost || Moderate || Infusion (10 vis) || — || {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}}, {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}}, {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}}
 |-
-| {{anchor|Arcane Focus: Fire}}[[Arcane Focus: Fire]] || Lost || Moderate || Infusion (10 vis) || — || {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}}, {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}}, {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}}
+| {{anchor|Arcane Focus: Fire}}{{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}} || Lost || Moderate || Infusion (10 vis) || — || {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}}, {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}}, {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}}
 |-
-| {{anchor|Brain-in-a-Jar}}[[Brain-in-a-Jar]] (restricted) || Forbidden || Hard || Dark infusion (24 vis) || Dark Infuser || {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}
+| {{anchor|Brain-in-a-Jar}}{{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}} (restricted) || Forbidden || Hard || Dark infusion (24 vis) || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}
 |-
-| {{anchor|Vis Purifier}}[[Vis Purifier]] || Tainted || Tortuous || Crafting recipe || — || {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, {{Item|Tainted Log|icon=Tainted Log.png|size=24px}}, {{Item|Vis Filter|icon=Vis Filter.png|size=24px}}
+| {{anchor|Vis Purifier}}{{Item|Vis Purifier|icon=Vis Purifier.png|size=24px}} || Tainted || Tortuous || Crafting recipe || — || {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, {{Item|Tainted Log|icon=Tainted Log.png|size=24px}}, {{Item|Vis Filter|icon=Vis Filter.png|size=24px}}
 |-
-| {{anchor|Totem of Dawn}}[[Totem of Dawn]] || Tainted || Hard || Infusion (50 vis) || — || {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}
+| {{anchor|Totem of Dawn}}{{Item|Totem of Dawn|icon=Totem of Dawn.png|size=24px}} || Tainted || Hard || Infusion (50 vis) || — || {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}
 |-
-| {{anchor|Totem of Dusk}}[[Totem of Dusk]] || Tainted || Hard || Dark infusion (50 vis) || Dark Infuser || {{Item|Tainted Log|icon=Tainted Log.png|size=24px}}
+| {{anchor|Totem of Dusk}}{{Item|Totem of Dusk|icon=Totem of Dusk.png|size=24px}} || Tainted || Hard || Dark infusion (50 vis) || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Tainted Log|icon=Tainted Log.png|size=24px}}
 |-
-| {{anchor|Traveling Trunk}}[[Traveling Trunk]] || Lost || Moderate || Crafting recipe || — || {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}
+| {{anchor|Traveling Trunk}}{{Item|Traveling Trunk|icon=Traveling Trunk.png|size=24px}} || Lost || Moderate || Crafting recipe || — || {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}
 |-
-| {{anchor|Thaumic Generator}}[[Thaumic Generator]] || Lost || Hard || Crafting recipe || — || {{Item|Stabilized Singularity|icon=Stabilized Singularity.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+| {{anchor|Thaumic Generator}}{{Item|Thaumic Generator|icon=Thaumic Generator.png|size=24px}} || Lost || Hard || Crafting recipe || — || {{Item|Stabilized Singularity|icon=Stabilized Singularity.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
 |-
-| {{anchor|Thaumic Enchanter}}[[Thaumic Enchanter]] || Lost || Hard || Infusion (20 vis) || — || {{Item|mcw:Book|Book|icon=MC Book.png|size=24px}}, {{Item|mcw:Bookshelf|Bookshelf|icon=MC Bookshelf.png|size=24px}}
+| {{anchor|Thaumic Enchanter}}{{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}} || Lost || Hard || Infusion (20 vis) || — || {{Item|mcw:Book|Book|icon=MC Book.png|size=24px}}, {{Item|mcw:Bookshelf|Bookshelf|icon=MC Bookshelf.png|size=24px}}
 |-
-| {{anchor|Thaumic Crystalizer}}[[Thaumic Crystalizer]] || Lost || Hard || Crafting recipe || — || {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|Depleted Crystal|icon=Depleted Crystal.png|size=24px}}
+| {{anchor|Thaumic Crystalizer}}{{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}} || Lost || Hard || Crafting recipe || — || {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|Depleted Crystal|icon=Depleted Crystal.png|size=24px}}
 |-
-| {{anchor|Void Chest}}[[Void Chest]] || Eldritch || Hard || Crafting recipe || — || {{Item|Void Chest|icon=Void Chest.png|size=24px}}
+| {{anchor|Void Chest}}{{Item|Void Chest|icon=Void Chest.png|size=24px}} || Eldritch || Hard || Crafting recipe || — || {{Item|Void Chest|icon=Void Chest.png|size=24px}}
 |-
-| {{anchor|Crystalline Bell}}[[Crystalline Bell]] (restricted) || Lost || Tricky || Infusion (150 vis) || — || {{Item|Arcane Tinkering Tool|icon=Arcane Tinkering Tool.png|size=24px}}, {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|Depleted Crystal|icon=Depleted Crystal.png|size=24px}}
+| {{anchor|Crystalline Bell}}{{Item|Crystalline Bell|icon=Crystalline Bell.png|size=24px}} (restricted) || Lost || Tricky || Infusion (150 vis) || — || {{Item|Arcane Tinkering Tool|icon=Arcane Tinkering Tool.png|size=24px}}, {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|Depleted Crystal|icon=Depleted Crystal.png|size=24px}}
 |-
-| {{anchor|Charm of Life}}[[Charm of Life]] || Lost || Tricky || Infusion (150 vis) || — || {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}}
+| {{anchor|Charm of Life}}{{Item|Charm of Life|icon=Charm of Life.png|size=24px}} || Lost || Tricky || Infusion (150 vis) || — || {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}}
 |-
-| {{anchor|Charm of Vigor}}[[Charm of Vigor]] || Lost || Tricky || Infusion (75 vis) || — || {{Item|mcw:Raw Fish|Raw Fish|icon=MC Raw Fish.png|size=24px}}
+| {{anchor|Charm of Vigor}}{{Item|Charm of Vigor|icon=Charm of Vigor.png|size=24px}} || Lost || Tricky || Infusion (75 vis) || — || {{Item|mcw:Raw Fish|Raw Fish|icon=MC Raw Fish.png|size=24px}}
 |-
-| {{anchor|Sword of the Zephyr}}[[Sword of the Zephyr]] || Lost || Hard || Crafting recipe || — || —
+| {{anchor|Sword of the Zephyr}}{{Item|Sword of the Zephyr|icon=Sword of the Zephyr.png|size=24px}} || Lost || Hard || Crafting recipe || — || —
 |-
-| {{anchor|Axe of the Stream}}[[Axe of the Stream]] || Lost || Hard || Crafting recipe || — || —
+| {{anchor|Axe of the Stream}}{{Item|Axe of the Stream|icon=Axe of the Stream.png|size=24px}} || Lost || Hard || Crafting recipe || — || —
 |-
-| {{anchor|Void Bracelet}}[[Void Bracelet]] || Eldritch || Tortuous || Infusion (200 vis) || — || {{Item|Arcane Seal|icon=Arcane Seal.png|size=24px}}, {{Item|Disturbing Mirror|icon=Disturbing Mirror.png|size=24px}}
+| {{anchor|Void Bracelet}}{{Item|Void Bracelet|icon=Void Bracelet.png|size=24px}} || Eldritch || Tortuous || Infusion (200 vis) || — || {{Item|Arcane Seal|icon=Arcane Seal.png|size=24px}}, {{Item|Disturbing Mirror|icon=Disturbing Mirror.png|size=24px}}
 |-
-| {{anchor|Wand of Reversal}}[[Wand of Reversal]] || Lost || Tricky || Infusion (50 vis) || — || —
+| {{anchor|Wand of Reversal}}{{Item|Wand of Reversal|icon=Wand of Reversal.png|size=24px}} || Lost || Tricky || Infusion (50 vis) || — || —
 |-
-| {{anchor|Void Interface}}[[Void Interface]] || Eldritch || Tortuous || Crafting recipe || — || {{Item|Void Interface|icon=Void Interface.png|size=24px}}
+| {{anchor|Void Interface}}{{Item|Void Interface|icon=Void Interface.png|size=24px}} || Eldritch || Tortuous || Crafting recipe || — || {{Item|Void Interface|icon=Void Interface.png|size=24px}}
 |-
-| {{anchor|Void Ingot}}[[Void Ingot]] || Eldritch || Moderate || Dark infusion (25 vis) || Dark Infuser || {{Item|Void Crusher|icon=Void Crusher.png|size=24px}}, {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}, {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}, {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}, {{Item|Shard of strange metal|icon=Shard of strange metal.png|size=24px}}
+| {{anchor|Void Ingot}}{{Item|Void Ingot|icon=Void Ingot.png|size=24px}} || Eldritch || Moderate || Dark infusion (25 vis) || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Void Crusher|icon=Void Crusher.png|size=24px}}, {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}, {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}, {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}, {{Item|Shard of strange metal|icon=Shard of strange metal.png|size=24px}}
 |-
-| {{anchor|Eldritch Stone}}[[Eldritch Stone]] || Eldritch || Easy || Crafting recipe || — || —
+| {{anchor|Eldritch Stone}}{{Item|Eldritch Stone|icon=Eldritch Stone.png|size=24px}} || Eldritch || Easy || Crafting recipe || — || —
 |-
-| {{anchor|Pickaxe of the Core}}[[Pickaxe of the Core]] || Lost || Hard || Crafting recipe || — || —
+| {{anchor|Pickaxe of the Core}}{{Item|Pickaxe of the Core|icon=Pickaxe of the Core.png|size=24px}} || Lost || Hard || Crafting recipe || — || —
 |-
-| {{anchor|Dark Infuser}}[[Dark Infuser]] || Forbidden || Moderate || Crafting recipe || — || —
+| {{anchor|Dark Infuser}}{{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || Forbidden || Moderate || Crafting recipe || — || —
 |-
-| {{anchor|Darkness Generator}}[[Darkness Generator]] || Eldritch || Hard || Crafting recipe || — || {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}, {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}
+| {{anchor|Darkness Generator}}{{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}} || Eldritch || Hard || Crafting recipe || — || {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}, {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}
 |-
-| {{anchor|Concentrated Taint}}[[Concentrated Taint]] || Tainted || Hard || Dark infusion (10 vis) || Dark Infuser || —
+| {{anchor|Concentrated Taint}}{{Item|Concentrated Taint|icon=Concentrated Taint.png|size=24px}} || Tainted || Hard || Dark infusion (10 vis) || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || —
 |-
-| {{anchor|Potion of Purity}}[[Potion of Purity]] || Tainted || Hard || Infusion (25 vis) || Vis Purifier || —
+| {{anchor|Potion of Purity}}{{Item|Potion of Purity|icon=Potion of Purity.png|size=24px}} || Tainted || Hard || Infusion (25 vis) || {{Item|Vis Purifier|icon=Vis Purifier.png|size=24px}} || —
 |-
-| {{anchor|Concentrated Vis}}[[Concentrated Vis]] || Lost || Moderate || Infusion (140 vis) || — || —
+| {{anchor|Concentrated Vis}}{{Item|Concentrated Vis|icon=Concentrated Vis.png|size=24px}} || Lost || Moderate || Infusion (140 vis) || — || —
 |-
-| {{anchor|Advanced Vis Valve}}[[Advanced Vis Valve]] || Tainted || Hard || Crafting recipe || — || {{Item|Vis Valve|icon=Vis Valve.png|size=24px}}
+| {{anchor|Advanced Vis Valve}}{{Item|Advanced Vis Valve|icon=Advanced Vis Valve.png|size=24px}} || Tainted || Hard || Crafting recipe || — || {{Item|Vis Valve|icon=Vis Valve.png|size=24px}}
 |-
-| {{anchor|Eldritch Mechanism}}[[Eldritch Mechanism]] || Eldritch || Hard || Crafting recipe || Void Ingot || {{Item|Void Crusher|icon=Void Crusher.png|size=24px}}, {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}
+| {{anchor|Eldritch Mechanism}}{{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}} || Eldritch || Hard || Crafting recipe || {{Item|Void Ingot|icon=Void Ingot.png|size=24px}} || {{Item|Void Crusher|icon=Void Crusher.png|size=24px}}, {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}
 |-
-| {{anchor|Inert Eldritch Keystone}}[[Inert Eldritch Keystone]] || Eldritch || Hard || Crafting recipe || Eldritch Mechanism || {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+| {{anchor|Inert Eldritch Keystone}}{{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}} || Eldritch || Hard || Crafting recipe || {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}} || {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
 |-
-| {{anchor|Eldritch Keystone: Tlhutlh}}[[Eldritch Keystone: Tlhutlh]] (restricted) || Eldritch || Tricky || Infusion (5 vis) || Inert Eldritch Keystone || {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}}
+| {{anchor|Eldritch Keystone: Tlhutlh}}{{Item|Eldritch Keystone: Tlhutlh|icon=Eldritch Keystone- Tlhutlh.png|size=24px}} (restricted) || Eldritch || Tricky || Infusion (5 vis) || {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}} || {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}}
 |-
-| {{anchor|Charm of the Dead}}[[Charm of the Dead]] || Forbidden || Tricky || Dark infusion (150 vis) || Dark Infuser || {{Item|Inhuman Skull|icon=Inhuman Skull.png|size=24px}}, {{Item|Darkened Crystal Eye|icon=Darkened Crystal Eye.png|size=24px}}, {{Item|Tome of Forbidden Knowledge|icon=Tome of Forbidden Knowledge.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}, {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}}
+| {{anchor|Charm of the Dead}}{{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}} || Forbidden || Tricky || Dark infusion (150 vis) || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Inhuman Skull|icon=Inhuman Skull.png|size=24px}}, {{Item|Darkened Crystal Eye|icon=Darkened Crystal Eye.png|size=24px}}, {{Item|Tome of Forbidden Knowledge|icon=Tome of Forbidden Knowledge.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}, {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}}
 |-
-| {{anchor|Charm of Cleansing}}[[Charm of Cleansing]] || Lost || Hard || Infusion (100 vis) || — || {{Item|Cinderpearl Pod|icon=Cinderpearl Pod.png|size=24px}}
+| {{anchor|Charm of Cleansing}}{{Item|Charm of Cleansing|icon=Charm of Cleansing.png|size=24px}} || Lost || Hard || Infusion (100 vis) || — || {{Item|Cinderpearl Pod|icon=Cinderpearl Pod.png|size=24px}}
 |-
-| {{anchor|Void Crusher}}[[Void Crusher]] || Eldritch || Hard || Crafting recipe || Void Ingot, Eldritch Mechanism || {{Item|Void Crusher|icon=Void Crusher.png|size=24px}}, {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}, {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+| {{anchor|Void Crusher}}{{Item|Void Crusher|icon=Void Crusher.png|size=24px}} || Eldritch || Hard || Crafting recipe || {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}, {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}} || {{Item|Void Crusher|icon=Void Crusher.png|size=24px}}, {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}, {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
 |-
-| {{anchor|Void Cutter}}[[Void Cutter]] || Eldritch || Hard || Crafting recipe || Void Ingot, Eldritch Mechanism || {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}, {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}, {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+| {{anchor|Void Cutter}}{{Item|Void Cutter|icon=Void Cutter.png|size=24px}} || Eldritch || Hard || Crafting recipe || {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}, {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}} || {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}, {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}, {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
 |-
-| {{anchor|Wand of Bone}}[[Wand of Bone]] || Forbidden || Hard || Dark infusion (75 vis) || Dark Infuser || —
+| {{anchor|Wand of Bone}}{{Item|Wand of Bone|icon=Wand of Bone.png|size=24px}} || Forbidden || Hard || Dark infusion (75 vis) || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || —
 |-
-| {{anchor|Shovel of Renewal}}[[Shovel of Renewal]] || Lost || Hard || Crafting recipe || — || —
+| {{anchor|Shovel of Renewal}}{{Item|Shovel of Renewal|icon=Shovel of Renewal.png|size=24px}} || Lost || Hard || Crafting recipe || — || —
 |-
-| {{anchor|Thaumium Reinforced Tank}}[[Thaumium Reinforced Tank]] || Tainted || Moderate || Infusion (75 vis) || — || {{Item|Vis Storage Tank|icon=Vis Storage Tank.png|size=24px}}
+| {{anchor|Thaumium Reinforced Tank}}{{Item|Thaumium Reinforced Tank|icon=Thaumium Reinforced Tank.png|size=24px}} || Tainted || Moderate || Infusion (75 vis) || — || {{Item|Vis Storage Tank|icon=Vis Storage Tank.png|size=24px}}
 |-
-| {{anchor|Mask of Cruelty}}[[Mask of Cruelty]] || Forbidden || Tricky || Crafting recipe || Totem of Dusk || —
+| {{anchor|Mask of Cruelty}}{{Item|Mask of Cruelty|icon=Mask of Cruelty.png|size=24px}} || Forbidden || Tricky || Crafting recipe || {{Item|Totem of Dusk|icon=Totem of Dusk.png|size=24px}} || —
 |-
-| {{anchor|Inert Carpet}}[[Inert Carpet]] || Lost || Tortuous || Crafting recipe || — || —
+| {{anchor|Inert Carpet}}{{Item|Inert Carpet|icon=Inert Carpet.png|size=24px}} || Lost || Tortuous || Crafting recipe || — || —
 |-
-| {{anchor|Hoe of the Mystic}}[[Hoe of the Mystic]] || Lost || Hard || Crafting recipe || — || —
+| {{anchor|Hoe of the Mystic}}{{Item|Hoe of the Mystic|icon=Hoe of the Mystic.png|size=24px}} || Lost || Hard || Crafting recipe || — || —
 |-
-| {{anchor|Bow of Bone}}[[Bow of Bone]] || Forbidden || Hard || Crafting recipe || Wand of Bone || —
+| {{anchor|Bow of Bone}}{{Item|Bow of Bone|icon=Bow of Bone.png|size=24px}} || Forbidden || Hard || Crafting recipe || {{Item|Wand of Bone|icon=Wand of Bone.png|size=24px}} || —
 |-
 | {{anchor|Vampiric}}Vampiric || Forbidden || Moderate || [[Vampiric]] enchantment || — || —
 |-
@@ -125,23 +125,23 @@ Every research entry in Thaumcraft 2.1.6d. Research is started from a [[Theory]]
 |-
 | {{anchor|Relic Hunter}}Relic Hunter || Lost || Moderate || [[Relic Hunter]] enchantment || — || —
 |-
-| {{anchor|Charm of Souls}}[[Charm of Souls]] || Forbidden || Tricky || Dark infusion (150 vis) || Dark Infuser || —
+| {{anchor|Charm of Souls}}{{Item|Charm of Souls|icon=Charm of Souls.png|size=24px}} || Forbidden || Tricky || Dark infusion (150 vis) || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || —
 |-
-| {{anchor|Brazier of Souls}}[[Brazier of Souls]] || Forbidden || Tricky || Crafting recipe || Dark Infuser || —
+| {{anchor|Brazier of Souls}}{{Item|Brazier of Souls|icon=Brazier of Souls.png|size=24px}} || Forbidden || Tricky || Crafting recipe || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || —
 |-
-| {{anchor|Elemental Crusher}}[[Elemental Crusher]] || Lost || Tortuous || Infusion (500 vis) || Void Crusher, Shovel of Renewal, Pickaxe of the Core || —
+| {{anchor|Elemental Crusher}}{{Item|Elemental Crusher|icon=Elemental Crusher.png|size=24px}} || Lost || Tortuous || Infusion (500 vis) || {{Item|Void Crusher|icon=Void Crusher.png|size=24px}}, {{Item|Shovel of Renewal|icon=Shovel of Renewal.png|size=24px}}, {{Item|Pickaxe of the Core|icon=Pickaxe of the Core.png|size=24px}} || —
 |-
-| {{anchor|Elemental Cutter}}[[Elemental Cutter]] || Lost || Tortuous || Infusion (500 vis) || Void Cutter, Sword of the Zephyr, Axe of the Stream || —
+| {{anchor|Elemental Cutter}}{{Item|Elemental Cutter|icon=Elemental Cutter.png|size=24px}} || Lost || Tortuous || Infusion (500 vis) || {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}, {{Item|Sword of the Zephyr|icon=Sword of the Zephyr.png|size=24px}}, {{Item|Axe of the Stream|icon=Axe of the Stream.png|size=24px}} || —
 |-
-| {{anchor|Collected Wisdom}}[[Collected Wisdom]] || Lost || Tricky || Infusion (100 vis) || — || {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}
+| {{anchor|Collected Wisdom}}{{Item|Collected Wisdom|icon=Collected Wisdom.png|size=24px}} || Lost || Tricky || Infusion (100 vis) || — || {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}
 |-
-| {{anchor|Occultic Enchanter}}[[Occultic Enchanter]] || Forbidden || Tricky || Infusion (200 vis) || Brain-in-a-Jar, Thaumic Enchanter || {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}
+| {{anchor|Occultic Enchanter}}{{Item|Occultic Enchanter|icon=Occultic Enchanter.png|size=24px}} || Forbidden || Tricky || Infusion (200 vis) || {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}, {{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}} || {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}
 |-
 | {{anchor|Potency}}Potency || Lost || Hard || [[Potency]] enchantment || — || —
 |-
-| {{anchor|Everfull Urn}}[[Everfull Urn]] || Lost || Moderate || Infusion (25 vis) || — || —
+| {{anchor|Everfull Urn}}{{Item|Everfull Urn|icon=Everfull Urn.png|size=24px}} || Lost || Moderate || Infusion (25 vis) || — || —
 |-
-| {{anchor|Dawnstone}}[[Dawnstone]] || Lost || Moderate || Infusion (10 vis) || — || —
+| {{anchor|Dawnstone}}{{Item|Dawnstone|icon=Dawnstone.png|size=24px}} || Lost || Moderate || Infusion (10 vis) || — || —
 |}
 
 == Research items ==
@@ -160,69 +160,69 @@ Any other item that can be melted in a [[Crucible]] has a research value of the 
 |-
 | {{Item|Ancient Weapon|icon=Ancient Weapon.png|size=24px}} || 20 || Lost || —
 |-
-| {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}} || from vis value || Lost || Thaumic Crystalizer, Crystalline Bell
+| {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}} || from vis value || Lost || {{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}}, {{Item|Crystalline Bell|icon=Crystalline Bell.png|size=24px}}
 |-
-| {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}} || from vis value || Lost || Arcane Focus: Air, Arcane Focus: Water, Arcane Focus: Earth, Arcane Focus: Fire
+| {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}} || from vis value || Lost || {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}}, {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}}, {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}}, {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}}
 |-
-| {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}} || 6 || Lost || Arcane Focus: Water, Arcane Focus: Earth, Arcane Focus: Fire
+| {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}} || 6 || Lost || {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}}, {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}}, {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}}
 |-
-| {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}} || 6 || Lost || Arcane Focus: Air, Arcane Focus: Water, Arcane Focus: Fire
+| {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}} || 6 || Lost || {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}}, {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}}, {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}}
 |-
-| {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}} || 6 || Lost || Arcane Focus: Air, Arcane Focus: Water, Arcane Focus: Earth
+| {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}} || 6 || Lost || {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}}, {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}}, {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}}
 |-
-| {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}} || 6 || Lost || Arcane Focus: Air, Arcane Focus: Earth, Arcane Focus: Fire
+| {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}} || 6 || Lost || {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}}, {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}}, {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}}
 |-
-| {{Item|Arcane Seal|icon=Arcane Seal.png|size=24px}} || from vis value || Lost || Void Bracelet
+| {{Item|Arcane Seal|icon=Arcane Seal.png|size=24px}} || from vis value || Lost || {{Item|Void Bracelet|icon=Void Bracelet.png|size=24px}}
 |-
-| {{Item|Arcane Tinkering Tool|icon=Arcane Tinkering Tool.png|size=24px}} || 6 || Lost || Thaumic Restorer, Thaumic Duplicator, Crystalline Bell
+| {{Item|Arcane Tinkering Tool|icon=Arcane Tinkering Tool.png|size=24px}} || 6 || Lost || {{Item|Thaumic Restorer|icon=Thaumic Restorer.png|size=24px}}, {{Item|Thaumic Duplicator|icon=Thaumic Duplicator.png|size=24px}}, {{Item|Crystalline Bell|icon=Crystalline Bell.png|size=24px}}
 |-
-| {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}} || from vis value || Forbidden || Crucible of Souls, Charm of the Dead
+| {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}} || from vis value || Forbidden || {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}}, {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}}
 |-
-| {{Item|mcw:Book|Book|icon=MC Book.png|size=24px}} || 5 || Lost || Thaumic Enchanter
+| {{Item|mcw:Book|Book|icon=MC Book.png|size=24px}} || 5 || Lost || {{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}}
 |-
-| {{Item|mcw:Bookshelf|Bookshelf|icon=MC Bookshelf.png|size=24px}} || 8 || Lost || Thaumic Enchanter
+| {{Item|mcw:Bookshelf|Bookshelf|icon=MC Bookshelf.png|size=24px}} || 8 || Lost || {{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}}
 |-
-| {{Item|Boots of Striding|icon=Boots of Striding.png|size=24px}} || 10 || Lost || Seven League Boots, Boots of the Meteor
+| {{Item|Boots of Striding|icon=Boots of Striding.png|size=24px}} || 10 || Lost || {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}}, {{Item|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}}
 |-
-| {{Item|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}} || 13 || Lost || Seven League Boots
+| {{Item|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}} || 13 || Lost || {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}}
 |-
-| {{Item|Cinderpearl Pod|icon=Cinderpearl Pod.png|size=24px}} || from vis value || Lost || Charm of Cleansing
+| {{Item|Cinderpearl Pod|icon=Cinderpearl Pod.png|size=24px}} || from vis value || Lost || {{Item|Charm of Cleansing|icon=Charm of Cleansing.png|size=24px}}
 |-
 | {{Item|Congealed Taint|icon=Congealed Taint.png|size=24px}} || from vis value || Tainted || —
 |-
 | {{Item|Cracked Wisp Shell|icon=Cracked Wisp Shell.png|size=24px}} || 10 || Forbidden || —
 |-
-| {{Item|Crucible|icon=Crucible.png|size=24px}} || 7 || Lost || Crucible of Eyes
+| {{Item|Crucible|icon=Crucible.png|size=24px}} || 7 || Lost || {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}}
 |-
-| {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}} || 12 || Lost || Thaumium Crucible
+| {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}} || 12 || Lost || {{Item|Thaumium Crucible|icon=Thaumium Crucible.png|size=24px}}
 |-
-| {{Item|Darkened Crystal Eye|icon=Darkened Crystal Eye.png|size=24px}} || 20 || Forbidden || Crucible of Souls, Charm of the Dead
+| {{Item|Darkened Crystal Eye|icon=Darkened Crystal Eye.png|size=24px}} || 20 || Forbidden || {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}}, {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}}
 |-
-| {{Item|Depleted Crystal|icon=Depleted Crystal.png|size=24px}} || from vis value || Lost || Thaumic Crystalizer, Crystalline Bell
+| {{Item|Depleted Crystal|icon=Depleted Crystal.png|size=24px}} || from vis value || Lost || {{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}}, {{Item|Crystalline Bell|icon=Crystalline Bell.png|size=24px}}
 |-
 | {{Item|Distorted Skull|icon=Distorted Skull.png|size=24px}} || 10 || Forbidden || —
 |-
-| {{Item|Disturbing Mirror|icon=Disturbing Mirror.png|size=24px}} || 20 || Eldritch || Void Bracelet
+| {{Item|Disturbing Mirror|icon=Disturbing Mirror.png|size=24px}} || 20 || Eldritch || {{Item|Void Bracelet|icon=Void Bracelet.png|size=24px}}
 |-
 | {{Item|mcw:Dragon Egg|Dragon Egg|icon=MC Dragon Egg.png|size=24px}} || 100 || Eldritch || —
 |-
-| {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}} || from vis value || Lost || Thaumic Crystalizer, Crystalline Bell
+| {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}} || from vis value || Lost || {{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}}, {{Item|Crystalline Bell|icon=Crystalline Bell.png|size=24px}}
 |-
-| {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}} || 10 || Eldritch || Void Cutter, Void Crusher, Inert Eldritch Keystone
+| {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}} || 10 || Eldritch || {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}, {{Item|Void Crusher|icon=Void Crusher.png|size=24px}}, {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}}
 |-
 | {{Item|Eldritch Repository|icon=Eldritch Repository.png|size=24px}} || 80 || Eldritch || —
 |-
-| {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} || from vis value || Lost || Traveling Trunk
+| {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} || from vis value || Lost || {{Item|Traveling Trunk|icon=Traveling Trunk.png|size=24px}}
 |-
 | {{Item|mcw:End Stone|End Stone|icon=MC End Stone.png|size=24px}} || from vis value || Eldritch || —
 |-
-| {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}} || from vis value || Eldritch || Charm of Life
+| {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}} || from vis value || Eldritch || {{Item|Charm of Life|icon=Charm of Life.png|size=24px}}
 |-
 | {{Item|Extract of Foulest Taint|icon=Extract of Foulest Taint.png|size=24px}} || from vis value || Tainted || —
 |-
-| {{Item|mcw:Eye of Ender|Eye of Ender|icon=MC Eye of Ender.png|size=24px}} || from vis value || Eldritch || Goggles of Revealing
+| {{Item|mcw:Eye of Ender|Eye of Ender|icon=MC Eye of Ender.png|size=24px}} || from vis value || Eldritch || {{Item|Goggles of Revealing|icon=Goggles of Revealing.png|size=24px}}
 |-
-| {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}} || from vis value || Lost || Thaumic Crystalizer, Crystalline Bell
+| {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}} || from vis value || Lost || {{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}}, {{Item|Crystalline Bell|icon=Crystalline Bell.png|size=24px}}
 |-
 | {{Item|Fragment of Eldritch Knowledge|icon=Fragment of Eldritch Knowledge.png|size=24px}} || 10 || Eldritch || —
 |-
@@ -232,15 +232,15 @@ Any other item that can be melted in a [[Crucible]] has a research value of the 
 |-
 | {{Item|Fragment of Tainted Knowledge|icon=Fragment of Tainted Knowledge.png|size=24px}} || 10 || Tainted || —
 |-
-| {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}} || from vis value || Forbidden || Crucible of Souls, Charm of the Dead
+| {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}} || from vis value || Forbidden || {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}}, {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}}
 |-
 | {{Item|Glowing Eldritch Device|icon=Glowing Eldritch Device.png|size=24px}} || 40 || Eldritch || —
 |-
 | {{Item|Glowing Taintweed|icon=Glowing Taintweed.png|size=24px}} || 2 || Tainted || —
 |-
-| {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}} || 25 || Eldritch || Eldritch Keystone: Tlhutlh
+| {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}} || 25 || Eldritch || {{Item|Eldritch Keystone: Tlhutlh|icon=Eldritch Keystone- Tlhutlh.png|size=24px}}
 |-
-| {{Item|Inhuman Skull|icon=Inhuman Skull.png|size=24px}} || 20 || Forbidden || Crucible of Souls, Charm of the Dead
+| {{Item|Inhuman Skull|icon=Inhuman Skull.png|size=24px}} || 20 || Forbidden || {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}}, {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}}
 |-
 | {{Item|Intact Taintspore Pod|icon=Intact Taintspore Pod.png|size=24px}} || 40 || Tainted || —
 |-
@@ -264,35 +264,35 @@ Any other item that can be melted in a [[Crucible]] has a research value of the 
 |-
 | {{Item|Quicksilver|icon=Quicksilver.png|size=24px}} || from vis value || random || —
 |-
-| {{Item|mcw:Raw Fish|Raw Fish|icon=MC Raw Fish.png|size=24px}} || from vis value || Lost || Charm of Vigor
+| {{Item|mcw:Raw Fish|Raw Fish|icon=MC Raw Fish.png|size=24px}} || from vis value || Lost || {{Item|Charm of Vigor|icon=Charm of Vigor.png|size=24px}}
 |-
-| {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}} || from vis value || Forbidden || Crucible of Souls, Charm of the Dead
+| {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}} || from vis value || Forbidden || {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}}, {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}}
 |-
-| {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}} || from vis value || Eldritch || Void Ingot, Darkness Generator
+| {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}} || from vis value || Eldritch || {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}, {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}}
 |-
-| {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}} || 12 || Lost || Boots of the Meteor
+| {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}} || 12 || Lost || {{Item|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}}
 |-
-| {{Item|Shard of strange metal|icon=Shard of strange metal.png|size=24px}} || 10 || Eldritch || Void Ingot
+| {{Item|Shard of strange metal|icon=Shard of strange metal.png|size=24px}} || 10 || Eldritch || {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}
 |-
-| {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}} || from vis value || Lost || Vis Purifier, Totem of Dawn
+| {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}} || from vis value || Lost || {{Item|Vis Purifier|icon=Vis Purifier.png|size=24px}}, {{Item|Totem of Dawn|icon=Totem of Dawn.png|size=24px}}
 |-
 | {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || 8 || random || —
 |-
-| {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}} || from vis value || Forbidden || Traveling Trunk, Crucible of Souls
+| {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}} || from vis value || Forbidden || {{Item|Traveling Trunk|icon=Traveling Trunk.png|size=24px}}, {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}}
 |-
-| {{Item|Stabilized Singularity|icon=Stabilized Singularity.png|size=24px}} || from vis value || Lost || Thaumic Generator
+| {{Item|Stabilized Singularity|icon=Stabilized Singularity.png|size=24px}} || from vis value || Lost || {{Item|Thaumic Generator|icon=Thaumic Generator.png|size=24px}}
 |-
 | {{Item|Taint Spores|icon=Taint Spores.png|size=24px}} || 10 || Tainted || —
 |-
 | {{Item|Tainted Branch|icon=Tainted Branch.png|size=24px}} || 20 || Tainted || —
 |-
-| {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}} || from vis value || Tainted || Thaumic Crystalizer, Crystalline Bell
+| {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}} || from vis value || Tainted || {{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}}, {{Item|Crystalline Bell|icon=Crystalline Bell.png|size=24px}}
 |-
 | {{Item|Tainted Fruit|icon=Tainted Fruit.png|size=24px}} || 20 || Tainted || —
 |-
 | {{Item|Tainted Leaves|icon=Tainted Leaves.png|size=24px}} || 2 || Tainted || —
 |-
-| {{Item|Tainted Log|icon=Tainted Log.png|size=24px}} || from vis value || Tainted || Vis Purifier, Totem of Dusk
+| {{Item|Tainted Log|icon=Tainted Log.png|size=24px}} || from vis value || Tainted || {{Item|Vis Purifier|icon=Vis Purifier.png|size=24px}}, {{Item|Totem of Dusk|icon=Totem of Dusk.png|size=24px}}
 |-
 | {{Item|Tainted Log|icon=Tainted Log.png|size=24px}} || 3 || Tainted || —
 |-
@@ -302,33 +302,33 @@ Any other item that can be melted in a [[Crucible]] has a research value of the 
 |-
 | {{Item|Tarnished Chalice|icon=Tarnished Chalice.png|size=24px}} || 10 || Lost || —
 |-
-| {{Item|Tome of Forbidden Knowledge|icon=Tome of Forbidden Knowledge.png|size=24px}} || 80 || Forbidden || Crucible of Souls, Charm of the Dead
+| {{Item|Tome of Forbidden Knowledge|icon=Tome of Forbidden Knowledge.png|size=24px}} || 80 || Forbidden || {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}}, {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}}
 |-
-| {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}} || from vis value || Lost || Thaumic Crystalizer, Thaumic Generator, Crystalline Bell
+| {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}} || from vis value || Lost || {{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}}, {{Item|Thaumic Generator|icon=Thaumic Generator.png|size=24px}}, {{Item|Crystalline Bell|icon=Crystalline Bell.png|size=24px}}
 |-
-| {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}} || from vis value || Lost || Thaumic Crystalizer, Crystalline Bell
+| {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}} || from vis value || Lost || {{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}}, {{Item|Crystalline Bell|icon=Crystalline Bell.png|size=24px}}
 |-
-| {{Item|Vis Filter|icon=Vis Filter.png|size=24px}} || 5 || Tainted || Vis Purifier
+| {{Item|Vis Filter|icon=Vis Filter.png|size=24px}} || 5 || Tainted || {{Item|Vis Purifier|icon=Vis Purifier.png|size=24px}}
 |-
-| {{Item|Vis Storage Tank|icon=Vis Storage Tank.png|size=24px}} || 4 || Tainted || Thaumium Reinforced Tank
+| {{Item|Vis Storage Tank|icon=Vis Storage Tank.png|size=24px}} || 4 || Tainted || {{Item|Thaumium Reinforced Tank|icon=Thaumium Reinforced Tank.png|size=24px}}
 |-
-| {{Item|Vis Valve|icon=Vis Valve.png|size=24px}} || 15 || Tainted || Advanced Vis Valve
+| {{Item|Vis Valve|icon=Vis Valve.png|size=24px}} || 15 || Tainted || {{Item|Advanced Vis Valve|icon=Advanced Vis Valve.png|size=24px}}
 |-
-| {{Item|Void Chest|icon=Void Chest.png|size=24px}} || 25 || Eldritch || Void Chest
+| {{Item|Void Chest|icon=Void Chest.png|size=24px}} || 25 || Eldritch || {{Item|Void Chest|icon=Void Chest.png|size=24px}}
 |-
-| {{Item|Void Crusher|icon=Void Crusher.png|size=24px}} || 15 || Eldritch || Void Crusher, Void Ingot, Eldritch Mechanism
+| {{Item|Void Crusher|icon=Void Crusher.png|size=24px}} || 15 || Eldritch || {{Item|Void Crusher|icon=Void Crusher.png|size=24px}}, {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}, {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
 |-
-| {{Item|Void Cutter|icon=Void Cutter.png|size=24px}} || 15 || Eldritch || Void Cutter, Void Ingot, Eldritch Mechanism
+| {{Item|Void Cutter|icon=Void Cutter.png|size=24px}} || 15 || Eldritch || {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}, {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}, {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
 |-
-| {{Item|Void Ingot|icon=Void Ingot.png|size=24px}} || from vis value || Eldritch || Void Cutter, Void Crusher, Void Ingot, Darkness Generator
+| {{Item|Void Ingot|icon=Void Ingot.png|size=24px}} || from vis value || Eldritch || {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}, {{Item|Void Crusher|icon=Void Crusher.png|size=24px}}, {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}, {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}}
 |-
-| {{Item|Void Interface|icon=Void Interface.png|size=24px}} || 25 || Eldritch || Void Interface
+| {{Item|Void Interface|icon=Void Interface.png|size=24px}} || 25 || Eldritch || {{Item|Void Interface|icon=Void Interface.png|size=24px}}
 |-
 | {{Item|Worn Statuette|icon=Worn Statuette.png|size=24px}} || 20 || Lost || —
 |-
 | {{Item|Writhing Taint Tendrils|icon=Writhing Taint Tendrils.png|size=24px}} || 80 || Tainted || —
 |-
-| {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}} || 20 || Forbidden || Brain-in-a-Jar, Occultic Enchanter, Collected Wisdom
+| {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}} || 20 || Forbidden || {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}, {{Item|Occultic Enchanter|icon=Occultic Enchanter.png|size=24px}}, {{Item|Collected Wisdom|icon=Collected Wisdom.png|size=24px}}
 |}
 
 [[Category:Research]] [[Category:Lists]]

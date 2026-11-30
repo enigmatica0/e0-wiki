@@ -1,72 +1,39 @@
-The '''Lost Artifact''' is a type of [[Artifact]] associated with ancient, lost civilizations. Research category 0.
-
 {{Infobox
 | image      = Ancient Pottery.png
-| type       = Item
-| id         = 2430
+| type       = Item (6 variants)
 | stack      = 64
-| rarity     = Common to Epic
 }}
-
-Lost Artifacts represent items from forgotten civilizations. Six variants exist with display names and research values from 10 (Common) to 80 (Epic). These artifacts can be used as booster items in the [[Quaesitum]] or placed as the primary research item to generate [[Theory]] and [[Knowledge Fragment]] items.
+'''Lost Artifacts''' are six items used for [[research]] in the Lost category (category 0). Each variant has a fixed research value: higher rarities are worth more.
 
 == Variants ==
-
 {| class="wikitable"
-! Metadata !! Name !! Rarity !! Research Value
+! Icon !! Metadata !! Name !! Rarity !! Research value !! Leads to research
 |-
-| 0 || Ancient Pottery || Common || 10
+| [[File:Ancient Pottery.png|32px|Ancient Pottery]] || 0 || {{anchor|Ancient Pottery}}'''Ancient Pottery''' || Common || 10 || —
 |-
-| 1 || Tarnished Chalice || Common || 10
+| [[File:Tarnished Chalice.png|32px|Tarnished Chalice]] || 1 || {{anchor|Tarnished Chalice}}'''Tarnished Chalice''' || Common || 10 || —
 |-
-| 2 || Worn Statuette || Uncommon || 20
+| [[File:Worn Statuette.png|32px|Worn Statuette]] || 2 || {{anchor|Worn Statuette}}'''Worn Statuette''' || Uncommon || 20 || —
 |-
-| 3 || Ancient Weapon || Uncommon || 20
+| [[File:Ancient Weapon.png|32px|Ancient Weapon]] || 3 || {{anchor|Ancient Weapon}}'''Ancient Weapon''' || Uncommon || 20 || —
 |-
-| 4 || Ancient Seal || Rare || 40
+| [[File:Ancient Seal.png|32px|Ancient Seal]] || 4 || {{anchor|Ancient Seal}}'''Ancient Seal''' || Rare || 40 || —
 |-
-| 5 || Ancient Stone Tablet || Exceptional (Epic) || 80
+| [[File:Ancient Stone Tablet.png|32px|Ancient Stone Tablet]] || 5 || {{anchor|Ancient Stone Tablet}}'''Ancient Stone Tablet''' || Epic || 80 || —
 |}
 
+"Leads to research" lists research entries the item can produce a [[Theory]] for directly when researched in the [[Quaesitum]] (1 in 33 chance per attempt; 12 in 33 for restricted research).
+
 == Obtaining ==
-
-Lost Artifacts are found as drops from tainted mobs:
-
-* Thaumcraft Slimes of size 3 or larger (11% drop chance; metadata 0–5 random)
-
-They may also be generated as research byproducts from the [[Quaesitum]] (see [[Quaesitum#Researching an item|Quaesitum]]).
+* [[Thaumic Slime]]s of size 3 or more: 1 in 9 chance on death, variant 0–4 at random (never the Ancient Stone Tablet).
+* World generation chest loot, variants 0–5 (see [[Artifact#World generation chest loot]]).
+* [[Relic Hunter]]: variants 0–1 from level I, 2–3 from level II, 4 from level III.
 
 == Usage ==
-
-Lost Artifacts are used in the [[Quaesitum]] as either primary research items or booster items (see [[Quaesitum#Researching an item|Quaesitum]] for detailed formulas).
-
-=== Primary Research Item ===
-
-Place a Lost Artifact in the main slot of a [[Quaesitum]]:
-
-* Each cycle generates [[Theory]] and [[Knowledge Fragment]] items as byproducts.
-* The artifact is not consumed; it can be reused indefinitely.
-* Success rate is based on the artifact's research value (10–80).
-* Booster items in matching category (Lost research category 0) contribute their full value; non-matching contribute half value (minimum 1).
-
-=== Booster Items ===
-
-Place a Lost Artifact in Slots 1 or 2 of a [[Quaesitum]]:
-
-* If the main item is category 0 (Lost), the artifact contributes its full research value to the chance pool.
-* If the main item is a different category, the artifact contributes half its research value (minimum 1).
-* Rarer artifacts reduce the item loss chance: Uncommon −5%, Rare −10%, Epic −15%.
-* Artifacts may be consumed based on the loss roll.
-
-== Notes ==
-
-* Lost Artifacts stack up to 64 per inventory stack.
-* In multiplayer, each player tracks their own artifact collection independently.
+Artifacts are researched in the [[Quaesitum]], either in the main slot or in one of the two secondary slots. In the main slot, an artifact's research value sets how many [[Knowledge Fragment|Fragments of Lost Knowledge]] it yields per cycle. In a secondary slot, it adds its full value to the success chance when its category matches the item being researched, and half its value otherwise. Each cycle can consume the artifacts used; rarer artifacts are less likely to be consumed. The exact formulas are on the [[Quaesitum]] page.
 
 == See also ==
+* [[Artifact]] – all artifact types and world generation chest loot
+* [[List of research]]
 
-* [[Artifact]]
-* [[Quaesitum]]
-
-[[Category:Items]]
-[[Category:Research]]
+[[Category:Items]] [[Category:Research]]

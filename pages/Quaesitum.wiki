@@ -55,7 +55,7 @@ A cycle takes 130 ticks (6.5 s). For a theory, it takes 130 + 30 × (difficulty 
 |-
 | Bookshelf || −2 ticks || +1 || —
 |-
-| Brain-in-a-Jar || −4 ticks || +2 || −1%
+| [[File:Brain-in-a-Jar.png|32px|link=|Brain-in-a-Jar]] Brain-in-a-Jar || −4 ticks || +2 || −1%
 |}
 
 The success bonus is a percentage multiplier, applied differently per mode (below).

@@ -11,7 +11,7 @@ The '''Arcane Focus: Air''' is a specialized [[Arcane Focus]] optimized for spee
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Arcane Focus: Air|Arcane Focus: Air]].
-Made in the [[Thaumic Infuser]] from {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, costing 10 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, costing 10 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

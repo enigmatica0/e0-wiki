@@ -12,7 +12,7 @@ The '''Occultic Enchanter''' is an advanced enchanting machine that generates an
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Occultic Enchanter|Occultic Enchanter]].
-Made in the [[Thaumic Infuser]] from {{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}}, {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}, costing 200 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}}, {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}, costing 200 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

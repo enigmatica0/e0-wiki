@@ -14,6 +14,24 @@ Aqueous Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Aqueous Vis Ore|icon=Aqueous Vis Ore.png|size=24px}} (crafting)
+* {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}} (infusion, research Arcane Focus: Water)
+* {{Item|Axe of the Stream|icon=Axe of the Stream.png|size=24px}} (crafting, research Axe of the Stream)
+* {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}} (infusion)
+* {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} (infusion)
+* {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} (infusion)
+* {{Item|Everfull Urn|icon=Everfull Urn.png|size=24px}} (infusion, research Everfull Urn)
+* {{Item|Extract of Coolest Water|icon=Extract of Coolest Water.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Water|icon=Runic Essence- Water.png|size=24px}} (infusion)
+* {{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}} (crafting, research Thaumic Crystalizer)
+* {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}} (infusion)
+* {{Item|Thaumometer|icon=Thaumometer.png|size=24px}} (infusion)
+* {{Item|Vis Pump|icon=Vis Pump.png|size=24px}} (crafting)
+* {{Item|Wand of Water|icon=Wand of Water.png|size=24px}} (infusion)
+<!-- generated:uses end -->
+
 Aqueous Crystals are consumed in the [[Crucible]] for 25 vis each.
 
 == See also ==

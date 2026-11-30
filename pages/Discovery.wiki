@@ -10,6 +10,21 @@ The '''Discovery''' is a one-time-use item that unlocks a research project recip
 
 A '''Discovery''' represents a completed research project. When right-clicked, it unlocks the associated recipe in the crafting system, adds the research to the player's research list, opens the [[Thaumonomicon]], and is consumed.
 
+<!-- generated:variants begin -->
+== Variants ==
+{| class="wikitable"
+! Icon !! Name
+|-
+| [[File:Discovery (Eldritch).png|32px|link=Discovery (Eldritch)|Discovery (Eldritch)]] || [[Discovery (Eldritch)]]
+|-
+| [[File:Discovery (Forbidden).png|32px|link=Discovery (Forbidden)|Discovery (Forbidden)]] || [[Discovery (Forbidden)]]
+|-
+| [[File:Discovery (Lost).png|32px|link=Discovery (Lost)|Discovery (Lost)]] || [[Discovery (Lost)]]
+|-
+| [[File:Discovery (Tainted).png|32px|link=Discovery (Tainted)|Discovery (Tainted)]] || [[Discovery (Tainted)]]
+|}
+<!-- generated:variants end -->
+
 == Obtaining ==
 
 Discoveries are obtained from the [[Quaesitum]] by:
@@ -18,6 +33,11 @@ Discoveries are obtained from the [[Quaesitum]] by:
 * Researching an [[Artifact]] or [[Knowledge Fragment]]. Discovery generation is rare and depends on artifact type and booster items. Restricted research projects (marked in List of research) only appear as Discoveries, not as random Theories.
 
 == Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Thaumonomicon|icon=Thaumonomicon.png|size=24px}} (crafting)
+<!-- generated:uses end -->
 
 Right-click a Discovery item:
 

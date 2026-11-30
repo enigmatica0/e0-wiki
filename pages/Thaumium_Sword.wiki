@@ -22,6 +22,11 @@ The '''Thaumium Sword''' is a weapon made from [[Thaumium Ingot]]. It is as effe
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Sword of the Zephyr|icon=Sword of the Zephyr.png|size=24px}} (crafting, research Sword of the Zephyr)
+<!-- generated:uses end -->
+
 The Thaumium Sword is used as a melee weapon. It has 400 uses before breaking and deals 4 attack damage (6 total with vanilla bonus).
 
 == Material properties ==

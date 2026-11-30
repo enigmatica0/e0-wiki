@@ -11,12 +11,27 @@ The '''Void Ingot''' is a rare alchemical material from the Void. It is used in 
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Void Ingot|Void Ingot]].
-Made in the [[Dark Infuser]] from {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}, {{Item|Quicksilver|icon=Quicksilver.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 25 [[vis]].
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}, {{Item|Quicksilver|icon=Quicksilver.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 25 [[vis]].
 <!-- generated:recipes end -->
 
 Void Ingots are created through advanced alchemical processes or found in the Void dimension.
 
 == Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Brazier of Souls|icon=Brazier of Souls.png|size=24px}} (crafting, research Brazier of Souls)
+* {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}} (crafting, research Darkness Generator)
+* {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}} (crafting, research Eldritch Mechanism)
+* {{Item|Void Chest|icon=Void Chest.png|size=24px}} (crafting, research Void Chest)
+* {{Item|Void Crusher|icon=Void Crusher.png|size=24px}} (crafting, research Void Crusher)
+* {{Item|Void Cutter|icon=Void Cutter.png|size=24px}} (crafting, research Void Cutter)
+* {{Item|Void Interface|icon=Void Interface.png|size=24px}} (crafting, research Void Interface)
+* {{Item|Void Metal Boots|icon=Void Metal Boots.png|size=24px}} (crafting, research Void Ingot)
+* {{Item|Void Metal Chestplate|icon=Void Metal Chestplate.png|size=24px}} (crafting, research Void Ingot)
+* {{Item|Void Metal Helm|icon=Void Metal Helm.png|size=24px}} (crafting, research Void Ingot)
+* {{Item|Void Metal Leggings|icon=Void Metal Leggings.png|size=24px}} (crafting, research Void Ingot)
+<!-- generated:uses end -->
 
 Void Ingots are used as components in recipes for advanced tools and machines.
 

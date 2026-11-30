@@ -1,5 +1,24 @@
 The '''Runic Essence''' is a family of items used to configure the effects of [[Seal|seals]]. There are six types, each corresponding to a different school of magic.
 
+<!-- generated:variants begin -->
+== Variants ==
+{| class="wikitable"
+! Icon !! Name !! Metadata
+|-
+| [[File:Runic Essence- Magic.png|32px|link=Runic Essence: Magic|Runic Essence: Magic]] || [[Runic Essence: Magic]] || 0
+|-
+| [[File:Runic Essence- Air.png|32px|link=Runic Essence: Air|Runic Essence: Air]] || [[Runic Essence: Air]] || 1
+|-
+| [[File:Runic Essence- Water.png|32px|link=Runic Essence: Water|Runic Essence: Water]] || [[Runic Essence: Water]] || 2
+|-
+| [[File:Runic Essence- Earth.png|32px|link=Runic Essence: Earth|Runic Essence: Earth]] || [[Runic Essence: Earth]] || 3
+|-
+| [[File:Runic Essence- Fire.png|32px|link=Runic Essence: Fire|Runic Essence: Fire]] || [[Runic Essence: Fire]] || 4
+|-
+| [[File:Runic Essence- Dark.png|32px|link=Runic Essence: Dark|Runic Essence: Dark]] || [[Runic Essence: Dark]] || 5
+|}
+<!-- generated:variants end -->
+
 == Overview ==
 
 Runic essences are placed into [[Seal|seals]] to determine what magical effect the seal will perform. Each type represents a different aspect of magic and determines the seal's primary behavior. The secondary and tertiary rune slots further customize the effect using additional essences or by leaving them empty.
@@ -59,37 +78,37 @@ Specialization: Dark seals operate on the chunk level (256×256 blocks horizonta
 <!-- generated:recipes Runic Essence: Air begin -->
 === Runic Essence: Air ===
 ==== Infusion ====
-Made in the [[Thaumic Infuser]] from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
 <!-- generated:recipes Runic Essence: Air end -->
 
 <!-- generated:recipes Runic Essence: Dark begin -->
 === Runic Essence: Dark ===
 ==== Infusion ====
-Made in the [[Thaumic Infuser]] from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
 <!-- generated:recipes Runic Essence: Dark end -->
 
 <!-- generated:recipes Runic Essence: Earth begin -->
 === Runic Essence: Earth ===
 ==== Infusion ====
-Made in the [[Thaumic Infuser]] from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
 <!-- generated:recipes Runic Essence: Earth end -->
 
 <!-- generated:recipes Runic Essence: Fire begin -->
 === Runic Essence: Fire ===
 ==== Infusion ====
-Made in the [[Thaumic Infuser]] from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
 <!-- generated:recipes Runic Essence: Fire end -->
 
 <!-- generated:recipes Runic Essence: Magic begin -->
 === Runic Essence: Magic ===
 ==== Infusion ====
-Made in the [[Thaumic Infuser]] from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
 <!-- generated:recipes Runic Essence: Magic end -->
 
 <!-- generated:recipes Runic Essence: Water begin -->
 === Runic Essence: Water ===
 ==== Infusion ====
-Made in the [[Thaumic Infuser]] from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
 <!-- generated:recipes Runic Essence: Water end -->
 
 Runic essences are created in a [[Thaumic Infuser]] with 15 vis cost each. Each essence type requires a different crystal and a gold nugget.
@@ -97,6 +116,39 @@ Runic essences are created in a [[Thaumic Infuser]] with 15 vis cost each. Each 
 == Stackability ==
 
 Runic essences stack up to 16 per slot.
+
+== Usage ==
+<!-- generated:uses Runic Essence: Air begin -->
+==== Runic Essence: Air ====
+* {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} (crafting)
+* {{Item|Void Bracelet|icon=Void Bracelet.png|size=24px}} (infusion, research Void Bracelet)
+<!-- generated:uses Runic Essence: Air end -->
+
+<!-- generated:uses Runic Essence: Dark begin -->
+==== Runic Essence: Dark ====
+* {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} (crafting)
+<!-- generated:uses Runic Essence: Dark end -->
+
+<!-- generated:uses Runic Essence: Earth begin -->
+==== Runic Essence: Earth ====
+* {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} (crafting)
+<!-- generated:uses Runic Essence: Earth end -->
+
+<!-- generated:uses Runic Essence: Fire begin -->
+==== Runic Essence: Fire ====
+* {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} (crafting)
+<!-- generated:uses Runic Essence: Fire end -->
+
+<!-- generated:uses Runic Essence: Magic begin -->
+==== Runic Essence: Magic ====
+* {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} (crafting)
+* {{Item|Void Bracelet|icon=Void Bracelet.png|size=24px}} (infusion, research Void Bracelet)
+<!-- generated:uses Runic Essence: Magic end -->
+
+<!-- generated:uses Runic Essence: Water begin -->
+==== Runic Essence: Water ====
+* {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} (crafting)
+<!-- generated:uses Runic Essence: Water end -->
 
 == Notes ==
 

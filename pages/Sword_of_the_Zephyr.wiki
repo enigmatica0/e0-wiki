@@ -24,6 +24,11 @@ Requires the research [[List of research#Sword of the Zephyr|Sword of the Zephyr
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Elemental Cutter|icon=Elemental Cutter.png|size=24px}} (infusion, research Elemental Cutter)
+<!-- generated:uses end -->
+
 When striking an entity, all entities within 2 blocks receive 4 lightning damage. Right-clicking on an entity knocks it backward with force equal to distance ÷ 8. Right-clicking in air launches the player upward and forward with a 1.5 second cooldown (0.5 upward motion plus 3 times horizontal motion in the facing direction) and resets fall distance.
 
 While held, the sword reduces fall damage to 75% (multiplies by 0.75) and reduces falling speed (motionY multiplied by 0.9). Special ability uses cost 1 durability.

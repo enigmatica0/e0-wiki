@@ -10,7 +10,7 @@ The '''Wand of Water''' is a wand that fires a continuous spray of water while h
 == Obtaining ==
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, costing 75 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, costing 75 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

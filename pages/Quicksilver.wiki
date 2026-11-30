@@ -14,6 +14,12 @@ Quicksilver is obtained by dissolving [[Cinnabar Ore]] in a [[Crucible]] for 17 
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Quicksilver Core|icon=Quicksilver Core.png|size=24px}} (infusion, research Quicksilver Core)
+* {{Item|Void Ingot|icon=Void Ingot.png|size=24px}} (dark infusion, research Void Ingot)
+<!-- generated:uses end -->
+
 Quicksilver is consumed in the [[Crucible]] for 17 vis per unit. It serves as a component in various transmutation and infusion recipes.
 
 == See also ==

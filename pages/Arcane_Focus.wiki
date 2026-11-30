@@ -32,6 +32,14 @@ There are five focus types:
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}} (infusion, research Arcane Focus: Air)
+* {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}} (infusion, research Arcane Focus: Earth)
+* {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}} (infusion, research Arcane Focus: Fire)
+* {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}} (infusion, research Arcane Focus: Water)
+<!-- generated:uses end -->
+
 Place a focus in the top inventory slot of the [[Arcane Bore]]. The bore will mine according to the focus's characteristics. Each block mined damages the focus by 1 durability.
 
 The generic [[Arcane Focus]] has 2500 durability. Typed foci have 2000 durability.

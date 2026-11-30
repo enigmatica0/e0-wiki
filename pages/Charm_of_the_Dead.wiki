@@ -11,7 +11,7 @@ The '''Charm of the Dead''' is a charm that confuses nearby undead mobs when car
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Charm of the Dead|Charm of the Dead]].
-Made in the [[Dark Infuser]] from {{Item|Distorted Skull|icon=Distorted Skull.png|size=24px}}, {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}, costing 150 [[vis]].
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Distorted Skull|icon=Distorted Skull.png|size=24px}}, {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}, costing 150 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

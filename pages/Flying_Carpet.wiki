@@ -15,7 +15,7 @@ The '''Flying Carpet''' is an epic-rarity ridable entity for transportation. It 
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Inert Carpet|Inert Carpet]].
-Made in the [[Thaumic Infuser]] from {{Item|Inert Carpet|icon=Inert Carpet.png|size=24px}}, {{Item|Extract of Lightest Air|icon=Extract of Lightest Air.png|size=24px}}, costing 300 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Inert Carpet|icon=Inert Carpet.png|size=24px}}, {{Item|Extract of Lightest Air|icon=Extract of Lightest Air.png|size=24px}}, costing 300 [[vis]].
 <!-- generated:recipes end -->
 
 Right-click with the item to place the carpet (cannot be placed if durability >= 600).

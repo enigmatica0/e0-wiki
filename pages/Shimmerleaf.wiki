@@ -30,6 +30,17 @@ Shimmerleaf plants display white wisp particle effects around them, creating a s
 
 The block texture shows a stylized plant with a blue-white coloration matching [[Vis]] aura.
 
+== Usage ==
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Extract of Coolest Water|icon=Extract of Coolest Water.png|size=24px}} (infusion)
+* {{Item|Extract of Deepest Earth|icon=Extract of Deepest Earth.png|size=24px}} (infusion)
+* {{Item|Extract of Foulest Taint|icon=Extract of Foulest Taint.png|size=24px}} (infusion)
+* {{Item|Extract of Lightest Air|icon=Extract of Lightest Air.png|size=24px}} (infusion)
+* {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}} (infusion)
+* {{Item|Extract of Warmest Fire|icon=Extract of Warmest Fire.png|size=24px}} (infusion)
+<!-- generated:uses end -->
+
 == Notes ==
 
 Shimmerleaf is primarily decorative and cosmetic. It has no special crafting uses but generates freely in the world, making it abundant in high-aura areas.

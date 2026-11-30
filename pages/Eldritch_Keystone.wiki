@@ -16,7 +16,7 @@ The '''Eldritch Keystone''' is a rare item used to unlock [[Void Lock]] structur
 === Eldritch Keystone: Tlhutlh ===
 ==== Infusion ====
 Requires the research [[List of research#Eldritch Keystone: Tlhutlh|Eldritch Keystone: Tlhutlh]].
-Made in the [[Thaumic Infuser]] from {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}, costing 5 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}, costing 5 [[vis]].
 <!-- generated:recipes Eldritch Keystone: Tlhutlh end -->
 
 Stackable to 16.

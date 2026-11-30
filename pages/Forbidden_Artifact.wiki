@@ -1,78 +1,45 @@
-The '''Forbidden Artifact''' is a type of [[Artifact]] associated with dark magic and forbidden knowledge. Research category 1.
-
 {{Infobox
 | image      = Cracked Wisp Shell.png
-| type       = Item
-| id         = 2431
+| type       = Item (6 variants)
 | stack      = 64
-| rarity     = Common to Epic
 }}
-
-Forbidden Artifacts represent items associated with dark, forbidden magic. Six variants exist with display names and research values from 10 (Common) to 80 (Epic). These artifacts can be used as booster items in the [[Quaesitum]] or placed as the primary research item to generate [[Theory]] and [[Knowledge Fragment]] items.
+'''Forbidden Artifacts''' are six items used for [[research]] in the Forbidden category (category 1). Each variant has a fixed research value: higher rarities are worth more.
 
 == Variants ==
-
 {| class="wikitable"
-! Metadata !! Name !! Rarity !! Research Value
+! Icon !! Metadata !! Name !! Rarity !! Research value !! Leads to research
 |-
-| 0 || Cracked Wisp Shell || Common || 10
+| [[File:Cracked Wisp Shell.png|32px|Cracked Wisp Shell]] || 0 || {{anchor|Cracked Wisp Shell}}'''Cracked Wisp Shell''' || Common || 10 || —
 |-
-| 1 || Distorted Skull || Common || 10
+| [[File:Distorted Skull.png|32px|Distorted Skull]] || 1 || {{anchor|Distorted Skull}}'''Distorted Skull''' || Common || 10 || —
 |-
-| 2 || Inhuman Skull || Uncommon || 20
+| [[File:Inhuman Skull.png|32px|Inhuman Skull]] || 2 || {{anchor|Inhuman Skull}}'''Inhuman Skull''' || Uncommon || 20 || [[Crucible of Souls]], [[Charm of the Dead]]
 |-
-| 3 || Darkened Crystal Eye || Uncommon || 20
+| [[File:Darkened Crystal Eye.png|32px|Darkened Crystal Eye]] || 3 || {{anchor|Darkened Crystal Eye}}'''Darkened Crystal Eye''' || Uncommon || 20 || [[Crucible of Souls]], [[Charm of the Dead]]
 |-
-| 4 || Knotted Spite || Rare || 40
+| [[File:Knotted Spite.png|32px|Knotted Spite]] || 4 || {{anchor|Knotted Spite}}'''Knotted Spite''' || Rare || 40 || —
 |-
-| 5 || Tome of Forbidden Knowledge || Exceptional (Epic) || 80
+| [[File:Tome of Forbidden Knowledge.png|32px|Tome of Forbidden Knowledge]] || 5 || {{anchor|Tome of Forbidden Knowledge}}'''Tome of Forbidden Knowledge''' || Epic || 80 || [[Crucible of Souls]], [[Charm of the Dead]]
 |}
 
+"Leads to research" lists research entries the item can produce a [[Theory]] for directly when researched in the [[Quaesitum]] (1 in 33 chance per attempt; 12 in 33 for restricted research).
+
 == Obtaining ==
-
-Forbidden Artifacts are found as drops from corrupted mobs:
-
-* Wisps (44% drop chance; metadata 0: Cracked Wisp Shell)
-* Brainy Zombies (33% drop chance; metadata 1: Distorted Skull)
-
-Some Forbidden Artifact variants have specific research requirements to be used in the [[Quaesitum]] (metadata 2–3 require Dark Infuser research).
-
-They may also be generated as research byproducts from the [[Quaesitum]] (see [[Quaesitum#Researching an item|Quaesitum]]).
+* [[Wisp]]s: Cracked Wisp Shell, when a wisp does not drop crystals (4 in 9 chance on death).
+* [[Brainy Zombie]]s: Distorted Skull, 2 in 9 chance on death (if it does not drop a [[Zombie Brain]]).
+* World generation chest loot, variants 0–5 (see [[Artifact#World generation chest loot]]).
+* [[Relic Hunter]]: variants 0–1 from level I, 2–3 from level II, 4 from level III.
 
 == Usage ==
+<!-- generated:uses Distorted Skull begin -->
+==== Distorted Skull ====
+* {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}} (dark infusion, research Charm of the Dead)
+<!-- generated:uses Distorted Skull end -->
 
-Forbidden Artifacts are used in the [[Quaesitum]] as either primary research items or booster items (see [[Quaesitum#Researching an item|Quaesitum]] for detailed formulas).
-
-=== Primary Research Item ===
-
-Place a Forbidden Artifact in the main slot of a [[Quaesitum]]:
-
-* Each cycle generates [[Theory]] and [[Knowledge Fragment]] items as byproducts.
-* The artifact is not consumed; it can be reused indefinitely.
-* Success rate is based on the artifact's research value (10–80).
-* Booster items in matching category (Forbidden research category 1) contribute their full value; non-matching contribute half value (minimum 1).
-
-=== Booster Items ===
-
-Place a Forbidden Artifact in Slots 1 or 2 of a [[Quaesitum]]:
-
-* If the main item is category 1 (Forbidden), the artifact contributes its full research value to the chance pool.
-* If the main item is a different category, the artifact contributes half its research value (minimum 1).
-* Rarer artifacts reduce the item loss chance: Uncommon −5%, Rare −10%, Epic −15%.
-* Artifacts may be consumed based on the loss roll.
-
-== Notes ==
-
-* Forbidden Artifacts stack up to 64 per inventory stack.
-* In multiplayer, each player tracks their own artifact collection independently.
+Artifacts are researched in the [[Quaesitum]], either in the main slot or in one of the two secondary slots. In the main slot, an artifact's research value sets how many [[Knowledge Fragment|Fragments of Forbidden Knowledge]] it yields per cycle. In a secondary slot, it adds its full value to the success chance when its category matches the item being researched, and half its value otherwise. Each cycle can consume the artifacts used; rarer artifacts are less likely to be consumed. The exact formulas are on the [[Quaesitum]] page.
 
 == See also ==
+* [[Artifact]] – all artifact types and world generation chest loot
+* [[List of research]]
 
-* [[Artifact]]
-* [[Lost Artifact]]
-* [[Tainted Artifact]]
-* [[Eldritch Artifact]]
-* [[Quaesitum]]
-
-[[Category:Items]]
-[[Category:Research]]
+[[Category:Items]] [[Category:Research]]

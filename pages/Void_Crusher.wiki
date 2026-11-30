@@ -29,6 +29,11 @@ Requires the research [[List of research#Void Crusher|Void Crusher]].
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Elemental Crusher|icon=Elemental Crusher.png|size=24px}} (infusion, research Elemental Crusher)
+<!-- generated:uses end -->
+
 The crusher mines [[mcw:Obsidian|obsidian]] 40 times faster than normal and [[Taint|tainted]] blocks 10 times faster than normal. It has harvest level 3, allowing it to mine diamond, gold, iron, lapis, and redstone ores. When striking an entity, the crusher applies knockback power 4. The crusher takes 1 durability per entity hit.
 
 == Mechanics ==

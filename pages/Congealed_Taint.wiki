@@ -14,6 +14,11 @@ Congealed Taint is obtained by dissolving tainted materials in a [[Crucible]] fo
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Concentrated Taint|icon=Concentrated Taint.png|size=24px}} (dark infusion, research Concentrated Taint)
+<!-- generated:uses end -->
+
 Congealed Taint is consumed in the [[Crucible]] for 16 vis per unit. It is used as a component in recipes involving taint, corruption, and void.
 
 == See also ==

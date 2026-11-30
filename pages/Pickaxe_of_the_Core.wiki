@@ -23,6 +23,11 @@ Requires the research [[List of research#Pickaxe of the Core|Pickaxe of the Core
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Elemental Crusher|icon=Elemental Crusher.png|size=24px}} (infusion, research Elemental Crusher)
+<!-- generated:uses end -->
+
 When breaking ores, the pickaxe automatically smelts them and drops the smelted result instead of the raw ore, costing 1 durability per ore. When striking an entity, the target is set on fire for 3 seconds (60 ticks).
 
 The pickaxe has 400 maximum durability, mining efficiency of 8.0 (1.0 above normal), and costs 0.7 vis per durability point to repair.

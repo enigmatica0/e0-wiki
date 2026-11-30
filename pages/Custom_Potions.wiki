@@ -7,6 +7,19 @@
 
 '''Custom Potions''' are throwable splash potions that affect [[Vis]], [[Taint]], and the environment when they impact.
 
+<!-- generated:variants begin -->
+== Variants ==
+{| class="wikitable"
+! Icon !! Name !! Metadata
+|-
+| [[File:Concentrated Vis.png|32px|link=Concentrated Vis|Concentrated Vis]] || [[Concentrated Vis]] || 0
+|-
+| [[File:Concentrated Taint.png|32px|link=Concentrated Taint|Concentrated Taint]] || [[Concentrated Taint]] || 1
+|-
+| [[File:Potion of Purity.png|32px|link=Potion of Purity|Potion of Purity]] || [[Potion of Purity]] || 2
+|}
+<!-- generated:variants end -->
+
 == Obtaining ==
 <!-- generated:recipes begin -->
 === Concentrated Taint ===
@@ -19,21 +32,21 @@ Made in the [[Dark Infuser]] from [[mcw:Glass Bottle|Glass Bottle]], [[Congealed
 === Concentrated Vis ===
 ==== Infusion ====
 Requires the research [[List of research#Concentrated Vis|Concentrated Vis]].
-Made in the [[Thaumic Infuser]] from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, costing 140 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, costing 140 [[vis]].
 <!-- generated:recipes Concentrated Vis end -->
 
 <!-- generated:recipes Potion of Purity begin -->
 === Potion of Purity ===
 ==== Infusion ====
 Requires the research [[List of research#Potion of Purity|Potion of Purity]].
-Made in the [[Thaumic Infuser]] from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Silverwood Leaves|icon=Silverwood Leaves.png|size=24px}}, costing 25 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Silverwood Leaves|icon=Silverwood Leaves.png|size=24px}}, costing 25 [[vis]].
 <!-- generated:recipes Potion of Purity end -->
 
 <!-- generated:recipes Concentrated Taint begin -->
 === Concentrated Taint ===
 ==== Infusion ====
 Requires the research [[List of research#Concentrated Taint|Concentrated Taint]].
-Made in the [[Dark Infuser]] from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Congealed Taint|icon=Congealed Taint.png|size=24px}}, costing 10 [[vis]].
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Congealed Taint|icon=Congealed Taint.png|size=24px}}, costing 10 [[vis]].
 <!-- generated:recipes Concentrated Taint end -->
 
 == Usage ==

@@ -14,6 +14,13 @@ Seeds of Darkness are obtained by dissolving tainted materials in a [[Crucible]]
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}} (crafting, research Darkness Generator)
+* {{Item|Eldritch Stone|icon=Eldritch Stone.png|size=24px}} (crafting, research Eldritch Stone)
+* {{Item|Void Ingot|icon=Void Ingot.png|size=24px}} (dark infusion, research Void Ingot)
+<!-- generated:uses end -->
+
 Seeds of Darkness are consumed in the [[Crucible]] for 16 vis per unit. They are used as components in recipes involving shadow and decay.
 
 == See also ==

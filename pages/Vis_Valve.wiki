@@ -22,6 +22,11 @@ The '''Vis Valve''' is a [[Vis]] transport block with a simple on/off gate contr
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Advanced Vis Valve|icon=Advanced Vis Valve.png|size=24px}} (crafting, research Advanced Vis Valve)
+<!-- generated:uses end -->
+
 The Vis Valve stores up to 4 units of vis and permits or blocks vis flow based on redstone power. It toggles between open and closed on power state changes.
 
 === Redstone Control ===

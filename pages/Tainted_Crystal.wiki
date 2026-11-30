@@ -14,6 +14,21 @@ Tainted Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Advanced Vis Valve|icon=Advanced Vis Valve.png|size=24px}} (crafting, research Advanced Vis Valve)
+* {{Item|Bow of Bone|icon=Bow of Bone.png|size=24px}} (crafting, research Bow of Bone)
+* {{Item|Concentrated Evil|icon=Concentrated Evil.png|size=24px}} (dark infusion, research Concentrated Evil)
+* {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} (crafting, research Dark Infuser)
+* {{Item|Extract of Foulest Taint|icon=Extract of Foulest Taint.png|size=24px}} (infusion)
+* {{Item|Mask of Cruelty|icon=Mask of Cruelty.png|size=24px}} (crafting, research Mask of Cruelty)
+* {{Item|Runic Essence: Dark|icon=Runic Essence- Dark.png|size=24px}} (infusion)
+* {{Item|Taint Detector|icon=Taint Detector.png|size=24px}} (infusion)
+* {{Item|Tainted Vis Ore|icon=Tainted Vis Ore.png|size=24px}} (crafting)
+* {{Item|Totem of Dusk|icon=Totem of Dusk.png|size=24px}} (dark infusion, research Totem of Dusk)
+* {{Item|Wand of Bone|icon=Wand of Bone.png|size=24px}} (dark infusion, research Wand of Bone)
+<!-- generated:uses end -->
+
 Tainted Crystals are consumed in the [[Crucible]] for 9 vis each. They are used as components in recipes involving taint and corruption.
 
 == See also ==

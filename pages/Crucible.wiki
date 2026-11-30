@@ -22,6 +22,12 @@ The '''Crucible (Tier 1)''' is a machine that dissolves items into [[Vis]] for u
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}} (infusion, research Crucible of Eyes)
+* {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}} (dark infusion, research Crucible of Souls)
+<!-- generated:uses end -->
+
 Items dropped into the crucible are processed into vis every 5 ticks. Each item yields both pure and tainted vis; conversion efficiency (0.5 or 50%) determines the split.
 
 === Processing ===

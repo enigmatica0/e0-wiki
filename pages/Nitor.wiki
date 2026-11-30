@@ -11,13 +11,25 @@ The '''Nitor''' is an alchemical component made from fire essence. It is used in
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from {{Item|mcw:Glowstone Dust|Glowstone Dust|icon=MC Glowstone Dust.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, costing 10 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glowstone Dust|Glowstone Dust|icon=MC Glowstone Dust.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, costing 10 [[vis]].
 <!-- generated:recipes end -->
 
 === Crucible ===
 Nitor is obtained by dissolving pure flame essence in a [[Crucible]] for 30 vis each.
 
 == Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Arcane Singularity|icon=Arcane Singularity.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Air|icon=Runic Essence- Air.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Dark|icon=Runic Essence- Dark.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Earth|icon=Runic Essence- Earth.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Fire|icon=Runic Essence- Fire.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Magic|icon=Runic Essence- Magic.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Water|icon=Runic Essence- Water.png|size=24px}} (infusion)
+* {{Item|Totem of Dawn|icon=Totem of Dawn.png|size=24px}} (infusion, research Totem of Dawn)
+<!-- generated:uses end -->
 
 Nitor is consumed in the [[Crucible]] for 30 vis per unit.
 

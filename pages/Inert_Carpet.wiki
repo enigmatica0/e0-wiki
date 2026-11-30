@@ -33,6 +33,11 @@ The Inert Carpet is dropped when a [[Flying Carpet]] entity reaches maximum endu
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Flying Carpet|icon=Flying Carpet.png|size=24px}} (infusion, research Inert Carpet)
+<!-- generated:uses end -->
+
 The Inert Carpet cannot fly and has no functionality. It serves as a crafting component or can be repaired back into a [[Flying Carpet]] through [[Infusion]] crafting.
 
 == Notes ==

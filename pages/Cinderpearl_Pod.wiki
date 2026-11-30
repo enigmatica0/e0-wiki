@@ -14,6 +14,12 @@ Cinderpearl Pods are obtained by dissolving cinderpearl materials in a [[Crucibl
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|mcw:Blaze Powder|Blaze Powder|icon=MC Blaze Powder.png|size=24px}} (crafting)
+* {{Item|Charm of Cleansing|icon=Charm of Cleansing.png|size=24px}} (infusion, research Charm of Cleansing)
+<!-- generated:uses end -->
+
 Cinderpearl Pods are consumed in the [[Crucible]] for 9 vis per unit. They are used as components in recipes involving fire and heat.
 
 == See also ==

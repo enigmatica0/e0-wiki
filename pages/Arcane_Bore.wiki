@@ -57,15 +57,15 @@ The [[Arcane Focus]] in slot 0 determines mining behavior:
 {| class="wikitable"
 ! Focus Type !! Range !! Area !! Delay (ticks) !! Special
 |-
-| [[Arcane Focus|Generic]] || 40 || 2×2 || 4 || —
+| [[File:Arcane Focus.png|32px|link=Arcane Focus|Arcane Focus]] [[Arcane Focus|Generic]] || 40 || 2×2 || 4 || —
 |-
-| [[Arcane Focus: Air]] || 40 || 3×3 || 2 || —
+| [[File:Arcane Focus- Air.png|32px|link=Arcane Focus: Air|Arcane Focus: Air]] [[Arcane Focus: Air]] || 40 || 3×3 || 2 || —
 |-
-| [[Arcane Focus: Water]] || 80 || 3×3 || 4 || —
+| [[File:Arcane Focus- Water.png|32px|link=Arcane Focus: Water|Arcane Focus: Water]] [[Arcane Focus: Water]] || 80 || 3×3 || 4 || —
 |-
-| [[Arcane Focus: Earth]] || 40 || 5×5 || 4 || —
+| [[File:Arcane Focus- Earth.png|32px|link=Arcane Focus: Earth|Arcane Focus: Earth]] [[Arcane Focus: Earth]] || 40 || 5×5 || 4 || —
 |-
-| [[Arcane Focus: Fire]] || 40 || 3×3 || 4 || Consumes items
+| [[File:Arcane Focus- Fire.png|32px|link=Arcane Focus: Fire|Arcane Focus: Fire]] [[Arcane Focus: Fire]] || 40 || 3×3 || 4 || Consumes items
 |}
 
 === Mining Mechanics ===

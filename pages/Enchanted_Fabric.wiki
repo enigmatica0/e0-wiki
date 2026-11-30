@@ -10,20 +10,26 @@ The '''Enchanted Fabric''' is a magically-treated cloth material used in alchemi
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
 
-Made in the [[Thaumic Infuser]] from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
 
-Made in the [[Thaumic Infuser]] from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
 
-Made in the [[Thaumic Infuser]] from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
 
-Made in the [[Thaumic Infuser]] from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), costing 25 [[vis]].
 <!-- generated:recipes end -->
 
 Enchanted Fabric is created by infusing cloth with magical essence or by extracting it from magical sources.
 
 == Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Inert Carpet|icon=Inert Carpet.png|size=24px}} (crafting, research Inert Carpet)
+* {{Item|Portable Hole|icon=Portable Hole.png|size=24px}} (infusion)
+<!-- generated:uses end -->
 
 Enchanted Fabric is consumed in the [[Crucible]] for a small amount of vis. It is used as a component in various crafting recipes.
 

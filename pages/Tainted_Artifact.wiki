@@ -1,77 +1,43 @@
-The '''Tainted Artifact''' is a type of [[Artifact]] associated with the [[Taint]] and corruption. Research category 2.
-
 {{Infobox
-| image      = Intact Taintspore Pod.png
-| type       = Item
-| id         = 2432
+| image      = Taint Spores.png
+| type       = Item (6 variants)
 | stack      = 64
-| rarity     = Common to Epic
 }}
-
-Tainted Artifacts represent items corrupted by the Taint. Six variants exist with display names and research values from 10 (Common) to 80 (Epic). These artifacts are obtained from tainted mobs and blocks, or as research byproducts from the [[Quaesitum]]. They can be used as booster items or as the primary research item to generate [[Theory]] and [[Knowledge Fragment]] items.
+'''Tainted Artifacts''' are six items used for [[research]] in the Tainted category (category 2). Each variant has a fixed research value: higher rarities are worth more.
 
 == Variants ==
-
 {| class="wikitable"
-! Metadata !! Name !! Rarity !! Research Value
+! Icon !! Metadata !! Name !! Rarity !! Research value !! Leads to research
 |-
-| 0 || Taint Spores || Common || 10
+| [[File:Taint Spores.png|32px|Taint Spores]] || 0 || {{anchor|Taint Spores}}'''Taint Spores''' || Common || 10 || —
 |-
-| 1 || Tainted Organ || Common || 10
+| [[File:Tainted Organ.png|32px|Tainted Organ]] || 1 || {{anchor|Tainted Organ}}'''Tainted Organ''' || Common || 10 || —
 |-
-| 2 || Tainted Fruit || Uncommon || 20
+| [[File:Tainted Fruit.png|32px|Tainted Fruit]] || 2 || {{anchor|Tainted Fruit}}'''Tainted Fruit''' || Uncommon || 20 || —
 |-
-| 3 || Tainted Branch || Uncommon || 20
+| [[File:Tainted Branch.png|32px|Tainted Branch]] || 3 || {{anchor|Tainted Branch}}'''Tainted Branch''' || Uncommon || 20 || —
 |-
-| 4 || Intact Taintspore Pod || Rare || 40
+| [[File:Intact Taintspore Pod.png|32px|Intact Taintspore Pod]] || 4 || {{anchor|Intact Taintspore Pod}}'''Intact Taintspore Pod''' || Rare || 40 || —
 |-
-| 5 || Writhing Taint Tendrils || Exceptional (Epic) || 80
+| [[File:Writhing Taint Tendrils.png|32px|Writhing Taint Tendrils]] || 5 || {{anchor|Writhing Taint Tendrils}}'''Writhing Taint Tendrils''' || Epic || 80 || —
 |}
 
+"Leads to research" lists research entries the item can produce a [[Theory]] for directly when researched in the [[Quaesitum]] (1 in 33 chance per attempt; 12 in 33 for restricted research).
+
 == Obtaining ==
-
-Tainted Artifacts are obtained from tainted mobs and blocks:
-
-* [[Tainted Tree]] (50% drop chance per attempt, 2–3 attempts; Metadata 3: Tainted Branch)
-* Tainted Grubs (10% drop chance; Metadata 2: Tainted Fruit)
-* [[Taint|Tainted Plants]] when broken (10% drop chance; Metadata 0: Taint Spores)
-* Taint blocks with metadata 10 (variable drop chance based on fortune level; Metadata 4: Intact Taintspore Pod)
-
-They may also be generated as research byproducts from the [[Quaesitum]] (see [[Quaesitum#Researching an item|Quaesitum]]).
+* [[Tainted Chicken]], [[Tainted Cow]], [[Tainted Pig]], [[Tainted Sheep]], [[Tainted Creeper]] and [[Tainted Villager]]: Taint Spores (1 in 3), otherwise Tainted Organ (2 in 9), otherwise Writhing Taint Tendrils (1 in 50, about 0.9% overall).
+* [[Taintweed]] and [[Glowing Taintweed]]: Taint Spores, 1 in 10 chance when broken.
+* [[Grub]]s: Tainted Fruit, 1 in 10 chance on death.
+* [[Tainted Leaves]]: Tainted Fruit or Tainted Branch (equal chance), 1 in 100 when broken or when they decay.
+* [[Tainted Tree]]s: Tainted Branch, (2 + looting level) rolls at 50% each on death.
+* Taintspore pods on [[Tainted Ground]]: Intact Taintspore Pod, 1 in 15 chance when broken (higher with Fortune).
+* [[Relic Hunter]]: variants 0–1 from level II, 2–3 from level III.
 
 == Usage ==
-
-=== Primary Research Item ===
-
-Place a Tainted Artifact in the main slot of a [[Quaesitum]]:
-
-* Each cycle generates [[Theory]] and [[Knowledge Fragment]] items as byproducts.
-* The artifact is not consumed; it can be reused indefinitely.
-* Success rate is based on the artifact's research value (10–80).
-* Booster items in matching category (Tainted research category 2) contribute their full value; non-matching contribute half value (minimum 1).
-
-=== Booster Items ===
-
-Place a Tainted Artifact in Slots 1 or 2 of a [[Quaesitum]]:
-
-* If the main item is category 2 (Tainted), the artifact contributes its full research value to the chance pool.
-* If the main item is a different category, the artifact contributes half its research value (minimum 1).
-* Rarer artifacts reduce the item loss chance: Uncommon −5%, Rare −10%, Epic −15%.
-* Artifacts may be consumed based on the loss roll.
-
-== Notes ==
-
-* Tainted Artifacts stack up to 64 per inventory stack.
-* In multiplayer, each player tracks their own artifact collection independently.
+Artifacts are researched in the [[Quaesitum]], either in the main slot or in one of the two secondary slots. In the main slot, an artifact's research value sets how many [[Knowledge Fragment|Fragments of Tainted Knowledge]] it yields per cycle. In a secondary slot, it adds its full value to the success chance when its category matches the item being researched, and half its value otherwise. Each cycle can consume the artifacts used; rarer artifacts are less likely to be consumed. The exact formulas are on the [[Quaesitum]] page.
 
 == See also ==
+* [[Artifact]] – all artifact types and world generation chest loot
+* [[List of research]]
 
-* [[Artifact]]
-* [[Lost Artifact]]
-* [[Forbidden Artifact]]
-* [[Eldritch Artifact]]
-* [[Taint]]
-* [[Quaesitum]]
-
-[[Category:Items]]
-[[Category:Research]]
+[[Category:Items]] [[Category:Research]]

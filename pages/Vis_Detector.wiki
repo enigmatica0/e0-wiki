@@ -7,25 +7,54 @@
 
 The '''Vis Detector''' is a tool that measures [[Vis]] levels in [[Thaumcraft]] machines and storage blocks.
 
+<!-- generated:variants begin -->
+== Variants ==
+{| class="wikitable"
+! Icon !! Name !! Metadata
+|-
+| [[File:Vis Detector.png|32px|link=|Vis Detector]] || '''Vis Detector''' || 0
+|-
+| [[File:Taint Detector.png|32px|link=Taint Detector|Taint Detector]] || [[Taint Detector]] || 1
+|-
+| [[File:Thaumometer.png|32px|link=Thaumometer|Thaumometer]] || [[Thaumometer]] || 2
+|}
+<!-- generated:variants end -->
+
 == Obtaining ==
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Compass|Compass|icon=MC Compass.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, costing 50 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Compass|Compass|icon=MC Compass.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, costing 50 [[vis]].
 <!-- generated:recipes end -->
 
 <!-- generated:recipes Taint Detector begin -->
 === Taint Detector ===
 ==== Infusion ====
-Made in the [[Thaumic Infuser]] from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Compass|Compass|icon=MC Compass.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, costing 50 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Compass|Compass|icon=MC Compass.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, costing 50 [[vis]].
 <!-- generated:recipes Taint Detector end -->
 
 <!-- generated:recipes Thaumometer begin -->
 === Thaumometer ===
 ==== Infusion ====
-Made in the [[Thaumic Infuser]] from {{Item|Vis Detector|icon=Vis Detector.png|size=24px}}, {{Item|Taint Detector|icon=Taint Detector.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, costing 50 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Detector|icon=Vis Detector.png|size=24px}}, {{Item|Taint Detector|icon=Taint Detector.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, costing 50 [[vis]].
 <!-- generated:recipes Thaumometer end -->
 
 == Usage ==
+
+<!-- generated:uses Taint Detector begin -->
+==== Taint Detector ====
+* {{Item|Thaumometer|icon=Thaumometer.png|size=24px}} (infusion)
+<!-- generated:uses Taint Detector end -->
+
+<!-- generated:uses Thaumometer begin -->
+==== Thaumometer ====
+* {{Item|Goggles of Revealing|icon=Goggles of Revealing.png|size=24px}} (crafting, research Goggles of Revealing)
+<!-- generated:uses Thaumometer end -->
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} (crafting)
+* {{Item|Thaumometer|icon=Thaumometer.png|size=24px}} (infusion)
+<!-- generated:uses end -->
 
 The Vis Detector has three variants, each showing different information when right-clicked on a [[Thaumcraft]] block or machine:
 

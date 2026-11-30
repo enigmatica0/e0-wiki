@@ -27,5 +27,6 @@ rm -rf "$tmp"
 for t in $("$PY" -c 'import json;print(" ".join(json.load(open("files/textures.json"))))'); do
   cp "$TC_ZIP_DIR/thaumcraft/resources/$t" "files/TC2 $t"
 done
-rm -f files/blockmodels.json files/textures.json files/icons.json
+mv files/icons.json tools/data/icons.json
+rm -f files/blockmodels.json files/textures.json
 "$PY" tools/add_images.py

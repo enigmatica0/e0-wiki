@@ -26,6 +26,14 @@ Silverwood Logs drop themselves when broken by hand or with an axe.
 * Flammability: 75
 * Fire spread speed: 2
 
+== Usage ==
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} (infusion)
+* {{Item|Totem of Dawn|icon=Totem of Dawn.png|size=24px}} (infusion, research Totem of Dawn)
+* {{Item|Vis Purifier|icon=Vis Purifier.png|size=24px}} (crafting, research Vis Purifier)
+<!-- generated:uses end -->
+
 == Mechanics ==
 On each random block tick, a Silverwood Log improves the [[aura]] of its chunk: if the chunk has any flux (bad vibes), it removes 1; otherwise it adds 1 good vibe, which helps the aura regenerate [[vis]].
 

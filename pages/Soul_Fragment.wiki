@@ -11,13 +11,22 @@ The '''Soul Fragment''' is an alchemical component extracted from entities and u
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Dark Infuser]] from {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, costing 60 [[vis]].
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, costing 60 [[vis]].
 <!-- generated:recipes end -->
 
 === Crucible ===
 Soul Fragments are obtained by dissolving essence of sentient matter in a [[Crucible]] for 16 vis each.
 
 == Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}} (dark infusion, research Brain-in-a-Jar)
+* {{Item|Brazier of Souls|icon=Brazier of Souls.png|size=24px}} (crafting, research Brazier of Souls)
+* {{Item|Charm of Souls|icon=Charm of Souls.png|size=24px}} (dark infusion, research Charm of Souls)
+* {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}} (dark infusion, research Crucible of Souls)
+* {{Item|Traveling Trunk|icon=Traveling Trunk.png|size=24px}} (crafting, research Traveling Trunk)
+<!-- generated:uses end -->
 
 Soul Fragments are consumed in the [[Crucible]] for 16 vis per unit. They are used as components in recipes involving soul essence and sentient magic.
 

@@ -11,7 +11,7 @@ The '''Arcane Furnace''' is a large smelting machine that processes multiple ite
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Furnace|Furnace|icon=MC Furnace.png|size=24px}}, {{Item|mcw:Block of Iron|Block of Iron|icon=MC Block of Iron.png|size=24px}}, costing 20 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Furnace|Furnace|icon=MC Furnace.png|size=24px}}, {{Item|mcw:Block of Iron|Block of Iron|icon=MC Block of Iron.png|size=24px}}, costing 20 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

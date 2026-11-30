@@ -28,6 +28,15 @@ The '''Vis Conduit''' is a basic transport block for [[Vis]] and [[Taint]]. It c
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}} (infusion, research Thaumic Enchanter)
+* {{Item|Vis Condenser|icon=Vis Condenser.png|size=24px}} (crafting)
+* {{Item|Vis Filter|icon=Vis Filter.png|size=24px}} (crafting)
+* {{Item|Vis Pump|icon=Vis Pump.png|size=24px}} (crafting)
+* {{Item|Vis Valve|icon=Vis Valve.png|size=24px}} (crafting)
+<!-- generated:uses end -->
+
 The Vis Conduit stores up to 4 units of vis (pure or tainted, combined) and transmits vis between adjacent [[Vis#Vis Transfer|IConnection]] blocks. It connects on all six sides without restriction.
 
 The conduit automatically equalizes vis with connected sources and other conduits based on suction values. When the conduit has suction greater than zero, it draws vis from adjacent blocks each tick.

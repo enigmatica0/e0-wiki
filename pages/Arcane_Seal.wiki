@@ -8,7 +8,7 @@ Seals are made in an [[Infuser]]. Each seal has three rune slots that can be fil
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, costing 25 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, costing 25 [[vis]].
 <!-- generated:recipes end -->
 
 === Infuser ===
@@ -44,6 +44,12 @@ A seal has three rune slots. Each slot can hold one [[Runic Essence]] or remain 
 * Slot 2 (Tertiary): Further modifies or specifies the effect details
 
 For a complete list of all rune combinations and their effects, see [[List of seal combinations]].
+
+== Usage ==
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Void Bracelet|icon=Void Bracelet.png|size=24px}} (infusion, research Void Bracelet)
+<!-- generated:uses end -->
 
 == Mechanics ==
 

@@ -13,10 +13,15 @@ The '''Crucible (Tier 2)''' is an improved crucible that dissolves [[:Category:I
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Crucible of Eyes|Crucible of Eyes]].
-Made in the [[Thaumic Infuser]] from {{Item|Crucible|icon=Crucible.png|size=24px}}, {{Item|mcw:Spider Eye|Spider Eye|icon=MC Spider Eye.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, costing 25 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Crucible|icon=Crucible.png|size=24px}}, {{Item|mcw:Spider Eye|Spider Eye|icon=MC Spider Eye.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, costing 25 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Thaumium Crucible|icon=Thaumium Crucible.png|size=24px}} (infusion, research Thaumium Crucible)
+<!-- generated:uses end -->
 
 Items dropped into the crucible are processed into vis every 5 ticks. Each item yields both pure and tainted vis; conversion efficiency (0.6 or 60%) determines the split.
 

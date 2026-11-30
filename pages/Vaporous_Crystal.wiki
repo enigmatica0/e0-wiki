@@ -14,6 +14,26 @@ Vaporous Crystals are grown in a [[Vis Crystalizer]] when placed in its inventor
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Animated Piston|icon=Animated Piston.png|size=24px}} (infusion)
+* {{Item|Arcane Bellows|icon=Arcane Bellows.png|size=24px}} (crafting)
+* {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}} (infusion, research Arcane Focus: Air)
+* {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}} (infusion)
+* {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} (infusion)
+* {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} (infusion)
+* {{Item|Extract of Lightest Air|icon=Extract of Lightest Air.png|size=24px}} (infusion)
+* {{Item|Quicksilver Core|icon=Quicksilver Core.png|size=24px}} (infusion, research Quicksilver Core)
+* {{Item|Runic Essence: Air|icon=Runic Essence- Air.png|size=24px}} (infusion)
+* {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}} (infusion, research Seven League Boots)
+* {{Item|Sword of the Zephyr|icon=Sword of the Zephyr.png|size=24px}} (crafting, research Sword of the Zephyr)
+* {{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}} (crafting, research Thaumic Crystalizer)
+* {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}} (infusion)
+* {{Item|Thaumometer|icon=Thaumometer.png|size=24px}} (infusion)
+* {{Item|Vaporous Vis Ore|icon=Vaporous Vis Ore.png|size=24px}} (crafting)
+* {{Item|Wand of Lightning|icon=Wand of Lightning.png|size=24px}} (infusion)
+<!-- generated:uses end -->
+
 Vaporous Crystals are consumed in the [[Crucible]] for 25 vis each. They are used as components in recipes requiring air aspect.
 
 == See also ==

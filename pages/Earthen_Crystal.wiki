@@ -14,6 +14,24 @@ Earthen Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}} (infusion, research Arcane Focus: Earth)
+* {{Item|Boots of Striding|icon=Boots of Striding.png|size=24px}} (infusion)
+* {{Item|Earthen Vis Ore|icon=Earthen Vis Ore.png|size=24px}} (crafting)
+* {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}} (infusion)
+* {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} (infusion)
+* {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} (infusion)
+* {{Item|Extract of Deepest Earth|icon=Extract of Deepest Earth.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Earth|icon=Runic Essence- Earth.png|size=24px}} (infusion)
+* {{Item|Shovel of Renewal|icon=Shovel of Renewal.png|size=24px}} (crafting, research Shovel of Renewal)
+* {{Item|Stabilized Singularity|icon=Stabilized Singularity.png|size=24px}} (infusion, research Stabilized Singularity)
+* {{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}} (crafting, research Thaumic Crystalizer)
+* {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}} (infusion)
+* {{Item|Thaumometer|icon=Thaumometer.png|size=24px}} (infusion)
+* {{Item|Wand of Equal Trade|icon=Wand of Equal Trade.png|size=24px}} (infusion)
+<!-- generated:uses end -->
+
 Earthen Crystals are consumed in the [[Crucible]] for 25 vis each. They are used as components in earth-related recipes.
 
 == See also ==

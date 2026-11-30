@@ -23,6 +23,11 @@ Requires the research [[List of research#Shovel of Renewal|Shovel of Renewal]].
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Elemental Crusher|icon=Elemental Crusher.png|size=24px}} (infusion, research Elemental Crusher)
+<!-- generated:uses end -->
+
 When right-clicked on saplings, they instantly grow into trees. Right-clicking on crops instantly matures them. Right-clicking on mushrooms, pumpkin stems, or melon stems accelerates their growth. Right-clicking on grass spreads grass to nearby blocks.
 
 When mining tainted blocks, the shovel mines 20 times faster than normal. The shovel has 400 maximum durability and costs 0.6 vis per durability point to repair.

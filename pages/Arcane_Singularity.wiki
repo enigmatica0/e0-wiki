@@ -15,12 +15,19 @@ The '''Arcane Singularity''' is a throwable item that creates a temporary destru
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the [[Thaumic Infuser]] from {{Item|Alumentum|icon=Alumentum.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 10 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Alumentum|icon=Alumentum.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 10 [[vis]].
 <!-- generated:recipes end -->
 
 Stackable up to 64. Has enchanted glow effect.
 
 == Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Portable Hole|icon=Portable Hole.png|size=24px}} (infusion)
+* {{Item|Stabilized Singularity|icon=Stabilized Singularity.png|size=24px}} (infusion, research Stabilized Singularity)
+* {{Item|Wand of Reversal|icon=Wand of Reversal.png|size=24px}} (infusion, research Wand of Reversal)
+<!-- generated:uses end -->
 
 Right-click to throw. The singularity travels through the air for 60 ticks (3 seconds), bouncing with a 0.25 bounce factor. It then explodes and enters a suction phase for 170 ticks (8.5 seconds), despawning after 230 ticks total (11.5 seconds).
 

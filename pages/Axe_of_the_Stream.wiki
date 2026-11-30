@@ -23,6 +23,11 @@ Requires the research [[List of research#Axe of the Stream|Axe of the Stream]].
 
 == Usage ==
 
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Elemental Cutter|icon=Elemental Cutter.png|size=24px}} (infusion, research Elemental Cutter)
+<!-- generated:uses end -->
+
 When breaking a log, the axe automatically fells all connected logs of the same type, costing 1 durability per 3 logs. Right-clicking pulls all items within 8 blocks toward the player, with motion capped at 0.35 blocks per second on each axis. The right-click ability costs 1 durability per use.
 
 The axe has 400 maximum durability and costs 0.7 vis per durability point to repair.

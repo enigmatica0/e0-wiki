@@ -28,6 +28,12 @@ Silverwood Leaves drop themselves when broken with shears. They have a 1 in 30 c
 * Fire spread speed: 3
 * Shearable: Yes
 
+== Usage ==
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Potion of Purity|icon=Potion of Purity.png|size=24px}} (infusion, research Potion of Purity)
+<!-- generated:uses end -->
+
 == Mechanics ==
 
 Silverwood Leaves emit level 10 light and produce sparkle particles with a 1 in 8 chance each random tick, creating a magical shimmer effect.

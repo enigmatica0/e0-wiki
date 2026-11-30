@@ -1,39 +1,30 @@
-The '''Eldritch Artifact''' is a type of [[Artifact]] associated with void magic and alien objects. Research category 3.
-
 {{Infobox
-| image      = Disturbing Mirror.png
-| type       = Item
-| id         = 2433
+| image      = Shard of strange metal.png
+| type       = Item (6 variants)
 | stack      = 64
-| rarity     = Common to Epic
 }}
-
-Eldritch Artifacts represent strange devices and objects of alien or extradimensional origin. Six variants exist with display names and research values from 10 (Common) to 80 (Epic). These artifacts can be used as booster items in the [[Quaesitum]] or placed as the primary research item to generate [[Theory]] and [[Knowledge Fragment]] items.
+'''Eldritch Artifacts''' are six items used for [[research]] in the Eldritch category (category 3). Each variant has a fixed research value: higher rarities are worth more.
 
 == Variants ==
-
 {| class="wikitable"
-! Metadata !! Name !! Rarity !! Research Value
+! Icon !! Metadata !! Name !! Rarity !! Research value !! Leads to research
 |-
-| 0 || Shard of strange metal || Common || 10
+| [[File:Shard of strange metal.png|32px|Shard of strange metal]] || 0 || {{anchor|Shard of strange metal}}'''Shard of strange metal''' || Common || 10 || [[File:Void Ingot.png|32px|link=Void Ingot|Void Ingot]] [[Void Ingot]]
 |-
-| 1 || Eldritch Mechanism || Common || 10
+| [[File:Eldritch Mechanism.png|32px|Eldritch Mechanism]] || 1 || {{anchor|Eldritch Mechanism}}'''Eldritch Mechanism''' || Common || 10 || [[Void Cutter]], [[Void Crusher]], [[Inert Eldritch Keystone]]
 |-
-| 2 || Opalescent Eye || Uncommon || 20
+| [[File:Opalescent Eye.png|32px|Opalescent Eye]] || 2 || {{anchor|Opalescent Eye}}'''Opalescent Eye''' || Uncommon || 20 || —
 |-
-| 3 || Disturbing Mirror || Uncommon || 20
+| [[File:Disturbing Mirror.png|32px|Disturbing Mirror]] || 3 || {{anchor|Disturbing Mirror}}'''Disturbing Mirror''' || Uncommon || 20 || [[File:Void Bracelet.png|32px|link=Void Bracelet|Void Bracelet]] [[Void Bracelet]]
 |-
-| 4 || Glowing Eldritch Device || Rare || 40
+| [[File:Glowing Eldritch Device.png|32px|Glowing Eldritch Device]] || 4 || {{anchor|Glowing Eldritch Device}}'''Glowing Eldritch Device''' || Rare || 40 || —
 |-
-| 5 || Eldritch Repository || Exceptional (Epic) || 80
+| [[File:Eldritch Repository.png|32px|Eldritch Repository]] || 5 || {{anchor|Eldritch Repository}}'''Eldritch Repository''' || Epic || 80 || —
 |}
 
+"Leads to research" lists research entries the item can produce a [[Theory]] for directly when researched in the [[Quaesitum]] (1 in 33 chance per attempt; 12 in 33 for restricted research).
+
 == Obtaining ==
-
-Eldritch Artifacts do not drop from mobs or blocks. They generate as chest loot: rarely in ordinary world generation chests (see [[Artifact#World generation chest loot]]) and in the chests of [[Void Lock]] chambers. The [[Relic Hunter]] enchantment can also make mobs drop them.
-
-The Eldritch Mechanism variant (metadata 1) can also be crafted:
-
 <!-- generated:recipes Eldritch Mechanism begin -->
 === Eldritch Mechanism ===
 ==== Crafting ====
@@ -47,44 +38,25 @@ Requires the research [[List of research#Eldritch Mechanism|Eldritch Mechanism]]
 }}
 <!-- generated:recipes Eldritch Mechanism end -->
 
-(Requires the research [[List of research#Eldritch Mechanism|Eldritch Mechanism]].)
-
-Eldritch Artifacts are obtained as research byproducts from the [[Quaesitum]] (see [[Quaesitum#Researching an item|Quaesitum]]).
+* Chests in [[Void Lock]] chambers: mostly variants 0–1, less often 2–3, rarely 4 and 5.
+* World generation chest loot: variants 0–3, rare (see [[Artifact#World generation chest loot]]).
+* [[Relic Hunter]]: variants 0–1 from level II, 2–3 from level III.
 
 == Usage ==
+<!-- generated:uses Eldritch Mechanism begin -->
+==== Eldritch Mechanism ====
+* {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}} (crafting, research Darkness Generator)
+* {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}} (crafting, research Inert Eldritch Keystone)
+* {{Item|Void Chest|icon=Void Chest.png|size=24px}} (crafting, research Void Chest)
+* {{Item|Void Crusher|icon=Void Crusher.png|size=24px}} (crafting, research Void Crusher)
+* {{Item|Void Cutter|icon=Void Cutter.png|size=24px}} (crafting, research Void Cutter)
+* {{Item|Void Interface|icon=Void Interface.png|size=24px}} (crafting, research Void Interface)
+<!-- generated:uses Eldritch Mechanism end -->
 
-Eldritch Artifacts are used in the [[Quaesitum]] as either primary research items or booster items (see [[Quaesitum#Researching an item|Quaesitum]] for detailed formulas).
-
-=== Primary Research Item ===
-
-Place an Eldritch Artifact in the main slot of a [[Quaesitum]]:
-
-* Each cycle generates [[Theory]] and [[Knowledge Fragment]] items as byproducts.
-* The artifact is not consumed; it can be reused indefinitely.
-* Success rate is based on the artifact's research value (10–80).
-* Booster items in matching category (Eldritch research category 3) contribute their full value; non-matching contribute half value (minimum 1).
-
-=== Booster Items ===
-
-Place an Eldritch Artifact in Slots 1 or 2 of a [[Quaesitum]]:
-
-* If the main item is category 3 (Eldritch), the artifact contributes its full research value to the chance pool.
-* If the main item is a different category, the artifact contributes half its research value (minimum 1).
-* Rarer artifacts reduce the item loss chance: Uncommon −5%, Rare −10%, Epic −15%.
-* Artifacts may be consumed based on the loss roll.
-
-== Notes ==
-
-* Eldritch Artifacts stack up to 64 per inventory stack.
-* In multiplayer, each player tracks their own artifact collection independently.
+Artifacts are researched in the [[Quaesitum]], either in the main slot or in one of the two secondary slots. In the main slot, an artifact's research value sets how many [[Knowledge Fragment|Fragments of Eldritch Knowledge]] it yields per cycle. In a secondary slot, it adds its full value to the success chance when its category matches the item being researched, and half its value otherwise. Each cycle can consume the artifacts used; rarer artifacts are less likely to be consumed. The exact formulas are on the [[Quaesitum]] page.
 
 == See also ==
+* [[Artifact]] – all artifact types and world generation chest loot
+* [[List of research]]
 
-* [[Artifact]]
-* [[Lost Artifact]]
-* [[Forbidden Artifact]]
-* [[Tainted Artifact]]
-* [[Quaesitum]]
-
-[[Category:Items]]
-[[Category:Research]]
+[[Category:Items]] [[Category:Research]]
