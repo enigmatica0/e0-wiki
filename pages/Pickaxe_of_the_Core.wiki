@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Pickaxe of the Core''' is an elemental [[Thaumcraft]] tool imbued with fire magic. It automatically smelts ores as they are mined.
+The '''Pickaxe of the Core''' is an elemental tool imbued with fire magic. It automatically smelts ores as they are mined.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

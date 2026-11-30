@@ -5,7 +5,7 @@ The '''Tainted Creeper''' is a corrupted creeper that spawns when normal creeper
 | health     = 20
 | armor      = 0
 | spawn      = When converting vanilla [[mcw:Creeper|Creeper]] on taint
-| drops      = [[Tainted Artifact|Artifact: Tainted]]
+| drops      = [[Tainted Artifact]]
 }}
 
 == Spawning ==
@@ -28,9 +28,9 @@ The explosion mechanics are identical to vanilla creepers: they fuse for 30 tick
 
 == Drops ==
 
-* 33% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Fang)
-* 33% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Claw)
-* 2% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Tentacle)
+* 1 in 3 chance: 1 [[Tainted Artifact]] (Taint Spores)
+* 2 in 9 chance: 1 [[Tainted Artifact]] (Tainted Organ)
+* ~1 in 50 chance: 1 [[Tainted Artifact]] (Writhing Taint Tendrils)
 
 They grant no experience when defeated.
 

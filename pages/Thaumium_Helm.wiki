@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumium Helm''' is a [[Thaumcraft]] helmet made from [[Thaumium Ingot]].
+The '''Thaumium Helm''' is a helmet made from [[Thaumium Ingot]].
 
 == Obtaining ==
 

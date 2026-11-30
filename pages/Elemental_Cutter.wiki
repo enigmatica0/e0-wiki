@@ -3,7 +3,7 @@
 | made       = Infuser
 }}
 
-The '''Elemental Cutter''' is a specialized [[Thaumcraft]] axe that strikes multiple enemies with lightning and excels at cutting through webs.
+The '''Elemental Cutter''' is a specialized axe that strikes multiple enemies with lightning and excels at cutting through webs.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -26,7 +26,7 @@ The Elemental Cutter has enhanced mining speeds against:
 * '''Wood:''' normal efficiency
 * '''Other blocks:''' 1.5 times normal speed
 
-== Weapon damage ===
+=== Weapon damage ===
 
 The Elemental Cutter has a base damage bonus of 4 plus the tool material's damage modifier.
 

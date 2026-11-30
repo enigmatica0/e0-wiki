@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumium Chestplate''' is a [[Thaumcraft]] chestpiece made from [[Thaumium Ingot]].
+The '''Thaumium Chestplate''' is a chestpiece made from [[Thaumium Ingot]].
 
 == Obtaining ==
 

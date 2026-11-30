@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Axe of the Stream''' is an elemental [[Thaumcraft]] tool imbued with water magic. It harvests wood and liquid with enhanced efficiency.
+The '''Axe of the Stream''' is an elemental tool imbued with water magic. It harvests wood and liquid with enhanced efficiency.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

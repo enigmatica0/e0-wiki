@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumium Sword''' is a [[Thaumcraft]] weapon made from [[Thaumium Ingot]]. It is as effective as a diamond sword in vanilla Minecraft.
+The '''Thaumium Sword''' is a weapon made from [[Thaumium Ingot]]. It is as effective as a diamond sword in vanilla Minecraft.
 
 == Obtaining ==
 

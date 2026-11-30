@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Charm of Life''' is a [[Thaumcraft]] charm that restores the wearer's health over time.
+The '''Charm of Life''' is a charm that restores the wearer's health over time.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

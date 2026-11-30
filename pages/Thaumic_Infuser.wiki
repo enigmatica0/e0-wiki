@@ -50,4 +50,4 @@ The infuser plays a sound every time it absorbs vis from the aura, though the so
 
 If ingredients in the input slots change while infusion is active, the progress is reset and no partially-completed recipe will carry over.
 
-[[Category:Machines]] [[Category:Thaumcraft]]
+[[Category:Machines]]

@@ -5,7 +5,7 @@ The '''Tainted Chicken''' is a corrupted chicken that spawns when normal chicken
 | health     = 8
 | armor      = 2
 | spawn      = When converting vanilla [[mcw:Chicken|Chicken]] on taint
-| drops      = [[Tainted Artifact|Artifact: Tainted]]
+| drops      = [[Tainted Artifact]]
 }}
 
 == Spawning ==
@@ -31,9 +31,9 @@ They are weak compared to other tainted creatures but dangerous in numbers.
 
 == Drops ==
 
-* 33% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Fang)
-* 33% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Claw)
-* 2% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Tentacle)
+* 1 in 3 chance: 1 [[Tainted Artifact]] (Taint Spores)
+* 2 in 9 chance: 1 [[Tainted Artifact]] (Tainted Organ)
+* ~1 in 50 chance: 1 [[Tainted Artifact]] (Writhing Taint Tendrils)
 
 They grant no experience when defeated.
 

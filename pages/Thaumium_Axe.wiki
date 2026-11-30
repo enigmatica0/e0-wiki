@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumium Axe''' is a [[Thaumcraft]] tool made from [[Thaumium Ingot]]. It is as effective as a diamond axe in vanilla Minecraft.
+The '''Thaumium Axe''' is a tool made from [[Thaumium Ingot]]. It is as effective as a diamond axe in vanilla Minecraft.
 
 == Obtaining ==
 

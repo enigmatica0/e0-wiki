@@ -1,4 +1,4 @@
-'''Crystal Ore''' is a naturally generating ore block containing [[Vis]] or [[Taint]]-aligned [[Crystals]]. Individual crystal ore blocks grow over time when exposed to positive aura (goodVibes).
+'''Vis Ore''' is a naturally generating ore block containing [[Vis]] or [[Taint]]-aligned [[Crystals]]. Individual ore blocks grow over time when exposed to positive aura.
 
 {{Infobox
 | type       = Block (tile entity)

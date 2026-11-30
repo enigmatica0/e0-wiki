@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Wand of Fire''' is a [[Thaumcraft]] magical wand that fires a continuous stream of fire when held down.
+The '''Wand of Fire''' is a magical wand that fires a continuous stream of fire when held down.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

@@ -30,30 +30,9 @@ Requires the research [[List of research#Void Chest|Void Chest]].
 }}
 <!-- generated:recipes end -->
 
-The Void Chest is obtained through [[Infusion]] crafting.
-
 == Usage ==
 
-=== Storage ===
-
-The Void Chest provides 72 inventory slots, with a stack limit of 64 items per slot. The total storage capacity is equivalent to 9 standard double chests.
-
-=== Network Integration ===
-
-Void Chests can be detected and linked by [[Void Interface]] blocks placed directly above them. When linked, the interface can access the chest's inventory remotely from up to 8 blocks away.
-
-=== Access ===
-
-The chest provides inventory access from all sides, with full 72-slot access from any direction (ISidedInventory support). This allows hoppers and other mechanical systems to interact with it.
-
-=== Storage Features ===
-
-* 72 inventory slots
-* Stack limit: 64 items per slot
-* 8-block interaction range
-* Full NBT save/load support
-* Sided inventory support for modded interactions
-* Closes with "thaumcraft.stoneclose" sound effect
+The Void Chest provides 72 inventory slots with a stack limit of 64 items per slot. [[Void Interface]] blocks can link to Void Chests placed directly below them, allowing access to the chest's inventory from up to 8 blocks away. The chest provides inventory access from all sides for use with hoppers and other mechanical systems.
 
 == Mechanics ==
 

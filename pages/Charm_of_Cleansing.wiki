@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Charm of Cleansing''' is a [[Thaumcraft]] charm that removes harmful potion effects from the wearer.
+The '''Charm of Cleansing''' is a charm that removes harmful potion effects from the wearer.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

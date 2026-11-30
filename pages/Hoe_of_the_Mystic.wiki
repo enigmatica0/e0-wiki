@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Hoe of the Mystic''' is an elemental [[Thaumcraft]] tool imbued with magic. It automatically tills large areas of soil.
+The '''Hoe of the Mystic''' is an elemental tool that automatically tills large areas of soil.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

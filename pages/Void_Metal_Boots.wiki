@@ -8,7 +8,7 @@
 | research =
 }}
 
-The '''Void Metal Boots''' are foot armor made from void metal. They are rare armor with high protection properties.
+The '''Void Metal Boots''' are foot armor made from void metal.
 
 == Obtaining ==
 
@@ -26,12 +26,7 @@ Requires the research [[List of research#Void Ingot|Void Ingot]].
 
 == Usage ==
 
-The Void Metal Boots provide armor protection with:
-* Protection level: 3 (equivalent to [[mcw:Iron Boots|iron boots]])
-* Durability: 45 (void armor rating)
-* Enchantability: 17
-
-They render using the void armor texture and are part of the Void Metal armor set. When worn, they provide high armor protection against incoming damage to the feet.
+The Void Metal Boots provide 3 armor points (equivalent to [[mcw:Iron Boots|iron boots]]), have durability 45, and enchantability 17. They render using the void armor texture.
 
 == Notes ==
 

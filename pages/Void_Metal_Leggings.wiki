@@ -8,7 +8,7 @@
 | research =
 }}
 
-The '''Void Metal Leggings''' are leg armor made from void metal. They are rare armor with high protection properties.
+The '''Void Metal Leggings''' are leg armor made from void metal.
 
 == Obtaining ==
 
@@ -29,12 +29,7 @@ Requires the research [[List of research#Void Ingot|Void Ingot]].
 
 == Usage ==
 
-The Void Metal Leggings provide armor protection with:
-* Protection level: 6 (equivalent to [[mcw:Iron Leggings|iron leggings]])
-* Durability: 45 (void armor rating)
-* Enchantability: 17
-
-They render using the void armor texture and are part of the Void Metal armor set. When worn, they provide high armor protection against incoming damage to the legs and body.
+The Void Metal Leggings provide 6 armor points (equivalent to [[mcw:Iron Leggings|iron leggings]]), have durability 45, and enchantability 17. They render using the void armor texture.
 
 == Notes ==
 

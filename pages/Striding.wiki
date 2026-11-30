@@ -2,17 +2,17 @@
 | type       = Enchantment
 }}
 
-'''Striding''' is a [[Thaumcraft]] enchantment for boots that increases the wearer's movement speed.
+'''Striding''' is an enchantment for boots that increases the wearer's movement speed.
 
-## Effect ==
+== Effect ==
 
-When boots are enchanted with Striding, the wearer moves significantly faster than normal, allowing quicker traversal of the world. This enchantment is essential for long-distance travel.
+When boots are enchanted with Striding, the wearer moves faster than normal.
 
-## Levels ==
+== Levels ==
 
 Striding has a maximum of 3 levels. Higher levels provide greater speed increases.
 
-## Enchanting ==
+== Enchanting ==
 
 Striding can only be applied to boots. The enchantment has the following characteristics:
 * Armor type: Feet only
@@ -21,7 +21,7 @@ Striding can only be applied to boots. The enchantment has the following charact
 * Minimum enchanting level for level 3: 45
 * Maximum enchanting level: 75
 
-## See also ==
+== See also ==
 
 * [[Boots of Striding]]
 * [[Swimming]]

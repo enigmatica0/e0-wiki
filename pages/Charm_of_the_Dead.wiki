@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Charm of the Dead''' is a [[Thaumcraft]] charm that creates an aura of confusion around undead mobs.
+The '''Charm of the Dead''' is a charm that creates an aura of confusion around undead mobs.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

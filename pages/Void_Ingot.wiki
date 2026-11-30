@@ -17,11 +17,10 @@ Void Ingots are created through advanced alchemical processes or found in the Vo
 
 == Usage ==
 
-Void Ingots are used as components in recipes involving void aspection and powerful transmutations. They serve as materials for advanced tools and machines.
+Void Ingots are used as components in recipes for advanced tools and machines.
 
 == See also ==
 
 * [[Crucible Recipes]]
-* Void
 
 [[Category:Items]] [[Category:Alchemical components]]

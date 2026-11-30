@@ -5,7 +5,7 @@
 | made       = Infuser
 }}
 
-The '''Sword of the Zephyr''' is an elemental [[Thaumcraft]] weapon imbued with air magic. It allows the wielder to control the air around them in combat.
+The '''Sword of the Zephyr''' is an elemental weapon imbued with air magic.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

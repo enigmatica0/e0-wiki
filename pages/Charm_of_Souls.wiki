@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Charm of Souls''' is a [[Thaumcraft]] charm that harvests experience from nearby mobs and stores their essence.
+The '''Charm of Souls''' is a charm that harvests experience from nearby mobs and stores their essence.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

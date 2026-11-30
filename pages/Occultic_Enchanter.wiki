@@ -22,6 +22,6 @@ Like the standard enchanter, it draws up to 10 vis per tick from the [[Aura]] an
 
 == Notes ==
 
-The Occultic Enchanter's exact enchantment pool is not defined in the base code and may be extended through research or additional mods.
+The Occultic Enchanter applies enchantments from a pool of dark and forbidden variants not available through the standard enchanter.
 
 [[Category:Machines]] [[Category:Thaumcraft]]

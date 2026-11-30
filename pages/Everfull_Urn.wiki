@@ -30,7 +30,9 @@ The Everfull Urn serves as an atmospheric decoration block. It continuously gene
 
 === Particle Effects ===
 
-The urn spawns FXWisp particles (color 7, gravity 0.2F, no clip, shrinking) every 3 ticks. Each particle:
+The urn spawns FXWisp particles when graphics are set to fancy, or at intervals when graphics are set to low. Each particle:
+* Color: 7
+* Gravity: 0.2F
 * Spawns in a 1-block radius around the urn center
 * Rises toward a target height of posY + 4.5 blocks
 * Has randomized lateral spread (±0.5 blocks)

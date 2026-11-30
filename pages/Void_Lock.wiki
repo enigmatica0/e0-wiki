@@ -30,7 +30,7 @@ Each Void Lock has a specific orientation determining which direction the struct
 * Orientation 2: North (-Z direction)
 * Orientation 3: South (+Z direction)
 
-## Mechanics ==
+== Mechanics ==
 
 === Structure Generation ===
 
@@ -59,7 +59,7 @@ A 3×3×3 area around the lock center is cleared with air blocks, creating an ac
 * "poof" particle effects for visual feedback
 * All blockHidden blocks nearby are revealed (converted to metadata 14)
 
-## Notes ==
+== Notes ==
 
 Each Void Lock can only be unlocked once. The key must be specifically an [[Eldritch Keystone: Tlhutlh]]; the inert variant will not work. Void Locks are integral to the Eldritch structure access control system.
 

@@ -60,6 +60,6 @@ Blocks are selected based on distance and durability. The entity has 10 blocks o
 
 == Notes ==
 
-The Arcane Singularity is a rare and powerful item. It can destroy bedrock but cannot destroy bedrock blocks. The singularity's effects scale with its current status and location, making placement important for effectiveness.
+The Arcane Singularity destroys blocks in a large area and pulls in nearby items. It has an enchanted glow effect.
 
 [[Category:Items]] [[Category:Void]]

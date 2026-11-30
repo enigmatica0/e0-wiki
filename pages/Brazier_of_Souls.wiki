@@ -29,8 +29,6 @@ Requires the research [[List of research#Brazier of Souls|Brazier of Souls]].
 }}
 <!-- generated:recipes end -->
 
-The Brazier of Souls is obtained through [[Infusion]] crafting.
-
 == Usage ==
 
 === Fuel ===

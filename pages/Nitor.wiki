@@ -1,10 +1,10 @@
 {{Infobox
 | type       = Item
 | stack      = Yes
-| made       = Crucible
+| made       = Thaumic Infuser
 }}
 
-The '''Nitor''' is an alchemical fire element used in advanced recipes. It burns with cold flame and is essential for many transmutations.
+The '''Nitor''' is an alchemical component made from fire essence. It is used in many crafting recipes.
 
 == Obtaining ==
 
@@ -18,7 +18,7 @@ Nitor is obtained by dissolving pure flame essence in a [[Crucible]] for 30 vis 
 
 == Usage ==
 
-Nitor is consumed in the [[Crucible]] for 30 vis per unit. It is used as a component in recipes involving fire aspection and cold flame transmutation.
+Nitor is consumed in the [[Crucible]] for 30 vis per unit.
 
 == See also ==
 

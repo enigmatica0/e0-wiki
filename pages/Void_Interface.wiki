@@ -55,7 +55,7 @@ Each Void Interface is assigned a network rune ID (stored as byte "network"), wh
 
 The interface tracks all linked chest positions in an ArrayList. When an interface is destroyed, it removes itself from the network and invalidates the links. Chests are searchable by the interface as long as they remain in the world.
 
-## Mechanics ==
+== Mechanics ==
 
 Chests are detected by searching for TileVoidChest instances below and adjacent to other chests. The interface creates a chain of discovered chests and can access any of them. If a chest is destroyed, the interface automatically removes it from the linked list on next update.
 

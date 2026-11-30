@@ -1,0 +1,27 @@
+{{Infobox
+| type = Block
+| id = 241:3
+| hardness = 2.0
+| resistance = 10.0
+| light = 5
+}}
+
+The '''Totem of Dawn''' is a magical wooden block that generates white aura wisps and emits light. It has positive magical properties.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Totem of Dawn|Totem of Dawn]].
+Made in the [[Thaumic Infuser]] from [[Nitor]], [[Silverwood Log]], [[Vis Crystal]], costing 50 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Totem of Dawn serves as a cosmetic and decorative element. When placed in the world, it periodically spawns white wisps that float around it, creating a magical atmosphere. Its light emission of level 5 provides moderate illumination.
+
+== Mechanics ==
+
+The Totem of Dawn generates particles (FXWisp) with a 1 in 10 chance each random tick, creating the characteristic white sparkle effect. These wisps have a speed of 0.5 and are colored white (color index 0).
+
+[[Category:Blocks]]

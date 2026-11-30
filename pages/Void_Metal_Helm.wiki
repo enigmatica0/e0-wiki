@@ -36,6 +36,6 @@ It renders using the void armor texture and is part of the Void Metal armor set.
 
 == Notes ==
 
-The Void Metal Helm is part of the complete [[Category:Void]] armor set, which includes helmet, chestplate, leggings, and boots. All pieces are made from the same void metal ingots and have equivalent protection and durability ratings.
+The Void Metal Helm is part of the void armor set, which includes helmet, chestplate, leggings, and boots. All pieces are made from the same void metal ingots and have equivalent protection and durability ratings.
 
 [[Category:Items]] [[Category:Armor]] [[Category:Void]]

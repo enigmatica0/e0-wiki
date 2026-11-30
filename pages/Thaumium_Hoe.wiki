@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumium Hoe''' is a [[Thaumcraft]] tool made from [[Thaumium Ingot]]. It is used for tilling soil and harvesting crops.
+The '''Thaumium Hoe''' is a tool made from [[Thaumium Ingot]]. It is used for tilling soil and harvesting crops.
 
 == Obtaining ==
 

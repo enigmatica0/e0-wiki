@@ -3,7 +3,7 @@
 | made       = Infuser
 }}
 
-The '''Mask of Cruelty''' is a [[Thaumcraft]] mask that emits a debuff aura around the wearer.
+The '''Mask of Cruelty''' is a mask that inflicts harm on entities the wearer looks at.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -25,14 +25,15 @@ Requires the research [[List of research#Mask of Cruelty|Mask of Cruelty]].
 
 == Usage ==
 
-When worn, the Mask of Cruelty creates an aura extending 24 blocks that inflicts random harmful effects on nearby entities. The effects can include:
-* Blindness
-* Confusion
-* Nausea
-* Weakness
-* Other status effects
+When worn, the Mask of Cruelty inflicts random harmful effects on entities the wearer looks at within 24 blocks. Each targeted entity receives one effect:
+* Slowness, level 6 (100 ticks)
+* Poison, level 0 (100 ticks)
+* Weakness, level 6 (100 ticks)
+* 1 point direct damage
 
-## Material properties ==
+Each use damages the mask by 1 durability.
+
+=== Material properties ===
 
 The mask is crafted from special Thaumcraft materials and supports [[Enchantments|Self Repair]] enchantment for automatic repair using [[Vis]].
 

@@ -2,17 +2,17 @@
 | type       = Enchantment
 }}
 
-'''Swimming''' is a [[Thaumcraft]] enchantment for leggings that improves the wearer's underwater movement and breathing.
+'''Swimming''' is an enchantment for leggings that improves the wearer's underwater movement and breathing.
 
-## Effect ==
+== Effect ==
 
 When leggings are enchanted with Swimming, the wearer moves faster underwater and can breathe more efficiently, allowing extended underwater exploration and combat.
 
-## Levels ==
+== Levels ==
 
 Swimming has a maximum of 3 levels. Higher levels provide greater underwater advantages.
 
-## Enchanting ==
+== Enchanting ==
 
 Swimming can only be applied to leggings. The enchantment has the following characteristics:
 * Armor type: Legs only
@@ -21,7 +21,7 @@ Swimming can only be applied to leggings. The enchantment has the following char
 * Minimum enchanting level for level 3: 45
 * Maximum enchanting level: 75
 
-## See also ==
+== See also ==
 
 * [[Striding]]
 * [[Enchantments]]

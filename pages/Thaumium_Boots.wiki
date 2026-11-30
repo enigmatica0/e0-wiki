@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumium Boots''' are [[Thaumcraft]] footwear made from [[Thaumium Ingot]].
+The '''Thaumium Boots''' are footwear made from [[Thaumium Ingot]].
 
 == Obtaining ==
 

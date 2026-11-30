@@ -31,7 +31,7 @@ The Vis Pump draws [[Vis]] from a single direction (determined by its rotation) 
 
 === Redstone Control ===
 
-The pump only draws vis when powered by redstone. While powered, it pulls vis from the block facing its front side at a suction of 20 (or higher with adjacent [[:Category:Machines|Thaumic Bellows]]). When unpowered, suction is 0 and no transfer occurs.
+The pump only draws vis when powered by redstone. While powered, it pulls vis from the block facing its front side at a suction of 20 (or higher with adjacent [[Arcane Bellows]]). When unpowered, suction is 0 and no transfer occurs.
 
 === Rotation ===
 
@@ -44,7 +44,7 @@ The pump connects:
 - To adjacent blocks on its left, right, top, and bottom sides
 - Never connects opposite the front face (back side)
 
-Adjacent [[:Category:Machines|Bellows]] boosting the pump increase its suction by 10 for each bellows (up to +40 with four bellows), drawing vis faster.
+Adjacent [[Arcane Bellows]] boosting the pump increase its suction by 10 for each bellows (up to +40 with four bellows), drawing vis faster.
 
 === Transfer Rate ===
 
@@ -63,7 +63,7 @@ Vis is split 50/50 between pure and tainted when pulled, unless one type is depl
 
 * [[Vis Conduit]]
 * [[Vis Storage Tank]]
-* [[:Category:Machines#Bellows|Thaumic Bellows]]
+* [[Arcane Bellows]]
 
 [[Category:Blocks]]
 [[Category:Machines]]

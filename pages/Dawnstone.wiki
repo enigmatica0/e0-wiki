@@ -4,24 +4,19 @@
 | made       = Infuser
 }}
 
-The '''Dawnstone''' is a [[Thaumcraft]] magical artifact that can trigger sunrise when used.
+The '''Dawnstone''' is a magical artifact that can trigger sunrise when used.
 
-## Usage ==
+=== Usage ===
 
 When right-clicked during the night, the Dawnstone creates or accelerates the sunrise, moving time forward to the next morning. Each use consumes one Dawnstone.
 
 The Dawnstone will only function during nighttime or when the sun is below the horizon.
 
-## Material properties ==
+=== Material properties ===
 
-The Dawnstone is crafted from rare Thaumcraft materials.
+The Dawnstone has the following properties:
 * Stack size: 16
 
-## See also ==
-
-* [[Crystal Ball]]
-
-[[Category:Items]]
 == Obtaining ==
 <!-- generated:recipes begin -->
 === Infusion ===
@@ -29,3 +24,8 @@ Requires the research [[List of research#Dawnstone|Dawnstone]].
 Made in the [[Thaumic Infuser]] from [[mcw:Blaze Powder|Blaze Powder]], [[mcw:Glowstone Dust|Glowstone Dust]], [[mcw:Gold Nugget|Gold Nugget]], costing 10 [[vis]].
 <!-- generated:recipes end -->
 
+== See also ==
+
+* [[Crystal Ball]]
+
+[[Category:Items]]

@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Wand of Lightning''' is a [[Thaumcraft]] magical wand that fires lightning bolts at targeted entities.
+The '''Wand of Lightning''' is a magical wand that fires lightning bolts at targeted entities.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

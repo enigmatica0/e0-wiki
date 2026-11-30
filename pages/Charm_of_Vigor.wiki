@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Charm of Vigor''' is a [[Thaumcraft]] charm that restores the wearer's hunger and air while underwater.
+The '''Charm of Vigor''' is a charm that restores the wearer's hunger and air while underwater.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

@@ -1,0 +1,18 @@
+{{Infobox
+| type = Block
+| id = 243:10
+| hardness = 0.0
+| light = 14
+}}
+
+The '''Glowing Nitor''' is a non-solid, light-emitting decorative block. It provides the brightest illumination of any Thaumcraft block and passes through entities and projectiles.
+
+== Obtaining ==
+
+== Usage ==
+
+The Glowing Nitor emits light level 14, the maximum in Minecraft, making it ideal for illuminating dark areas. Because it has zero hardness and is non-solid, it cannot be stood on and entities pass through it. It may be passed through by water and other fluids.
+
+The block has a collision box of zero dimensions, making it invisible for collision purposes while still emitting light and rendering visually.
+
+[[Category:Blocks]]

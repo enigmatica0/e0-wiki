@@ -2,7 +2,7 @@
 | type       = Enchantment
 }}
 
-'''Venom Aspect''' is a [[Thaumcraft]] weapon enchantment that poisons struck enemies.
+'''Venom Aspect''' is a weapon enchantment that poisons struck enemies.
 
 == Effect ==
 
@@ -19,7 +19,7 @@ Venom Aspect can be applied to any weapon or tool. The enchantment has the follo
 * Minimum enchanting level for level 2: 30
 * Maximum enchanting level: 60
 
-## See also ==
+== See also ==
 
 * [[Ice Aspect]]
 * [[Vampiric]]

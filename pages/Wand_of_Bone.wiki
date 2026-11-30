@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Wand of Bone''' is a [[Thaumcraft]] magical wand that summons skeleton allies to aid the user.
+The '''Wand of Bone''' is a magical wand that summons skeleton allies to aid the user.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

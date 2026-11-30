@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumium Leggings''' are [[Thaumcraft]] leg armor made from [[Thaumium Ingot]].
+The '''Thaumium Leggings''' are leg armor made from [[Thaumium Ingot]].
 
 == Obtaining ==
 

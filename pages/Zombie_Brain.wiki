@@ -13,7 +13,7 @@ Zombie Brains are obtained by dissolving zombie-related materials in a [[Crucibl
 
 == Usage ==
 
-Zombie Brains are consumed in the [[Crucible]] for 25 vis per unit. They are used as components in necromantic and decay-aspected recipes.
+Zombie Brains are consumed in the [[Crucible]] for 25 vis per unit. They are used as components in necromantic recipes.
 
 == See also ==
 

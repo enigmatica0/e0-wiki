@@ -63,7 +63,7 @@ This ensures entities exit the destination seal in the appropriate direction rel
 
 Portal seals display a visual portal ring at the linked destination while a player is nearby. This requires the client to have portal graphics enabled (server-side graphics configuration). The portal preview shrinks and grows based on player proximity.
 
-== Portal Network ===
+=== Portal Network ===
 
 Multiple portal seals can share the same tertiary rune, creating a network. When an entity on a portal seal is teleported, it uses the portal window counter to cycle through available linked seals. Pressing use (right-clicking the seal) advances the portal window counter, allowing selection of different destination seals in the network.
 

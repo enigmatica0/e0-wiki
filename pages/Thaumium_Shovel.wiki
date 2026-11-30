@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumium Shovel''' is a [[Thaumcraft]] tool made from [[Thaumium Ingot]]. It is as effective as a diamond shovel in vanilla Minecraft.
+The '''Thaumium Shovel''' is a tool made from [[Thaumium Ingot]]. It has harvest level 3, equal to diamond tools in vanilla Minecraft.
 
 == Obtaining ==
 

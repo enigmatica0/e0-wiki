@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Shovel of Renewal''' is an elemental [[Thaumcraft]] tool imbued with earth magic. It is excellent for agriculture and can accelerate crop growth.
+The '''Shovel of Renewal''' is an elemental tool imbued with earth magic. It is used in agriculture and can accelerate crop growth.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

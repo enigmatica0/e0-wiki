@@ -26,7 +26,7 @@ Place this focus in the top inventory slot of the [[Arcane Bore]]. The bore will
 
 The focus mines twice as fast as the [[Arcane Focus|generic focus]] (every 2 ticks vs. every 4 ticks), making it effective for bulk mining operations.
 
-== Repair ===
+== Repair ==
 
 This focus can be repaired with [[Vis]] at a cost of 0.05 vis per point of damage.
 

@@ -4,7 +4,7 @@
 | made       = Crucible
 }}
 
-The '''Alumentum''' is a magically-infused metal component used in advanced recipes. It burns with intense alchemical energy.
+The '''Alumentum''' is a component used in recipes.
 
 == Obtaining ==
 
@@ -18,7 +18,7 @@ Alumentum is obtained by transmuting materials in a [[Crucible]].
 
 == Usage ==
 
-Alumentum is used as a component in advanced alchemical recipes involving fire and energy. It can serve as fuel for specialized alchemical furnaces.
+Alumentum is used as a component in recipes involving fire.
 
 == See also ==
 

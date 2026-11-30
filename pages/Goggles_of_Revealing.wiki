@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Goggles of Revealing''' are [[Thaumcraft]] enchanted eyewear that allow the wearer to see aspects and magical auras.
+The '''Goggles of Revealing''' are enchanted eyewear that allow the wearer to perceive magical essence and magical auras.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -23,15 +23,15 @@ Requires the research [[List of research#Goggles of Revealing|Goggles of Reveali
 
 == Usage ==
 
-When worn, the Goggles of Revealing enable the wearer to perceive magical essence, see [[Aspect|aspects]] in items and blocks, and detect magical auras in the world. This is essential for advanced Thaumcraft work.
+When worn, the Goggles of Revealing enable the wearer to perceive magical essence and detect magical auras in the world.
 
-## Material properties ==
+=== Material properties ===
 
 The goggles are crafted from gold and special Thaumcraft materials with:
 * Durability: 350
 * Material: Gold
 
-## See also ==
+=== See also ===
 
 * [[Mask of Cruelty]]
 * [[Vis Detector]]

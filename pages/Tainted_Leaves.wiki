@@ -1,0 +1,35 @@
+{{Infobox
+| type = Block
+| id = 248:2
+| hardness = 0.2
+| light = 7
+| stack = 64
+}}
+
+The '''Tainted Leaves''' are corrupted foliage blocks that form the canopy of Tainted trees. They emit an eerie light and spread taint to surrounding areas.
+
+== Obtaining ==
+
+=== Natural generation ===
+
+Tainted Leaves generate as part of Tainted trees during world generation in heavily tainted areas.
+
+=== Breaking ===
+
+Tainted Leaves drop themselves when broken with shears. They have a 1 in 100 chance of dropping tainted artifacts when broken.
+
+== Usage ==
+
+Tainted Leaves can be used as building material or fuel. They are flammable with a base flammability of 100 and fire spread speed of 3. The light emission of level 7 provides eerie illumination with a sickly hue.
+
+== Mechanics ==
+
+Tainted Leaves emit level 7 light and have corrupting properties. When updating, they handle tainted plant growth in the surrounding area, spreading corruption and increasing badVibes in the local aura.
+
+Leaves maintain a list of adjacent wood blocks within 4 blocks. Leaves are removed if no connected wood is found. The connectivity check scans a 9×9×9 area for connected wood and other leaves.
+
+== Notes ==
+
+Tainted Leaves represent areas of severe magical corruption. Their presence is an indicator of a Tainted biome or region affected by Taint exposure. Players should be cautious when harvesting from these trees, as the corruption may spread.
+
+[[Category:Blocks]] [[Category:World generation]]

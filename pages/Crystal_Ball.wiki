@@ -3,18 +3,12 @@
 | made       = Infuser
 }}
 
-The '''Crystal Ball''' is a [[Thaumcraft]] magical artifact used for learning and combining [[Seal]] runes.
+The '''Crystal Ball''' is a magical artifact used for learning and combining [[Seal]] runes.
 
-## Usage ==
+=== Usage ===
 
 When right-clicked, the Crystal Ball opens an interface that displays all discovered seals and their rune combinations. This allows the player to view seal recipes and understand how to craft complex seals.
 
-## See also ==
-
-* [[Seal]]
-* [[Crystalline Bell]]
-
-[[Category:Items]]
 == Obtaining ==
 <!-- generated:recipes begin -->
 === Crafting ===
@@ -32,3 +26,9 @@ When right-clicked, the Crystal Ball opens an interface that displays all discov
 }}
 <!-- generated:recipes end -->
 
+== See also ==
+
+* [[Seal]]
+* [[Crystalline Bell]]
+
+[[Category:Items]]

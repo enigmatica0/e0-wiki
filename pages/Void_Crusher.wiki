@@ -11,7 +11,7 @@
 | research =
 }}
 
-The '''Void Crusher''' is a pickaxe-like tool made from void metal. It is a rare tool that can mine any block with a harvest level of 3 or lower, including obsidian, diamonds, and all stone-type blocks. It is effective against obsidian at 40x speed and against [[Taint|tainted]] blocks at 10x speed.
+The '''Void Crusher''' is a pickaxe-like tool made from void metal. It has harvest level 3 and is effective against obsidian at 40x speed and against [[Taint|tainted]] blocks at 10x speed.
 
 == Obtaining ==
 

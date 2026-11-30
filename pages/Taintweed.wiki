@@ -12,17 +12,17 @@ The '''Taintweed''' is a poisonous plant that grows on [[Taint]] blocks in corru
 
 Taintweed plants generate naturally only on [[Taint]] blocks in areas with high local [[Taint]] aura. They appear as individual plants scattered through corrupted terrain.
 
-## Harvesting ==
+== Harvesting ==
 
-Taintweed blocks break instantly to any tool or punch. They have a 10% chance to drop an [[Tainted Artifact|Artifact: Tainted]] when broken; otherwise they drop nothing.
+Taintweed blocks break instantly to any tool or punch. They have a 10% chance to drop an [[Artifact: Tainted]] when broken; otherwise they drop nothing.
 
 Shearing Taintweed with shears produces the item form (guaranteed drop) without triggering the random artifact drop.
 
-## Appearance ==
+== Appearance ==
 
 Taintweed plants are dark purple-black in color and emit no light. They are purely rooted to their taint blocks and have no visual effects.
 
-## Notes ==
+== Notes ==
 
 Taintweed is relatively common in heavily tainted areas, making artifacts somewhat farmable by harvesting Taintweed in bulk. However, the 10% drop rate means significant harvest volume is needed to accumulate artifacts efficiently.
 

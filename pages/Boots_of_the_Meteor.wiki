@@ -5,7 +5,7 @@
 | made       = Infuser
 }}
 
-The '''Boots of the Meteor''' are [[Thaumcraft]] enchanted footwear that allow the wearer to perform ground slam attacks.
+The '''Boots of the Meteor''' are enchanted footwear that allow the wearer to perform ground slam attacks.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -20,11 +20,11 @@ The Boots of the Meteor grant the wearer the ability to stomp the ground, creati
 
 == Material properties ==
 
-The boots are crafted from special Thaumcraft materials with:
+The boots have the following properties:
 * Armor: 2 points
 * Durability: 25
 
-## See also ==
+== See also ==
 
 * [[Boots of Striding]]
 * [[Seven League Boots]]

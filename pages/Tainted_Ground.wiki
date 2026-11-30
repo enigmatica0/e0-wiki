@@ -16,16 +16,16 @@ Tainted Ground has significant durability (hardness 5.0, same as Obsidian) and b
 
 The block has 16 metadata variants (0-15), representing different stages and types of corruption. Most metadata values (0-9) are variations of tainted ground; metadata 10 is the [[Intact Taintspore Pod|Taint Spore Pod]]; metadata 15 is a corrupted/spent state.
 
-## Drops ==
+=== Drops ===
 
 * Metadata 0-4: No drops (taint blocks)
 * Metadata 5-9: Drops 1 Components (Taint variant) if mining level requirement is met
-* Metadata 10: Drops 1 [[Tainted Artifact|Artifact: Tainted]] (Tainted Artifact variant 4)
+* Metadata 10: Drops 1 [[Tainted Artifact]] (Intact Taintspore Pod)
 * Metadata 15: Corrupted state with no drops
 
 Mining fortune affects drop quantity for metadata 5-9 blocks.
 
-## Entity Conversion ==
+=== Entity Conversion ===
 
 When living creatures walk on Tainted Ground (all metadata except 10), there is a chance they convert to their tainted variant. The conversion chance is based on local [[Taint]] aura:
 
@@ -38,15 +38,15 @@ Creatures that can be converted:
 * [[mcw:Sheep|Sheep]] → [[Tainted Sheep]]
 * [[mcw:Cow|Cow]] → [[Tainted Cow]]
 * [[mcw:Villager|Villager]] → [[Tainted Villager]]
-* [[Wisp]] → Converts to type 5 (hostile [[Wisp|Wisp]])
+* [[Wisp]] → Converts to type 5 (hostile [[Wisp]])
 
 Converted entities immediately spawn at their current location, and the original entity is removed.
 
-## Taint Spore Pod ==
+=== Taint Spore Pod ===
 
 Metadata 10 represents a [[Intact Taintspore Pod|Taint Spore Pod]] — a swollen, bulbous version of the block that serves as a spreading mechanism. See [[Taint#Taint Spread|Taint]] for complete information.
 
-## Notes ==
+== Notes ==
 
 Tainted Ground emits its light level even in complete darkness, making tainted regions faintly visible from space at night.
 

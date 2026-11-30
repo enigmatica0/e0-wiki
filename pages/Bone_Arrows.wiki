@@ -2,13 +2,13 @@
 | type       = Projectile/Item
 }}
 
-'''Bone Arrows''' are magical [[Thaumcraft]] projectiles fired by the [[Bow of Bone]].
+'''Bone Arrows''' are projectiles fired by the [[Bow of Bone]].
 
-## Usage ==
+== Usage ==
 
-Bone Arrows are automatically fired by the Bow of Bone when the bow is drawn and released. They function similarly to regular arrows but are crafted from bone and arcane materials, giving them special properties.
+Bone Arrows are automatically fired by the Bow of Bone when the bow is drawn and released. They function similarly to regular arrows but are crafted from bone and arcane materials.
 
-## Properties ==
+== Properties ==
 
 Bone Arrows have the following characteristics:
 * Base damage: 2.0
@@ -16,7 +16,7 @@ Bone Arrows have the following characteristics:
 * Work with the Infinity enchantment for infinite supply
 * Support all standard arrow mechanics and interactions
 
-## See also ==
+== See also ==
 
 * [[Bow of Bone]]
 * [[Wand of Bone]]

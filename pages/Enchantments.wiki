@@ -1,4 +1,4 @@
-The following are magical enchantments added by [[Thaumcraft]]. These enchantments can be applied to various tools, weapons, and armor through enchanting tables and other magical means.
+The following are magical enchantments added by Thaumcraft. These enchantments can be applied to various tools, weapons, and armor through enchanting tables and other magical means.
 
 == Enchantment list ==
 
@@ -30,7 +30,7 @@ Enchantments are applied through:
 * [[Thaumic Enchanter]] (more control over outcomes)
 * [[Infusion]] crafting for special items
 
-## See also ==
+=== See also ===
 
 * [[Thaumium Ingot|Thaumium]] tools and armor
 * [[:Category:Wands|Wands]]

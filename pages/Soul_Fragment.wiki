@@ -4,7 +4,7 @@
 | made       = Crucible
 }}
 
-The '''Soul Fragment''' is an alchemical component extracted from entities and used in necromantic and essential recipes.
+The '''Soul Fragment''' is an alchemical component extracted from entities and used in necromantic recipes.
 
 == Obtaining ==
 

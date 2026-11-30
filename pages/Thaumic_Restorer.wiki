@@ -45,4 +45,4 @@ Only items that are explicitly marked as vis-repairable can be repaired by this 
 
 The restorer does not remove items or eject them when repaired; they remain in slots until manually removed.
 
-[[Category:Machines]] [[Category:Thaumcraft]]
+[[Category:Machines]]

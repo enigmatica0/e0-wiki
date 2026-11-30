@@ -13,7 +13,7 @@ Quicksilver is obtained by dissolving [[Cinnabar Ore]] in a [[Crucible]] for 17 
 
 == Usage ==
 
-Quicksilver is consumed in the [[Crucible]] for 17 vis per unit. It serves as a component in various transmutation and infusion recipes requiring mercury aspect.
+Quicksilver is consumed in the [[Crucible]] for 17 vis per unit. It serves as a component in various transmutation and infusion recipes.
 
 == See also ==
 

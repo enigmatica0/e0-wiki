@@ -25,4 +25,4 @@ The exact function in Thaumcraft 2.1.6d is not clearly implemented.
 
 The capacity upgrade may apply to [[Crucible|Crucibles]], storage devices, or tanks and may require research to unlock.
 
-[[Category:Items]] [[Category:Thaumcraft]]
+[[Category:Items]]

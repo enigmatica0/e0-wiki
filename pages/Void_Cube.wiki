@@ -33,7 +33,7 @@ When all 4 adjacent Void Cubes contain matching rune configurations and a Void L
 The Void Cube generates a 15×15 structure with 8 layers (heights 6-13). The structure includes:
 * Arcane Stone (metadata 5) for walls and edges
 * Void Interface (metadata 2) for network access
-* Eldritch Chests (metadata 8) containing rare loot
+* Eldritch Chests (metadata 8)
 * Void Locks (metadata 4) for access control
 
 === Generation Process ===

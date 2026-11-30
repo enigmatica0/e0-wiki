@@ -2,7 +2,7 @@ The '''Seal''' is a block-sized magical device capable of performing various eff
 
 == Overview ==
 
-Seals are made in an [[Infuser]] and placed on [[Apprentice Stone]]. Each seal has three rune slots that can be filled with [[Runic Essence|runic essences]] to configure the seal's behavior and effect. The seal activates automatically according to a timed schedule, though activation can be suppressed by applying [[mcw:Redstone#Redstone power|redstone power]].
+Seals are made in an [[Infuser]]. Each seal has three rune slots that can be filled with [[Runic Essence|runic essences]] to configure the seal's behavior and effect. The seal activates automatically according to a timed schedule, though activation can be suppressed by applying [[mcw:Redstone#Redstone power|redstone power]].
 
 == Obtaining ==
 
@@ -25,7 +25,7 @@ Ingredients: [[mcw:Gold Ingot|Gold Ingot]], [[mcw:Redstone|Redstone]] (25 vis).
 
 == Placement ==
 
-A seal is placed on the face of an [[Apprentice Stone]] block, similar to how vanilla signs are placed. The placement face determines the seal's orientation, which affects the direction of its effect and the range of affected blocks or entities. There are six possible orientations:
+A seal is placed directly in the world. The placement face determines the seal's orientation, which affects the direction of its effect and the range of affected blocks or entities. There are six possible orientations:
 
 * 0: Down (effect radiates downward from above)
 * 1: Up (effect radiates upward from below)
@@ -78,7 +78,6 @@ When a seal activates, it sets an internal powerup flag that can be detected by 
 
 * [[Runic Essence]] (all types)
 * [[List of seal combinations]] (comprehensive table of effects)
-* [[Apprentice Stone]]
-* [[Infuser]]
+* [[Thaumic Infuser]]
 
 [[Category:Blocks]] [[Category:Machines]] [[Category:Seals]]

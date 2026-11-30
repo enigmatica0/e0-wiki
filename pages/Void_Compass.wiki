@@ -7,7 +7,7 @@
 | research =
 }}
 
-The '''Void Compass''' is a rare magical item that points toward the nearest [[Void Cube]] in the current dimension. It has an animated needle that rotates to track the target.
+The '''Void Compass''' is a magical item that points toward the nearest [[Void Cube]] in the current dimension.
 
 == Obtaining ==
 
@@ -15,24 +15,10 @@ The Void Compass is obtained through [[Infusion]] crafting.
 
 == Usage ==
 
-When held in the inventory, the Void Compass displays an animated needle on its icon that always points toward the nearest [[Void Cube]] within the same dimension.
-
-=== Needle Behavior ===
-
-The needle is red when pointing toward the cube and grey otherwise. The needle rotates smoothly and updates its direction every 60 ticks (3 seconds) to track the nearest cube. If no [[Void Cube]] exists in the dimension, the needle spins randomly.
-
-=== Sound ===
-
-When the nearest cube location changes, the compass emits a distinctive sound effect to alert the player.
-
-== Mechanics ==
-
-The compass searches through all Void Cubes (special tiles of type 2) in the current dimension and calculates the distance to each from the player's current position. The closest cube is selected as the target, and the needle points in that direction relative to the player's facing.
-
-The compass does not function in dimensions without a valid world provider (such as the End dimension) and will display random needle movement in those cases.
+When held in the inventory, the Void Compass points toward the nearest [[Void Cube]] within the same dimension.
 
 == Notes ==
 
-The Void Compass only works for cubes in the same dimension as the player. It does not indicate distance, only direction. Destroyed or unloaded cubes will not be tracked.
+The Void Compass only works for cubes in the same dimension as the player.
 
 [[Category:Items]] [[Category:Void]]

@@ -38,7 +38,7 @@ Adjacent tanks in a vertical stack are considered a single unit for transfer pur
 
 The tank connects on all six sides to adjacent IConnection blocks (including other tanks below and above). It has a suction value of 10 on all sides, drawing vis from connected sources.
 
-The top and bottom faces can connect horizontally to [[:Category:Machines|machines]].
+The top and bottom faces can connect horizontally to other machines.
 
 === Overfill Penalty ===
 

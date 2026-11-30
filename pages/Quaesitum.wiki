@@ -107,13 +107,10 @@ When an item in a booster slot is consumed during loss, the loss chance is reduc
 
 The Research Table detects certain blocks in the world within 1 tile (adjacent) in any direction:
 
-; [[Arcane Lamp]] (each)
-: +2 ticks of research speed (reduces max time by 2), +1 success modifier.
-
 ; [[Crucible]] (each)
 : +4 ticks of research speed, +2 success modifier.
 
-The bonuses stack up to a maximum. No more than two booster blocks can be used to calculate bonuses (the game finds up to two valid boosters).
+The bonuses stack. No more than two booster blocks can be used to calculate bonuses.
 
 === Paper Consumption ===
 

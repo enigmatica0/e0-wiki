@@ -44,7 +44,7 @@ Vis transfer happens per-tick when the conduit has suction greater than zero. Th
 - Distributes excess to other connected IConnection blocks if one type runs out
 - Shows display colors that linger until amounts change significantly
 
-Adjacent [[:Category:Machines|Thaumic]] machines can connect in any direction unless their connection rules restrict it (see individual machine pages).
+Adjacent machines can connect in any direction unless their connection rules restrict it (see individual machine pages).
 
 == See also ==
 

@@ -85,9 +85,6 @@ When a Knowledge Fragment is in slot 0, the table generates random Theories in t
 
 The [[Quaesitum]] can detect certain blocks in the world around it and apply bonuses. These booster blocks increase success chance and reduce loss:
 
-; [[Arcane Lamp]]
-: Boosts research when placed adjacent to the [[Quaesitum]] (1 tile radius).
-
 ; [[Crucible]]
 : Provides research bonuses when placed near the [[Quaesitum]] (1 tile radius).
 

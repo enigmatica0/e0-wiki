@@ -1,0 +1,36 @@
+{{Infobox
+| type = Block
+| id = 244:5
+| hardness = 10.0
+| resistance = 100.0
+| light = 12
+}}
+
+The '''Eldritch Stone''' is an unusually durable decorative block used in advanced crafting recipes. It emits a moderate amount of light and has exceptional blast resistance.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Eldritch Stone|Eldritch Stone]].
+{{Crafting
+|A1=[[Seed of Darkness]]
+|B1=[[mcw:Stone|Stone]]
+|C1=[[mcw:Stone|Stone]]
+|A2=[[mcw:Stone|Stone]]
+|B2=[[mcw:Stone|Stone]]
+|shapeless=1
+|Output=[[Eldritch Stone]]
+|Amount=4
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Eldritch Stone serves as a component in advanced Thaumcraft infusion recipes. Its high blast resistance makes it suitable for constructing structures in areas prone to taint explosions or other hazardous reactions.
+
+== Notes ==
+
+The Eldritch Stone has a light level of 12, making it one of the brightest Thaumcraft blocks. Its exceptional blast resistance (100.0) is significantly higher than its hardness (10.0), suggesting it resists explosions far better than it resists mining.
+
+[[Category:Blocks]]

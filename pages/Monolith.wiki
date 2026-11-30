@@ -38,21 +38,15 @@ Monoliths emit deep, rumbling sounds at irregular intervals:
 
 The sounds create an ominous atmosphere in the surrounding area.
 
-## Aura Effects ==
+== Aura Effects ==
 
 When a monolith is first generated, it modifies the local [[Aura]]:
 * Increases local [[Vis]] by 6.66% of the aura chunk's maximum capacity
 * Increases local [[Taint]] by 3.33% of the aura chunk's maximum capacity
 
-This creates an interesting balance of both positive and negative aura effects.
+== Notes ==
 
-## Notes ==
-
-Monoliths are entirely passive structures with no special mechanics beyond their aura influence and sound generation.
-
-They serve primarily as visual landmarks and atmosphere-builders, with no direct gameplay function.
-
-The monolith does not spread corruption or create special effects—it only produces sound and passively influences aura.
+Monoliths are passive structures that do not spread corruption or create special effects other than sound generation and aura influence.
 
 [[Category:Structures]]
 [[Category:World generation]]

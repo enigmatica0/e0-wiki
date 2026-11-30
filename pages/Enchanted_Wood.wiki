@@ -34,7 +34,7 @@ Enchanted Wood is created by infusing regular wood with magical essence or by ex
 
 == Usage ==
 
-Enchanted Wood is consumed in the [[Crucible]] for a small amount of vis. It serves as a component in recipes requiring enchanted wood aspection.
+Enchanted Wood is consumed in the [[Crucible]] for a small amount of vis. It is used as a component in various crafting recipes.
 
 == See also ==
 

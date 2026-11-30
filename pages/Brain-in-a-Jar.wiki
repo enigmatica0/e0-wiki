@@ -24,7 +24,7 @@ The Brain-in-a-Jar is obtained through [[Infusion]] crafting.
 
 == Usage ==
 
-The Brain in a Jar serves as an animated decoration that responds to player proximity.
+The Brain-in-a-Jar is a decorative block that rotates to track nearby players.
 
 == Mechanics ==
 

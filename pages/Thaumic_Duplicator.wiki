@@ -47,4 +47,4 @@ The duplicator only works with recipes defined in the [[Crucible]] recipe databa
 
 If items in the input slots change during duplication, the progress is reset.
 
-[[Category:Machines]] [[Category:Thaumcraft]]
+[[Category:Machines]]

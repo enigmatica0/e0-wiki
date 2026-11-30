@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Wand of Equal Trade''' is a [[Thaumcraft]] magical wand that swaps blocks with items in the player's inventory.
+The '''Wand of Equal Trade''' is a magical wand that swaps blocks with items in the player's inventory.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -21,11 +21,6 @@ The Wand of Equal Trade allows the player to exchange blocks in the world with b
 While holding the wand and sneaking, right-click a block to set it as the target block. Then, right-click another block to swap it with a matching item or block from the player's inventory, if available. Each swap costs 1 durability.
 
 The wand has 500 durability before breaking.
-
-== Material properties ==
-
-The wand is crafted from Thaumium materials with:
-* Durability: 500
 
 == See also ==
 

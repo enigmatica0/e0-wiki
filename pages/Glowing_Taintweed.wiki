@@ -12,17 +12,17 @@ The '''Glowing Taintweed''' is a luminescent poisonous plant that grows on [[Tai
 
 Glowing Taintweed plants generate naturally only on [[Taint]] blocks in areas with very high local [[Taint]] aura. They are rarer than regular Taintweed and indicate heavily corrupted regions.
 
-## Harvesting ==
+=== Harvesting ===
 
-Glowing Taintweed blocks break instantly to any tool or punch. They have a 10% chance to drop an [[Tainted Artifact|Artifact: Tainted]] when broken; otherwise they drop nothing.
+Glowing Taintweed blocks break instantly to any tool or punch. They drop nothing on destruction.
 
-Shearing Glowing Taintweed with shears produces the item form (guaranteed drop) without triggering the random artifact drop.
+Shearing Glowing Taintweed with shears produces the item form.
 
-## Light ==
+=== Light ===
 
 Glowing Taintweed emits light level 7, making it useful as a marker for contaminated areas. The purple-tinted light from these plants creates an eerie ambient lighting effect.
 
-## Appearance ==
+=== Appearance ===
 
 Glowing Taintweed plants are dark purple-black in color with a faint purple glow. The glow is visible even in complete darkness, making glowing patches of Taintweed visible from great distances.
 
@@ -32,6 +32,4 @@ The presence of Glowing Taintweed indicates active corruption and high taint con
 
 Like regular Taintweed, the plants are passive with no special effects despite their toxic appearance.
 
-[[Category:Blocks]]
-[[Category:Plants]]
-[[Category:Taint]]
+[[Category:Blocks]] [[Category:Plants]] [[Category:Taint]]

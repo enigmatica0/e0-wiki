@@ -92,25 +92,7 @@ Made in the [[Thaumic Infuser]] from [[Vis Crystal]], [[mcw:Gold Nugget|Gold Nug
 Made in the [[Thaumic Infuser]] from [[Aqueous Crystal]], [[mcw:Gold Nugget|Gold Nugget]], [[Nitor]], costing 15 [[vis]].
 <!-- generated:recipes Runic Essence: Water end -->
 
-Runic essences are created in an [[Infuser]] with 25 vis cost. The exact recipe and type depend on the essence variant.
-
-{| class="wikitable"
-! Essence !! Ingredients
-|-
-| Magic || Gold Ingot, Redstone
-|-
-| Air || Gold Ingot, Redstone + Air aspect specialization
-|-
-| Water || Gold Ingot, Redstone + Water aspect specialization
-|-
-| Earth || Gold Ingot, Redstone + Earth aspect specialization
-|-
-| Fire || Gold Ingot, Redstone + Fire aspect specialization
-|-
-| Dark || Gold Ingot, Redstone + Dark aspect specialization
-|}
-
-(Note: The above table shows general infuser patterns; exact recipes may vary by game configuration.)
+Runic essences are created in a [[Thaumic Infuser]] with 15 vis cost each. Each essence type requires a different crystal and a gold nugget.
 
 == Stackability ==
 

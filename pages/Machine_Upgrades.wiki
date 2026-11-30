@@ -53,4 +53,4 @@ The vis cost reduction upgrade (Stabilized Singularity) for infusers reduces the
 
 Speed upgrades (Quicksilver Core) increase the vis pull rate and other processing speeds proportionally, allowing faster completion of recipes.
 
-[[Category:Items]] [[Category:Thaumcraft]]
+[[Category:Items]]

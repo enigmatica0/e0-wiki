@@ -13,7 +13,7 @@ Seeds of Darkness are obtained by dissolving tainted materials in a [[Crucible]]
 
 == Usage ==
 
-Seeds of Darkness are consumed in the [[Crucible]] for 16 vis per unit. They are used as components in recipes involving shadow, decay, and taint aspection.
+Seeds of Darkness are consumed in the [[Crucible]] for 16 vis per unit. They are used as components in recipes involving shadow and decay.
 
 == See also ==
 

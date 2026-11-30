@@ -4,7 +4,7 @@
 | made       = Crafting table
 }}
 
-The '''Vis Generator''' is a machine that converts [[Vis]] into Buildcraft and IC2-compatible energy. It stores up to 5000 energy units and emits power to adjacent machines.
+The '''Thaumic Generator''' is a machine that converts [[Vis]] into Buildcraft and IC2-compatible energy. It stores up to 5000 energy units and emits power to adjacent machines.
 
 == Obtaining ==
 

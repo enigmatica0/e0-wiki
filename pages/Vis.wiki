@@ -32,6 +32,6 @@ The specific vis cost and consumption rate for each machine is documented on the
 
 == Purity ==
 
-Vis drawn from the aura is inherently pure—it carries the vibrational signature of its biome and aura. Some advanced crafting may distinguish between pure and tainted vis, though both types flow through conduits identically.
+Vis drawn from the aura is inherently pure. Some advanced crafting may distinguish between pure and tainted vis, though both types flow through conduits identically.
 
 [[Category:Mechanics]]

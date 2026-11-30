@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-'''Custom Potions''' are [[Thaumcraft]] throwable splash potions crafted from various magical materials.
+'''Custom Potions''' are throwable splash potions crafted from various magical materials.
 
 == Obtaining ==
 <!-- generated:recipes Concentrated Taint begin -->
@@ -44,16 +44,16 @@ Concentrated Taint potions spread [[Taint]] when thrown. These are primarily use
 
 Potion of Purity cleanses [[Taint]] from the environment when thrown. These potions are essential for reversing taint contamination and protecting areas from corruption.
 
-## Usage ==
+=== Usage ===
 
 Custom potions are thrown like splash potions. When right-clicked, they are thrown and create a splash effect upon impact, applying their effects to nearby areas.
 
-## Material properties ==
+=== Material properties ===
 
-All custom potions are crafted from Thaumcraft materials.
+All custom potions are crafted from Thaumcraft materials:
 * Stack size: 16
 
-## See also ==
+=== See also ===
 
 * [[Vis]]
 * [[Taint]]

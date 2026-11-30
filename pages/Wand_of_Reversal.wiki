@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Wand of Reversal''' is a [[Thaumcraft]] magical wand that removes runes from [[Seal]]s.
+The '''Wand of Reversal''' is a magical wand that removes runes from [[Seal]]s.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

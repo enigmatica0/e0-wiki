@@ -4,7 +4,7 @@
 | made       = Crucible
 }}
 
-The '''Cinderpearl Pod''' is an alchemical component used in fire-aspected recipes. It is extracted from cinderpearl plants or obtained through the [[Crucible]].
+The '''Cinderpearl Pod''' is an alchemical component used in fire-related recipes. It is extracted from cinderpearl plants or obtained through the [[Crucible]].
 
 == Obtaining ==
 
@@ -13,7 +13,7 @@ Cinderpearl Pods are obtained by dissolving cinderpearl materials in a [[Crucibl
 
 == Usage ==
 
-Cinderpearl Pods are consumed in the [[Crucible]] for 9 vis per unit. They are used as components in recipes involving fire and heat aspection.
+Cinderpearl Pods are consumed in the [[Crucible]] for 9 vis per unit. They are used as components in recipes involving fire and heat.
 
 == See also ==
 

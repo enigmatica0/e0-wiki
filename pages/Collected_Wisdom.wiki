@@ -26,4 +26,4 @@ Right-click on a compatible machine with the Collected Wisdom in hand to install
 
 The exact implementation of Collected Wisdom in this version is unclear, and its effect may require research or specific game conditions to observe.
 
-[[Category:Items]] [[Category:Thaumcraft]]
+[[Category:Items]]

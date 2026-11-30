@@ -35,4 +35,4 @@ The Dark Infuser pulls vis, displays progress, produces void fragments, and resp
 
 The Dark Infuser is not part of the standard Thaumcraft progression and is intended for advanced players working with tainted or forbidden vis sources.
 
-[[Category:Machines]] [[Category:Thaumcraft]]
+[[Category:Machines]]

@@ -19,16 +19,8 @@ Grubs attack nearby entities with a 2-damage melee attack. They must approach wi
 
 Grubs cannot take fall damage for the first 10 ticks of their existence (a spawn protection mechanic). They are ground-crawling creatures with minimal knockback resistance.
 
-== Combat ==
-
-Grubs deal 2 damage per attack with a 20-tick cooldown between attacks. They have only 8 health, making them killable with a single hit from most weapons. They grant no experience when defeated.
-
 == Drops ==
 
-Grubs have a 10% chance to drop 1 [[Tainted Artifact|Artifact: Tainted]] (type 2 or Grub Tooth).
-
-== Notes ==
-
-Grubs serve primarily as a harassment mechanic spawned by Tainted Trees during combat. Because they cannot be spawned on demand without a Tainted Tree, they are rarely encountered outside of contaminated areas.
+Grubs have a 10% chance to drop 1 [[Tainted Artifact|Artifact: Tainted]] (type 2).
 
 [[Category:Mobs]]

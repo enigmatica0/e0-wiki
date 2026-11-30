@@ -1,0 +1,37 @@
+{{Infobox
+| type = Block
+| id = 248:1
+| hardness = 0.2
+| light = 10
+| stack = 64
+}}
+
+The '''Silverwood Leaves''' are luminous foliage blocks that form the canopy of Silverwood trees. They emit moderate light and have beneficial magical properties.
+
+== Obtaining ==
+
+=== Natural generation ===
+
+Silverwood Leaves generate as part of Silverwood trees during world generation.
+
+=== Breaking ===
+
+Silverwood Leaves drop themselves when broken with shears. They have a 1 in 30 chance of dropping components when broken, and may drop [[Shimmerleaf]] seeds under certain conditions.
+
+== Usage ==
+
+Silverwood Leaves can be used as decorative building blocks or as fuel. They are flammable with a base flammability of 100 and fire spread speed of 3. The light emission of level 10 provides bright illumination suitable for creating naturally lit areas.
+
+== Mechanics ==
+
+Silverwood Leaves emit level 10 light and produce sparkle particles (FXSparkle) periodically with a 1 in 8 chance each random tick. These particles create a magical shimmer effect visible at night or in dark areas.
+
+Silverwood Leaves have beneficial aura effects. When updating, they check the local aura and decrease badVibes if present, promoting positive magical conditions.
+
+Leaves maintain a list of adjacent wood blocks within 4 blocks. Leaves are removed if no connected wood is found. The connectivity check scans a 9×9×9 area for connected wood and other leaves.
+
+== Notes ==
+
+Silverwood Leaves are notably brighter than Greatwood Leaves due to their light emission and magical properties. The shimmer effect and positive aura make them desirable for building in magical zones.
+
+[[Category:Blocks]] [[Category:World generation]]

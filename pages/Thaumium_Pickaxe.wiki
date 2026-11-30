@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumium Pickaxe''' is a [[Thaumcraft]] tool made from [[Thaumium Ingot]]. It is as effective as a diamond pickaxe in vanilla Minecraft.
+The '''Thaumium Pickaxe''' is a tool made from [[Thaumium Ingot]]. It is as effective as a diamond pickaxe in vanilla Minecraft.
 
 == Obtaining ==
 

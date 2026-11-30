@@ -5,7 +5,7 @@ The '''Tainted Tree''' is a large immobile monster made of corrupted wood that s
 | health     = 75
 | armor      = 1
 | spawn      = High taint areas (1/3 spawn weight)
-| drops      = [[Tainted Artifact|Artifact: Tainted]]
+| drops      = [[Tainted Artifact]]
 }}
 
 == Spawning ==
@@ -43,13 +43,15 @@ Tainted Trees have 75 health points and 1 armor point (0.5 armor damage reductio
 
 Attack distance is 10 blocks; they attack once per 25 ticks if an enemy remains in range and within their vertical bounds.
 
-## Drops ==
+== Drops ==
 
-Grubs spawned by the tree drop [[Tainted Artifact|Artifact: Tainted]] (type Thorn Pod). When defeated, a Tainted Tree drops 2-4 [[Tainted Artifact|Artifact: Tainted]] (type Thorn Pod) based on the killing blow's enchantment level.
+When the Tainted Tree is attacked, it has a 1 in 3 chance to spawn a Grub. Grubs drop [[Tainted Artifact]] (Tainted Fruit) with 1 in 10 chance.
+
+When defeated, the Tainted Tree drops 2-4 [[Tainted Artifact]] (Tainted Branch) based on the killing blow's enchantment level (clamped to 0-2 for the loop iteration count).
 
 Each Tainted Tree grants 15 experience points when defeated.
 
-## Notes ==
+== Notes ==
 
 Tainted Trees cannot despawn, persist through saves, and have different model variations (determined by a 10-seed random value at spawn).
 

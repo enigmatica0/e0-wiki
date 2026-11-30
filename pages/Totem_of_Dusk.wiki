@@ -1,0 +1,26 @@
+{{Infobox
+| type = Block
+| id = 241:4
+| hardness = 2.0
+| resistance = 10.0
+}}
+
+The '''Totem of Dusk''' is a magical wooden block that generates dark aura wisps. It has ominous magical properties.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Totem of Dusk|Totem of Dusk]].
+Made in the [[Dark Infuser]] from [[Alumentum]], [[Tainted Log]], [[Tainted Crystal]], costing 50 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Totem of Dusk serves as a cosmetic and decorative element associated with darker magical forces. When placed in the world, it periodically spawns dark wisps that float around it, creating an eerie atmosphere.
+
+== Mechanics ==
+
+The Totem of Dusk generates particles (FXWisp) with a 1 in 10 chance each random tick, creating the characteristic dark sparkle effect. These wisps have a speed of 0.5 and are colored dark (color index 5).
+
+[[Category:Blocks]]

@@ -2,7 +2,7 @@ The '''Tainted Sheep''' is a corrupted sheep that spawns when normal sheep walk 
 
 {{Infobox
 | type       = Mob
-| health     = 8
+| health     = 20
 | armor      = 1
 | spawn      = When converting vanilla [[mcw:Sheep|Sheep]] on taint
 | drops      = [[Tainted Artifact|Artifact: Tainted]]
@@ -15,27 +15,22 @@ Tainted Sheep do not spawn naturally. They are created only when a vanilla sheep
 == Behavior ==
 
 Tainted Sheep are hostile and actively attack:
-* Players (within 16 blocks)
-* Villagers (within 16 blocks)
-* Other animals (within 16 blocks)
+* Players (within 12 blocks)
+* Villagers (within 12 blocks)
 
-They pursue targets with melee attacks and can leap at targets. Tainted Sheep emit purple taint particles every 5 ticks.
-
-Move speed is 0.3 blocks per second (0.4 attack speed).
+They pursue targets with melee attacks. Tainted Sheep emit purple taint particles every 5 ticks.
 
 == Combat ==
 
-Tainted Sheep have 8 health and 1 armor point (0.5 armor damage reduction). They deal 2 damage per melee attack.
-
-They are among the weakest tainted creatures and pose minimal threat individually.
+Tainted Sheep have 20 health and 1 armor point. They deal 1.5 damage per melee attack.
 
 == Drops ==
 
-* 33% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Fang)
-* 33% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Claw)
-* 2% chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type Tentacle)
+* 1 in 3 chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type 0, Fang)
+* 2 in 9 chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type 1, Claw)
+* Approximately 1 in 113 chance: 1 [[Tainted Artifact|Artifact: Tainted]] (type 5, Tentacle)
 
-They grant no experience when defeated.
+Tainted Sheep grant no experience when defeated.
 
 == Notes ==
 

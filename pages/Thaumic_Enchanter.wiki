@@ -32,4 +32,4 @@ The enchanter maintains three enchantment level slots internally, tracking what 
 
 The enchanter requires vis to function; if the aura is depleted, enchanting will slow and eventually stop. The machine does not prevent invalid enchantments from being displayed but will refuse to apply them if they would exceed item limits.
 
-[[Category:Machines]] [[Category:Thaumcraft]]
+[[Category:Machines]]

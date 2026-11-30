@@ -2,7 +2,7 @@
 | type       = Enchantment
 }}
 
-'''Vampiric''' is a [[Thaumcraft]] weapon enchantment that heals the wielder from damage dealt.
+'''Vampiric''' is a weapon enchantment that heals the wielder from damage dealt.
 
 == Effect ==
 
@@ -20,9 +20,9 @@ Vampiric can be applied to weapons and tools. The enchantment has the following 
 * Minimum enchanting level for level 3: 65
 * Maximum enchanting level: 75
 
-Vampiric is incompatible with [[Mending]] and similar self-repair enchantments.
+Vampiric can be applied to weapons alongside other enchantments.
 
-## See also ==
+== See also ==
 
 * [[Soulstealer]]
 * [[Ice Aspect]]

@@ -1,0 +1,34 @@
+{{Infobox
+| type = Block
+| id = 247:1
+| hardness = 2.5
+| tool = Axe
+}}
+
+The '''Tainted Log''' is corrupted magical wood that spreads taint to surrounding areas. It has malevolent properties and is moderately flammable.
+
+== Obtaining ==
+
+=== Natural generation ===
+
+Tainted Logs generate naturally as part of Tainted trees during world generation. These trees spawn in areas with high taint saturation.
+
+=== Breaking ===
+
+Tainted Logs drop themselves when broken by hand or with an axe.
+
+== Usage ==
+
+Tainted Logs can be used as building material or fuel. They are flammable with a base flammability of 75 and fire spread speed of 2, making them moderately fire-hazardous in structures.
+
+== Mechanics ==
+
+Tainted Logs have corrupting properties. When a Tainted Log updates, it handles tainted plant growth in the surrounding area. It increases badVibes in the local aura chunk, promoting taint growth and unhealthy magical conditions.
+
+The log features animated block sides, with varying textures depending on the Y-coordinate and surrounding blocks. It drips a purple fluid-like particle when air is present below, creating a poisonous appearance.
+
+== Notes ==
+
+Tainted Logs are dangerous to have near valued magical constructs or living areas, as their presence promotes the spread of taint and corruption. They should be avoided or contained in controlled areas.
+
+[[Category:Blocks]] [[Category:World generation]]

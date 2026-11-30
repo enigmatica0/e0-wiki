@@ -5,7 +5,7 @@
 | vis        = 500 (capacity)
 }}
 
-The '''Crucible (Tier 1)''' is a machine that dissolves [[:Category:Items|Items]] into [[Vis]] for use in alchemical processes. It stores up to 500 vis.
+The '''Crucible (Tier 1)''' is a machine that dissolves items into [[Vis]] for use in alchemical processes. It stores up to 500 vis.
 
 == Obtaining ==
 

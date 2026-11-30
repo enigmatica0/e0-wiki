@@ -1,4 +1,4 @@
-The '''Crystals''' item (displayed as individual crystal types in inventory) are the fundamental building blocks of Thaumcraft's arcane system. Crystals hold [[Vis]] energy and are used in crafting and infusion recipes. Each crystal has a specific type corresponding to one of six elemental aspects plus taint.
+The '''Crystals''' item (displayed as individual crystal types in inventory) are the fundamental building blocks of Thaumcraft's arcane system. Crystals hold [[Vis]] energy and are used in crafting and infusion recipes. Each crystal type corresponds to a different element or state: air, water, earth, fire, neutral, taint, or depleted.
 
 {{Infobox
 | type       = Item
@@ -47,4 +47,3 @@ Crystals are non-renewable resources in vanilla generation but renewable through
 The glow effect on crystals makes them useful as decorative light sources when placed in the world or dropped as piles.
 
 [[Category:Items]]
-[[Category:Thaumcraft]]

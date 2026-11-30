@@ -24,7 +24,7 @@ Enchanted Silverwood is created by infusing [[Silverwood Log|Silverwood]] wood w
 
 == Usage ==
 
-Enchanted Silverwood is consumed in the [[Crucible]] for 10 vis per unit. It serves as a component in recipes requiring refined magical wood aspection.
+Enchanted Silverwood is consumed in the [[Crucible]] for 10 vis per unit.
 
 == See also ==
 

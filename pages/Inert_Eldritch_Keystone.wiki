@@ -23,11 +23,11 @@ Requires the research [[List of research#Inert Eldritch Keystone|Inert Eldritch 
 }}
 <!-- generated:recipes end -->
 
-The Inert Eldritch Keystone is obtained through [[Infusion]] crafting or as a creative/debug item.
+The Inert Eldritch Keystone is obtained through crafting.
 
 == Usage ==
 
-The Inert Eldritch Keystone (metadata 0) cannot unlock [[Void Lock|Void Locks]]. Right-clicking on a lock with this item has no effect. It serves as a crafting component or placeholder item.
+The Inert Eldritch Keystone (metadata 0) cannot unlock [[Void Lock|Void Locks]]. Right-clicking on a lock with this item has no effect. It is used as a crafting component.
 
 == Variants ==
 

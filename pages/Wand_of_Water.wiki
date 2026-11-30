@@ -4,7 +4,7 @@
 | made       = Infuser
 }}
 
-The '''Wand of Water''' is a [[Thaumcraft]] magical wand that fires a continuous spray of water orbs when held down.
+The '''Wand of Water''' is a magical wand that fires a continuous spray of water orbs when held down.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -30,7 +30,7 @@ The wand is crafted from Thaumium materials with:
 * Durability: 200
 * Vis repair cost: 0.5 per point of damage
 
-## See also ==
+== See also ==
 
 * [[Wand of Fire]]
 * [[Wand of Lightning]]

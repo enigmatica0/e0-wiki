@@ -82,12 +82,8 @@ Lost Artifacts cannot be crafted; they are only found in the world.
 
 == See also ==
 
-* [[Artifact]]
-* [[Ancient Artifact]]
-* [[Eldritch Artifact]]
-* [[Forbidden Artifact]]
-* [[Tainted Artifact]]
 * [[Quaesitum]]
+* [[Research]]
 
 [[Category:Items]]
 [[Category:Research]]

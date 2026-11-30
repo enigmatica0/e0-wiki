@@ -2,17 +2,17 @@
 | type       = Enchantment
 }}
 
-'''Potency''' is a universal [[Thaumcraft]] enchantment that increases the magical power or damage output of enchanted items.
+'''Potency''' is a universal enchantment that increases the magical power or damage output of enchanted items.
 
-## Effect ==
+== Effect ==
 
 When an item enchanted with Potency is used, it deals increased magical damage or has stronger magical effects, depending on the item. For wands, this increases damage per hit; for other items, it may enhance special abilities.
 
-## Levels ==
+== Levels ==
 
-Potency has a maximum of 5 levels, allowing for significant power increases.
+Potency has a maximum of 5 levels.
 
-## Enchanting ==
+== Enchanting ==
 
 Potency is a universal enchantment that can be applied to most Thaumcraft magical items, including:
 * [[:Category:Wands|Wands]]
@@ -28,7 +28,7 @@ The enchantment has the following characteristics:
 * Minimum enchanting level for level 5: 75
 * Maximum enchanting level: 75
 
-## See also ==
+== See also ==
 
 * [[Enchantments]]
 * [[:Category:Wands|Wands]]

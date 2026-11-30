@@ -4,7 +4,7 @@
 | made       = Crafting table
 }}
 
-The '''Vis Crystalizer''' is a machine that grows [[Crystals]] from ambient [[Vis]]. It has ten inventory slots and processes crystals at a rate determined by the local biome.
+The '''Thaumic Crystalizer''' is a machine that grows [[Crystals]] from ambient [[Vis]]. It has ten inventory slots and processes crystals at a rate determined by the local biome.
 
 == Obtaining ==
 

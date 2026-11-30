@@ -3,7 +3,7 @@
 | made       = Infuser
 }}
 
-The '''Elemental Crusher''' is a specialized [[Thaumcraft]] tool that excels at mining stone and ore blocks while dealing devastating knockback in combat.
+The '''Elemental Crusher''' is a specialized tool that excels at mining stone and ore blocks while dealing devastating knockback in combat.
 
 == Obtaining ==
 <!-- generated:recipes begin -->

@@ -1,0 +1,30 @@
+{{Infobox
+| type = Block
+| id = 242:10
+| hardness = 3.0
+| resistance = 17.0
+}}
+
+The '''Thaumium Reinforced Tank''' is a vis storage block that can hold 1000 vis. It is stackable vertically to increase total storage capacity.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Thaumium Reinforced Tank|Thaumium Reinforced Tank]].
+Made in the [[Thaumic Infuser]] from [[Vis Storage Tank]], [[Thaumium Ingot]], costing 75 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Thaumium Reinforced Tank stores vis (both pure and tainted) up to a maximum of 1000 units. Multiple tanks stacked vertically equalize their vis levels and act as a single storage unit with combined capacity. The tank connects to vis conduits and other vis-handling machinery, drawing vis from connected sources based on suction values.
+
+The tank accepts suction ratings of 10 from both pure and tainted vis sources by default. It can be boosted by [[Arcane Bellows]] connected to it, increasing the suction by 10 for each bellows that is actively pumping.
+
+== Mechanics ==
+
+When tainted vis exceeds 90% of maximum capacity (900 units), the tank becomes unstable. At full taint saturation, the tank may undergo a taint explosion with a small chance (1 in 3333 per tick), destroying the block and creating a taint effect in the area. If the tank is a [[Vis Storage Tank]] (smaller version), the explosion chance is higher (1 in 999).
+
+Vertically adjacent tanks automatically equalize their vis contents. When multiple tanks are stacked, they distribute total vis based on each tank's maximum capacity and the ratio of pure to tainted vis across the entire stack.
+
+[[Category:Blocks]] [[Category:Machines]]
