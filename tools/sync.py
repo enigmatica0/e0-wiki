@@ -76,7 +76,7 @@ class Wiki:
     def content(self, title):
         p = self.call(action="query", prop="revisions", titles=title, rvprop="content|ids",
                       rvslots="main")["query"]["pages"][0]
-        if p.get("missing"):
+        if p.get("missing") or p.get("invalid") or "revisions" not in p:
             return None
         return p["revisions"][0]["slots"]["main"]["content"]
 

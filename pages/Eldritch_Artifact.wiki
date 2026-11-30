@@ -1,4 +1,4 @@
-The '''Eldritch Artifact''' is a type of [[Artifact]] associated with void magic and alien civilizations. Eldritch Artifacts have the highest research value and are specifically valuable for void research.
+The '''Eldritch Artifact''' is a type of [[Artifact]] associated with void magic and alien objects. Research category 3.
 
 {{Infobox
 | type       = Item
@@ -7,24 +7,24 @@ The '''Eldritch Artifact''' is a type of [[Artifact]] associated with void magic
 | rarity     = Common to Epic
 }}
 
-Eldritch Artifacts represent strange devices and objects from alien or extradimensional origins. Six variants exist with different names and rarities. These artifacts can be used as booster items in the [[Quaesitum]] or placed as the main research item to generate [[Theory]] items. Eldritch Artifacts are highly valuable for research, especially void research.
+Eldritch Artifacts represent strange devices and objects of alien or extradimensional origin. Six variants exist with display names and research values from 10 (Common) to 80 (Epic). These artifacts can be used as booster items in the [[Quaesitum]] or placed as the primary research item to generate [[Theory]] and [[Knowledge Fragment]] items.
 
 == Variants ==
 
 {| class="wikitable"
-! Metadata !! Name !! Rarity !! Description
+! Metadata !! Name !! Rarity !! Research Value
 |-
-| 0 || Shard of strange metal || Common || A fragment of an unknown material
+| 0 || Shard of strange metal || Common || 10
 |-
-| 1 || Eldritch Mechanism || Common || A mechanical device of alien design
+| 1 || Eldritch Mechanism || Common || 10
 |-
-| 2 || Opalescent Eye || Uncommon || A crystalline eye-like object
+| 2 || Opalescent Eye || Uncommon || 20
 |-
-| 3 || Disturbing Mirror || Uncommon || A mirror with unsettling properties
+| 3 || Disturbing Mirror || Uncommon || 20
 |-
-| 4 || Glowing Eldritch Device || Rare || A glowing technological artifact
+| 4 || Glowing Eldritch Device || Rare || 40
 |-
-| 5 || Eldritch Repository || Exceptional (Epic) || A storage device of eldritch origin
+| 5 || Eldritch Repository || Exceptional (Epic) || 80
 |}
 
 == Obtaining ==
