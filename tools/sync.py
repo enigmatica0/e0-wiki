@@ -217,22 +217,25 @@ def main():
         w.edit(title, text, f"git {head[:8]}: {subject}"[:250])
         log("repo->wiki:", title)
 
-    # repo -> wiki: files (uploaded when their content differs from the wiki's copy)
-    if FILES.is_dir() and (last != head or not last):
-        changed_files = None
-        if last:
-            changed_files = {l for l in git("diff", "--name-only", f"{last}..{head}", "--", "files").splitlines()}
+    # repo -> wiki: files. The state remembers the sha1 of each uploaded file, so this does not
+    # depend on git history (and recovers from interrupted runs).
+    uploaded = state.get("files", {})
+    if FILES.is_dir():
         for f in sorted(FILES.rglob("*")):
-            if not f.is_file() or (changed_files is not None and f.relative_to(REPO).as_posix() not in changed_files):
+            if not f.is_file():
                 continue
             data = f.read_bytes()
-            if w.file_sha1(f.name) != hashlib.sha1(data).hexdigest():
+            sha = hashlib.sha1(data).hexdigest()
+            if uploaded.get(f.name) == sha:
+                continue
+            if w.file_sha1(f.name) != sha:
                 w.upload(f.name, data, f"git {head[:8]}")
                 log("repo->wiki: file", f.name)
+            uploaded[f.name] = sha
 
     if git("rev-parse", "HEAD").strip() != head or git("status", "--porcelain", "-b").count("ahead"):
         git("push", "--quiet")
-    state = {"commit": git("rev-parse", "HEAD").strip(), "since": now}
+    state = {"commit": git("rev-parse", "HEAD").strip(), "since": now, "files": uploaded}
     STATE.write_text(json.dumps(state))
 
 
