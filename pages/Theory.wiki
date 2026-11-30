@@ -1,4 +1,4 @@
-The '''Theory''' is an incomplete research item used in the [[Quaesitum]]. Each Theory represents a single research project and must progress through five stages of research before converting to a [[Discovery]].
+The '''Theory''' is an incomplete research item used in the [[Quaesitum]]. Each Theory represents a single research project and progresses through five stages before converting to a [[Discovery]].
 
 {{Infobox
 | type       = Item
@@ -7,124 +7,69 @@ The '''Theory''' is an incomplete research item used in the [[Quaesitum]]. Each 
 | rarity     = Rare
 }}
 
-A '''Theory''' is a reusable research item placed as the primary item in a [[Quaesitum]]. The Theory progresses through stages as research completes, and when it reaches five stages of progress, it converts to a [[Discovery]]. Each Theory has a difficulty level (Trivial to Tortuous) and is associated with a single research project in one of the four [[Research#Categories|research categories]].
+A '''Theory''' is placed as the primary item in a [[Quaesitum]] to progress toward a [[Discovery]]. Each Theory has a difficulty level (Trivial to Tortuous), a current progress value (0–5), and represents a specific research project. When progress reaches 5, the Theory is consumed and a Discovery is produced.
 
 == Obtaining ==
 
-=== From Research Table ===
+Theories are generated as byproducts from the [[Quaesitum]] when researching [[Artifact|artifacts]] or [[Knowledge Fragment|knowledge fragments]]. See [[Quaesitum#Researching an item|Quaesitum]] for detailed formulas.
 
-Theories are the primary byproduct of [[Knowledge Fragment]] and artifact research in the Research Table. When a Knowledge Fragment is used as the primary item, the Research Table generates random Theories in the matching category. When an artifact is used as the primary item, random Theories may be generated in the artifact's or booster item's research category.
-
-=== From World ===
-
-Theories can be found as loot in world structures, generated during exploration or dungeon farming.
-
-=== Generation ===
-
-Theories can also be generated from restricted research projects when specific conditions are met in the Research Table (using the right artifacts and boosters).
+A generated Theory has a randomly determined difficulty level (adjusted from the research project's default difficulty by −2 to +2, with probabilities 10%, 20%, 40%, 20%, 10%).
 
 == Usage ==
 
-=== Main Research Item ===
+Place a Theory in Slot 0 of a [[Quaesitum]]:
 
-Place a Theory in Slot 0 (the primary research item slot) of a [[Quaesitum]]:
+* Each cycle attempts to progress the Theory (see [[Quaesitum#Researching a theory|Quaesitum]]).
+* On success: progress increases by 1. At progress 5, the Theory is consumed and a [[Discovery]] is produced in an output slot.
+* On failure: a second roll determines setback. If setback occurs, progress decreases by 1 (or difficulty increases by 1 at progress 0).
+* The cycle time depends on the Theory's difficulty: 70 ticks (Trivial) to 220 ticks (Tortuous).
 
-1. The Research Table displays the Theory's current progress (0–5 stages) as a vertical bar in the GUI.
-2. The table shows the success, failure, and loss rates for that specific Theory.
-3. Each research cycle, the Theory either progresses (success), loses progress (failure), or stays the same.
-4. When the Theory reaches 5 stages of progress, it converts to a [[Discovery]] and is placed in an output slot.
-5. The original Theory item is consumed.
+Booster items placed in Slots 1 or 2 increase success rate. Items are consumed based on loss roll.
 
-=== Difficulty and Progress ===
+Each Theory stores difficulty (0–5), project index, and progress (0–5) in its metadata using bit operations:
 
-Each Theory stores:
-
-; Difficulty Level (0–5)
-: Trivial, Easy, Moderate, Hard, Tricky, or Tortuous. Higher difficulties require more stages of progress to complete and have lower success rates.
-
-; Current Progress (0–5)
-: The number of stages completed so far. When progress reaches 5, the Theory converts to a Discovery.
-
-; Associated Research Project
-: The specific research project (by index) that the Theory represents. This determines the category, name, and final recipe unlocked.
-
-The metadata value of the Theory item encodes all three of these values in a single integer using bit shifting.
+<syntaxhighlight lang="java">
+int difficulty = md >> 8 & 15;
+int project = md & 0xFF;
+int progress = md >> 12 & 15;
+</syntaxhighlight>
 
 == Mechanics ==
 
-=== Metadata Encoding ===
+Cycle time for each difficulty level (without boosters):
 
-Theory items store difficulty, project index, and progress in a single damage value using bit operations:
+{| class="wikitable"
+! Difficulty !! Cycle time !! Base success !! Base failure
+|-
+| Trivial (0) || 70 ticks || 63% || 5%
+|-
+| Easy (1) || 100 ticks || 60% || 6%
+|-
+| Moderate (2) || 130 ticks || 53% || 9%
+|-
+| Hard (3) || 160 ticks || 40% || 14%
+|-
+| Tricky (4) || 190 ticks || 23% || 21%
+|-
+| Tortuous (5) || 220 ticks || 5% || 30%
+|}
 
-<syntaxhighlight lang="java">
-int md = (difficulty << 8) | project;
-int mdprogress = progress << 12;
-int fullMeta = md | mdprogress;
-</syntaxhighlight>
+Success rate can be modified by booster items (see [[Quaesitum#Researching a theory|Quaesitum]]). Failure at progress 0 has a 1 in 20 chance to increase difficulty by 1 (Tortuous theories are destroyed instead).
 
-This allows a Theory to store all required information in a single item metadata value.
+== Display ==
 
-=== Research Mechanics ===
+The Theory item's tooltip displays its difficulty level (Trivial through Tortuous). The display name shows the research project name:
 
-When a Theory is in the Research Table:
+"Theory: " + ProjectName
 
-; Success
-: The Theory's progress increases by one stage (up to 5). The success rate depends on difficulty, booster items, and booster blocks.
-
-; Failure
-: If progress is greater than zero, it decreases by one stage. If progress is zero, the difficulty may increase (1 in 20 chance) or the Theory is destroyed.
-
-; Loss
-: Booster items in Slots 1 and 2 may be consumed. Rarer items reduce loss chance.
-
-=== Base Research Time ===
-
-The base time for a Theory cycle is:
-
-<syntaxhighlight lang="java">
-int baseTime = 130 + (difficulty - 2) * 30;
-</syntaxhighlight>
-
-For Trivial (0): 70 ticks (3.5 seconds)
-For Tortuous (5): 220 ticks (11 seconds)
-
-Booster blocks reduce this time by 2–4 ticks each.
-
-=== Difficulty Scaling ===
-
-Higher difficulties have:
-
-; Lower Success Rates
-: Success = 50 − difficulty² × 2, modified by boosters. At difficulty 5, base success is 50 − 50 = 0% (before booster modifications).
-
-; Higher Failure Rates
-: Failure = 5 + difficulty² − bonus loss. At difficulty 5, base failure is 5 + 25 = 30% (before bonus loss modifications).
-
-; Longer Research Times
-: Each difficulty level adds 30 ticks to the base research time.
-
-== GUI Tooltip ==
-
-When hovering over a Theory item in an inventory, the tooltip shows:
-
-; Difficulty
-: The current difficulty level (Trivial, Easy, Moderate, Hard, Tricky, or Tortuous).
-
-The Theory's display name shows the research project name:
-
-<syntaxhighlight lang="java">
-"Theory: " + ThaumCraftApi.getProjectName(getProject(itemstack.getItemDamage()))
-</syntaxhighlight>
-
-For example, a Theory for the Repair Device project displays as "Theory: Repair Device".
+For example, a Theory for Repair Device displays as "Theory: Repair Device".
 
 == Notes ==
 
-* Theories are single-stack items; a Theory cannot be stacked with other items.
-* Each Theory represents only one research project; multiple Theories are needed to unlock multiple projects.
-* Theory difficulty determines research speed and success rate. Finding a lower-difficulty Theory for the same project is preferable.
-* In multiplayer, each player tracks their own Theory progress separately.
-* Theories can increase in difficulty if they fail at zero progress; this makes higher-difficulty theories increasingly hard to research.
+* Theories do not stack; each item occupies one inventory slot.
+* Each Theory represents one research project.
+* Lower difficulty theories have higher success rates and shorter cycle times.
+* In multiplayer, each player tracks their own Theory progress independently.
 
 [[Category:Items]]
 [[Category:Research]]

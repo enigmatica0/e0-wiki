@@ -1,4 +1,4 @@
-The '''Discovery''' is an item that represents a completed research project. When right-clicked, a Discovery item unlocks its associated recipe and opens the [[Thaumonomicon]].
+The '''Discovery''' is a one-time-use item that unlocks a research project recipe when right-clicked.
 
 {{Infobox
 | type       = Item
@@ -7,68 +7,42 @@ The '''Discovery''' is an item that represents a completed research project. Whe
 | rarity     = Epic
 }}
 
-A '''Discovery''' is a one-time-use research item obtained by progressing a [[Theory]] to completion in the [[Quaesitum]], or by finding one in the world. When right-clicked, it unlocks the associated recipe and allows the player to begin crafting or infusing the unlocked item.
+A '''Discovery''' represents a completed research project. When right-clicked, it unlocks the associated recipe in the crafting system, adds the research to the player's research list, opens the [[Thaumonomicon]], and is consumed.
 
 == Obtaining ==
 
-=== From Theory Progression ===
+Discoveries are obtained from the [[Quaesitum]] by:
 
-The primary method is to place a [[Theory]] as the main research item in a [[Quaesitum]]. When the Theory completes five stages of progress, it converts to a Discovery. The Discovery is placed in one of the output slots of the [[Quaesitum]].
-
-=== Finding ===
-
-Discoveries can be found as loot in world structures or generated as rare byproducts of artifact or Knowledge Fragment research.
-
-=== From Quaesitum ===
-
-When an [[Artifact]] or other non-Theory item is used as the primary research item in the [[Quaesitum]], there is a chance to generate a Discovery of a restricted research project, depending on booster items and the artifact type used.
+* Completing a [[Theory]] (progress 0–5) to stage 5. The Theory is consumed and a Discovery is produced in an output slot.
+* Researching an [[Artifact]] or [[Knowledge Fragment]]. Discovery generation is rare and depends on artifact type and booster items. Restricted research projects (marked in List of research) only appear as Discoveries, not as random Theories.
 
 == Usage ==
 
-=== Unlocking Research ===
+Right-click a Discovery item:
 
-Right-clicking a Discovery item with the item in hand:
+1. Unlocks the associated recipe (available in crafting table, [[Crucible]], [[Infuser]], or as [[Enchantment]]).
+2. Adds the research project to the player's research list.
+3. Opens the [[Thaumonomicon]].
+4. Consumes the Discovery (removed from inventory).
 
-1. Unlocks the associated recipe in the game's crafting system (makes it available in the crafting table, [[Crucible]], [[Infuser]], or as an [[Enchantment]]).
-2. Adds the research to the player's research list (stored in NBT data).
-3. Opens the [[Thaumonomicon]] GUI.
-4. Consumes the Discovery item (removes it from inventory).
-
-The recipe remains unlocked permanently; the Discovery only needs to be used once.
-
-=== In the Thaumonomicon ===
-
-Discoveries for all research projects the player has unlocked appear in the [[Thaumonomicon]], allowing the player to review what recipes they have learned and what new items are now available.
+The recipe remains unlocked permanently; it needs only one Discovery per project.
 
 == Mechanics ==
 
-Each Discovery item stores the research project index as its metadata value (item damage). When right-clicked, the game:
+Each Discovery stores a research project index in its metadata (0–255). The display name is generated from the project name:
 
-1. Retrieves the research project data from the API using the metadata index.
-2. Calls the research activation method, which adds the recipe to the appropriate system.
-3. Adds the research project index to the player's research list.
-4. Sends a message to the player in chat.
-5. Plays a sound effect.
-6. Consumes the Discovery from the inventory.
+"Discovery: " + ProjectName
 
-A Discovery's display name is generated dynamically based on the research project name:
+The item's icon is determined by the research project's category (category 0–3), with 16 icon indices per category.
 
-<syntaxhighlight lang="java">
-"Discovery: " + ThaumCraftApi.getProjectName(itemstack.getItemDamage())
-</syntaxhighlight>
-
-For example, a Discovery with metadata 0 displays as "Discovery: Repair Device".
-
-=== Icon ===
-
-The Discovery item's icon varies based on the research category of the project it represents (category 0–3). There are 16 icon indices per category.
+When right-clicked, the Discovery checks if the research project is already discovered. If not, it activates the research and plays a sound effect.
 
 == Notes ==
 
 * Discoveries are single-use items; they are consumed when right-clicked.
-* In multiplayer, using a Discovery on one player's account does not affect other players' research.
-* Restricted research projects can only be obtained as Discoveries through specific means (like artifact research), not as random [[Theory]] generation.
-* A player who has already discovered a particular research project will not receive another copy of that Discovery from a Research Table.
+* In multiplayer, each player tracks their own research independently.
+* Restricted research projects can only be obtained as Discoveries; they are not generated as random [[Theory]] items.
+* Using a Discovery on a research project that is already discovered has no effect (the Discovery is consumed but nothing else happens).
 
 [[Category:Items]]
 [[Category:Research]]

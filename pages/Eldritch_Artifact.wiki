@@ -29,10 +29,11 @@ Eldritch Artifacts represent strange devices and objects of alien or extradimens
 
 == Obtaining ==
 
+Eldritch Artifacts do not drop naturally from mobs or blocks. They are obtained only as research byproducts from the [[Quaesitum]].
+
+The Eldritch Mechanism variant (metadata 1) can also be crafted:
+
 <!-- generated:recipes Eldritch Mechanism begin -->
-=== Eldritch Mechanism ===
-==== Crafting ====
-Requires the research [[List of research#Eldritch Mechanism|Eldritch Mechanism]].
 {{Crafting
 |B1=[[Void Ingot]]
 |A2=[[Void Ingot]]
@@ -42,77 +43,43 @@ Requires the research [[List of research#Eldritch Mechanism|Eldritch Mechanism]]
 }}
 <!-- generated:recipes Eldritch Mechanism end -->
 
-Eldritch Artifacts are rare items found primarily in:
+(Requires the research [[List of research#Eldritch Mechanism|Eldritch Mechanism]].)
 
-* Deep underground caves
-* Rare world structures
-* Void dimensions or anomalies
-* End dimension structures
-
-Eldritch Artifacts are significantly rarer than Lost Artifacts or Ancient Artifacts. They may also be generated as research byproducts when researching void-related projects or using high-value void artifacts as booster items.
+Eldritch Artifacts are obtained as research byproducts from the [[Quaesitum]] (see [[Quaesitum#Researching an item|Quaesitum]]).
 
 == Usage ==
 
-=== Booster Items ===
-
-Eldritch Artifacts can be placed in Slots 1 or 2 of a [[Quaesitum]]:
-
-* Each Eldritch Artifact adds its research value to the success rate.
-* Rarer variants have higher research values.
-* Rarer artifacts reduce loss chance (Uncommon −5%, Rare −10%, Epic −15%).
-* Eldritch Artifacts are not consumed unless lost due to the loss mechanic.
-* Eldritch Artifacts boost void research category most effectively.
+Eldritch Artifacts are used in the [[Quaesitum]] as either primary research items or booster items (see [[Quaesitum#Researching an item|Quaesitum]] for detailed formulas).
 
 === Primary Research Item ===
 
-An Eldritch Artifact can be placed in Slot 0 of a [[Quaesitum]]:
+Place an Eldritch Artifact in the main slot of a [[Quaesitum]]:
 
-* Each research cycle generates byproduct [[Theory]] and [[Knowledge Fragment]] items.
-* Theories are more likely to be generated in the void research category (category 3).
-* The artifact remains in Slot 0 and is not consumed.
-* Success rate is higher than other artifact types due to higher research value.
+* Each cycle generates [[Theory]] and [[Knowledge Fragment]] items as byproducts.
+* The artifact is not consumed; it can be reused indefinitely.
+* Success rate is based on the artifact's research value (10–80).
+* Booster items in matching category (Eldritch research category 3) contribute their full value; non-matching contribute half value (minimum 1).
 
-=== Research Value ===
+=== Booster Items ===
 
-Eldritch Artifacts have the highest research values of all artifact types:
+Place an Eldritch Artifact in Slots 1 or 2 of a [[Quaesitum]]:
 
-* Common (metadata 0–1): 10–15 value
-* Uncommon (metadata 2–3): 15–22 value
-* Rare (metadata 4): 22–35 value
-* Exceptional (metadata 5): 35–55 value
-
-Eldritch Artifacts provide a significant boost to research success rates, rivaling or exceeding [[Forbidden Artifact|Forbidden Artifacts]].
-
-== Display Names ==
-
-Eldritch Artifacts have unique names reflecting their alien origin:
-
-* Shard of strange metal (common)
-* Eldritch Mechanism (common)
-* Opalescent Eye (uncommon)
-* Disturbing Mirror (uncommon)
-* Glowing Eldritch Device (rare)
-* Eldritch Repository (exceptional)
-
-The tooltip on Eldritch Artifacts includes "Eldritch Artifact" to distinguish them from other artifact types.
+* If the main item is category 3 (Eldritch), the artifact contributes its full research value to the chance pool.
+* If the main item is a different category, the artifact contributes half its research value (minimum 1).
+* Rarer artifacts reduce the item loss chance: Uncommon −5%, Rare −10%, Epic −15%.
+* Artifacts may be consumed based on the loss roll.
 
 == Notes ==
 
-* Eldritch Artifacts are valuable for late-game research, especially void research.
-* The Eldritch Repository is the rarest Eldritch Artifact to find.
-* Eldritch Artifacts are significantly rarer than Lost or Ancient Artifacts.
-* Finding even one Eldritch Artifact provides a substantial research boost.
-* In multiplayer, Eldritch Artifacts are independent items per player.
-* Eldritch Artifacts are particularly useful for researching void-related technologies.
+* Eldritch Artifacts stack up to 64 per inventory stack.
+* In multiplayer, each player tracks their own artifact collection independently.
 
 == See also ==
 
 * [[Artifact]]
 * [[Lost Artifact]]
-* Ancient Artifact
 * [[Forbidden Artifact]]
 * [[Tainted Artifact]]
-* Void (mechanic)
 * [[Quaesitum]]
 
 [[Category:Items]]

@@ -29,11 +29,11 @@ Lost Artifacts represent items from forgotten civilizations. Six variants exist 
 
 == Obtaining ==
 
-Lost Artifacts are found as drops from certain mobs and blocks. They are obtained by:
+Lost Artifacts are found as drops from tainted mobs:
 
-* Killing specific mobs in the world (mobs that drop artifacts appear in multiple biomes)
-* Breaking blocks associated with ancient or mystical structures
-* Finding them as rare loot in structures
+* Thaumcraft Slimes of size 3 or larger (11% drop chance; metadata 0–5 random)
+
+They may also be generated as research byproducts from the [[Quaesitum]] (see [[Quaesitum#Researching an item|Quaesitum]]).
 
 == Usage ==
 
