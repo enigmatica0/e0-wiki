@@ -143,7 +143,7 @@ def main():
     w = Wiki()
     w.login()
     nsnames = w.namespaces()
-    now = w.call(action="query", meta="siteinfo", siprop="general")["curtimestamp"]
+    now = w.call(action="query", meta="siteinfo", siprop="general", curtimestamp="1")["curtimestamp"]
 
     # Files changed in git since last sync (repo -> wiki candidates).
     last = state.get("commit")
