@@ -31,11 +31,6 @@
 * [[Relic Hunter]]: variants 0–1 from level I, 2–3 from level II, 4 from level III.
 
 == Usage ==
-<!-- generated:uses Distorted Skull begin -->
-==== Distorted Skull ====
-* {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}} (dark infusion, research Charm of the Dead)
-<!-- generated:uses Distorted Skull end -->
-
 Artifacts are researched in the [[Quaesitum]], either in the main slot or in one of the two secondary slots. In the main slot, an artifact's research value sets how many [[Knowledge Fragment|Fragments of Forbidden Knowledge]] it yields per cycle. In a secondary slot, it adds its full value to the success chance when its category matches the item being researched, and half its value otherwise. Each cycle can consume the artifacts used; rarer artifacts are less likely to be consumed. The exact formulas are on the [[Quaesitum]] page.
 
 == See also ==
