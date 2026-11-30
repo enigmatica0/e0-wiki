@@ -55,8 +55,8 @@ def link(s, count=True):
     return t
 
 
-def slot(s):
-    """Crafting grid cell."""
+def slot(s, size=None):
+    """Crafting grid / scroll cell."""
     if not isinstance(s, dict):
         return str(s)
     n = name(s)
@@ -72,7 +72,33 @@ def slot(s):
             parts.append(f"icon={ic}")
     if s.get("count", 1) > 1:
         parts.append(f"n={s['count']}")
+    if size:
+        parts.append(f"size={size}")
     return "{{Slot|" + "|".join(parts) + "}}"
+
+
+def scroll(rec, p, kind):
+    """Thaumonomicon-style recipe (Template:Scroll), as GuiDiscovery draws it."""
+    title = p["name"] if p else name(rec["result"])
+    out = ["{{Scroll", f"|title={title}"]
+    if kind == "craft":
+        out.append("|type=craft")
+        if rec.get("shapeless"):
+            cells = {f"{'ABC'[i % 3]}{i // 3 + 1}": x for i, x in enumerate(rec["ingredients"])}
+        else:
+            cells = {f"{'ABC'[c]}{r + 1}": rec["key"][ch] for r, row in enumerate(rec["pattern"])
+                     for c, ch in enumerate(row) if ch != " " and ch in rec["key"]}
+        out += [f"|{k}={slot(v, '24px')}" for k, v in cells.items()]
+    else:
+        dark = rec.get("dark")
+        v = rec["vis"]
+        out.append("|type=dark" if dark else "|type=infusion")
+        out.append(f"|vis={v * 2 // 3} Vis / {v // 3} Taint" if dark else f"|vis={v} Vis")
+        out += [f"|i{k + 1}={slot(x, '24px')}" for k, x in enumerate(rec["ingredients"])]
+    out.append(f"|out={slot(rec['result'], '24px')}")
+    if p and p.get("text"):
+        out.append(f"|text={p['text']}")
+    return "\n".join(out) + "\n}}"
 
 
 def page_path(title):
@@ -141,11 +167,13 @@ def recipe_block(title):
             continue
         seen.add(key)
         if kind == "craft":
-            parts.append(("Crafting", research_note(p) + grid(rec)))
+            parts.append(("Crafting", research_note(p) + (scroll(rec, p, "craft") if p else grid(rec))))
         else:
             where, ings = infusion_line(rec)
-            parts.append(("Infusion", research_note(p) +
-                          f"Made in the {where} from {ings}, costing {rec['vis']} [[vis]]."))
+            cost = (f"{rec['vis'] * 2 // 3} [[vis]] and {rec['vis'] // 3} [[taint|tainted vis]]" if rec.get("dark")
+                    else f"{rec['vis']} [[vis]]")
+            parts.append(("Infusion", research_note(p) + scroll(rec, p, "infuse") + "\n\n"
+                          + f"Made in the {where} from {ings}, using {cost}."))
     out = []
     for section in ("Crafting", "Infusion"):
         bodies = [b for s, b in parts if s == section]
@@ -286,7 +314,7 @@ def crafting_list():
 
 
 def infusion_list():
-    rows = ["[[Thaumic Infuser]] and [[Dark Infuser]] recipes. The infuser consumes the listed [[vis]] while it works; see the machine pages for speed and vis draw.",
+    rows = ["[[Thaumic Infuser]] and [[Dark Infuser]] recipes. The infuser consumes the listed [[vis]] while it works; the Dark Infuser splits the recipe cost into two thirds vis and one third tainted vis (half and half with the [[Concentrated Evil]] upgrade). See the machine pages for speed and vis draw.",
             "", '{| class="wikitable sortable"', "! Result !! Machine !! Ingredients !! Vis !! Research"]
     entries = [(r, None) for r in D["infusion"]]
     entries += [(p["recipe"], p) for p in D["research"] if p["type"] in (2, 3)]
@@ -299,7 +327,8 @@ def infusion_list():
         seen.add(key)
         where, ings = infusion_line(rec)
         rows.append("|-")
-        rows.append(f"| {link(rec['result'])} || {where} || {ings} || {rec['vis']} || {link({'item': p['name']}) if p and p['type'] != 4 else (p['name'] if p else '—')}")
+        vis = f"{rec['vis'] * 2 // 3} vis + {rec['vis'] // 3} taint" if rec.get("dark") else rec["vis"]
+        rows.append(f"| {link(rec['result'])} || {where} || {ings} || {vis} || {link({'item': p['name']}) if p and p['type'] != 4 else (p['name'] if p else '—')}")
     rows.append("|}")
     return "\n".join(rows) + "\n\n[[Category:Lists]]\n"
 
@@ -377,5 +406,11 @@ for title in sorted(by_result):
     else:
         missing.append(title)
 print(f"recipe blocks: {done} pages; no page for: {missing}", file=sys.stderr)
+# enchantment research: scroll on the enchantment's page
+for p in D["research"]:
+    if p["type"] == 4 and p.get("text"):
+        block = (f"=== Research ===\n{research_note(p)}"
+                 f"{{{{Scroll\n|type=ench\n|title={p['name']} Enchantment\n|text={p['text']}\n}}}}")
+        insert_block(p["name"], block)
 u = sum(insert_uses(t, uses_block(t)) for t in sorted(uses))
 print(f"'used in' blocks: {u}", file=sys.stderr)

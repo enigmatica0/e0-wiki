@@ -4,6 +4,17 @@
 
 '''Soulstealer''' is a weapon enchantment that harvests [[Soul Fragment|soul fragments]] from killed mobs.
 
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Research ===
+Requires the research [[List of research#Soulstealer|Soulstealer]].
+{{Scroll
+|type=ench
+|title=Soulstealer Enchantment
+|text=Weapons with this enchantment causes the attacked creature's spirit to be trapped in the mortal realm. If the creature is slain there is a chance the spirit will remain behind as a soul fragment. The chance of this occurring depends on the level of the enchantment and the lifeforce of the creature attacked. Soul fragments have various uses in dark magic.
+}}
+<!-- generated:recipes end -->
+
 == Effect ==
 
 On hit, marks the target for 2000 ticks (100 seconds). When a marked entity dies (health <= 0) with max health >= 10, drops 1 Soul Fragment with probability (max_health / 2 + enchantment_level × 5) %. Dragons always drop soul fragments, plus 10 additional guaranteed drops.

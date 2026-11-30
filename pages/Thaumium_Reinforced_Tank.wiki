@@ -13,7 +13,17 @@ The '''Thaumium Reinforced Tank''' is a vis storage block that can hold 1000 vis
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Thaumium Reinforced Tank|Thaumium Reinforced Tank]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Storage Tank|icon=Vis Storage Tank.png|size=24px}}, {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}, costing 75 [[vis]].
+{{Scroll
+|title=Thaumium Reinforced Tank
+|type=infusion
+|vis=75 Vis
+|i1={{Slot|Vis Storage Tank|icon=Vis Storage Tank.png|size=24px}}
+|i2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}
+|out={{Slot|Thaumium Reinforced Tank|icon=Thaumium Reinforced Tank.png|size=24px}}
+|text=The Thaumium Reinforced Tank can hold twice as much vis and taint as the normal tank and is also much more resistant to the negative effects of storing large amounts of taint.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Storage Tank|icon=Vis Storage Tank.png|size=24px}}, {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}, using 75 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

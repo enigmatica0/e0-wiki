@@ -18,7 +18,18 @@ The '''Brain-in-a-Jar''' is a decorative block that rotates to track nearby play
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Brain-in-a-Jar|Brain-in-a-Jar]].
-Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}}, costing 24 [[vis]].
+{{Scroll
+|title=Brain-in-a-Jar
+|type=dark
+|vis=16 Vis / 8 Taint
+|i1={{Slot|Zombie Brain|icon=Zombie Brain.png|size=24px}}
+|i2={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i3={{Slot|Soul Fragment|icon=Soul Fragment.png|size=24px}}
+|out={{Slot|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}
+|text=What else can I say? It's a brain in a jar. It does occasionally whisper something useful - maybe you should use it instead of bookcases for enchanting or research...
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}}, using 16 [[vis]] and 8 [[taint|tainted vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

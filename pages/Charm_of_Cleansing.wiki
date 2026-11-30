@@ -11,7 +11,17 @@ The '''Charm of Cleansing''' is a charm that removes harmful potion effects from
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Charm of Cleansing|Charm of Cleansing]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, {{Item|Cinderpearl Pod|icon=Cinderpearl Pod.png|size=24px}}, costing 100 [[vis]].
+{{Scroll
+|title=Charm of Cleansing
+|type=infusion
+|vis=100 Vis
+|i1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|i2={{Slot|Cinderpearl Pod|icon=Cinderpearl Pod.png|size=24px}}
+|out={{Slot|Charm of Cleansing|icon=Charm of Cleansing.png|size=24px}}
+|text=This protective charm cures you of harmful effects like poison and douses you if you are on fire. It does not protect you from direct fire damage. Keep in mind that it can wear out and will be destroyed if overused.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, {{Item|Cinderpearl Pod|icon=Cinderpearl Pod.png|size=24px}}, using 100 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

@@ -10,7 +10,17 @@ The '''Extract of Lightest Air''' is a concentrated essence of wind and air used
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}}, costing 250 [[vis]].
+{{Scroll
+|title=Extract of Lightest Air
+|type=infusion
+|vis=250 Vis
+|i1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i2={{Slot|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}
+|i3={{Slot|Water Bottle|link=mcw:Water Bottle|icon=MC Water Bottle.png|size=24px}}
+|out={{Slot|Extract of Lightest Air|icon=Extract of Lightest Air.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}}, using 250 [[vis]].
 <!-- generated:recipes end -->
 
 Extract of Lightest Air is obtained through extraction processes or extraction magic from air sources.

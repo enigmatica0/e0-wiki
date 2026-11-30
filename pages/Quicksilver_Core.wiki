@@ -10,7 +10,18 @@ The '''Quicksilver Core''' is a [[Machine Upgrades|machine upgrade]] that increa
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Quicksilver Core|Quicksilver Core]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|Quicksilver|icon=Quicksilver.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, costing 50 [[vis]].
+{{Scroll
+|title=Quicksilver Core
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Stone Slab|link=mcw:Stone Slab|icon=MC Stone Slab.png|size=24px}}
+|i2={{Slot|Quicksilver|icon=Quicksilver.png|size=24px}}
+|i3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|out={{Slot|Quicksilver Core|icon=Quicksilver Core.png|size=24px}}
+|text=This upgrade increases the speed of devices or thaumic creations it is attached to.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|Quicksilver|icon=Quicksilver.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, using 50 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

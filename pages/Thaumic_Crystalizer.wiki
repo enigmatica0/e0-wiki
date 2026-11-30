@@ -12,17 +12,20 @@ The '''Thaumic Crystalizer''' is a machine that grows [[Crystals]] from ambient 
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Thaumic Crystalizer|Thaumic Crystalizer]].
-{{Crafting
-|A1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
-|B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
-|C1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
-|A2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
-|B2={{Slot|Diamond|link=mcw:Diamond|icon=MC Diamond.png}}
-|C2={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
-|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
-|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|Output={{Slot|Thaumic Crystalizer|icon=Thaumic Crystalizer.png}}
+{{Scroll
+|title=Thaumic Crystalizer
+|type=craft
+|A1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|B1={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|C1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|A2={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|B2={{Slot|Diamond|link=mcw:Diamond|icon=MC Diamond.png|size=24px}}
+|C2={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|out={{Slot|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}}
+|text=This arcane device can convert liquid vis back into vis crystals by re-energizing depleted crystals. The type of crystals produced are semi-random (influenced by the surroundings). It can also transform existing crystals into different types.
 }}
 <!-- generated:recipes end -->
 

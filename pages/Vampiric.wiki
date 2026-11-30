@@ -4,6 +4,17 @@
 
 '''Vampiric''' is a weapon enchantment that heals the wielder on hit.
 
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Research ===
+Requires the research [[List of research#Vampiric|Vampiric]].
+{{Scroll
+|type=ench
+|title=Vampiric Enchantment
+|text=Weapons imbued with this enchantment have a chance to drain some of the life energy out of struck foes to heal your wounds. The higher the level of the enchant, the greater the chance for the effect to trigger.
+}}
+<!-- generated:recipes end -->
+
 == Effect ==
 
 On hit, heals the wielder 1 health point with a chance of 12.5% × enchantment level per hit. Only applies to living, non-undead targets (EntityLiving that are not undead).

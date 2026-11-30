@@ -11,7 +11,16 @@ The '''Alumentum''' is a component used in recipes.
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Coal|Coal|icon=MC Coal.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, costing 9 [[vis]].
+{{Scroll
+|title=Alumentum
+|type=infusion
+|vis=9 Vis
+|i1={{Slot|Coal|link=mcw:Coal|icon=MC Coal.png|size=24px}}
+|i2={{Slot|Redstone|link=mcw:Redstone|icon=MC Redstone.png|size=24px}}
+|out={{Slot|Alumentum|icon=Alumentum.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Coal|Coal|icon=MC Coal.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, using 9 [[vis]].
 <!-- generated:recipes end -->
 
 === Crucible ===

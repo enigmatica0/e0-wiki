@@ -4,6 +4,17 @@
 
 '''Self Repair''' is an enchantment that automatically repairs damaged items using [[Vis]].
 
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Research ===
+Requires the research [[List of research#Self Repair|Self Repair]].
+{{Scroll
+|type=ench
+|title=Self Repair Enchantment
+|text=Items imbued with this enchantment will slowly repair themselves over time. The mystical energy required for this enchantment is drawn directly out of the local aura.
+}}
+<!-- generated:recipes end -->
+
 == Effect ==
 
 Repairs armor and held items in inventory every 2000 ticks (100 seconds), reducing damage by 1 point and consuming 1 vis per 2 damage points repaired. Only applies to items that are vis-repairable (IVisRepairable interface or repairable) and have damage > 0. Requires aura vis to be available.

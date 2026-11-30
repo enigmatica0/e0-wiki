@@ -11,7 +11,17 @@ The '''Charm of Life''' is a charm that gradually restores the player's health w
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Charm of Life|Charm of Life]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}}, {{Item|mcw:Cactus Green|Cactus Green|icon=MC Cactus Green.png|size=24px}}, costing 150 [[vis]].
+{{Scroll
+|title=Charm of Life
+|type=infusion
+|vis=150 Vis
+|i1={{Slot|Ender Pearl|link=mcw:Ender Pearl|icon=MC Ender Pearl.png|size=24px}}
+|i2={{Slot|Cactus Green|link=mcw:Cactus Green|icon=MC Cactus Green.png|size=24px}}
+|out={{Slot|Charm of Life|icon=Charm of Life.png|size=24px}}
+|text=If this charm is kept on your person it will continually regenerate your health. Keep in mind that it can wear out and will be destroyed if overused.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}}, {{Item|mcw:Cactus Green|Cactus Green|icon=MC Cactus Green.png|size=24px}}, using 150 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

@@ -11,7 +11,17 @@ The '''Crystalline Bell''' is a tool used for harvesting [[Crystals]] from cryst
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Crystalline Bell|Crystalline Bell]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Diamond|Diamond|icon=MC Diamond.png|size=24px}}, costing 150 [[vis]].
+{{Scroll
+|title=Crystalline Bell
+|type=infusion
+|vis=150 Vis
+|i1={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i2={{Slot|Diamond|link=mcw:Diamond|icon=MC Diamond.png|size=24px}}
+|out={{Slot|Crystalline Bell|icon=Crystalline Bell.png|size=24px}}
+|text=This bell seems to resonate with vis crystals. You suspect it could be used to retrieve individual crystals from a cluster. It cannot harvest the last remaining crystal in a cluster.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Diamond|Diamond|icon=MC Diamond.png|size=24px}}, using 150 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

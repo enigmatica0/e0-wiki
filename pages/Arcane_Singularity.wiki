@@ -15,7 +15,16 @@ The '''Arcane Singularity''' is a throwable item that creates a temporary destru
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Alumentum|icon=Alumentum.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 10 [[vis]].
+{{Scroll
+|title=Arcane Singularity
+|type=infusion
+|vis=10 Vis
+|i1={{Slot|Alumentum|icon=Alumentum.png|size=24px}}
+|i2={{Slot|Nitor|icon=Nitor.png|size=24px}}
+|out={{Slot|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Alumentum|icon=Alumentum.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 10 [[vis]].
 <!-- generated:recipes end -->
 
 Stackable up to 64. Has enchanted glow effect.

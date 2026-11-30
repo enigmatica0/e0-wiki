@@ -29,12 +29,15 @@
 === Eldritch Mechanism ===
 ==== Crafting ====
 Requires the research [[List of research#Eldritch Mechanism|Eldritch Mechanism]].
-{{Crafting
-|B1={{Slot|Void Ingot|icon=Void Ingot.png}}
-|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
-|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
-|B3={{Slot|Void Ingot|icon=Void Ingot.png}}
-|Output={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+{{Scroll
+|title=Eldritch Mechanism
+|type=craft
+|B1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|text=These strange mechanism are useful for many of the eldritch devices that can be found in the monoliths. They are also good sources of knowledge to learn more about this strange and arcane technology.
 }}
 <!-- generated:recipes Eldritch Mechanism end -->
 

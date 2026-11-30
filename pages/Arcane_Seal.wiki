@@ -8,7 +8,16 @@ Seals are made in an [[Infuser]]. Each seal has three rune slots that can be fil
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, costing 25 [[vis]].
+{{Scroll
+|title=Arcane Seal
+|type=infusion
+|vis=25 Vis
+|i1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|i2={{Slot|Redstone|link=mcw:Redstone|icon=MC Redstone.png|size=24px}}
+|out={{Slot|Arcane Seal|icon=Arcane Seal.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, using 25 [[vis]].
 <!-- generated:recipes end -->
 
 === Infuser ===

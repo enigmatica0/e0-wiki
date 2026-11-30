@@ -19,11 +19,14 @@ The '''Void Cutter''' is an axe crafted from [[Void Ingot|void metal]] that appl
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Void Cutter|Void Cutter]].
-{{Crafting
-|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
-|A2={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
-|A3={{Slot|Void Ingot|icon=Void Ingot.png}}
-|Output={{Slot|Void Cutter|icon=Void Cutter.png}}
+{{Scroll
+|title=Void Cutter
+|type=craft
+|A1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A2={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Void Cutter|icon=Void Cutter.png|size=24px}}
+|text=This preternaturally sharp weapon cuts through flesh and wood with equal ease. Any foes cut by the blade are left in a weakened state as its eldritch energies saps their strength.
 }}
 <!-- generated:recipes end -->
 

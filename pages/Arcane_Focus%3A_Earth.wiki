@@ -11,7 +11,17 @@ The '''Arcane Focus: Earth''' is a specialized [[Arcane Focus]] with the widest 
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Arcane Focus: Earth|Arcane Focus: Earth]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, costing 10 [[vis]].
+{{Scroll
+|title=Arcane Focus: Earth
+|type=infusion
+|vis=10 Vis
+|i1={{Slot|Arcane Focus|icon=Arcane Focus.png|size=24px}}
+|i2={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|out={{Slot|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}}
+|text=This arcane focus has medium range and a wide spread.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, using 10 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

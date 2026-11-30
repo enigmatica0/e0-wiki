@@ -13,17 +13,20 @@ The '''Traveling Trunk''' is a mob entity that carries items, follows the player
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Traveling Trunk|Traveling Trunk]].
-{{Crafting
-|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|B2={{Slot|Soul Fragment|icon=Soul Fragment.png}}
-|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|Output={{Slot|Traveling Trunk|icon=Traveling Trunk.png}}
+{{Scroll
+|title=Traveling Trunk
+|type=craft
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|B2={{Slot|Soul Fragment|icon=Soul Fragment.png|size=24px}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Traveling Trunk|icon=Traveling Trunk.png|size=24px}}
+|text=This magical chest follows you around wherever you go. As long as you keep it fed (or keep food in it's inventory) it should remain healthy and strong. It's a bit noisy and clumsy, but at least it's fireproof.
 }}
 <!-- generated:recipes end -->
 

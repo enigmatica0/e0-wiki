@@ -12,16 +12,19 @@ The '''Thaumic Duplicator''' is a machine that duplicates items using [[Crucible
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Thaumic Duplicator|Thaumic Duplicator]].
-{{Crafting
-|A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|B1={{Slot|Animated Piston|icon=Animated Piston.png}}
-|C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|B3={{Slot|Animated Piston|icon=Animated Piston.png}}
-|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|Output={{Slot|Thaumic Duplicator|icon=Thaumic Duplicator.png}}
+{{Scroll
+|title=Thaumic Duplicator
+|type=craft
+|A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|B1={{Slot|Animated Piston|icon=Animated Piston.png|size=24px}}
+|C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|B3={{Slot|Animated Piston|icon=Animated Piston.png|size=24px}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|out={{Slot|Thaumic Duplicator|icon=Thaumic Duplicator.png|size=24px}}
+|text=This device allows you to use vis to duplicate items. Only simple items or raw resources can be duplicated.
 }}
 <!-- generated:recipes end -->
 

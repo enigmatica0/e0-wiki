@@ -17,17 +17,20 @@ The '''Void Chest''' is a large storage block with 72 inventory slots (stack lim
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Void Chest|Void Chest]].
-{{Crafting
-|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
-|B1={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
-|C1={{Slot|Void Ingot|icon=Void Ingot.png}}
-|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
-|B2={{Slot|Portable Hole|icon=Portable Hole.png}}
-|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
-|A3={{Slot|Void Ingot|icon=Void Ingot.png}}
-|B3={{Slot|Void Ingot|icon=Void Ingot.png}}
-|C3={{Slot|Void Ingot|icon=Void Ingot.png}}
-|Output={{Slot|Void Chest|icon=Void Chest.png}}
+{{Scroll
+|title=Void Chest
+|type=craft
+|A1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B1={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B2={{Slot|Portable Hole|icon=Portable Hole.png|size=24px}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|C3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Void Chest|icon=Void Chest.png|size=24px}}
+|text=This mysterious container seems to be much bigger on the inside. What is more, it's top seems like it should have something connected to it...
 }}
 <!-- generated:recipes end -->
 

@@ -11,13 +11,16 @@ The '''Axe of the Stream''' is an axe crafted from [[Thaumium Ingot|Thaumium]] t
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Axe of the Stream|Axe of the Stream]].
-{{Crafting
-|A1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
-|B1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
-|A2={{Slot|Thaumium Axe|icon=Thaumium Axe.png}}
-|B2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
-|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|Output={{Slot|Axe of the Stream|icon=Axe of the Stream.png}}
+{{Scroll
+|title=Axe of the Stream
+|type=craft
+|A1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|B1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|A2={{Slot|Thaumium Axe|icon=Thaumium Axe.png|size=24px}}
+|B2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Axe of the Stream|icon=Axe of the Stream.png|size=24px}}
+|text=This enchanted Thaumium axe makes short work of anything crafted from wood. Holding shift supresses this power. While right-click is held loose items will flow towards you.
 }}
 <!-- generated:recipes end -->
 

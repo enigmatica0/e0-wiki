@@ -11,13 +11,16 @@ The '''Shovel of Renewal''' is a shovel crafted from [[Thaumium Ingot|Thaumium]]
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Shovel of Renewal|Shovel of Renewal]].
-{{Crafting
-|B1={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
-|A2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
-|B2={{Slot|Thaumium Shovel|icon=Thaumium Shovel.png}}
-|C2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
-|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|Output={{Slot|Shovel of Renewal|icon=Shovel of Renewal.png}}
+{{Scroll
+|title=Shovel of Renewal
+|type=craft
+|B1={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|A2={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|B2={{Slot|Thaumium Shovel|icon=Thaumium Shovel.png|size=24px}}
+|C2={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Shovel of Renewal|icon=Shovel of Renewal.png|size=24px}}
+|text=The enchanted shovel is capable of removing large sections of earth and sand. Holding shift supresses this power. It is also extremely effective at removing tainted ground. If right-clicked it will encourage plants to grow.
 }}
 <!-- generated:recipes end -->
 

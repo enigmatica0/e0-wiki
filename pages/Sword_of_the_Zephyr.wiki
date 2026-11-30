@@ -12,13 +12,16 @@ The '''Sword of the Zephyr''' is a sword crafted from [[Thaumium Ingot|Thaumium]
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Sword of the Zephyr|Sword of the Zephyr]].
-{{Crafting
-|B1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
-|A2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
-|B2={{Slot|Thaumium Sword|icon=Thaumium Sword.png}}
-|C2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
-|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|Output={{Slot|Sword of the Zephyr|icon=Sword of the Zephyr.png}}
+{{Scroll
+|title=Sword of the Zephyr
+|type=craft
+|B1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|A2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|B2={{Slot|Thaumium Sword|icon=Thaumium Sword.png|size=24px}}
+|C2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Sword of the Zephyr|icon=Sword of the Zephyr.png|size=24px}}
+|text=This enchanted Thaumium sword is able to call upon the powers of the wind to summon lightning amongst groups of enemies, pull your enemies towards you or even grant the power of flight!
 }}
 <!-- generated:recipes end -->
 

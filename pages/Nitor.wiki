@@ -11,7 +11,16 @@ The '''Nitor''' is an alchemical component made from fire essence. It is used in
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glowstone Dust|Glowstone Dust|icon=MC Glowstone Dust.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, costing 10 [[vis]].
+{{Scroll
+|title=Nitor
+|type=infusion
+|vis=10 Vis
+|i1={{Slot|Glowstone Dust|link=mcw:Glowstone Dust|icon=MC Glowstone Dust.png|size=24px}}
+|i2={{Slot|Redstone|link=mcw:Redstone|icon=MC Redstone.png|size=24px}}
+|out={{Slot|Nitor|icon=Nitor.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glowstone Dust|Glowstone Dust|icon=MC Glowstone Dust.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, using 10 [[vis]].
 <!-- generated:recipes end -->
 
 === Crucible ===

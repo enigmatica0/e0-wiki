@@ -11,7 +11,17 @@ The '''Boots of Striding''' are enchanted boots that enhance movement and jumpin
 == Obtaining ==
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Leather Boots|Leather Boots|icon=MC Leather Boots.png|size=24px}}, {{Item|mcw:Feather|Feather|icon=MC Feather.png|size=24px}}, costing 50 [[vis]].
+{{Scroll
+|title=Boots of Striding
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|i2={{Slot|Leather Boots|link=mcw:Leather Boots|icon=MC Leather Boots.png|size=24px}}
+|i3={{Slot|Feather|link=mcw:Feather|icon=MC Feather.png|size=24px}}
+|out={{Slot|Boots of Striding|icon=Boots of Striding.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Leather Boots|Leather Boots|icon=MC Leather Boots.png|size=24px}}, {{Item|mcw:Feather|Feather|icon=MC Feather.png|size=24px}}, using 50 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

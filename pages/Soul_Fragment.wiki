@@ -11,7 +11,19 @@ The '''Soul Fragment''' is an alchemical component extracted from entities and u
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, costing 60 [[vis]].
+{{Scroll
+|title=Soul Fragment
+|type=dark
+|vis=40 Vis / 20 Taint
+|i1={{Slot|Soul Sand|link=mcw:Soul Sand|icon=MC Soul Sand.png|size=24px}}
+|i2={{Slot|Soul Sand|link=mcw:Soul Sand|icon=MC Soul Sand.png|size=24px}}
+|i3={{Slot|Soul Sand|link=mcw:Soul Sand|icon=MC Soul Sand.png|size=24px}}
+|i4={{Slot|Soul Sand|link=mcw:Soul Sand|icon=MC Soul Sand.png|size=24px}}
+|i5={{Slot|Soul Sand|link=mcw:Soul Sand|icon=MC Soul Sand.png|size=24px}}
+|out={{Slot|Soul Fragment|icon=Soul Fragment.png|size=24px}}
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, using 40 [[vis]] and 20 [[taint|tainted vis]].
 <!-- generated:recipes end -->
 
 === Crucible ===

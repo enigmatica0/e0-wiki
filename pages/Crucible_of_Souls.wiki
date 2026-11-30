@@ -13,7 +13,20 @@ The '''Crucible of Souls''' is a specialized crucible that extracts essence from
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Crucible of Souls|Crucible of Souls]].
-Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Crucible|icon=Crucible.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}, {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}}, costing 50 [[vis]].
+{{Scroll
+|title=Crucible of Souls
+|type=dark
+|vis=33 Vis / 16 Taint
+|i1={{Slot|Crucible|icon=Crucible.png|size=24px}}
+|i2={{Slot|Bone|link=mcw:Bone|icon=MC Bone.png|size=24px}}
+|i3={{Slot|Rotten Flesh|link=mcw:Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}
+|i4={{Slot|Ghast Tear|link=mcw:Ghast Tear|icon=MC Ghast Tear.png|size=24px}}
+|i5={{Slot|Soul Fragment|icon=Soul Fragment.png|size=24px}}
+|out={{Slot|Crucible of Souls|icon=Crucible of Souls.png|size=24px}}
+|text=This crucible does not burn physical objects to create vis. Instead it consumes the life force of nearby creatures and converts it into dark energy. This crucible is quite inefficient and produces a lot of tainted vis.
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Crucible|icon=Crucible.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}, {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}}, using 33 [[vis]] and 16 [[taint|tainted vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

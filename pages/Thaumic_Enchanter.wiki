@@ -12,7 +12,18 @@ The '''Thaumic Enchanter''' is a machine that generates random enchantments for 
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Thaumic Enchanter|Thaumic Enchanter]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Enchantment Table|Enchantment Table|icon=MC Enchantment Table.png|size=24px}}, {{Item|Vis Conduit|icon=Vis Conduit.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}, costing 20 [[vis]].
+{{Scroll
+|title=Thaumic Enchanter
+|type=infusion
+|vis=20 Vis
+|i1={{Slot|Enchantment Table|link=mcw:Enchantment Table|icon=MC Enchantment Table.png|size=24px}}
+|i2={{Slot|Vis Conduit|icon=Vis Conduit.png|size=24px}}
+|i3={{Slot|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}
+|out={{Slot|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}}
+|text=This arcane device works exactly like a normal enchantment table, except that it requires vis instead of character levels.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Enchantment Table|Enchantment Table|icon=MC Enchantment Table.png|size=24px}}, {{Item|Vis Conduit|icon=Vis Conduit.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}, using 20 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

@@ -12,15 +12,18 @@ The '''Darkness Generator''' is a machine that converts crop seeds into void ess
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Darkness Generator|Darkness Generator]].
-{{Crafting
-|B1={{Slot|Seed of Darkness|icon=Seed of Darkness.png}}
-|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
-|B2={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
-|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
-|A3={{Slot|Eldritch Stone|icon=Eldritch Stone.png}}
-|B3={{Slot|Eldritch Stone|icon=Eldritch Stone.png}}
-|C3={{Slot|Eldritch Stone|icon=Eldritch Stone.png}}
-|Output={{Slot|Darkness Generator|icon=Darkness Generator.png}}
+{{Scroll
+|title=Darkness Generator
+|type=craft
+|B1={{Slot|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B2={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A3={{Slot|Eldritch Stone|icon=Eldritch Stone.png|size=24px}}
+|B3={{Slot|Eldritch Stone|icon=Eldritch Stone.png|size=24px}}
+|C3={{Slot|Eldritch Stone|icon=Eldritch Stone.png|size=24px}}
+|out={{Slot|Darkness Generator|icon=Darkness Generator.png|size=24px}}
+|text=This strange device seems to be able to draw energy from a nearby Monolith and somehow shape it into liquid darkness. These drops of darkness only form around seeds. Light (even moonlight) slows it's operation.
 }}
 <!-- generated:recipes end -->
 

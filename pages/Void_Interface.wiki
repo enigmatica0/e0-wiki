@@ -17,15 +17,18 @@ The '''Void Interface''' is a networking block that links multiple [[Void Chest]
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Void Interface|Void Interface]].
-{{Crafting
-|B1={{Slot|Void Ingot|icon=Void Ingot.png}}
-|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
-|B2={{Slot|Portable Hole|icon=Portable Hole.png}}
-|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
-|A3={{Slot|Void Ingot|icon=Void Ingot.png}}
-|B3={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
-|C3={{Slot|Void Ingot|icon=Void Ingot.png}}
-|Output={{Slot|Void Interface|icon=Void Interface.png}}
+{{Scroll
+|title=Void Interface
+|type=craft
+|B1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B2={{Slot|Portable Hole|icon=Portable Hole.png|size=24px}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B3={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|C3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Void Interface|icon=Void Interface.png|size=24px}}
+|text=This device seems to be designed to attach on top of a Void Chest. It allows you to link other Void Chests with this attachment into one of six networks of shared inventories.
 }}
 <!-- generated:recipes end -->
 

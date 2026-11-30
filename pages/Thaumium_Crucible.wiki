@@ -13,7 +13,18 @@ The '''Thaumium Crucible''' is a high-capacity crucible that dissolves items int
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Thaumium Crucible|Thaumium Crucible]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}}, {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}, {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}, costing 50 [[vis]].
+{{Scroll
+|title=Thaumium Crucible
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}}
+|i2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}
+|i3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}
+|out={{Slot|Thaumium Crucible|icon=Thaumium Crucible.png|size=24px}}
+|text=This crucible holds more vis and is more efficient than the basic crucible and when it is nearly full it will emit a redstone signal. This crucible cannot overflow and any excess items remain inside it till there is room to smelt them.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}}, {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}, {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}, using 50 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

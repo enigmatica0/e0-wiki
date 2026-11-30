@@ -11,7 +11,17 @@ The '''Wand of Bone''' is a wand that summons skeleton allies.
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Wand of Bone|Wand of Bone]].
-Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, costing 75 [[vis]].
+{{Scroll
+|title=Wand of Bone
+|type=dark
+|vis=50 Vis / 25 Taint
+|i1={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|i2={{Slot|Bone|link=mcw:Bone|icon=MC Bone.png|size=24px}}
+|out={{Slot|Wand of Bone|icon=Wand of Bone.png|size=24px}}
+|text=This wand summons a skeletal archer that will attack nearby enemies. The undead minion will not follow you and will dissapear after a minute.
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, using 50 [[vis]] and 25 [[taint|tainted vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

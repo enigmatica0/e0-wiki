@@ -1,4 +1,4 @@
-[[Thaumic Infuser]] and [[Dark Infuser]] recipes. The infuser consumes the listed [[vis]] while it works; see the machine pages for speed and vis draw.
+[[Thaumic Infuser]] and [[Dark Infuser]] recipes. The infuser consumes the listed [[vis]] while it works; the Dark Infuser splits the recipe cost into two thirds vis and one third tainted vis (half and half with the [[Concentrated Evil]] upgrade). See the machine pages for speed and vis draw.
 
 {| class="wikitable sortable"
 ! Result !! Machine !! Ingredients !! Vis !! Research
@@ -25,23 +25,23 @@
 |-
 | {{Item|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}}, {{Item|mcw:Blaze Powder|Blaze Powder|icon=MC Blaze Powder.png|size=24px}} || 100 || {{Item|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}}
 |-
-| {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || 24 || {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}
+| {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || 16 vis + 8 taint || {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}
 |-
 | {{Item|Charm of Cleansing|icon=Charm of Cleansing.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, {{Item|Cinderpearl Pod|icon=Cinderpearl Pod.png|size=24px}} || 100 || {{Item|Charm of Cleansing|icon=Charm of Cleansing.png|size=24px}}
 |-
 | {{Item|Charm of Life|icon=Charm of Life.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}}, {{Item|mcw:Cactus Green|Cactus Green|icon=MC Cactus Green.png|size=24px}} || 150 || {{Item|Charm of Life|icon=Charm of Life.png|size=24px}}
 |-
-| {{Item|Charm of Souls|icon=Charm of Souls.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Extract of Foulest Taint|icon=Extract of Foulest Taint.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || 150 || {{Item|Charm of Souls|icon=Charm of Souls.png|size=24px}}
+| {{Item|Charm of Souls|icon=Charm of Souls.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Extract of Foulest Taint|icon=Extract of Foulest Taint.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || 100 vis + 50 taint || {{Item|Charm of Souls|icon=Charm of Souls.png|size=24px}}
 |-
 | {{Item|Charm of Vigor|icon=Charm of Vigor.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|mcw:Golden Apple|Golden Apple|icon=MC Golden Apple.png|size=24px}}, {{Item|mcw:Raw Fish|Raw Fish|icon=MC Raw Fish.png|size=24px}} || 75 || {{Item|Charm of Vigor|icon=Charm of Vigor.png|size=24px}}
 |-
-| {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Distorted Skull|icon=Distorted Skull.png|size=24px}}, {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}} || 150 || {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}}
+| {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Distorted Skull|icon=Distorted Skull.png|size=24px}}, {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}} || 100 vis + 50 taint || {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}}
 |-
 | {{Item|Collected Wisdom|icon=Collected Wisdom.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}, {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}} || 100 || {{Item|Collected Wisdom|icon=Collected Wisdom.png|size=24px}}
 |-
-| {{Item|Concentrated Evil|icon=Concentrated Evil.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}} || 75 || {{Item|Concentrated Evil|icon=Concentrated Evil.png|size=24px}}
+| {{Item|Concentrated Evil|icon=Concentrated Evil.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}} || 50 vis + 25 taint || {{Item|Concentrated Evil|icon=Concentrated Evil.png|size=24px}}
 |-
-| {{Item|Concentrated Taint|icon=Concentrated Taint.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Congealed Taint|icon=Congealed Taint.png|size=24px}} || 10 || {{Item|Concentrated Taint|icon=Concentrated Taint.png|size=24px}}
+| {{Item|Concentrated Taint|icon=Concentrated Taint.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Congealed Taint|icon=Congealed Taint.png|size=24px}} || 6 vis + 3 taint || {{Item|Concentrated Taint|icon=Concentrated Taint.png|size=24px}}
 |-
 | {{Item|Concentrated Vis|icon=Concentrated Vis.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}} || 140 || {{Item|Concentrated Vis|icon=Concentrated Vis.png|size=24px}}
 |-
@@ -49,7 +49,7 @@
 |-
 | {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|Crucible|icon=Crucible.png|size=24px}}, {{Item|mcw:Spider Eye|Spider Eye|icon=MC Spider Eye.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}} || 25 || {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}}
 |-
-| {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Crucible|icon=Crucible.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}, {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || 50 || {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}}
+| {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Crucible|icon=Crucible.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}, {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || 33 vis + 16 taint || {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}}
 |-
 | {{Item|Crystalline Bell|icon=Crystalline Bell.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Diamond|Diamond|icon=MC Diamond.png|size=24px}} || 150 || {{Item|Crystalline Bell|icon=Crystalline Bell.png|size=24px}}
 |-
@@ -117,7 +117,7 @@
 |-
 | {{Item|Flying Carpet|icon=Flying Carpet.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|Inert Carpet|icon=Inert Carpet.png|size=24px}}, {{Item|Extract of Lightest Air|icon=Extract of Lightest Air.png|size=24px}} || 300 || {{Item|Inert Carpet|icon=Inert Carpet.png|size=24px}}
 |-
-| {{Item|Harnessed Rage|icon=Harnessed Rage.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|mcw:Netherrack|Netherrack|icon=MC Netherrack.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}} || 50 || {{Item|Harnessed Rage|icon=Harnessed Rage.png|size=24px}}
+| {{Item|Harnessed Rage|icon=Harnessed Rage.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|mcw:Netherrack|Netherrack|icon=MC Netherrack.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}} || 33 vis + 16 taint || {{Item|Harnessed Rage|icon=Harnessed Rage.png|size=24px}}
 |-
 | {{Item|Nitor|icon=Nitor.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|mcw:Glowstone Dust|Glowstone Dust|icon=MC Glowstone Dust.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}} || 10 || —
 |-
@@ -143,7 +143,7 @@
 |-
 | {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Boots of Striding|icon=Boots of Striding.png|size=24px}}, {{Item|mcw:Feather|Feather|icon=MC Feather.png|size=24px}} || 75 || {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}}
 |-
-| {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}} || 60 || —
+| {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}} || 40 vis + 20 taint || —
 |-
 | {{Item|Stabilized Singularity|icon=Stabilized Singularity.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}} || 50 || {{Item|Stabilized Singularity|icon=Stabilized Singularity.png|size=24px}}
 |-
@@ -169,15 +169,15 @@
 |-
 | {{Item|Totem of Dawn|icon=Totem of Dawn.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|Nitor|icon=Nitor.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}} || 50 || {{Item|Totem of Dawn|icon=Totem of Dawn.png|size=24px}}
 |-
-| {{Item|Totem of Dusk|icon=Totem of Dusk.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Alumentum|icon=Alumentum.png|size=24px}}, {{Item|Tainted Log|icon=Tainted Log.png|size=24px}}, {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}} || 50 || {{Item|Totem of Dusk|icon=Totem of Dusk.png|size=24px}}
+| {{Item|Totem of Dusk|icon=Totem of Dusk.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Alumentum|icon=Alumentum.png|size=24px}}, {{Item|Tainted Log|icon=Tainted Log.png|size=24px}}, {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}} || 33 vis + 16 taint || {{Item|Totem of Dusk|icon=Totem of Dusk.png|size=24px}}
 |-
 | {{Item|Vis Detector|icon=Vis Detector.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Compass|Compass|icon=MC Compass.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}} || 50 || —
 |-
 | {{Item|Void Bracelet|icon=Void Bracelet.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|Arcane Seal|icon=Arcane Seal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}}, {{Item|Runic Essence: Magic|icon=Runic Essence- Magic.png|size=24px}}, {{Item|Runic Essence: Air|icon=Runic Essence- Air.png|size=24px}} || 200 || {{Item|Void Bracelet|icon=Void Bracelet.png|size=24px}}
 |-
-| {{Item|Void Ingot|icon=Void Ingot.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}, {{Item|Quicksilver|icon=Quicksilver.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}} || 25 || {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}
+| {{Item|Void Ingot|icon=Void Ingot.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}, {{Item|Quicksilver|icon=Quicksilver.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}} || 16 vis + 8 taint || {{Item|Void Ingot|icon=Void Ingot.png|size=24px}}
 |-
-| {{Item|Wand of Bone|icon=Wand of Bone.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}} || 75 || {{Item|Wand of Bone|icon=Wand of Bone.png|size=24px}}
+| {{Item|Wand of Bone|icon=Wand of Bone.png|size=24px}} || {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}} || 50 vis + 25 taint || {{Item|Wand of Bone|icon=Wand of Bone.png|size=24px}}
 |-
 | {{Item|Wand of Equal Trade|icon=Wand of Equal Trade.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} || 75 || —
 |-

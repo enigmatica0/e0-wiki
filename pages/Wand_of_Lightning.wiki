@@ -10,7 +10,16 @@ The '''Wand of Lightning''' is a wand that fires lightning bolts at targets up t
 == Obtaining ==
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, costing 75 [[vis]].
+{{Scroll
+|title=Wand of Lightning
+|type=infusion
+|vis=75 Vis
+|i1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Wand of Lightning|icon=Wand of Lightning.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, using 75 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

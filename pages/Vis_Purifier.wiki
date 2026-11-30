@@ -13,17 +13,20 @@ The '''Vis Purifier''' is a [[Vis]] transport block that continuously removes [[
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Vis Purifier|Vis Purifier]].
-{{Crafting
-|A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|B1={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png}}
-|C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|A2={{Slot|Silverwood Log|icon=Silverwood Log.png}}
-|B2={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png}}
-|C2={{Slot|Silverwood Log|icon=Silverwood Log.png}}
-|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|B3={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png}}
-|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|Output={{Slot|Vis Purifier|icon=Vis Purifier.png}}
+{{Scroll
+|title=Vis Purifier
+|type=craft
+|A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|B1={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}}
+|C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|A2={{Slot|Silverwood Log|icon=Silverwood Log.png|size=24px}}
+|B2={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}}
+|C2={{Slot|Silverwood Log|icon=Silverwood Log.png|size=24px}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|B3={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|out={{Slot|Vis Purifier|icon=Vis Purifier.png|size=24px}}
+|text=Having learnt something of the nature of Taint, you are now able to build the Purifier. It functions in a similar manner to the Filter, except some of the tainted vis passing through it is simply destroyed instead of being pumped into the air.
 }}
 <!-- generated:recipes end -->
 

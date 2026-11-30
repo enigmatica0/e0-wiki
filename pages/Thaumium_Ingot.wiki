@@ -11,15 +11,60 @@ The '''Thaumium Ingot''' is an alchemical metal created through transmutation. I
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
+{{Scroll
+|title=Thaumium Ingot
+|type=infusion
+|vis=5 Vis
+|i1={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|i2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|out={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}
+}}
 
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, using 5 [[vis]].
 
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
+{{Scroll
+|title=Thaumium Ingot
+|type=infusion
+|vis=5 Vis
+|i1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|out={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}
+}}
 
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, using 5 [[vis]].
 
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 5 [[vis]].
+{{Scroll
+|title=Thaumium Ingot
+|type=infusion
+|vis=5 Vis
+|i1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|i2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|out={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, using 5 [[vis]].
+
+{{Scroll
+|title=Thaumium Ingot
+|type=infusion
+|vis=5 Vis
+|i1={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|i2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|out={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, using 5 [[vis]].
+
+{{Scroll
+|title=Thaumium Ingot
+|type=infusion
+|vis=5 Vis
+|i1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|i2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|out={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, using 5 [[vis]].
 <!-- generated:recipes end -->
 
 === Crucible ===

@@ -4,6 +4,17 @@
 
 '''Relic Hunter''' is a weapon enchantment that harvests rare relics from killed mobs.
 
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Research ===
+Requires the research [[List of research#Relic Hunter|Relic Hunter]].
+{{Scroll
+|type=ench
+|title=Relic Hunter Enchantment
+|text=This enchantment has a small chance of revealing an artifact when you slay a foe with a weapon bearing it. Higher levels of the enchantment increases both the occurance and quality of the artifacts found.
+}}
+<!-- generated:recipes end -->
+
 == Effect ==
 
 On hit, marks the target for 2000 ticks (100 seconds). When a marked entity dies (health <= 0) with max health >= 10, drops 1 rare relic item. Dragons drop additional guaranteed relics (6 at enchantment_level + 1).

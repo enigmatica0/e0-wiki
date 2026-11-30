@@ -18,15 +18,18 @@ The '''Brazier of Souls''' is a magical apparatus that burns fuel and transfers 
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Brazier of Souls|Brazier of Souls]].
-{{Crafting
-|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
-|B1={{Slot|Soul Fragment|icon=Soul Fragment.png}}
-|C1={{Slot|Void Ingot|icon=Void Ingot.png}}
-|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
-|B2={{Slot|Extract of Warmest Fire|icon=Extract of Warmest Fire.png}}
-|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
-|B3={{Slot|Void Ingot|icon=Void Ingot.png}}
-|Output={{Slot|Brazier of Souls|icon=Brazier of Souls.png}}
+{{Scroll
+|title=Brazier of Souls
+|type=craft
+|A1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B1={{Slot|Soul Fragment|icon=Soul Fragment.png|size=24px}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B2={{Slot|Extract of Warmest Fire|icon=Extract of Warmest Fire.png|size=24px}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Brazier of Souls|icon=Brazier of Souls.png|size=24px}}
+|text=Ever wanted to read your Thaumonomicon by the light of burning souls? Here is your chance! The tormented glow of the souls also seems to draw vis and taint from surrounding chunks to raise the levels of the chunk the brazier is placed in.
 }}
 <!-- generated:recipes end -->
 

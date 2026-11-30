@@ -5,7 +5,8 @@ A tiny interpreter runs the bodies of initRecipes/initInfusing/initSmelting/init
 (local int variables, for loops, the recipe/research API calls) and records the calls.
 Item references are resolved to in-game display names from the mod's own name tables.
 
-usage: extract_recipes.py <tc-port-source-root> > recipes.json
+usage: [TC_ZIP_DIR=<extracted original zip>] extract_recipes.py <tc-port-source-root> > recipes.json
+  (with TC_ZIP_DIR, research descriptions from research.txt are included)
   (root contains common/thaumcraft/Config.java)
 """
 import json
@@ -250,7 +251,7 @@ class Interp:
             idx = len(o["research"])
             cat, diff, rtype, recipe = a[0], a[1], a[2], a[3]
             entry = {"index": idx, "category": cat, "difficulty": diff, "type": rtype,
-                     "restricted": bool(len(a) > 5 and a[5])}
+                     "restricted": bool(len(a) > 5 and a[5]), "text_key": str(a[4]).split(":", 1)[-1]}
             entry.update(project_recipe(rtype, recipe))
             o["research"].append(entry)
             return idx
@@ -323,6 +324,17 @@ def main():
     for r in out["research"]:
         rec = r["recipe"] or {}
         r["name"] = rec["result"]["item"] if "result" in rec else rec.get("enchantment", "?")
+    # research descriptions live in thaumcraft/resources/research.txt in the original mod zip
+    zipdir = os.environ.get("TC_ZIP_DIR")
+    if zipdir:
+        props = {}
+        for line in open(Path(zipdir) / "thaumcraft/resources/research.txt", encoding="utf-8"):
+            line = line.strip()
+            if line and not line.startswith("#") and "=" in line:
+                k, v = line.split("=", 1)
+                props[k] = v
+        for r in out["research"]:
+            r["text"] = props.get(r.get("text_key", ""), "")
     out["vanilla_names"] = sorted(set(VANILLA.values()) | set(DYES) | set(WOOD))
     json.dump(out, sys.stdout, indent=1, default=str)
 

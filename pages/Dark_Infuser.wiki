@@ -12,17 +12,20 @@ The '''Dark Infuser''' is a variant of the [[Thaumic Infuser]] that processes on
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Dark Infuser|Dark Infuser]].
-{{Crafting
-|A1={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
-|B1={{Slot|Stone Slab|link=mcw:Stone Slab|icon=MC Stone Slab.png}}
-|C1={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
-|A2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
-|B2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
-|C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
-|A3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
-|B3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
-|C3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
-|Output={{Slot|Dark Infuser|icon=Dark Infuser.png}}
+{{Scroll
+|title=Dark Infuser
+|type=craft
+|A1={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png|size=24px}}
+|B1={{Slot|Stone Slab|link=mcw:Stone Slab|icon=MC Stone Slab.png|size=24px}}
+|C1={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png|size=24px}}
+|A2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|B2={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|A3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png|size=24px}}
+|B3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png|size=24px}}
+|C3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png|size=24px}}
+|out={{Slot|Dark Infuser|icon=Dark Infuser.png|size=24px}}
+|text=The Dark Infuser works similarly to the normal Infuser, except it is used to create objects of a more malevolent nature. It's speed is determined by the phase of the moon and it requires some tainted vis in addition to pure vis.
 }}
 <!-- generated:recipes end -->
 
@@ -39,7 +42,7 @@ The Dark Infuser only accepts recipes marked as dark infusions. All other recipe
 
 === Infusion Process ===
 
-Dark infusion recipes require two separate vis costs: a regular cost and a tainted cost. The Dark Infuser draws both simultaneously from the aura until both costs are fully paid.
+A dark infusion recipe has a single listed cost, which the Dark Infuser splits into two thirds pure [[vis]] and one third tainted vis (rounded down in the Thaumonomicon display). With the [[Concentrated Evil]] upgrade the split is half and half. It draws both at the same time until both parts are paid.
 
 Vis pull rates:
 * Regular vis: 0.25 per tick base + 0.025 per boost level

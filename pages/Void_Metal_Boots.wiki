@@ -16,12 +16,15 @@ The '''Void Metal Boots''' are foot armor made from void metal.
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Void Ingot|Void Ingot]].
-{{Crafting
-|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
-|C1={{Slot|Void Ingot|icon=Void Ingot.png}}
-|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
-|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
-|Output={{Slot|Void Metal Boots|icon=Void Metal Boots.png}}
+{{Scroll
+|title=Void Ingot
+|type=craft
+|A1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Void Metal Boots|icon=Void Metal Boots.png|size=24px}}
+|text=This strange, dark metal seems to suck in the light around it. You can also create simple armor from these ingots that has similar properties to diamond armor, but is more durable and easier to enchant. You can't craft tools... yet.
 }}
 <!-- generated:recipes end -->
 

@@ -13,7 +13,18 @@ The '''Crucible (Tier 2)''' is an improved crucible that dissolves [[:Category:I
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Crucible of Eyes|Crucible of Eyes]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Crucible|icon=Crucible.png|size=24px}}, {{Item|mcw:Spider Eye|Spider Eye|icon=MC Spider Eye.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, costing 25 [[vis]].
+{{Scroll
+|title=Crucible of Eyes
+|type=infusion
+|vis=25 Vis
+|i1={{Slot|Crucible|icon=Crucible.png|size=24px}}
+|i2={{Slot|Spider Eye|link=mcw:Spider Eye|icon=MC Spider Eye.png|size=24px}}
+|i3={{Slot|Redstone|link=mcw:Redstone|icon=MC Redstone.png|size=24px}}
+|out={{Slot|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}}
+|text=This crucible holds more vis and is more efficient than the basic crucible and when it is nearly full it will emit a redstone signal.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Crucible|icon=Crucible.png|size=24px}}, {{Item|mcw:Spider Eye|Spider Eye|icon=MC Spider Eye.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, using 25 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

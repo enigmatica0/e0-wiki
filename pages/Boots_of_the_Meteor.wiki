@@ -12,7 +12,18 @@ The '''Boots of the Meteor''' are enchanted boots that enhance movement and allo
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Boots of the Meteor|Boots of the Meteor]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}}, {{Item|mcw:Blaze Powder|Blaze Powder|icon=MC Blaze Powder.png|size=24px}}, costing 100 [[vis]].
+{{Scroll
+|title=Boots of the Meteor
+|type=infusion
+|vis=100 Vis
+|i1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|i2={{Slot|Seven League Boots|icon=Seven League Boots.png|size=24px}}
+|i3={{Slot|Blaze Powder|link=mcw:Blaze Powder|icon=MC Blaze Powder.png|size=24px}}
+|out={{Slot|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}}
+|text=These boots allows their wearer to make impressive leaps and bounds. If shift is held while a sufficient distance from the ground, the boots will hurl themselves (and their wearer) down with considerable force, causing a shockwave of blistering heat.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}}, {{Item|mcw:Blaze Powder|Blaze Powder|icon=MC Blaze Powder.png|size=24px}}, using 100 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

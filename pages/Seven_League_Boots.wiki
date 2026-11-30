@@ -12,7 +12,18 @@ The '''Seven League Boots''' are enchanted boots that significantly enhance move
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Seven League Boots|Seven League Boots]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Boots of Striding|icon=Boots of Striding.png|size=24px}}, {{Item|mcw:Feather|Feather|icon=MC Feather.png|size=24px}}, costing 75 [[vis]].
+{{Scroll
+|title=Seven League Boots
+|type=infusion
+|vis=75 Vis
+|i1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i2={{Slot|Boots of Striding|icon=Boots of Striding.png|size=24px}}
+|i3={{Slot|Feather|link=mcw:Feather|icon=MC Feather.png|size=24px}}
+|out={{Slot|Seven League Boots|icon=Seven League Boots.png|size=24px}}
+|text=These boots allows their wearer to make impressive leaps and bounds. Holding shift while jumping reduces the jump height.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Boots of Striding|icon=Boots of Striding.png|size=24px}}, {{Item|mcw:Feather|Feather|icon=MC Feather.png|size=24px}}, using 75 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

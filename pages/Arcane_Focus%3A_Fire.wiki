@@ -11,7 +11,17 @@ The '''Arcane Focus: Fire''' is a specialized [[Arcane Focus]] that consumes low
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Arcane Focus: Fire|Arcane Focus: Fire]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, costing 10 [[vis]].
+{{Scroll
+|title=Arcane Focus: Fire
+|type=infusion
+|vis=10 Vis
+|i1={{Slot|Arcane Focus|icon=Arcane Focus.png|size=24px}}
+|i2={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|out={{Slot|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}}
+|text=This arcane focus has medium range and spread, but consumes low value items to increase the efficiency of the bore.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, using 10 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

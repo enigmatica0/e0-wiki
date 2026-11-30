@@ -10,7 +10,18 @@ The '''Concentrated Evil''' is a [[Machine Upgrades|machine upgrade]] associated
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Concentrated Evil|Concentrated Evil]].
-Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, costing 75 [[vis]].
+{{Scroll
+|title=Concentrated Evil
+|type=dark
+|vis=50 Vis / 25 Taint
+|i1={{Slot|Stone Slab|link=mcw:Stone Slab|icon=MC Stone Slab.png|size=24px}}
+|i2={{Slot|Soul Sand|link=mcw:Soul Sand|icon=MC Soul Sand.png|size=24px}}
+|i3={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|out={{Slot|Concentrated Evil|icon=Concentrated Evil.png|size=24px}}
+|text=This upgrade allows any devices or creations it is attached to harness or create taint or tainted products.
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, using 50 [[vis]] and 25 [[taint|tainted vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

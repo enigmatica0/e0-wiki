@@ -4,6 +4,17 @@
 
 '''Potency''' is a universal enchantment that increases the power of magical items.
 
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Research ===
+Requires the research [[List of research#Potency|Potency]].
+{{Scroll
+|type=ench
+|title=Potency Enchantment
+|text=This enchantment enhances the effect of certain magical items like wands. It boosts things like damage, range, area of effect or number of blocks effected. The exact attribute it boosts varies from item to item.
+}}
+<!-- generated:recipes end -->
+
 == Effect ==
 
 Increases spell damage or effect strength. Used with wands and other magical items for enhanced magical output.

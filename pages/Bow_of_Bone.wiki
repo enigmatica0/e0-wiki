@@ -11,14 +11,17 @@ The '''Bow of Bone''' is a bow that fires bone arrows with damage that scales wi
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Bow of Bone|Bow of Bone]].
-{{Crafting
-|B1={{Slot|Bone|link=mcw:Bone|icon=MC Bone.png}}
-|C1={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
-|A2={{Slot|Wand of Bone|icon=Wand of Bone.png}}
-|C2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
-|B3={{Slot|Bone|link=mcw:Bone|icon=MC Bone.png}}
-|C3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
-|Output={{Slot|Bow of Bone|icon=Bow of Bone.png}}
+{{Scroll
+|title=Bow of Bone
+|type=craft
+|B1={{Slot|Bone|link=mcw:Bone|icon=MC Bone.png|size=24px}}
+|C1={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|A2={{Slot|Wand of Bone|icon=Wand of Bone.png|size=24px}}
+|C2={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|B3={{Slot|Bone|link=mcw:Bone|icon=MC Bone.png|size=24px}}
+|C3={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|out={{Slot|Bow of Bone|icon=Bow of Bone.png|size=24px}}
+|text=This dread bow is crafted from the bones of fallen undead. Its light construction allows it to fire faster than a normal bow and occasionally living foes felled by its arrows rise as undead themselves.
 }}
 <!-- generated:recipes end -->
 

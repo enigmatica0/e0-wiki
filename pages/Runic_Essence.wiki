@@ -78,37 +78,97 @@ Specialization: Dark seals operate on the chunk level (256×256 blocks horizonta
 <!-- generated:recipes Runic Essence: Air begin -->
 === Runic Essence: Air ===
 ==== Infusion ====
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
+{{Scroll
+|title=Runic Essence: Air
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i2={{Slot|Gold Nugget|link=mcw:Gold Nugget|icon=MC Gold Nugget.png|size=24px}}
+|i3={{Slot|Nitor|icon=Nitor.png|size=24px}}
+|out={{Slot|Runic Essence: Air|icon=Runic Essence- Air.png|n=2|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 15 [[vis]].
 <!-- generated:recipes Runic Essence: Air end -->
 
 <!-- generated:recipes Runic Essence: Dark begin -->
 === Runic Essence: Dark ===
 ==== Infusion ====
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
+{{Scroll
+|title=Runic Essence: Dark
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|i2={{Slot|Gold Nugget|link=mcw:Gold Nugget|icon=MC Gold Nugget.png|size=24px}}
+|i3={{Slot|Nitor|icon=Nitor.png|size=24px}}
+|out={{Slot|Runic Essence: Dark|icon=Runic Essence- Dark.png|n=2|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 15 [[vis]].
 <!-- generated:recipes Runic Essence: Dark end -->
 
 <!-- generated:recipes Runic Essence: Earth begin -->
 === Runic Essence: Earth ===
 ==== Infusion ====
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
+{{Scroll
+|title=Runic Essence: Earth
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|i2={{Slot|Gold Nugget|link=mcw:Gold Nugget|icon=MC Gold Nugget.png|size=24px}}
+|i3={{Slot|Nitor|icon=Nitor.png|size=24px}}
+|out={{Slot|Runic Essence: Earth|icon=Runic Essence- Earth.png|n=2|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 15 [[vis]].
 <!-- generated:recipes Runic Essence: Earth end -->
 
 <!-- generated:recipes Runic Essence: Fire begin -->
 === Runic Essence: Fire ===
 ==== Infusion ====
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
+{{Scroll
+|title=Runic Essence: Fire
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|i2={{Slot|Gold Nugget|link=mcw:Gold Nugget|icon=MC Gold Nugget.png|size=24px}}
+|i3={{Slot|Nitor|icon=Nitor.png|size=24px}}
+|out={{Slot|Runic Essence: Fire|icon=Runic Essence- Fire.png|n=2|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 15 [[vis]].
 <!-- generated:recipes Runic Essence: Fire end -->
 
 <!-- generated:recipes Runic Essence: Magic begin -->
 === Runic Essence: Magic ===
 ==== Infusion ====
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
+{{Scroll
+|title=Runic Essence: Magic
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|i2={{Slot|Gold Nugget|link=mcw:Gold Nugget|icon=MC Gold Nugget.png|size=24px}}
+|i3={{Slot|Nitor|icon=Nitor.png|size=24px}}
+|out={{Slot|Runic Essence: Magic|icon=Runic Essence- Magic.png|n=2|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 15 [[vis]].
 <!-- generated:recipes Runic Essence: Magic end -->
 
 <!-- generated:recipes Runic Essence: Water begin -->
 === Runic Essence: Water ===
 ==== Infusion ====
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, costing 15 [[vis]].
+{{Scroll
+|title=Runic Essence: Water
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|i2={{Slot|Gold Nugget|link=mcw:Gold Nugget|icon=MC Gold Nugget.png|size=24px}}
+|i3={{Slot|Nitor|icon=Nitor.png|size=24px}}
+|out={{Slot|Runic Essence: Water|icon=Runic Essence- Water.png|n=2|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 15 [[vis]].
 <!-- generated:recipes Runic Essence: Water end -->
 
 Runic essences are created in a [[Thaumic Infuser]] with 15 vis cost each. Each essence type requires a different crystal and a gold nugget.

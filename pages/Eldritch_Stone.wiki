@@ -14,14 +14,16 @@ The '''Eldritch Stone''' is a durable block with high blast resistance and moder
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Eldritch Stone|Eldritch Stone]].
-{{Crafting
-|A1={{Slot|Seed of Darkness|icon=Seed of Darkness.png}}
-|B1={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
-|C1={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
-|A2={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
-|B2={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
-|shapeless=1
-|Output={{Slot|Eldritch Stone|icon=Eldritch Stone.png|n=4}}
+{{Scroll
+|title=Eldritch Stone
+|type=craft
+|A1={{Slot|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}
+|B1={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png|size=24px}}
+|C1={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png|size=24px}}
+|A2={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png|size=24px}}
+|B2={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png|size=24px}}
+|out={{Slot|Eldritch Stone|icon=Eldritch Stone.png|n=4|size=24px}}
+|text=This stone has the same appearance as that which makes up the bulk of a monoliths structure, but you are not quite able to duplicate it's indestructability.
 }}
 <!-- generated:recipes end -->
 

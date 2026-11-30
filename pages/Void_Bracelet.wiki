@@ -15,7 +15,20 @@ The '''Void Bracelet''' is a rare item used to teleport between [[Arcane Seal|se
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Void Bracelet|Void Bracelet]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Seal|icon=Arcane Seal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}}, {{Item|Runic Essence: Magic|icon=Runic Essence- Magic.png|size=24px}}, {{Item|Runic Essence: Air|icon=Runic Essence- Air.png|size=24px}}, costing 200 [[vis]].
+{{Scroll
+|title=Void Bracelet
+|type=infusion
+|vis=200 Vis
+|i1={{Slot|Arcane Seal|icon=Arcane Seal.png|size=24px}}
+|i2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|i3={{Slot|Ender Pearl|link=mcw:Ender Pearl|icon=MC Ender Pearl.png|size=24px}}
+|i4={{Slot|Runic Essence: Magic|icon=Runic Essence- Magic.png|size=24px}}
+|i5={{Slot|Runic Essence: Air|icon=Runic Essence- Air.png|size=24px}}
+|out={{Slot|Void Bracelet|icon=Void Bracelet.png|size=24px}}
+|text=This bracelet allows you to travel to a random Void Portal. To link to a different network simply click on a Void Portal Seal.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Seal|icon=Arcane Seal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}}, {{Item|Runic Essence: Magic|icon=Runic Essence- Magic.png|size=24px}}, {{Item|Runic Essence: Air|icon=Runic Essence- Air.png|size=24px}}, using 200 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

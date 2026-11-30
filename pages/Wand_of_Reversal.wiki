@@ -11,7 +11,17 @@ The '''Wand of Reversal''' is a wand that removes enchantments and upgrades from
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Wand of Reversal|Wand of Reversal]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, costing 50 [[vis]].
+{{Scroll
+|title=Wand of Reversal
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}
+|i2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Wand of Reversal|icon=Wand of Reversal.png|size=24px}}
+|text=Turn back the hands of time with this mystical wand. This wand allows you to retrieve runic essences and upgrades once they have been placed, though success isn't guaranteed. It can also be used to retrieve animated chests.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, using 50 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

@@ -16,3 +16,15 @@ table.tc2-grid td.tc2-out { width: 52px; height: 52px; }
 .tc2-infobox-image { text-align: center; }
 .tc2-viewer, .tc2-block3d { width: 240px; height: 240px; margin: 0 auto; cursor: grab; }
 .tc2-3d-toggle { display: block; margin: 0.4em auto 0; font-size: 85%; padding: 0.2em 0.8em; cursor: pointer; }
+
+/* Thaumonomicon-style recipe scroll (Template:Scroll); positions are GUI pixels x1.5 */
+.tc2-scroll { position: relative; width: 291px; height: 384px; display: inline-block; vertical-align: top; margin: 0.5em 1em 0.5em 0; overflow: hidden; }
+.tc2-scroll-in { position: absolute; left: -45px; top: 0; width: 384px; height: 384px; }
+.tc2-scroll-bg, .tc2-scroll-bg img { position: absolute; left: 0; top: 0; width: 384px; height: 384px; image-rendering: pixelated; }
+.tc2-scroll .tc2-sl { position: absolute; width: 24px; height: 24px; line-height: 24px; text-align: center; font-size: 11px; }
+.tc2-scroll .tc2-sl img { image-rendering: pixelated; }
+.tc2-scroll .tc2-amount { position: absolute; right: -4px; bottom: -6px; top: auto; left: auto; font-size: 13px; }
+.tc2-scroll-title { position: absolute; left: 72px; top: 27px; width: 246px; color: #f0f0f0; text-shadow: 2px 2px 0 #3c3c3c; font: bold 13px/1.2 monospace; }
+.tc2-scroll-vis { position: absolute; left: 0; width: 384px; top: 162px; text-align: center; color: #f0f0f0; text-shadow: 2px 2px 0 #3c3c3c; font: bold 13px/1.2 monospace; }
+.tc2-scroll-text { position: absolute; left: 69px; top: 255px; width: 246px; color: #252525; font: 12px/1.15 monospace; }
+.tc2-scroll-ench .tc2-scroll-text { top: 120px; left: 75px; width: 234px; }

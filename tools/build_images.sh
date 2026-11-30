@@ -24,7 +24,7 @@ PYEOF
 rm -rf "$tmp"
 # viewer data: models page + textures as File:TC2 <name>
 { cat files/blockmodels.json; echo; } > pages/MediaWiki/BlockModels.json.wiki
-for t in $("$PY" -c 'import json;print(" ".join(json.load(open("files/textures.json"))))'); do
+for t in $("$PY" -c 'import json;print(" ".join(json.load(open("files/textures.json"))))') guiscrollinf.png guiscrollinfdark.png guiscrollcraft.png guiscrollench.png; do
   cp "$TC_ZIP_DIR/thaumcraft/resources/$t" "files/TC2 $t"
 done
 mv files/icons.json tools/data/icons.json

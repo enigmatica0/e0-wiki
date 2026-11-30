@@ -23,19 +23,52 @@ The '''Vis Detector''' is a tool that measures [[Vis]] levels in [[Thaumcraft]] 
 == Obtaining ==
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Compass|Compass|icon=MC Compass.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, costing 50 [[vis]].
+{{Scroll
+|title=Vis Detector
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|i2={{Slot|Compass|link=mcw:Compass|icon=MC Compass.png|size=24px}}
+|i3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|out={{Slot|Vis Detector|icon=Vis Detector.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Compass|Compass|icon=MC Compass.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, using 50 [[vis]].
 <!-- generated:recipes end -->
 
 <!-- generated:recipes Taint Detector begin -->
 === Taint Detector ===
 ==== Infusion ====
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Compass|Compass|icon=MC Compass.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, costing 50 [[vis]].
+{{Scroll
+|title=Taint Detector
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|i2={{Slot|Compass|link=mcw:Compass|icon=MC Compass.png|size=24px}}
+|i3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|out={{Slot|Taint Detector|icon=Taint Detector.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Compass|Compass|icon=MC Compass.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, using 50 [[vis]].
 <!-- generated:recipes Taint Detector end -->
 
 <!-- generated:recipes Thaumometer begin -->
 === Thaumometer ===
 ==== Infusion ====
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Detector|icon=Vis Detector.png|size=24px}}, {{Item|Taint Detector|icon=Taint Detector.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, costing 50 [[vis]].
+{{Scroll
+|title=Thaumometer
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Vis Detector|icon=Vis Detector.png|size=24px}}
+|i2={{Slot|Taint Detector|icon=Taint Detector.png|size=24px}}
+|i3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i4={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|i5={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|i6={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|out={{Slot|Thaumometer|icon=Thaumometer.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Detector|icon=Vis Detector.png|size=24px}}, {{Item|Taint Detector|icon=Taint Detector.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, using 50 [[vis]].
 <!-- generated:recipes Thaumometer end -->
 
 == Usage ==

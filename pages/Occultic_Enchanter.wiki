@@ -12,7 +12,18 @@ The '''Occultic Enchanter''' is an advanced enchanting machine that generates an
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Occultic Enchanter|Occultic Enchanter]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}}, {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}, costing 200 [[vis]].
+{{Scroll
+|title=Occultic Enchanter
+|type=infusion
+|vis=200 Vis
+|i1={{Slot|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}}
+|i2={{Slot|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}
+|i3={{Slot|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}
+|out={{Slot|Occultic Enchanter|icon=Occultic Enchanter.png|size=24px}}
+|text=Enchanting with Vis is fine and well, but how can you trust this rare resource to the fickle whims of fate? Far better to intrust it to a sinister, disembodied brain floating in foul liquid. Besides, it whispers such wonderful secrets...
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}}, {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}, using 200 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

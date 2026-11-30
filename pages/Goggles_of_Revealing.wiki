@@ -11,14 +11,17 @@ The '''Goggles of Revealing''' are enchanted eyewear.
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Goggles of Revealing|Goggles of Revealing]].
-{{Crafting
-|A1={{Slot|Thaumometer|icon=Thaumometer.png}}
-|B1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
-|C1={{Slot|Thaumometer|icon=Thaumometer.png}}
-|A2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png}}
-|B2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png}}
-|C2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png}}
-|Output={{Slot|Goggles of Revealing|icon=Goggles of Revealing.png}}
+{{Scroll
+|title=Goggles of Revealing
+|type=craft
+|A1={{Slot|Thaumometer|icon=Thaumometer.png|size=24px}}
+|B1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|C1={{Slot|Thaumometer|icon=Thaumometer.png|size=24px}}
+|A2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png|size=24px}}
+|B2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png|size=24px}}
+|C2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png|size=24px}}
+|out={{Slot|Goggles of Revealing|icon=Goggles of Revealing.png|size=24px}}
+|text=This marvellous eyewear duplicates all the functionality of the Thaumometer and also allows you to see things that are usually not visible to the naked eye.
 }}
 <!-- generated:recipes end -->
 

@@ -12,17 +12,20 @@ The '''Thaumic Restorer''' is a machine that repairs damaged tools and equipment
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Thaumic Restorer|Thaumic Restorer]].
-{{Crafting
-|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|B1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
-|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|B2={{Slot|Animated Piston|icon=Animated Piston.png}}
-|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
-|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|Output={{Slot|Thaumic Restorer|icon=Thaumic Restorer.png}}
+{{Scroll
+|title=Thaumic Restorer
+|type=craft
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|B1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|B2={{Slot|Animated Piston|icon=Animated Piston.png|size=24px}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Thaumic Restorer|icon=Thaumic Restorer.png|size=24px}}
+|text=This device allows you to repair damage to any items placed within, or recharge certain magical items. This device requires vis to function.
 }}
 <!-- generated:recipes end -->
 

@@ -19,11 +19,14 @@ The '''Void Crusher''' is a pickaxe crafted from [[Void Ingot|void metal]] that 
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Void Crusher|Void Crusher]].
-{{Crafting
-|A1={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
-|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
-|A3={{Slot|Void Ingot|icon=Void Ingot.png}}
-|Output={{Slot|Void Crusher|icon=Void Crusher.png}}
+{{Scroll
+|title=Void Crusher
+|type=craft
+|A1={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Void Crusher|icon=Void Crusher.png|size=24px}}
+|text=This versatile tool crafted from void metal is able to crush rock, dirt or even stranger materials. It is not a bad weapon either and will knock back any foes you attack.
 }}
 <!-- generated:recipes end -->
 

@@ -12,17 +12,20 @@ The '''Thaumic Generator''' is a machine that converts [[Vis]] into Buildcraft a
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Thaumic Generator|Thaumic Generator]].
-{{Crafting
-|A1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
-|B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|C1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
-|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|B2={{Slot|Stabilized Singularity|icon=Stabilized Singularity.png}}
-|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|A3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
-|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|C3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
-|Output={{Slot|Thaumic Generator|icon=Thaumic Generator.png}}
+{{Scroll
+|title=Thaumic Generator
+|type=craft
+|A1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png|size=24px}}
+|B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|C1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png|size=24px}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|B2={{Slot|Stabilized Singularity|icon=Stabilized Singularity.png|size=24px}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|A3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png|size=24px}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|C3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png|size=24px}}
+|out={{Slot|Thaumic Generator|icon=Thaumic Generator.png|size=24px}}
+|text=This device converts vis into pure energy usable by many devices. It generates Industrialcraft EU, RedPower Blutricity and BuildCraft MJ.
 }}
 <!-- generated:recipes end -->
 

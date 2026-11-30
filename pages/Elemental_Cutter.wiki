@@ -10,7 +10,20 @@ The '''Elemental Cutter''' is an axe that strikes multiple enemies with lightnin
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Elemental Cutter|Elemental Cutter]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}, {{Item|Sword of the Zephyr|icon=Sword of the Zephyr.png|size=24px}}, {{Item|Axe of the Stream|icon=Axe of the Stream.png|size=24px}}, {{Item|Extract of Lightest Air|icon=Extract of Lightest Air.png|size=24px}}, {{Item|Extract of Coolest Water|icon=Extract of Coolest Water.png|size=24px}}, costing 500 [[vis]].
+{{Scroll
+|title=Elemental Cutter
+|type=infusion
+|vis=500 Vis
+|i1={{Slot|Void Cutter|icon=Void Cutter.png|size=24px}}
+|i2={{Slot|Sword of the Zephyr|icon=Sword of the Zephyr.png|size=24px}}
+|i3={{Slot|Axe of the Stream|icon=Axe of the Stream.png|size=24px}}
+|i4={{Slot|Extract of Lightest Air|icon=Extract of Lightest Air.png|size=24px}}
+|i5={{Slot|Extract of Coolest Water|icon=Extract of Coolest Water.png|size=24px}}
+|out={{Slot|Elemental Cutter|icon=Elemental Cutter.png|size=24px}}
+|text=Combining the speed of the Axe of the Stream, the elemental fury of the Sword of the Zephyr, and the versatility of the Void Cutter, this weapon cuts a swathe through both wood and bone. No enemy or item can escape your grasp while you hold this blade.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Void Cutter|icon=Void Cutter.png|size=24px}}, {{Item|Sword of the Zephyr|icon=Sword of the Zephyr.png|size=24px}}, {{Item|Axe of the Stream|icon=Axe of the Stream.png|size=24px}}, {{Item|Extract of Lightest Air|icon=Extract of Lightest Air.png|size=24px}}, {{Item|Extract of Coolest Water|icon=Extract of Coolest Water.png|size=24px}}, using 500 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

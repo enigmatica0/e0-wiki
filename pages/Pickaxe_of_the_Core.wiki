@@ -11,13 +11,16 @@ The '''Pickaxe of the Core''' is a pickaxe crafted from [[Thaumium Ingot|Thaumiu
 <!-- generated:recipes begin -->
 === Crafting ===
 Requires the research [[List of research#Pickaxe of the Core|Pickaxe of the Core]].
-{{Crafting
-|A1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
-|B1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
-|C1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
-|B2={{Slot|Thaumium Pickaxe|icon=Thaumium Pickaxe.png}}
-|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
-|Output={{Slot|Pickaxe of the Core|icon=Pickaxe of the Core.png}}
+{{Scroll
+|title=Pickaxe of the Core
+|type=craft
+|A1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|B1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|C1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|B2={{Slot|Thaumium Pickaxe|icon=Thaumium Pickaxe.png|size=24px}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Pickaxe of the Core|icon=Pickaxe of the Core.png|size=24px}}
+|text=This magical pickaxe smolders with inner heat. Any materials harvested is automatically smelted as if by a furnace. Holding shift supressed this power. You can also use it to create a small wisp that will guide you to the most valuable item it can find nearby.
 }}
 <!-- generated:recipes end -->
 

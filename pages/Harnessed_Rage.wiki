@@ -10,7 +10,18 @@ The '''Harnessed Rage''' is a [[Machine Upgrades|machine upgrade]] whose functio
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Harnessed Rage|Harnessed Rage]].
-Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|mcw:Netherrack|Netherrack|icon=MC Netherrack.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, costing 50 [[vis]].
+{{Scroll
+|title=Harnessed Rage
+|type=dark
+|vis=33 Vis / 16 Taint
+|i1={{Slot|Stone Slab|link=mcw:Stone Slab|icon=MC Stone Slab.png|size=24px}}
+|i2={{Slot|Netherrack|link=mcw:Netherrack|icon=MC Netherrack.png|size=24px}}
+|i3={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|out={{Slot|Harnessed Rage|icon=Harnessed Rage.png|size=24px}}
+|text=This upgrade increases damage and/or aggression of any devices or thaumic creations it is attached to.
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|mcw:Netherrack|Netherrack|icon=MC Netherrack.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, using 33 [[vis]] and 16 [[taint|tainted vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

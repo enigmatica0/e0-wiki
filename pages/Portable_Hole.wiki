@@ -14,7 +14,17 @@ The '''Portable Hole''' is a rare enchantable item used to create temporary tunn
 
 <!-- generated:recipes begin -->
 === Infusion ===
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}, {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}}, {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}}, costing 50 [[vis]].
+{{Scroll
+|title=Portable Hole
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}
+|i2={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}}
+|i3={{Slot|Ender Pearl|link=mcw:Ender Pearl|icon=MC Ender Pearl.png|size=24px}}
+|out={{Slot|Portable Hole|icon=Portable Hole.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}, {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}}, {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}}, using 50 [[vis]].
 <!-- generated:recipes end -->
 
 == Usage ==

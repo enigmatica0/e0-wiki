@@ -11,7 +11,18 @@ The '''Void Ingot''' is a rare alchemical material from the Void. It is used in 
 <!-- generated:recipes begin -->
 === Infusion ===
 Requires the research [[List of research#Void Ingot|Void Ingot]].
-Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}, {{Item|Quicksilver|icon=Quicksilver.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, costing 25 [[vis]].
+{{Scroll
+|title=Void Ingot
+|type=dark
+|vis=16 Vis / 8 Taint
+|i1={{Slot|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}
+|i2={{Slot|Quicksilver|icon=Quicksilver.png|size=24px}}
+|i3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|out={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|text=This strange, dark metal seems to suck in the light around it. You can also create simple armor from these ingots that has similar properties to diamond armor, but is more durable and easier to enchant. You can't craft tools... yet.
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}, {{Item|Quicksilver|icon=Quicksilver.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, using 16 [[vis]] and 8 [[taint|tainted vis]].
 <!-- generated:recipes end -->
 
 Void Ingots are created through advanced alchemical processes or found in the Void dimension.

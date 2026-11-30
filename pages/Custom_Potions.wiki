@@ -32,21 +32,51 @@ Made in the [[Dark Infuser]] from [[mcw:Glass Bottle|Glass Bottle]], [[Congealed
 === Concentrated Vis ===
 ==== Infusion ====
 Requires the research [[List of research#Concentrated Vis|Concentrated Vis]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, costing 140 [[vis]].
+{{Scroll
+|title=Concentrated Vis
+|type=infusion
+|vis=140 Vis
+|i1={{Slot|Glass Bottle|link=mcw:Glass Bottle|icon=MC Glass Bottle.png|size=24px}}
+|i2={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|out={{Slot|Concentrated Vis|icon=Concentrated Vis.png|size=24px}}
+|text=This unstable liquid is a highly concentrated form of Vis. It will evaporate rapidly on exposure to open air, but fortunately almost all of it will seep into the aura.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, using 140 [[vis]].
 <!-- generated:recipes Concentrated Vis end -->
 
 <!-- generated:recipes Potion of Purity begin -->
 === Potion of Purity ===
 ==== Infusion ====
 Requires the research [[List of research#Potion of Purity|Potion of Purity]].
-Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Silverwood Leaves|icon=Silverwood Leaves.png|size=24px}}, costing 25 [[vis]].
+{{Scroll
+|title=Potion of Purity
+|type=infusion
+|vis=25 Vis
+|i1={{Slot|Glass Bottle|link=mcw:Glass Bottle|icon=MC Glass Bottle.png|size=24px}}
+|i2={{Slot|Silverwood Leaves|icon=Silverwood Leaves.png|size=24px}}
+|out={{Slot|Potion of Purity|icon=Potion of Purity.png|size=24px}}
+|text=This glowing liquid burns away Taint on contact and returns it to its natural state. Unfortunately it has only a limited positive effect on the local aura so the Taint may return.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Silverwood Leaves|icon=Silverwood Leaves.png|size=24px}}, using 25 [[vis]].
 <!-- generated:recipes Potion of Purity end -->
 
 <!-- generated:recipes Concentrated Taint begin -->
 === Concentrated Taint ===
 ==== Infusion ====
 Requires the research [[List of research#Concentrated Taint|Concentrated Taint]].
-Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Congealed Taint|icon=Congealed Taint.png|size=24px}}, costing 10 [[vis]].
+{{Scroll
+|title=Concentrated Taint
+|type=dark
+|vis=6 Vis / 3 Taint
+|i1={{Slot|Glass Bottle|link=mcw:Glass Bottle|icon=MC Glass Bottle.png|size=24px}}
+|i2={{Slot|Congealed Taint|icon=Congealed Taint.png|size=24px}}
+|out={{Slot|Concentrated Taint|icon=Concentrated Taint.png|size=24px}}
+|text=This foul liquid must be handled with great care. Dropping it will cause Taint to spread in the area. Fortunately it does no lasting harm to the local aura unless you soak the area in it. Why would you do that?
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Congealed Taint|icon=Congealed Taint.png|size=24px}}, using 6 [[vis]] and 3 [[taint|tainted vis]].
 <!-- generated:recipes Concentrated Taint end -->
 
 == Usage ==
