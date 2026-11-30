@@ -29,11 +29,14 @@ Eldritch Artifacts represent strange devices and objects of alien or extradimens
 
 == Obtaining ==
 
-Eldritch Artifacts do not drop naturally from mobs or blocks. They are obtained only as research byproducts from the [[Quaesitum]].
+Eldritch Artifacts do not drop from mobs or blocks. They generate as chest loot: rarely in ordinary world generation chests (see [[Artifact#World generation chest loot]]) and in the chests of [[Void Lock]] chambers. The [[Relic Hunter]] enchantment can also make mobs drop them.
 
 The Eldritch Mechanism variant (metadata 1) can also be crafted:
 
 <!-- generated:recipes Eldritch Mechanism begin -->
+=== Eldritch Mechanism ===
+==== Crafting ====
+Requires the research [[List of research#Eldritch Mechanism|Eldritch Mechanism]].
 {{Crafting
 |B1=[[Void Ingot]]
 |A2=[[Void Ingot]]

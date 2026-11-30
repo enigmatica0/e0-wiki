@@ -23,7 +23,6 @@ Right-click a Discovery item:
 1. Unlocks the associated recipe (available in crafting table, [[Crucible]], [[Infuser]], or as [[Enchantment]]).
 2. Adds the research project to the player's research list.
 3. Opens the [[Thaumonomicon]].
-4. Consumes the Discovery (removed from inventory).
 
 The recipe remains unlocked permanently; it needs only one Discovery per project.
 
@@ -39,10 +38,9 @@ When right-clicked, the Discovery checks if the research project is already disc
 
 == Notes ==
 
-* Discoveries are single-use items; they are consumed when right-clicked.
+* Discoveries are not consumed when used. Right-clicking one again only opens its recipe page.
 * In multiplayer, each player tracks their own research independently.
 * Restricted research projects can only be obtained as Discoveries; they are not generated as random [[Theory]] items.
-* Using a Discovery on a research project that is already discovered has no effect (the Discovery is consumed but nothing else happens).
 
 [[Category:Items]]
 [[Category:Research]]
