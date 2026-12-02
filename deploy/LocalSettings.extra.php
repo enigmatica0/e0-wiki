@@ -9,7 +9,7 @@ $wgScriptPath = "";
 $wgArticlePath = "/wiki/$1";
 $wgUsePathInfo = true;
 
-# Editing: page content is owned by the git repo (koskja/tc2-wiki); wiki edits
+# Editing: page content is owned by the git repo (enigmatica0/tc2-wiki); wiki edits
 # by registered users are exported back to it by tools/sync.py.
 $wgGroupPermissions['*']['createaccount'] = false;
 $wgGroupPermissions['*']['edit'] = false;

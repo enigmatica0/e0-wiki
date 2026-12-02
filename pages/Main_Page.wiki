@@ -44,6 +44,6 @@ This wiki is a reference for [[Thaumcraft 2]] version 2.1.6d, a magic mod for Mi
 * Mobs: [[Wisp]] · [[Thaumic Slime]] · [[Brainy Zombie]] · [[Grub]] · [[Skeleton Ally]] · [[Tainted Tree]] · [[Tainted Chicken]] · [[Tainted Cow]] · [[Tainted Pig]] · [[Tainted Sheep]] · [[Tainted Creeper]] · [[Tainted Villager]]
 
 == About ==
-Page sources are kept in the [https://github.com/koskja/tc2-wiki koskja/tc2-wiki] repository and synced both ways every two minutes: edits made here are committed to git, and changes pushed to git appear here. Recipe sections and the recipe, research and vis value lists are generated from the mod's code.
+Page sources are kept in the [https://github.com/enigmatica0/tc2-wiki enigmatica0/tc2-wiki] repository and synced both ways every two minutes: edits made here are committed to git, and changes pushed to git appear here. Recipe sections and the recipe, research and vis value lists are generated from the mod's code.
 
 __NOTOC__
