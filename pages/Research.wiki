@@ -1,4 +1,4 @@
-'''Research''' is how most [[Thaumcraft 2]] recipes are unlocked. Items are studied in the [[Quaesitum]] to produce [[Knowledge Fragment|knowledge fragments]] and [[Theory|theories]]; a theory is worked on until it becomes a [[Discovery]], and using the discovery unlocks its recipe.
+'''Research''' is how most [[Thaumcraft 2]] recipes are unlocked. Items are studied in the [[Quaesitum]] to produce [[Knowledge Fragment|knowledge fragments]] and [[Theory|theories]]; a theory is worked on until it becomes a [[Discovery]], and using the discovery unlocks its recipe. In Enigmatica Zero research is shared: a discovery used by any player unlocks its recipe for everyone on the server. Some entries unlock no recipe but the right to build something, such as the [[Advanced Vis Purifier]].
 
 == Categories ==
 Every research entry, research item and knowledge fragment belongs to one of four categories:
