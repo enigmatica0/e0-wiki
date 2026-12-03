@@ -15,6 +15,7 @@ Depleted Crystals are created when vis crystals are fully consumed or when cryst
 <!-- generated:uses begin -->
 === Used in ===
 * {{Item|Contained Emptiness|icon=Contained Emptiness.png|size=24px}} (infusion, research Contained Emptiness)
+* [[Void Glass]] (dark infusion, research Void Glass)
 <!-- generated:uses end -->
 
 Depleted Crystals are consumed in the [[Crucible]] for 4 vis each. They are used in recipes involving the recycling or transmutation of depleted magical materials.

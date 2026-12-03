@@ -18,6 +18,7 @@ Seeds of Darkness are obtained by dissolving tainted materials in a [[Crucible]]
 === Used in ===
 * {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}} (crafting, research Darkness Generator)
 * {{Item|Eldritch Stone|icon=Eldritch Stone.png|size=24px}} (crafting, research Eldritch Stone)
+* [[Void Glass]] (dark infusion, research Void Glass)
 * {{Item|Void Ingot|icon=Void Ingot.png|size=24px}} (dark infusion, research Void Ingot)
 <!-- generated:uses end -->
 

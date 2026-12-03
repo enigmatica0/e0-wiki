@@ -357,7 +357,7 @@ def research_list():
     for ri in D["research_items"]:
         for pidx in ri["projects"] or []:
             unlockers[pidx].append(ri)
-    rows = ["Every research entry in Thaumcraft 2.1.6d. Research is started from a [[Theory]] produced in the [[Quaesitum]]; the category decides which [[Knowledge Fragment|knowledge fragments]] advance it. Completing research produces a [[Discovery]], which unlocks the recipe listed.",
+    rows = ["Every research entry in Thaumcraft as played in Enigmatica Zero (2.1.6d with the pack's additions, listed last). Research is started from a [[Theory]] produced in the [[Quaesitum]]; the category decides which [[Knowledge Fragment|knowledge fragments]] advance it. Completing research produces a [[Discovery]], which unlocks the recipe listed.",
             "", '{| class="wikitable sortable"',
             "! Research !! Category !! Difficulty !! Unlocks !! Prerequisites !! Specific items"]
     for p in D["research"]:
@@ -366,6 +366,8 @@ def research_list():
             unlock = f"[[{rec.get('enchantment')}]] enchantment"
         elif p["type"] in (0, 1):
             unlock = "Crafting recipe"
+        elif p["type"] == 5:
+            unlock = "Building it (no recipe)"
         else:
             unlock = ("Dark infusion" if p["type"] == 3 else "Infusion") + f" ({rec.get('vis')} vis)"
         reqs = ", ".join(requisite_names(p["index"])) or "—"

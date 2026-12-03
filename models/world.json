@@ -669,5 +669,137 @@
     }
    }
   ]
+ },
+ "Greatwood Planks": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 250,
+     "up": 250,
+     "north": 250,
+     "south": 250,
+     "west": 250,
+     "east": 250
+    }
+   }
+  ]
+ },
+ "Silverwood Planks": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 251,
+     "up": 251,
+     "north": 251,
+     "south": 251,
+     "west": 251,
+     "east": 251
+    }
+   }
+  ]
+ },
+ "Crystalline Glass": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": {
+      "sheet": "blocks2",
+      "index": 0
+     },
+     "up": {
+      "sheet": "blocks2",
+      "index": 0
+     },
+     "north": {
+      "sheet": "blocks2",
+      "index": 0
+     },
+     "south": {
+      "sheet": "blocks2",
+      "index": 0
+     },
+     "west": {
+      "sheet": "blocks2",
+      "index": 0
+     },
+     "east": {
+      "sheet": "blocks2",
+      "index": 0
+     }
+    }
+   }
+  ]
+ },
+ "Void Glass": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": {
+      "sheet": "blocks2",
+      "index": 16
+     },
+     "up": {
+      "sheet": "blocks2",
+      "index": 16
+     },
+     "north": {
+      "sheet": "blocks2",
+      "index": 16
+     },
+     "south": {
+      "sheet": "blocks2",
+      "index": 16
+     },
+     "west": {
+      "sheet": "blocks2",
+      "index": 16
+     },
+     "east": {
+      "sheet": "blocks2",
+      "index": 16
+     }
+    }
+   }
+  ]
  }
 }

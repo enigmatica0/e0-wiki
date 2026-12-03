@@ -199,6 +199,31 @@ The following items are made on a crafting table. Recipes marked with a research
 |Output={{Slot|Goggles of Revealing|icon=Goggles of Revealing.png}}
 }} || Goggles of Revealing
 |-
+| [[Greatwood Planks]] || {{Crafting
+|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
+|Output={{Slot|Greatwood Planks|n=4}}
+}} || —
+|-
+| [[Greatwood Planks]] || {{Crafting
+|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
+|Output={{Slot|Greatwood Planks|n=4}}
+}} || —
+|-
+| [[Greatwood Planks]] || {{Crafting
+|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
+|Output={{Slot|Greatwood Planks|n=4}}
+}} || —
+|-
+| [[Greatwood Planks]] || {{Crafting
+|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
+|Output={{Slot|Greatwood Planks|n=4}}
+}} || —
+|-
+| [[Greatwood Planks]] || {{Crafting
+|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
+|Output={{Slot|Greatwood Planks|n=4}}
+}} || —
+|-
 | {{Item|Hoe of the Mystic|icon=Hoe of the Mystic.png|size=24px}} || {{Crafting
 |A1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
 |B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
@@ -271,6 +296,23 @@ The following items are made on a crafting table. Recipes marked with a research
 |B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
 |Output={{Slot|Shovel of Renewal|icon=Shovel of Renewal.png}}
 }} || Shovel of Renewal
+|-
+| [[Silverwood Planks]] || {{Crafting
+|A1={{Slot|Silverwood Log|icon=Silverwood Log.png}}
+|Output={{Slot|Silverwood Planks|n=4}}
+}} || —
+|-
+| {{Item|mcw:Stick|Stick|icon=MC Stick.png|size=24px}} || {{Crafting
+|A1={{Slot|Greatwood Planks}}
+|A2={{Slot|Greatwood Planks}}
+|Output={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png|n=4}}
+}} || —
+|-
+| {{Item|mcw:Stick|Stick|icon=MC Stick.png|size=24px}} || {{Crafting
+|A1={{Slot|Silverwood Planks}}
+|A2={{Slot|Silverwood Planks}}
+|Output={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png|n=4}}
+}} || —
 |-
 | {{Item|Sword of the Zephyr|icon=Sword of the Zephyr.png|size=24px}} || {{Crafting
 |B1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
@@ -658,31 +700,6 @@ The following items are made on a crafting table. Recipes marked with a research
 |C3={{Slot|Void Ingot|icon=Void Ingot.png}}
 |Output={{Slot|Void Metal Leggings|icon=Void Metal Leggings.png}}
 }} || Void Ingot
-|-
-| {{Item|mcw:Wooden Planks|Wooden Planks|icon=MC Wooden Planks.png|size=24px}} || {{Crafting
-|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
-|Output={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png|n=4}}
-}} || —
-|-
-| {{Item|mcw:Wooden Planks|Wooden Planks|icon=MC Wooden Planks.png|size=24px}} || {{Crafting
-|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
-|Output={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png|n=4}}
-}} || —
-|-
-| {{Item|mcw:Wooden Planks|Wooden Planks|icon=MC Wooden Planks.png|size=24px}} || {{Crafting
-|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
-|Output={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png|n=4}}
-}} || —
-|-
-| {{Item|mcw:Wooden Planks|Wooden Planks|icon=MC Wooden Planks.png|size=24px}} || {{Crafting
-|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
-|Output={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png|n=4}}
-}} || —
-|-
-| {{Item|mcw:Wooden Planks|Wooden Planks|icon=MC Wooden Planks.png|size=24px}} || {{Crafting
-|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
-|Output={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png|n=4}}
-}} || —
 |}
 
 [[Category:Lists]]

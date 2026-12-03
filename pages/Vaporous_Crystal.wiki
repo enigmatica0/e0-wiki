@@ -19,6 +19,7 @@ Vaporous Crystals are grown in a [[Vis Crystalizer]] when placed in its inventor
 * {{Item|Animated Piston|icon=Animated Piston.png|size=24px}} (infusion)
 * {{Item|Arcane Bellows|icon=Arcane Bellows.png|size=24px}} (crafting)
 * {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}} (infusion, research Arcane Focus: Air)
+* [[Crystalline Glass]] (infusion, research Crystalline Glass)
 * {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}} (infusion)
 * {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} (infusion)
 * {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} (infusion)

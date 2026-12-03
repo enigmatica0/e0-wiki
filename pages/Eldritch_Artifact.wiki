@@ -47,7 +47,6 @@ Requires the research [[List of research#Eldritch Mechanism|Eldritch Mechanism]]
 
 == Usage ==
 <!-- generated:uses Eldritch Mechanism begin -->
-=== Used in ===
 ==== Eldritch Mechanism ====
 * {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}} (crafting, research Darkness Generator)
 * {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}} (crafting, research Inert Eldritch Keystone)

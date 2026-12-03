@@ -19,6 +19,7 @@ Fiery Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory s
 * {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}} (infusion, research Arcane Focus: Fire)
 * {{Item|Arcane Furnace|icon=Arcane Furnace.png|size=24px}} (infusion)
 * {{Item|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}} (infusion, research Boots of the Meteor)
+* [[Crystalline Glass]] (infusion, research Crystalline Glass)
 * {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}} (infusion)
 * {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} (infusion)
 * {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} (infusion)

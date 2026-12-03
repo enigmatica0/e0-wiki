@@ -298,6 +298,8 @@ def project_recipe(rtype, recipe):
         return {"recipe": {"result": resolve(recipe[0]), "vis": recipe[1], "ingredients": resolve(recipe[2]), "dark": rtype == 3}}
     if rtype == 4:
         return {"recipe": {"enchantment": LOCAL.get(str(recipe[0]), str(recipe[0]))}}
+    if rtype == 5:   # knowledge (no recipe): icon, name, 3x3 picture
+        return {"recipe": {"knowledge": str(recipe[1]), "icon": resolve(recipe[0]), "picture": resolve(recipe[2])}}
     return {"recipe": None}
 
 
@@ -323,7 +325,7 @@ def main():
     # project names: result item display name or enchantment
     for r in out["research"]:
         rec = r["recipe"] or {}
-        r["name"] = rec["result"]["item"] if "result" in rec else rec.get("enchantment", "?")
+        r["name"] = rec["result"]["item"] if "result" in rec else rec.get("knowledge") or rec.get("enchantment", "?")
     # research descriptions live in thaumcraft/resources/research.txt in the original mod zip
     zipdir = os.environ.get("TC_ZIP_DIR")
     if zipdir:
@@ -333,8 +335,9 @@ def main():
             if line and not line.startswith("#") and "=" in line:
                 k, v = line.split("=", 1)
                 props[k] = v
-        for r in out["research"]:
-            r["text"] = props.get(r.get("text_key", ""), "")
+        for r in out["research"]:   # projects added by the port pass their text directly, not a research.txt key
+            k = r.get("text_key", "")
+            r["text"] = props.get(k, "") if k in props or k.isdigit() else k
     out["vanilla_names"] = sorted(set(VANILLA.values()) | set(DYES) | set(WOOD))
     json.dump(out, sys.stdout, indent=1, default=str)
 

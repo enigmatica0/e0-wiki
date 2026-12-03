@@ -30,7 +30,7 @@ Greatwood Logs drop themselves when broken by hand or with an axe.
 <!-- generated:uses begin -->
 === Used in ===
 * {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} (infusion)
-* {{Item|mcw:Wooden Planks|Wooden Planks|icon=MC Wooden Planks.png|size=24px}} (crafting)
+* [[Greatwood Planks]] (crafting)
 <!-- generated:uses end -->
 
 == Mechanics ==

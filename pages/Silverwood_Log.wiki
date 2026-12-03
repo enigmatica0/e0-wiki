@@ -30,6 +30,7 @@ Silverwood Logs drop themselves when broken by hand or with an axe.
 <!-- generated:uses begin -->
 === Used in ===
 * {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} (infusion)
+* [[Silverwood Planks]] (crafting)
 * {{Item|Totem of Dawn|icon=Totem of Dawn.png|size=24px}} (infusion, research Totem of Dawn)
 * {{Item|Vis Purifier|icon=Vis Purifier.png|size=24px}} (crafting, research Vis Purifier)
 <!-- generated:uses end -->

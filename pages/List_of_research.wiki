@@ -1,4 +1,4 @@
-Every research entry in Thaumcraft 2.1.6d. Research is started from a [[Theory]] produced in the [[Quaesitum]]; the category decides which [[Knowledge Fragment|knowledge fragments]] advance it. Completing research produces a [[Discovery]], which unlocks the recipe listed.
+Every research entry in Thaumcraft as played in Enigmatica Zero (2.1.6d with the pack's additions, listed last). Research is started from a [[Theory]] produced in the [[Quaesitum]]; the category decides which [[Knowledge Fragment|knowledge fragments]] advance it. Completing research produces a [[Discovery]], which unlocks the recipe listed.
 
 {| class="wikitable sortable"
 ! Research !! Category !! Difficulty !! Unlocks !! Prerequisites !! Specific items
@@ -142,6 +142,12 @@ Every research entry in Thaumcraft 2.1.6d. Research is started from a [[Theory]]
 | {{anchor|Everfull Urn}}{{Item|Everfull Urn|icon=Everfull Urn.png|size=24px}} || Lost || Moderate || Infusion (25 vis) || — || —
 |-
 | {{anchor|Dawnstone}}{{Item|Dawnstone|icon=Dawnstone.png|size=24px}} || Lost || Moderate || Infusion (10 vis) || — || —
+|-
+| {{anchor|Crystalline Glass}}[[Crystalline Glass]] || Lost || Easy || Infusion (5 vis) || — || —
+|-
+| {{anchor|Void Glass}}[[Void Glass]] || Eldritch || Tricky || Dark infusion (15 vis) || [[Crystalline Glass]], {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || —
+|-
+| {{anchor|Advanced Vis Purifier}}[[Advanced Vis Purifier]] || Tainted || Hard || Building it (no recipe) || {{Item|Vis Purifier|icon=Vis Purifier.png|size=24px}} || —
 |}
 
 == Research items ==

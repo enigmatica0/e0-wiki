@@ -21,6 +21,7 @@ Vis Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory slo
 * {{Item|Collected Wisdom|icon=Collected Wisdom.png|size=24px}} (infusion, research Collected Wisdom)
 * {{Item|Concentrated Vis|icon=Concentrated Vis.png|size=24px}} (infusion, research Concentrated Vis)
 * {{Item|Crucible|icon=Crucible.png|size=24px}} (crafting)
+* [[Crystalline Glass]] (infusion, research Crystalline Glass)
 * {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}} (infusion)
 * {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} (infusion)
 * {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} (infusion)

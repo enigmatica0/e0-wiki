@@ -32,7 +32,6 @@
 
 == Usage ==
 <!-- generated:uses Distorted Skull begin -->
-=== Used in ===
 ==== Distorted Skull ====
 * {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}} (dark infusion, research Charm of the Dead)
 <!-- generated:uses Distorted Skull end -->

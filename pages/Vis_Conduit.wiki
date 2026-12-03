@@ -52,11 +52,11 @@ Each tick a conduit sets its pure and taint suction to the highest suction among
 {| class="wikitable"
 ! Block !! Pure suction !! Taint suction !! Reach (conduits)
 |-
-| [[Vis Storage Tank]] || 10, +10 per boosting [[Arcane Bellows]]; 0 while full || same || 9
+| [[File:Vis Storage Tank.png|32px|link=Vis Storage Tank|Vis Storage Tank]] [[Vis Storage Tank]] || 10, +10 per boosting [[Arcane Bellows]]; 0 while full || same || 9
 |-
-| [[Vis Filter]] || – || 15 || 14
+| [[File:Vis Filter.png|32px|link=Vis Filter|Vis Filter]] [[Vis Filter]] || – || 15 || 14
 |-
-| [[Vis Purifier]] || – || 5 || 4
+| [[File:Vis Purifier.png|32px|link=Vis Purifier|Vis Purifier]] [[Vis Purifier]] || – || 5 || 4
 |-
 | Machines drawing vis or taint ([[Infuser]], [[Dark Infuser]], etc.) || 50 while drawing || 50 while drawing || 49
 |-

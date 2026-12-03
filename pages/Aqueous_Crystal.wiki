@@ -19,6 +19,7 @@ Aqueous Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory
 * {{Item|Aqueous Vis Ore|icon=Aqueous Vis Ore.png|size=24px}} (crafting)
 * {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}} (infusion, research Arcane Focus: Water)
 * {{Item|Axe of the Stream|icon=Axe of the Stream.png|size=24px}} (crafting, research Axe of the Stream)
+* [[Crystalline Glass]] (infusion, research Crystalline Glass)
 * {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}} (infusion)
 * {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} (infusion)
 * {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} (infusion)
