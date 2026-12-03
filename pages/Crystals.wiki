@@ -1,5 +1,3 @@
-The '''Crystals''' item (displayed as individual crystal types in inventory) are the fundamental building blocks of Thaumcraft's arcane system. Crystals hold [[Vis]] energy and are used in crafting and infusion recipes. Each crystal type corresponds to a different element or state: air, water, earth, fire, neutral, taint, or depleted.
-
 {{Infobox
 | image      = Vis Crystal.png
 | type       = Item
@@ -8,43 +6,43 @@ The '''Crystals''' item (displayed as individual crystal types in inventory) are
 | stackable  = 64
 }}
 
+'''Crystals''' are one item with seven variants (metadata values): five elemental crystals, the [[Tainted Crystal]] and the [[Depleted Crystal]]. They are crafting and [[Infusion|infusion]] ingredients and the fuel of the [[Vis Condenser]].
+
 == Types ==
 
-Crystals come in seven varieties, determined by their metadata value:
+{| class="wikitable"
+! Metadata !! Name
+|-
+| 0 || [[Vis Crystal]]
+|-
+| 1 || [[Vaporous Crystal]]
+|-
+| 2 || [[Aqueous Crystal]]
+|-
+| 3 || [[Earthen Crystal]]
+|-
+| 4 || [[Fiery Crystal]]
+|-
+| 5 || [[Tainted Crystal]]
+|-
+| 6 || [[Depleted Crystal]]
+|}
 
-* '''Metadata 0: Vis Crystal''' - Neutral [[Vis]], common in well-aura'd areas, glows with enchantment glow
-* '''Metadata 1: Vaporous Crystal''' - Air/wind aligned, glows
-* '''Metadata 2: Aqueous Crystal''' - Water aligned, glows
-* '''Metadata 3: Earthen Crystal''' - Earth/stone aligned, glows
-* '''Metadata 4: Fiery Crystal''' - Fire aligned, glows
-* '''Metadata 5: Tainted Crystal''' - [[Taint|Taint]] aligned, glows (but represents corruption)
-* '''Metadata 6: Depleted Crystal''' - Drained of [[Vis]], no glow effect
-
-All crystals except Depleted (metadata 6) display the enchantment glow effect in inventory and when dropped.
+All crystals except the Depleted Crystal have the enchantment glint.
 
 == Obtaining ==
 
-Crystals are obtained by:
-* Mining [[Crystal Ore]] blocks
-* Drops from [[Wisp|Wisps]] (56% drop rate, 1-3 crystals)
-* Drops from [[Thaumic Slime|Thaumic Slimes]] (size 3+)
-* Crafting from crystal ore blocks via crafting table (9 crystals per ore block)
+* Breaking a [[Vis Ore]] cluster drops one crystal of its type per crystal in the cluster (2 when generated, growing up to 5).
+* [[Wisp|Wisps]] drop crystals of their own type with a 5 in 9 chance (about 56%): 1 crystal, up to 1 + the Looting level.
+* [[Thaumic Slime|Thaumic Slimes]] of size 3 or more drop Vis Crystals with a 50% chance: 1, up to 1 + the Looting level.
+* The [[Thaumic Crystalizer]] grows crystals from a crystal in its seed slot.
+* Depleted Crystals are left over when crystals are used: each elemental crystal (metadata 0–4) consumed by the [[Thaumic Infuser]] leaves one with a 50% chance, and the [[Vis Condenser]] leaves one per crystal it burns.
 
 == Usage ==
 
-Crystals are used in:
-* [[Infusion]] recipes (primary ingredient category)
-* Crafting [[Arcane Focus]] items
-* Crafting basic thaumaturgic components
-* Various research and advanced crafting recipes
-* Placing in [[Void Cube|Void Cubes]] for aura manipulation
-
-Specific crystal types are often required for recipes based on their aspect alignment.
-
-== Notes ==
-
-Crystals are non-renewable resources in vanilla generation but renewable through mining [[Crystal Ore]] blocks that regrow when exposed to positive aura.
-
-The glow effect on crystals makes them useful as decorative light sources when placed in the world or dropped as piles.
+* Nine crystals of one type (not Depleted) craft one Vis Ore cluster of that type.
+* Ingredient in crafting and infusion recipes; see each crystal's page.
+* Fuel for the [[Vis Condenser]] (Tainted Crystals only with the [[Concentrated Evil]] upgrade).
+* A crystal can be placed into a [[Void Cube]].
 
 [[Category:Items]]

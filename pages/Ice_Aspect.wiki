@@ -2,23 +2,23 @@
 | type       = Enchantment
 }}
 
-The '''Ice Aspect''' is a weapon enchantment that slows struck enemies.
+'''Ice Aspect''' is a weapon enchantment that slows struck enemies.
 
 == Effect ==
 
-On hit, applies a 4000-tick (200 second) slow effect that reduces the target's horizontal movement velocity by a percentage each tick:
-* Level 1: 33% reduction (velocity × 0.67)
-* Level 2: 66% reduction (velocity × 0.34)
+When a player hits a living entity with an Ice Aspect weapon, the entity is slowed for 4 seconds (4,000 milliseconds of real time). Every tick during that time its horizontal velocity is multiplied by:
+* Level I: 0.67 (33% reduction)
+* Level II: 0.34 (66% reduction)
 
-Applies only to EntityLiving targets.
+Hitting the entity again restarts the 4 seconds. Sparkles appear around a slowed entity.
 
 == Enchanting ==
 
-Weapon enchantment. Maximum level 2.
+Weapon enchantment, maximum level II. Enchantment ID 202 by default.
 
-Enchanting requirements:
-* Level 1: min 10, max 60
-* Level 2: min 30, max 80
+Enchantability range:
+* Level I: 10–61
+* Level II: 30–71
 
 == See also ==
 

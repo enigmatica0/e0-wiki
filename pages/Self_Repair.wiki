@@ -17,11 +17,15 @@ Requires the research [[List of research#Self Repair|Self Repair]].
 
 == Effect ==
 
-Repairs armor and held items in inventory every 2000 ticks (100 seconds), reducing damage by 1 point and consuming 1 vis per 2 damage points repaired. Only applies to items that are vis-repairable (IVisRepairable interface or repairable) and have damage > 0. Requires aura vis to be available.
+Every 2 seconds (real time, per player), each damaged item with Self Repair in the player's armor slots or main inventory (36 slots) loses 1 point of damage, as long as the [[aura]] chunk the player stands in has more than 0 vis. One aura vis is used for every 2 points repaired. Only items that are vis-repairable or normally repairable are affected.
 
 == Enchanting ==
 
-Applied to vis-repairable items only (wands, Portable Hole, etc.).
+* Maximum level: 1
+* Minimum enchantability: 35
+* Weight: 2
+* Applies to vis-repairable Thaumcraft items and to items that can be repaired normally (tools, weapons, armor).
+* Cannot be combined with [[mcw:Unbreaking|Unbreaking]].
 
 == See also ==
 

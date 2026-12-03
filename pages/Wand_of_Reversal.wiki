@@ -5,7 +5,7 @@
 | made       = Infuser
 }}
 
-The '''Wand of Reversal''' is a wand that removes enchantments and upgrades from items and seals.
+The '''Wand of Reversal''' is a wand that takes runes back out of [[Arcane Seal|seals]], upgrades out of machines and [[Traveling Trunk|Traveling Trunks]], and packs Traveling Trunks back into items.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -26,23 +26,38 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-When right-clicked on an enchanted item or seal, the wand attempts to remove an enchantment. Each attempt costs 1 durability. The wand has 50 maximum durability. Each point of damage costs 1.0 vis to repair.
+Using the wand on:
+* an [[Arcane Seal]]: removes the last rune set in it (third, then second, then first). The seal then waits 60 ticks (3 seconds) before it acts again.
+* a machine that takes upgrades ([[Thaumic Infuser]], [[Dark Infuser]], [[Thaumic Duplicator]], [[Thaumic Restorer]], [[Thaumic Crystalizer]], [[Thaumic Generator]], [[Vis Condenser]], [[Occultic Enchanter]]): removes the last upgrade installed.
+* a [[Traveling Trunk]]: removes its last upgrade; a trunk without upgrades is turned back into a Traveling Trunk item and drops its contents.
 
-The wand only accepts Potency enchantment.
+Each removal costs 1 durability. The removed rune, upgrade or trunk flies towards the player, but may be destroyed instead (with a fizz).
 
 == Mechanics ==
 
-Success rate is calculated as:
+The chance that the removed item is kept is (5 + 2 × ''P'') / (6 + 2 × ''P''), where ''P'' is the wand's [[Potency]] level. Potency only counts for blocks; for trunks the chance is always 5/6.
 
-<syntaxhighlight lang="java">success_rate = (5 + potency*2) / (6 + potency*2)</syntaxhighlight>
-
-Base success rate (no Potency) is 5/6 (≈83%). Each level of Potency increases both the numerator and denominator by 2.
-
-| Potency | Success rate |
+{| class="wikitable"
+! Potency !! Chance kept
 |-
-| 0 | 5/6 ≈83.3% |
-| 1 | 7/8 = 87.5% |
-| 2 | 9/10 = 90% |
+| 0 || 5/6 (83.3%)
+|-
+| 1 || 7/8 (87.5%)
+|-
+| 2 || 9/10 (90%)
+|}
+
+{| class="wikitable"
+! Stat !! Value
+|-
+| Durability || 50
+|-
+| Enchantability || 5
+|-
+| Accepted enchantments || [[Self Repair]], [[mcw:Unbreaking|Unbreaking]], [[Potency]]
+|-
+| Repair cost in the [[Thaumic Restorer]] || 1.0 vis per point
+|}
 
 == See also ==
 
@@ -51,6 +66,6 @@ Base success rate (no Potency) is 5/6 (≈83%). Each level of Potency increases 
 * [[Wand of Water]]
 * [[Wand of Bone]]
 * [[Wand of Equal Trade]]
-* [[Seal]]
+* [[Arcane Seal]]
 
 [[Category:Tools]] [[Category:Items]] [[Category:Wands]]

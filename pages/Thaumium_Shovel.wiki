@@ -2,11 +2,11 @@
 | image      = Thaumium Shovel.png
 | type       = Tool
 | durability = 400
-| damage     = 2
+| damage     = 3
 | made       = Crafting table
 }}
 
-The '''Thaumium Shovel''' is a tool made from [[Thaumium Ingot]]. It has harvest level 3, equal to diamond tools in vanilla Minecraft.
+The '''Thaumium Shovel''' is a shovel made from [[Thaumium Ingot|Thaumium Ingots]]. It is faster than an iron shovel but has less durability than a diamond one.
 
 == Obtaining ==
 
@@ -27,19 +27,16 @@ The '''Thaumium Shovel''' is a tool made from [[Thaumium Ingot]]. It has harvest
 * {{Item|Shovel of Renewal|icon=Shovel of Renewal.png|size=24px}} (crafting, research Shovel of Renewal)
 <!-- generated:uses end -->
 
-The Thaumium Shovel is used to dig soil and sand blocks. It has a harvest level of 3, equal to diamond tools in vanilla Minecraft, and can mine stone-type blocks with normal stone tool speed for stone blocks that diamond cannot mine faster.
+The shovel works on the same blocks as a vanilla shovel.
 
-The tool has 400 uses before breaking.
+== Properties ==
 
-== Material properties ==
-
-The Thaumium material has the following properties:
-* Harvest level: 3
+The shovel uses the Thaumium tool material:
 * Durability: 400
-* Mining efficiency: 7.0
+* Mining speed: 7 (iron 6, diamond 8)
+* Harvest level: 3 (as diamond)
 * Enchantability: 22
-
-The shovel has 2 extra attack damage (3.5 total with vanilla bonus).
+* Attack damage: 3
 
 == See also ==
 

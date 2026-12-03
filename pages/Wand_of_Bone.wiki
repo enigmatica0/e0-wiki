@@ -2,10 +2,10 @@
 | image      = Wand of Bone.png
 | type       = Tool/Weapon
 | durability = 25
-| made       = Infuser
+| made       = Dark Infuser
 }}
 
-The '''Wand of Bone''' is a wand that summons skeleton allies.
+The '''Wand of Bone''' is a wand that summons [[Skeleton Ally|skeleton allies]].
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -31,15 +31,9 @@ Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Ta
 * {{Item|Bow of Bone|icon=Bow of Bone.png|size=24px}} (crafting, research Bow of Bone)
 <!-- generated:uses end -->
 
-When right-clicked, the wand summons a skeleton ally. Each summon costs 1 durability, with 25 maximum durability. The wand does not benefit from Potency enchantment and only accepts [[Self Repair]] and [[mcw:Unbreaking|Durability]] enchantments. Each point of damage costs 1.0 vis to repair.
+Using the wand on the top face of a block summons a [[Skeleton Ally]] on that block; other faces do nothing. The ally disappears after 1,200 ticks (60 seconds). Each summon costs 1 durability, and the wand breaks after 25 summons.
 
-== Mechanics ==
-
-| Stat | Value |
-|-
-| Max durability | 25 |
-| Summons per wand | 25 |
-| Vis per durability point | 1.0 |
+The wand accepts the [[Self Repair]] and [[mcw:Unbreaking|Unbreaking]] enchantments, not [[Potency]]. Repairing it in a [[Thaumic Restorer]] costs 1 vis per point of durability.
 
 == See also ==
 

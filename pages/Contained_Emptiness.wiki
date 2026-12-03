@@ -4,7 +4,7 @@
 | id         = 2401:5
 }}
 
-The '''Contained Emptiness''' is a [[Machine Upgrades|machine upgrade]] associated with increased capacity.
+The '''Contained Emptiness''' is a [[Machine Upgrades|machine upgrade]] that increases the capacity of the device it is fitted to.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -26,15 +26,11 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-According to the ItemUpgrades tooltip, Contained Emptiness "Increases capacity." This likely refers to:
-* Expanded inventory slots in machines
-* Increased storage for items or resources
-* Greater processing capacity in certain machines
+The tooltip reads "Increases capacity." It is accepted by:
+* [[Thaumic Generator]]: energy storage 10,000 instead of 5,000.
+* [[Occultic Enchanter]]: enchantment capacity (''boost'' + item enchantability) × 2.5 instead of × 2.
+* [[Traveling Trunk]]: inventory of 36 slots instead of 27.
 
-The exact function in Thaumcraft 2.1.6d is not clearly implemented.
-
-== Notes ==
-
-The capacity upgrade may apply to [[Crucible|Crucibles]], storage devices, or tanks and may require research to unlock.
+No other device accepts it.
 
 [[Category:Items]]

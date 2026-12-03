@@ -5,7 +5,7 @@
 | stack      = No (1)
 }}
 
-An '''Arcane Focus''' is a tool used in the [[Arcane Bore]] to control its mining behavior. The generic focus provides baseline mining capabilities. Specialized focus types offer different trade-offs between range, area, and speed.
+An '''Arcane Focus''' is an item placed in the focus slot of the [[Arcane Bore]]; the focus sets how far, how wide and how fast the bore mines. The plain focus is the base for four elemental foci.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -21,14 +21,21 @@ An '''Arcane Focus''' is a tool used in the [[Arcane Bore]] to control its minin
 <!-- generated:recipes end -->
 
 == Variants ==
+{| class="wikitable"
+! Focus !! Range !! Mining area !! Ticks per block !! Durability !! Other
+|-
+| [[Arcane Focus]] || 40 || 3×3 || 5 || 2500 ||
+|-
+| [[Arcane Focus: Air]] || 40 || 5×5 || 3 || 2000 ||
+|-
+| [[Arcane Focus: Water]] || 80 || 5×5 || 5 || 2000 ||
+|-
+| [[Arcane Focus: Earth]] || 40 || 9×9 || 5 || 2000 ||
+|-
+| [[Arcane Focus: Fire]] || 40 || 5×5 || 5 || 2000 || Consumes cheap items
+|}
 
-There are five focus types:
-
-* [[Arcane Focus]] — Baseline focus with moderate range and area.
-* [[Arcane Focus: Air]] — Faster but narrower; improved speed.
-* [[Arcane Focus: Water]] — Extreme range, deeper mining capability.
-* [[Arcane Focus: Earth]] — Wider area, more efficient at mining multiple blocks.
-* [[Arcane Focus: Fire]] — Consumes low-value items to improve efficiency.
+The elemental foci are made in the [[Thaumic Infuser]] from an Arcane Focus and the matching elemental crystal.
 
 == Usage ==
 
@@ -40,19 +47,11 @@ There are five focus types:
 * {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}} (infusion, research Arcane Focus: Water)
 <!-- generated:uses end -->
 
-Place a focus in the top inventory slot of the [[Arcane Bore]]. The bore will mine according to the focus's characteristics. Each block mined damages the focus by 1 durability.
+Place a focus in the bore's focus slot; any other item put there is ejected (an [[Arcane Singularity]] moves to the fuel slot). While powered and fuelled, the bore picks a random line through the focus's area (positions near the centre are more likely) and follows it forward up to the range, mining the first block that is not air, water, bedrock or unbreakable; it tries up to 4 lines per attempt. Each mined block costs the focus 1 durability; the focus breaks after its durability runs out. The ticks-per-block value is the time between mining attempts (one attempt every 5 ticks is 4 blocks per second).
 
-The generic [[Arcane Focus]] has 2500 durability. Typed foci have 2000 durability.
+The bore pulls dropped items in its working area towards itself. With the Fire focus, collected items worth more than 0 and less than 2 vis in the [[Crucible]] are destroyed and each adds 1 to the bore's remaining run time.
 
-== Specifications ==
-
-* Range: 40 blocks
-* Area: 2×2 (a 4-block-wide cross-section perpendicular to mining direction)
-* Delay: 4 ticks between mining attempts (5 blocks per second when powered)
-* Durability: 2500 points
-* Repair cost: 0.05 vis per damage point
-
-The generic focus provides baseline mining speed and range, with slightly improved durability compared to the specialized foci.
+The [[Thaumic Restorer]] repairs foci at 0.05 vis per point of damage.
 
 == See also ==
 

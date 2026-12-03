@@ -2,11 +2,11 @@
 | image      = Thaumium Pickaxe.png
 | type       = Tool
 | durability = 400
-| damage     = 2
+| damage     = 4
 | made       = Crafting table
 }}
 
-The '''Thaumium Pickaxe''' is a tool made from [[Thaumium Ingot]]. It is as effective as a diamond pickaxe in vanilla Minecraft.
+The '''Thaumium Pickaxe''' is a tool made from [[Thaumium Ingot]]. It has the same harvest level as a diamond pickaxe.
 
 == Obtaining ==
 
@@ -29,7 +29,7 @@ The '''Thaumium Pickaxe''' is a tool made from [[Thaumium Ingot]]. It is as effe
 * {{Item|Pickaxe of the Core|icon=Pickaxe of the Core.png|size=24px}} (crafting, research Pickaxe of the Core)
 <!-- generated:uses end -->
 
-The Thaumium Pickaxe is used to mine stone-type blocks. It has a harvest level of 3, equal to diamond tools in vanilla Minecraft, and has 400 uses before breaking.
+The Thaumium Pickaxe mines the same blocks as a diamond pickaxe (harvest level 3) at mining speed 7 (diamond: 8). It has 400 durability.
 
 == Material properties ==
 
@@ -39,7 +39,7 @@ The Thaumium material has the following properties:
 * Mining efficiency: 7.0
 * Enchantability: 22
 
-The pickaxe has 2 extra attack damage (3.5 total with vanilla bonus).
+As a weapon the pickaxe deals 4 damage (2 hearts).
 
 == See also ==
 

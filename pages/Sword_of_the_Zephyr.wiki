@@ -2,11 +2,11 @@
 | image      = Sword of the Zephyr.png
 | type       = Weapon
 | durability = 400
-| damage     = 2
-| made       = Infuser
+| damage     = 6
+| made       = Crafting table
 }}
 
-The '''Sword of the Zephyr''' is a sword crafted from [[Thaumium Ingot|Thaumium]] that deals lightning damage in a radius.
+The '''Sword of the Zephyr''' is an air-aligned [[Thaumium Sword]] that strikes nearby enemies with lightning, pulls targets in and lets the wielder leap.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -32,22 +32,24 @@ Requires the research [[List of research#Sword of the Zephyr|Sword of the Zephyr
 * {{Item|Elemental Cutter|icon=Elemental Cutter.png|size=24px}} (infusion, research Elemental Cutter)
 <!-- generated:uses end -->
 
-When striking an entity, all entities within 2 blocks receive 4 lightning damage. Right-clicking on an entity knocks it backward with force equal to distance ÷ 8. Right-clicking in air launches the player upward and forward with a 1.5 second cooldown (0.5 upward motion plus 3 times horizontal motion in the facing direction) and resets fall distance.
+It deals 6 damage (3 hearts) and has 400 durability, like the [[Thaumium Sword]].
 
-While held, the sword reduces fall damage to 75% (multiplies by 0.75) and reduces falling speed (motionY multiplied by 0.9). Special ability uses cost 1 durability.
+=== Lightning ===
+When it hits a mob, a lightning bolt jumps from that mob to every other living creature within 2 blocks horizontally and 1 block vertically of it, except players, [[Flying Carpet|flying carpets]] and [[Traveling Trunk|traveling trunks]]. Each bolt deals 4 magic damage and, on Normal and Hard difficulty, Slowness for 6 or 12 seconds.
 
-== Mechanics ==
+=== Right-click ===
+* Aimed at a creature up to 25 blocks away: pulls it toward the wielder with a speed of ''distance'' ÷ 8, and lifts it by half that.
+* Otherwise: launches the wielder in the look direction (3 × the look vector horizontally, 0.5 + the vertical look component upward) and resets fall distance. This works at most once every 1.5 seconds per player.
 
-| Stat | Value |
-|-
-| Max durability | 400 |
-| AOE radius | 2 blocks |
-| Lightning damage | 4 |
-| Knockback formula | distance ÷ 8 |
-| Fall damage multiplier | 0.75 |
-| Motion Y multiplier | 0.9 |
-| Cooldown | 1.5 seconds |
-| Vis per durability point | 0.7 |
+Every right-click costs 1 durability, including clicks during the leap cooldown.
+
+=== Falling ===
+While the sword is held and the wielder is falling, the accumulated fall distance is multiplied by 0.75 and the falling speed by 0.9 every tick.
+
+Repairing it in a [[Thaumic Restorer]] costs 0.7 vis per point of durability.
+
+== Notes ==
+* Sword of the Zephyr can also be found in Thaumcraft treasure chests (see [[World generation]]).
 
 == See also ==
 

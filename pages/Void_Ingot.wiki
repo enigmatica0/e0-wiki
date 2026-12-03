@@ -1,10 +1,12 @@
 {{Infobox
 | image      = Void Ingot.png
 | type       = Item
-| stack      = Yes
+| stack      = 64
+| rarity     = Uncommon
+| made       = Dark Infuser
 }}
 
-The '''Void Ingot''' is a rare alchemical material from the Void. It is used in endgame crafting and powerful transmutations.
+The '''Void Ingot''' is a metal ingot made in the [[Dark Infuser]]. It is used for void metal armor and the void machines and tools.
 
 == Obtaining ==
 
@@ -25,8 +27,6 @@ Requires the research [[List of research#Void Ingot|Void Ingot]].
 Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}, {{Item|Quicksilver|icon=Quicksilver.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, using 16 [[vis]] and 8 [[taint|tainted vis]].
 <!-- generated:recipes end -->
 
-Void Ingots are created through advanced alchemical processes or found in the Void dimension.
-
 == Usage ==
 
 <!-- generated:uses begin -->
@@ -43,11 +43,5 @@ Void Ingots are created through advanced alchemical processes or found in the Vo
 * {{Item|Void Metal Helm|icon=Void Metal Helm.png|size=24px}} (crafting, research Void Ingot)
 * {{Item|Void Metal Leggings|icon=Void Metal Leggings.png|size=24px}} (crafting, research Void Ingot)
 <!-- generated:uses end -->
-
-Void Ingots are used as components in recipes for advanced tools and machines.
-
-== See also ==
-
-* [[Crucible Recipes]]
 
 [[Category:Items]] [[Category:Alchemical components]]

@@ -3,14 +3,14 @@
 | type = Block
 | id = 197:2
 | stack = 64
-| hardness =
-| resistance =
+| hardness = 3.0
+| resistance = 17.0
 | tool =
-| made =
+| made = Crafting table
 | research =
 }}
 
-The '''Void Interface''' is a networking block that links multiple [[Void Chest]] blocks into a single unified inventory. Each linked chest is independently accessible but appears as a single large inventory through the interface.
+The '''Void Interface''' is a block placed on top of a [[Void Chest]]. It links all Void Chests that have an interface on the same network, so each of them can be opened from any of the interfaces.
 
 == Obtaining ==
 
@@ -34,16 +34,12 @@ Requires the research [[List of research#Void Interface|Void Interface]].
 
 == Usage ==
 
-Place directly above a [[Void Chest]] to link it. Multiple chests can be linked by placing them below the interface on the same network. The interface displays all chests as a single inventory, sorted by distance.
+The interface can only be placed directly on top of a Void Chest; placed anywhere else, or if the chest below is removed, it drops as an item. A newly placed interface gets a random network, one of six (shown by a rune on the block). The network can be changed in the interface's GUI.
 
-Effective inventory size: 72 slots × number of linked chests. Stack limit 64 per slot.
+Right-clicking the interface opens one linked chest at a time; the GUI pages through all chests on the network, sorted by distance from the interface, nearest (its own chest) first. The player must stay within 8 blocks of the interface; the linked chests can be anywhere.
 
-== Mechanics ==
+To pipes and other automation, the interface is one inventory made of the slots of all linked chests: 72 × the number of linked chests.
 
-Linked chests are accessed through a "current" chest index, allowing access to any linked chest's inventory through a single GUI. The interface automatically discovers chests on its rune network (byte "network" ID) and manages the connection list.
-
-== Notes ==
-
-Destroying the interface or a linked chest severs the connection. The interface must be placed directly above at least one Void Chest to initialize.
+While at least two chests are linked, small lightning bolts arc from the top of the interface.
 
 [[Category:Blocks]] [[Category:Machines]] [[Category:Void]]

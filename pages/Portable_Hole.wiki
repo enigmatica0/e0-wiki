@@ -8,7 +8,7 @@
 | research =
 }}
 
-The '''Portable Hole''' is a rare enchantable item used to create temporary tunnels through solid ground. It has 500 max durability and costs 0.75 vis per durability point to repair.
+The '''Portable Hole''' is an item that opens a temporary passage through solid blocks. It has 500 durability.
 
 == Obtaining ==
 
@@ -36,35 +36,30 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 * {{Item|Void Interface|icon=Void Interface.png|size=24px}} (crafting, research Void Interface)
 <!-- generated:uses end -->
 
-Right-click on a solid block to drill a tunnel in the direction the block is facing. The tunnel penetrates solid blocks in that direction, up to 32 blocks long.
+Using the Portable Hole on a block face opens a passage through the blocks behind that face, from the face inwards. The passage ends at the first open space, which must be found within 32 blocks:
 
-=== Tunnel Mechanics ===
+* On the side of a block: the passage is 2 blocks tall (the clicked block's level and the level below) and ends where both levels are air.
+* On the top or bottom of a block: the passage is 1 block wide and ends at the first air block.
 
-Drilling scans forward up to 32 blocks away:
-* For horizontal directions (east, west, north, south): requires 2 consecutive air blocks of height to place the tunnel
-* For vertical directions (up, down): requires 1 air block
+The blocks in the passage are replaced by temporary holes and come back, with their contents, after max(20 × length, 50) ticks, where length is the number of blocks in the passage: from 2.5 seconds up to 31 seconds.
 
-When a suitable space is found, the tunnel is placed at that location by replacing existing blocks with air. When drilling horizontally, two rows of blocks are removed (ground level). When drilling vertically, only one block is removed.
+Each use costs 1 durability per block of length. Nothing happens, with a chat message, if:
+* there is no open space within 32 blocks ("Can't make a hole that deep."),
+* the remaining durability is lower than the length ("Not enough charge."),
+* the passage would reach [[mcw:Bedrock|bedrock]], a [[Void Cube]] or [[Void Lock]] block, a block that is already part of a hole, or (top and bottom only) a block with a tile entity ("You cannot create a hole here.").
 
-=== Durability and Restrictions ===
+== Mechanics ==
 
-Drilling costs durability equal to the tunnel length in blocks (1 durability per block). The tool rejects drilling if remaining durability is less than the required cost.
-
-The tool cannot drill through:
-* [[mcw:Bedrock|Bedrock]]
-* Hidden blocks (such as [[Void Cube]] structure blocks and [[Void Lock]] blocks)
-* [[mcw:Tile Entity|Tile entities]] (chests, machines, etc.)
-
-Tunnels last 50 to 640 ticks (2.5 to 32 seconds) depending on length: approximately 20 ticks per block of tunnel length, with a minimum of 50 ticks.
-
-=== Enchantments ===
-
-Enchantability: 5. Accepts:
-* [[Self Repair]] enchantment
-* [[mcw:Durability|Durability]] enchantment
-
-== Notes ==
-
-Holes automatically collapse when their duration expires. The tool plays a portal sound effect and spawns portal particles when a tunnel is created.
+{| class="wikitable"
+! Stat !! Value
+|-
+| Durability || 500
+|-
+| Enchantability || 5
+|-
+| Accepted enchantments || [[Self Repair]], [[mcw:Unbreaking|Unbreaking]]
+|-
+| Repair cost in the [[Thaumic Restorer]] || 0.75 vis per point
+|}
 
 [[Category:Items]] [[Category:Tools]] [[Category:Void]]

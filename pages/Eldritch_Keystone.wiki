@@ -8,7 +8,7 @@
 | research =
 }}
 
-The '''Eldritch Keystone''' is a rare item used to unlock [[Void Lock]] structures. Two variants exist: Inert (non-functional) and Tlhutlh (active).
+The '''Eldritch Keystone''' is an item used to open [[Void Lock|void locks]] in the vaults under [[Monolith|monoliths]]. There are two variants: the [[Inert Eldritch Keystone]], which does nothing on a lock, and the '''Eldritch Keystone: Tlhutlh''', which opens it.
 
 == Obtaining ==
 
@@ -29,14 +29,14 @@ Requires the research [[List of research#Eldritch Keystone: Tlhutlh|Eldritch Key
 Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}, using 5 [[vis]].
 <!-- generated:recipes Eldritch Keystone: Tlhutlh end -->
 
-Stackable to 16.
-
 == Usage ==
 
-Right-click the active Eldritch Keystone: Tlhutlh on a [[Void Lock]] to unlock it and generate the associated structure. The lock triggers a 15×15×7 area of structure generation, consuming the keystone (stack size -1). The Inert variant has no effect.
+Right-clicking a void lock with an Eldritch Keystone: Tlhutlh uses up one keystone and opens the lock. The lock builds a new 15×15 vault room behind it, at the same height as the vault (y 6 to 12), and opens a 3×3 doorway into it, framed with [[Eldritch Stone]]. The new room has walls of eldritch stone and four places where a [[Void Chest]] filled with loot appears with a 1 in 3 chance each. Each such chest also has a 1 in 4 chance each to hold a [[Void Compass]], a [[Void Crusher]] and a [[Void Cutter]].
+
+The inert keystone has no effect on a lock.
 
 == Notes ==
 
-Only the Tlhutlh variant (damage 1) can unlock Void Locks.
+* Enigmatica Zero makes a lock build its room only once. Before this fix, a lock block that survived the rebuild built the room again every tick, breaking and refilling the void chests each time.
 
 [[Category:Items]] [[Category:Void]]

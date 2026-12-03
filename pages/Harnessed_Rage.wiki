@@ -2,9 +2,10 @@
 | image      = Harnessed Rage.png
 | type       = Item
 | id         = 2401:2
+| stack      = 16
 }}
 
-The '''Harnessed Rage''' is a [[Machine Upgrades|machine upgrade]] whose function in Thaumcraft 2.1.6d is not clearly implemented in the base code.
+The '''Harnessed Rage''' is a [[Machine Upgrades|machine upgrade]] that only works on the [[Traveling Trunk]]. Its tooltip reads "Increases aggression and damage".
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -25,15 +26,9 @@ Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mc
 <!-- generated:recipes end -->
 
 == Usage ==
+A [[Traveling Trunk]] with Harnessed Rage looks for hostile mobs within 16 blocks horizontally and 4 blocks vertically whenever it is not already fighting, and attacks one it can see. Its bite deals 2 damage instead of 1. No machine block accepts this upgrade.
 
-According to the ItemUpgrades tooltip, Harnessed Rage "Increases aggression and damage." This suggests it may affect:
-* Machines with damage-dealing capabilities
-* Crucibles or generators with enhanced output
-
-The exact function in this version is unclear.
-
-== Notes ==
-
-This upgrade may become functional through research projects or additional code not present in the base game logic.
+== Installation ==
+Right-clicking a traveling trunk with the upgrade installs it, if the trunk has a free upgrade slot (it has two) and no Harnessed Rage yet. A [[Wand of Reversal]] removes the last installed upgrade and drops it.
 
 [[Category:Items]] 

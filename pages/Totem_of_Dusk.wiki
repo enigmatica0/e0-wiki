@@ -6,7 +6,7 @@
 | resistance = 10.0
 }}
 
-The '''Totem of Dusk''' is a magical wooden block that generates dark aura wisps. It has ominous magical properties.
+The '''Totem of Dusk''' is a block that adds [[flux]] to its [[aura]] chunk and spreads [[taint]] to the blocks around it. It is the counterpart of the [[Totem of Dawn]].
 
 == Obtaining ==
 
@@ -34,17 +34,12 @@ Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Al
 * {{Item|Mask of Cruelty|icon=Mask of Cruelty.png|size=24px}} (crafting, research Mask of Cruelty)
 <!-- generated:uses end -->
 
-The Totem of Dusk is a cosmetic block that generates ominous aura effects and corrupts the local [[Aura]].
+On each random tick, the totem:
+* adds 1–3 badVibes ([[flux]]) to its aura chunk, and
+* taints one block in the 3×3×3 area around it, the same way taint spreads: exposed soil, sand, stone, gravel and some ores become [[Tainted Ground]], [[Vis Ore]] becomes Tainted Vis Ore, logs become [[Tainted Log|Tainted Logs]], leaves within 2 blocks of Thaumcraft logs become [[Tainted Leaves]], and air above Tainted Ground can get [[Taintweed]] or [[Glowing Taintweed]].
 
-=== Aura effects ===
-Every random tick (average 20 ticks):
-* Increases badVibes by 1-3
-* Increases tainted plants within 2 blocks
+The spreading does nothing while a [[Silverwood Log]] or a [[Totem of Dawn]] is within 3 blocks of the totem. The flux is added regardless.
 
-Negative magical influence: promotes tainted growth and spreads corruption in the area. No inventory required; effects apply passively.
-
-== Mechanics ==
-
-Updates approximately every 20 ticks on average. Checks local aura chunk and applies badVibes boost. Coordinates floor-divided by 16 to find aura chunk. Increases (grows) tainted plants up to 2 blocks away if aura is present. No particle effects or animations.
+Both effects need the chunk's aura to exist. The totem needs no fuel, vis or redstone, and shows dark wisps around it.
 
 [[Category:Blocks]]

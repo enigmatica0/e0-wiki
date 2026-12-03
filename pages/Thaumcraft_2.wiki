@@ -1,36 +1,25 @@
-The '''Thaumcraft 2''' mod adds magic systems and magical items to Minecraft 1.2.5. Version 2.1.6d is documented here.
+'''Thaumcraft 2''' is a magic mod for Minecraft 1.2.5. This wiki documents version 2.1.6d as played in Enigmatica Zero, which runs it on a multiplayer server through a port of the mod with some fixes and additions.
 
 == Overview ==
 
-Thaumcraft 2 introduces a world-spanning system of magical energy called [[Aura]], which regenerates differently in each biome. Players can harness this energy through magical apparatus and research to craft items and tools. The mod's mechanics revolve around three interrelated concepts: [[Vis]] (pure magical essence stored in the aura), [[Flux]] (magical contamination generated during certain crafting), and [[Taint]] (corruption that spreads through the world).
+Every chunk has an [[Aura]] holding [[Vis]] and [[Taint]]. Its starting values depend on the biome (see [[World generation]]), and it changes over time through good vibes and [[Flux|flux]] (bad vibes): good vibes raise vis, flux raises taint. When a chunk's taint passes half the aura maximum, taint starts spreading over its blocks.
 
-== Core Systems ==
+Most of the mod's machines run on vis made by melting items in a [[Crucible]]. Melting yields pure and tainted vis; [[Vis Conduit|vis conduits]] carry it to machines such as the [[Thaumic Infuser]], which uses pure vis, and the [[Dark Infuser]], which also uses tainted vis.
 
-=== Aura ===
+Most recipes are locked behind [[Research]], done in the [[Quaesitum]].
 
-The aura is an invisible per-chunk magical field that fluctuates based on player activity, biome type, and machine usage. Each chunk maintains a local aura value that determines what magical items can be crafted there and how quickly the world recovers from disruption. See [[Aura]] for details on aura generation, regeneration, biome effects, and how machines interact with it.
+== Enigmatica Zero ==
 
-=== Vis ===
+* Research is shared: a discovery used by any player unlocks its recipe for everyone on the server.
+* Crucible [[Item vis values|vis values]] of crafted items are worked out through the whole recipe chain.
+* Greatwood and Silverwood logs craft into their own planks.
+* A [[Traveling Trunk]] follows the player who placed it rather than the nearest player.
 
-Vis is the fundamental magical essence that powers machines and enchanted items. It exists within the aura and is drawn through networks of [[Vis Conduit|vis conduits]] connected to machines that need it. See [[Vis]] for how vis flows, how machines consume it, and how it replenishes.
+== Main topic pages ==
 
-=== Flux ===
-
-Flux is a byproduct of certain crafting operations that contaminates the aura. Machines that generate flux reduce the local aura's healing rate and gradually convert the aura's pure vis into [[Taint]]. See [[Flux]] for how flux is produced and how it spreads through the aura system.
-
-=== Taint ===
-
-Taint is permanent corruption that spreads through blocks and biomes, spawning hostile tainted creatures and transforming the landscape. High taint in the aura causes blocks to transform into tainted variants and can be reversed only through dedicated purification efforts. See [[Taint]] for how taint spreads, what it does to blocks and mobs, and how to purify areas.
-
-== Progression ==
-
-Players begin by using basic wooden apparatus like the [[Crucible]] to craft magical components and intermediate items. These machines require no fuel or energy in a vacuum. As players advance, they unlock research allowing access to more efficient apparatus built from stone and metal (more powerful machines that consume [[Vis]] from networks). The most advanced path leads to endgame items and the mysterious void.
-
-== Main Topic Pages ==
-
-* [[Aura]] – Per-chunk magical fields and biome effects
-* [[Vis]] – Magical essence and conduit networks
-* [[Flux]] – Aura contamination and its effects
-* [[Taint]] – Corruption and purification
-
-
+* [[Aura]] – per-chunk vis, taint and their update rules
+* [[Vis]] – regeneration and spread between chunks
+* [[Flux]] – bad vibes and their effect on the aura
+* [[Taint]] – corruption of land and creatures
+* [[Research]] – how recipes are unlocked
+* [[World generation]] – trees, ores, monoliths and treasure

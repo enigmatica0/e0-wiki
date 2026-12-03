@@ -8,7 +8,7 @@
 | research =
 }}
 
-The '''Void Bracelet''' is a rare item used to teleport between [[Arcane Seal|seal]] networks. It can be linked to 7 different seal networks and allows instant teleportation to a random destination seal in the same dimension.
+The '''Void Bracelet''' is an item that teleports the player to a random [[Portal Seal|portal seal]] of one network in the same dimension.
 
 == Obtaining ==
 
@@ -32,28 +32,29 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 <!-- generated:recipes end -->
 
 == Usage ==
-
 === Linking ===
+Right-clicking a portal seal (an [[Arcane Seal]] whose first rune is Magic and second rune is Air) links the bracelet to that seal's network, chosen by the seal's third rune. The tooltip shows the network:
+{| class="wikitable"
+! Damage value !! Network (third rune)
+|-
+| 0 || Default (no third rune)
+|-
+| 1 || Magic
+|-
+| 2 || Air
+|-
+| 3 || Water
+|-
+| 4 || Earth
+|-
+| 5 || Fire
+|-
+| 6 || Dark
+|}
 
-Right-click on an [[Arcane Seal]] block to link the bracelet to that seal's network. The network variant is displayed in the tooltip:
-* 0: Default network
-* 1: Magic network
-* 2: Air network
-* 3: Water network
-* 4: Earth network
-* 5: Fire network
-* 6: Dark network
+=== Teleporting ===
+Using the bracelet teleports the player to a random portal seal of the linked network in the current dimension. If there is none, the chat shows "No valid destinations found." The bracelet has no durability and no cost per use.
 
-Right-clicking the same seal again with a differently-linked bracelet switches the network variant.
-
-=== Teleportation ===
-
-Right-click while holding to teleport to a random destination seal in the same network and dimension. If no valid destinations exist, the bracelet does nothing and displays "No valid destinations found."
-
-The player spawns 0.5 blocks in front of the destination seal, oriented according to the seal's facing. Adds 25 badvibes to both source and destination aura chunks. Plays endermen portal sound effects at both locations.
-
-== Notes ==
-
-Destination seals must be placed and functional. The bracelet requires a clear air block at the teleport destination.
+The player arrives in the block in front of the seal's face. For a seal on a wall, the player faces away from it and is placed one block lower if the block under that space is air. The chunk the player left and the chunk of the destination seal each gain 25 bad vibes.
 
 [[Category:Items]] [[Category:Void]]

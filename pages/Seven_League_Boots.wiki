@@ -1,12 +1,12 @@
 {{Infobox
 | image      = Seven League Boots.png
 | type       = Armor
-| armor      = 2
-| durability = 25
+| armor      = 1
+| durability = 325
 | made       = Infuser
 }}
 
-The '''Seven League Boots''' are enchanted boots that significantly enhance movement and jumping abilities.
+The '''Seven League Boots''' are boots that make the wearer move faster, step up full blocks and jump much higher. They are an upgrade of the [[Boots of Striding]].
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -33,23 +33,19 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 * {{Item|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}} (infusion, research Boots of the Meteor)
 <!-- generated:uses end -->
 
-When worn, the Seven League Boots enhance the wearer's movement in multiple ways:
+While worn, and while the wearer is not riding a [[Flying Carpet]]:
 
-* Increases base movement speed
-* Increases air movement speed
-* Allows stepping up 1-block high obstacles without jumping
-* Jump boost: When jumping, adds 0.75 to vertical motion (maximum 1.55)
-* Reduces fall damage by two-thirds (divides fall distance by 3)
-* Increases hunger consumption by 0.15 per jump
-
-The effects are automatically applied while the boots are equipped in the armor slot and the player is not mounted on a [[Flying Carpet]]. The Seven League Boots offer enhanced movement compared to the [[Boots of Striding]].
+* Ground movement speed is 0.15 instead of the normal 0.1.
+* Air movement speed is 0.075 instead of the normal 0.02.
+* Step height is 1 block instead of 0.5, so the wearer walks up full blocks.
+* Jumping adds 0.75 to vertical motion (capped at 1.55). The boost is not applied while sneaking, so holding sneak gives a normal jump. Each boosted jump adds 0.15 exhaustion.
+* The fall distance used for fall damage is divided by 3.
 
 == Properties ==
 
-* Armor: 2 points
-* Durability: 25
+* Armor: 1 point
+* Durability: 325
 * Rarity: Rare
-* Stack size: 1
 
 == See also ==
 

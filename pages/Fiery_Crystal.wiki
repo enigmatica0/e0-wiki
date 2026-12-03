@@ -1,16 +1,19 @@
 {{Infobox
 | image      = Fiery Crystal.png
 | type       = Item
-| stack      = Yes
+| stack      = 64
 | made       = Vis Crystalizer
 }}
 
-The '''Fiery Crystal''' is a crafting material containing [[Vis]] aspected toward fire. It is grown in a [[Vis Crystalizer]] and used in alchemical recipes.
+The '''Fiery Crystal''' is one of the five [[Crystals|vis crystals]], used as a component in many recipes.
 
 == Obtaining ==
 
+=== Vis Ore ===
+Breaking a Fiery [[Vis Ore]] drops one Fiery Crystal per crystal in the cluster.
+
 === Vis Crystalizer ===
-Fiery Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory slots in fire-aligned biomes. The crystalizer consumes ambient vis to produce crystals over time.
+A [[Vis Crystalizer]] turns a crystal (such as a [[Depleted Crystal]]) into a new crystal of a random type. Each of the five types has weight 1; the type matching the biome gets weight 2. Fiery Crystals are favoured in Desert, Desert Hills, Extreme Hills and the Nether.
 
 == Usage ==
 
@@ -34,7 +37,7 @@ Fiery Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory s
 * {{Item|Wand of Fire|icon=Wand of Fire.png|size=24px}} (infusion)
 <!-- generated:uses end -->
 
-Fiery Crystals are consumed in the [[Crucible]] for 25 vis each. They are used as components in various crafting recipes.
+A Fiery Crystal melted in a [[Crucible]] gives 25 vis.
 
 == See also ==
 

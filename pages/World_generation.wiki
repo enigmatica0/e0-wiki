@@ -1,55 +1,66 @@
-The '''World generation''' system creates Thaumcraft features during chunk creation in the overworld only. All features depend on local [[Aura]] conditions and biome classification.
+Thaumcraft adds several features to newly generated chunks. Aura is generated in the Overworld and the Nether; everything else only in the Overworld.
 
-== Generation Sequence ==
+== Order ==
 
-For each chunk, features attempt to generate in this order. The first success prevents later attempts:
+For each new Overworld chunk:
 
-1. '''[[Monolith]]''': 1 in 50 chance if terrain is valid (see [[Monolith]])
-2. '''[[Silverwood Log|Silverwood]] tree''': if vis > 8,775 (58.5%) and biome is Silverwood
-3. '''[[Greatwood Log|Greatwood]] tree''': if vis > 7,950 (53%) and biome is Greatwood
-4. '''[[Shimmerleaf]]''': 18 attempts per chunk (fallback if trees fail); requires air above grass/dirt/sand
+# The chunk's [[Aura|aura]] is created (see below).
+# One of these is generated; each is tried only if the ones before it did not generate:
+== a [[Monolith]]; ==
+== a Silverwood tree; ==
+== a Greatwood tree; ==
+== a patch of [[Cinderpearl]]. ==
+# [[Vis Ore]] and [[Cinnabar Ore]].
+# Treasure (see below).
 
-After tree/flower attempts, all chunks also receive:
-* '''[[Cinnabar Ore]]''': 15 vein attempts; Y = 0 to world height ÷ 5; yields [[Quicksilver]]
-* '''[[Vis Ore|Crystal Ore]]''': 25 vein attempts; Y = 0 to world height ÷ 3; crystal type determined by biome
+== Aura ==
+A new chunk's starting vis is a random value in a range set by its biome. Its starting taint is a third of its vis, 1.5 times that in Hell and Swampland. Values below assume the default aura maximum of 15,000.
 
-Nether and other dimensions do not generate Thaumcraft features.
+{| class="wikitable"
+! Biomes !! Starting vis
+|-
+| Desert, Desert Hills, Hell || 750–1,874
+|-
+| Forest, Forest Hills, Taiga, Taiga Hills || 5,000–8,999
+|-
+| Mushroom Island, Mushroom Island Shore, Jungle, Jungle Hills || 7,500–10,499
+|-
+| Swampland || 5,000–7,499
+|-
+| All others || 3,000–4,999
+|}
 
-== Feature Requirements ==
+About 1 chunk in 2,200 instead gets half the vis and a tainted area (with the default ''aura.taintspawn'' setting of 1). See [[Aura]] and [[Taint]].
 
-=== Silverwood Trees ===
-* Vis ≥ 8,775 (58.5% of 15,000)
-* Biome: Taiga, Taiga Hills, Jungle, Jungle Hills, or Mushroom Island
-* Height: 5–13 blocks, 1×1 trunk
-* Spawns [[Shimmerleaf]] flowers around base
+== Monolith ==
+1 in 50 chance per chunk, if the surface at the chunk's centre is at Y 20 or higher and the nearest existing monolith in the dimension is more than 300 blocks away. The terrain must also suit the structure. See [[Monolith]].
 
-=== Greatwood Trees ===
-* Vis ≥ 7,950 (53% of 15,000)
-* Biome: Forest, Forest Hills, or modded Greatwood-class biomes
-* Height: 10–19 blocks, 2×2 trunk
-* Spawns [[Shimmerleaf]] flowers around base
+== Trees ==
+The tree position is a random column in the chunk, and the vis of that chunk decides whether a tree can grow there. Trees need grass or dirt below.
 
-=== Crystal Ore ===
-* 25 placement attempts per chunk
-* Random Y from 0 to world height ÷ 3
-* Crystal type: Fire (nether-like), Water (ocean/river), Earth (normal)
+{| class="wikitable"
+! Tree !! Biomes !! Vis needed !! Height !! Trunk
+|-
+| Silverwood || Forest, Forest Hills, Taiga, Taiga Hills, Jungle Hills || more than 8,775 (58.5%) || 5–13 || 1×1
+|-
+| [[Greatwood Log|Greatwood]] || Forest, Taiga, Plains || more than 7,950 (53%) || 10–19 || 2×2
+|}
 
-=== Cinnabar Ore ===
-* 15 placement attempts per chunk
-* Random Y from 0 to world height ÷ 5
-* Smelts to [[Quicksilver]]
+With the starting vis ranges above, neither tree can generate in Plains, since Plains chunks start with at most 4,999 vis.
 
-== Biome Classifications ==
+A Silverwood tree is surrounded by [[Shimmerleaf]]: 18 attempts to place one within 7 blocks horizontally and 3 vertically, each on an air block above grass or sand. Silverwood Logs are described on [[Silverwood Log]].
 
-Thaumcraft classifies Minecraft biomes as:
+== Cinderpearl ==
+In Desert chunks with more than 1,666 vis (aura maximum ÷ 9), a 1 in 4 chance of a patch of [[Cinderpearl]]: 18 placement attempts, same rules as Shimmerleaf.
 
-* '''Greatwood Biomes''': Forest, Forest Hills
-* '''Silverwood Biomes''': Taiga, Taiga Hills, Jungle, Jungle Hills, Mushroom Island
-* Other biomes default to Standard (see [[Aura]])
+== Ores ==
+* '''[[Vis Ore]]''': 25 attempts per chunk at Y below one third of the world height. The target block must be stone and touch stone. The crystal type is random, weighted by biome; see [[Vis Ore]].
+* '''[[Cinnabar Ore]]''': 15 attempts per chunk at Y below one fifth of the world height; each replaces a stone block. Cinnabar Ore smelts into [[Quicksilver]].
 
-== Notes ==
+== Treasure ==
+After the other features, every empty slot of every chest already in the chunk (for example a dungeon chest) is filled with a 1 in 3 chance from a Thaumcraft loot list: the elemental tools ([[Sword of the Zephyr]], [[Axe of the Stream]], [[Pickaxe of the Core]], [[Shovel of Renewal]], [[Hoe of the Mystic]], [[Bow of Bone]]), [[Thaumium Ingot|Thaumium Ingots]], and Lost, Forbidden and Eldritch [[Lost Artifact|artifacts]]. Lower artifact tiers are much more common than higher ones.
 
-World generation is seed-deterministic: identical seeds generate identical structures. Config changes affect generation parameters and can be customized per world.
+If the chunk has no chest with an empty slot, there is a 1 in 10 chance to place a buried chest: in the first air pocket found going up from Y 5 at a random column, with stone somewhere above it, on a 3×3 floor of cobblestone and mossy cobblestone. It gets normal dungeon loot and is then filled the same way.
 
 [[Category:World generation]]
 [[Category:Mechanics]]

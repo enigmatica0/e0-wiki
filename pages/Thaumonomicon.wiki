@@ -1,4 +1,4 @@
-The '''Thaumonomicon''' is a reference book that displays all discovered research projects when right-clicked.
+The '''Thaumonomicon''' is a book that shows the research projects and the recipes of the research the player has learned.
 
 {{Infobox
 | image      = Thaumonomicon.png
@@ -35,21 +35,15 @@ The '''Thaumonomicon''' is a reference book that displays all discovered researc
 }}
 <!-- generated:recipes end -->
 
-The Thaumonomicon is obtained by crafting either nine [[Discovery]] items with one [[mcw:Book|Book]], or nine [[Fragment of Lost Knowledge]] items with one [[mcw:Book|Book]].
+It is crafted from a [[mcw:Book|Book]] surrounded by either four [[Discovery|Discoveries]] (in a plus shape) or eight [[Fragment of Lost Knowledge|knowledge fragments]] of any kind.
 
 == Usage ==
 
-Right-click the Thaumonomicon to open its GUI. The GUI displays all discovered research projects, organized by category, with descriptions and information about what recipe each project unlocks.
+Using the Thaumonomicon opens its pages. Four bookmarks on the left switch between the research categories: Lost, Forbidden, Tainted and Eldritch. Arrows step through the projects of the chosen category one page at a time; a counter shows the page number.
 
-== Mechanics ==
+Each category lists every research project in it, sorted by name, with the learned ones first. A learned project's page shows its name, its description and its recipe: the crafting grid, the infusion ingredients and vis cost, or the dark infusion ingredients with the vis and taint cost. A project the player has not learned shows a blank scroll.
 
-The Thaumonomicon reads from the player's research progress data (stored in NBT format). It displays only research projects the player has discovered (by using [[Discovery]] items or seeing them in the [[Quaesitum]]).
-
-== Notes ==
-
-* The Thaumonomicon is a single-item inventory, so it cannot be stacked.
-* The Thaumonomicon does not provide crafting recipes directly; it serves only as a reference guide. Recipes become available only after their research is discovered.
-* Discoveries for restricted research projects will only appear in the Thaumonomicon after those specific discoveries are obtained.
+The book only displays research; learning research happens elsewhere (see [[Research]]).
 
 [[Category:Items]]
 [[Category:Research]]

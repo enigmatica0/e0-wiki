@@ -2,10 +2,10 @@
 | image      = Goggles of Revealing.png
 | type       = Armor
 | durability = 350
-| made       = Infuser
+| made       = Crafting table
 }}
 
-The '''Goggles of Revealing''' are enchanted eyewear.
+The '''Goggles of Revealing''' are a helmet that shows the [[aura]] information of a [[Thaumometer]] while worn, plus extra readings.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -25,8 +25,17 @@ Requires the research [[List of research#Goggles of Revealing|Goggles of Reveali
 }}
 <!-- generated:recipes end -->
 
+== Usage ==
+
+The goggles work only in the helmet slot. While they are worn:
+* The aura display is the same as with a [[Thaumometer]] in the inventory (vis and taint bars, with arrows when taint is rising or falling).
+* The chunk's vis and taint are also shown as numbers, together with its goodVibes and badVibes ([[flux]]) values.
+* Looking at a block that holds vis (conduits, tanks, crucibles and similar) shows its pure and tainted vis, how full it is, and its vis and taint suction.
+* Four runes are shown above the centre stone of a [[Monolith]].
+
 == Properties ==
 
+* Armor: 2 (the same as a gold helmet)
 * Durability: 350
 * Rarity: Rare
 * Stack size: 1

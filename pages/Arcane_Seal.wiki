@@ -1,8 +1,11 @@
-The '''Seal''' is a block-sized magical device capable of performing various effects based on the [[Runic Essence|rune combinations]] placed inside it.
+{{Infobox
+| image      = Arcane Seal.png
+| type       = Block / Item
+| stack      = 16
+| made       = Thaumic Infuser
+}}
 
-== Overview ==
-
-Seals are made in an [[Infuser]]. Each seal has three rune slots that can be filled with [[Runic Essence|runic essences]] to configure the seal's behavior and effect. The seal activates automatically according to a timed schedule, though activation can be suppressed by applying [[mcw:Redstone#Redstone power|redstone power]].
+The '''Arcane Seal''' is a small block placed on the face of another block. Up to three [[Runic Essence|runic essences]] set into it decide what it does; see [[List of seal combinations]].
 
 == Obtaining ==
 
@@ -20,39 +23,13 @@ Seals are made in an [[Infuser]]. Each seal has three rune slots that can be fil
 Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, using 25 [[vis]].
 <!-- generated:recipes end -->
 
-=== Infuser ===
-
-The Seal is created in an [[Infuser]] with the following ingredients:
-
-{{Infobox
-| image      = Arcane Seal.png
-| type = Item
-| made = Infuser
-| vis = 25 vis
-}}
-
-Ingredients: [[mcw:Gold Ingot|Gold Ingot]], [[mcw:Redstone|Redstone]] (25 vis).
-
 == Placement ==
 
-A seal is placed directly in the world. The placement face determines the seal's orientation, which affects the direction of its effect and the range of affected blocks or entities. There are six possible orientations:
+A seal can only be placed against the solid face of a block and faces away from that block; its effect works in that direction. If the block it is attached to stops being solid on that face, the seal is removed.
 
-* 0: Down (effect radiates downward from above)
-* 1: Up (effect radiates upward from below)
-* 2: North-negative Z (effect radiates toward north)
-* 3: South-positive Z (effect radiates toward south)
-* 4: West-negative X (effect radiates toward west)
-* 5: East-positive X (effect radiates toward east)
+== Runes ==
 
-== Rune Configuration ==
-
-A seal has three rune slots. Each slot can hold one [[Runic Essence]] or remain empty (-1). The runes are added by using runic essences on the seal while it is empty of that slot.
-
-* Slot 0 (Primary): Determines the seal type (Magic, Air, Water, Earth, Fire, or Dark)
-* Slot 1 (Secondary): Modifies the primary rune's effect
-* Slot 2 (Tertiary): Further modifies or specifies the effect details
-
-For a complete list of all rune combinations and their effects, see [[List of seal combinations]].
+Using a [[Runic Essence]] on a seal puts that rune into the first of the seal's three empty slots, in order; the first rune decides the seal's type, the second and third modify it. Each rune added makes the seal wait 60 ticks (3 seconds) before it next acts. The [[Wand of Reversal]] can take runes back out.
 
 == Usage ==
 <!-- generated:uses begin -->
@@ -60,40 +37,25 @@ For a complete list of all rune combinations and their effects, see [[List of se
 * {{Item|Void Bracelet|icon=Void Bracelet.png|size=24px}} (infusion, research Void Bracelet)
 <!-- generated:uses end -->
 
+What a seal does depends on its first rune:
+
+* [[Runic Essence: Magic|Magic]]: raising the chunk's aura boost (see [[Aura#Boost|Aura]]), portals between seals, entity detectors that give off a redstone signal.
+* [[Runic Essence: Air|Air]]: pushing or pulling entities, shocking them, picking up items.
+* [[Runic Essence: Water|Water]]: hydrating farmland, healing, slowing (freezing) entities, fertilizing crops.
+* [[Runic Essence: Earth|Earth]]: tilling, replanting and harvesting crops.
+* [[Runic Essence: Fire|Fire]]: damaging entities with beams or scorching flames.
+* [[Runic Essence: Dark|Dark]]: removing vis and taint from the chunk, removing hostile mobs as they spawn.
+
 == Mechanics ==
 
-Each seal effect has a default activation delay (in ticks, 20 ticks = 1 second). The seal checks every tick if the delay has expired, and if so, executes its effect and resets the delay.
+After acting, a seal waits a delay that depends on its runes (from 2 to 100 ticks) before it acts again.
 
-Seals do not activate while powered by [[mcw:Redstone#Redstone power|redstone power]], except for the portal seal combination (Magic + Air), which overrides redstone suppression.
-
-The seal checks for redstone power on two blocks: the block containing the seal itself and the block directly above it.
-
-== Effects by Seal Type ==
-
-Each primary rune determines a broad category of effects:
-
-* [[Runic Essence: Magic|Magic]] (Rune 0): Aura manipulation, detection, and portal access
-* [[Runic Essence: Air|Air]] (Rune 1): Entity movement, pushing, pulling, and evocation
-* [[Runic Essence: Water|Water]] (Rune 2): Healing, hydration, and crop growth
-* [[Runic Essence: Earth|Earth]] (Rune 3): Farming operations including tilling, replanting, and harvesting
-* [[Runic Essence: Fire|Fire]] (Rune 4): Direct attack effects including beams and scorching
-* [[Runic Essence: Dark|Dark]] (Rune 5): Protective effects including aura nullification and spawn prevention
-
-== Powerup State ==
-
-When a seal activates, it sets an internal powerup flag that can be detected by [[mcw:Redstone#Redstone power|redstone comparators]] or other devices that monitor blocks for state changes. This flag is cleared once the seal finishes executing its effect or when the redstone signal changes.
-
-== Notes ==
-
-* Only one effect is executed per activation cycle, even if multiple targets are present (unless the rune combination explicitly allows multiple targets).
-* Seals with certain secondary and tertiary rune combinations (such as Air + multiple scanning modes) can target multiple entities but break after affecting one.
-* Portal seals create temporary special tile entries that link two seals together for entity teleportation.
-* Seals ignore players, except when configured for PvP with specific rune combinations.
+A seal does nothing while it, or the block above it, is powered by [[mcw:Redstone|redstone]]. The exception is the detector seals (Magic + Fire as first two runes), which keep working while powered. A detector seal gives off a redstone signal while it sees a matching entity in front of it.
 
 == See also ==
 
-* [[Runic Essence]] (all types)
-* [[List of seal combinations]] (comprehensive table of effects)
+* [[Runic Essence]]
+* [[List of seal combinations]]
 * [[Thaumic Infuser]]
 
 [[Category:Blocks]] [[Category:Machines]] [[Category:Seals]]

@@ -8,7 +8,7 @@
 | research =
 }}
 
-The '''Inert Eldritch Keystone''' is a non-functional variant of the [[Eldritch Keystone: Tlhutlh]]. It has no effect when used on [[Void Lock|Void Locks]].
+The '''Inert Eldritch Keystone''' is the inactive form of the [[Eldritch Keystone]]. It has no effect on a [[Void Lock]]; infusing it turns it into an [[Eldritch Keystone: Tlhutlh]], which opens locks.
 
 == Obtaining ==
 
@@ -27,8 +27,6 @@ Requires the research [[List of research#Inert Eldritch Keystone|Inert Eldritch 
 }}
 <!-- generated:recipes end -->
 
-The Inert Eldritch Keystone is obtained through crafting.
-
 == Usage ==
 
 <!-- generated:uses begin -->
@@ -36,15 +34,8 @@ The Inert Eldritch Keystone is obtained through crafting.
 * {{Item|Eldritch Keystone: Tlhutlh|icon=Eldritch Keystone- Tlhutlh.png|size=24px}} (infusion, research Eldritch Keystone: Tlhutlh)
 <!-- generated:uses end -->
 
-The Inert Eldritch Keystone (metadata 0) cannot unlock [[Void Lock|Void Locks]]. Right-clicking on a lock with this item has no effect. It is used as a crafting component.
+Right-clicking a void lock with the inert keystone does nothing.
 
-== Variants ==
-
-* '''Metadata 0: Inert Eldritch Keystone''' - Non-functional (this item)
-* '''Metadata 1: [[Eldritch Keystone: Tlhutlh]]''' - Functional key
-
-== Notes ==
-
-The Inert Eldritch Keystone is functionally different from the active variant. Only the active variant (metadata 1) can unlock Void Locks and trigger structure generation.
+[[Eldritch Keystone|Eldritch keystones]] share one item ID: metadata 0 is the inert keystone, metadata 1 the Tlhutlh keystone. Both stack to 16.
 
 [[Category:Items]] [[Category:Void]]

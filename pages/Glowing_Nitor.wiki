@@ -6,18 +6,12 @@
 | light = 14
 }}
 
-The '''Glowing Nitor''' is a non-solid, light-emitting decorative block. It provides the brightest illumination of any Thaumcraft block and passes through entities and projectiles.
+The '''Glowing Nitor''' is the light-emitting block created by placing [[Nitor]].
 
 == Obtaining ==
+Right-clicking a block face with [[Nitor]] places a Glowing Nitor in front of it and uses up the Nitor. Breaking the block, which is instant, drops the Nitor again.
 
 == Usage ==
-
-The Glowing Nitor is a non-solid block that emits light level 14. Players can pass through it. It updates every 5-7 ticks, spawning particle effects.
-
-=== Light and particles ===
-Emits maximum light (14). Displays blue-white sparkle particles and rising wisps with gravity. No collision box; entities pass through freely.
-
-=== Placement ===
-Can be placed by right-click like any block. No inventory pickup required due to zero hardness. Drops as item when broken (with difficulty 0 drop chance).
+The block gives off light level 14. It has no collision box, so players and mobs pass through it; its selection box is a small cube in the middle of the block space. While it is loaded it gives off sparkle and wisp particles.
 
 [[Category:Blocks]]

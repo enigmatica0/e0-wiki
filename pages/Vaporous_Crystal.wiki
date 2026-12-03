@@ -1,16 +1,16 @@
 {{Infobox
 | image      = Vaporous Crystal.png
 | type       = Item
-| stack      = Yes
-| made       = Vis Crystalizer
+| stack      = 64
 }}
 
-The '''Vaporous Crystal''' is a crafting material containing [[Vis]] aspected toward air and wind. It is grown in a [[Vis Crystalizer]] and used in alchemical recipes.
+The '''Vaporous Crystal''' is the air-type [[Crystals|crystal]], used as an ingredient in many recipes.
 
 == Obtaining ==
 
-=== Vis Crystalizer ===
-Vaporous Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory slots in air-aligned biomes. The crystalizer consumes ambient vis to produce crystals over time.
+* Breaking [[Vaporous Vis Ore]] drops the crystals it has grown. A [[Crystalline Bell]] takes them off one at a time without breaking the ore.
+* Air [[Wisp|wisps]] can drop them.
+* A [[Thaumic Crystalizer]] turns crystals into a random crystal type. Vaporous Crystals are twice as likely in air biomes.
 
 == Usage ==
 
@@ -35,7 +35,7 @@ Vaporous Crystals are grown in a [[Vis Crystalizer]] when placed in its inventor
 * {{Item|Wand of Lightning|icon=Wand of Lightning.png|size=24px}} (infusion)
 <!-- generated:uses end -->
 
-Vaporous Crystals are consumed in the [[Crucible]] for 25 vis each. They are used as components in recipes requiring air aspect.
+In a [[Crucible]], a Vaporous Crystal dissolves into 25 vis.
 
 == See also ==
 

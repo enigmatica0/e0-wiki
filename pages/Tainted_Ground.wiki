@@ -1,61 +1,81 @@
-The '''Tainted Ground''' block (also called Taint block) represents corrupted terrain infused with [[Taint]]. It is hard to mine, emits dim light, and converts passive animals that walk on it into hostile [[Taint|tainted]] variants.
-
 {{Infobox
 | image      = Tainted Ground.png
 | type       = Block
 | id         = 213
 | hardness   = 5.0
 | resistance = 10.0
-| light      = 0.15
-| tool       = Pickaxe (required)
-| drops      = Components (Taint) - metadata 5-9 only
+| light      = 2
+| tool       = Any
+| drops      = [[Congealed Taint]] (some variants)
 }}
+
+The '''Tainted Ground''' block is what [[Taint]] turns soil, stone and ores into. Living creatures that walk on it can be turned into tainted mobs.
 
 == Properties ==
 
-Tainted Ground has hardness 5.0 (matches [[mcw:Obsidian|Obsidian]]) and blast resistance 10.0. It emits light level 0.15 (1/7 normal brightness), visible even in complete darkness.
+Tainted Ground has hardness 5.0 and blast resistance 10.0 (the same as stone), and gives off light level 2. No tool is needed to break it; the [[Shovel of Renewal]] mines it at speed 20.
 
-The block has 16 metadata states (0–15) representing corruption variants. Metadata states 0–9 are ground variants; metadata 10 is a [[Intact Taintspore Pod|Taint Spore Pod]]; metadata 15 is a spent state.
+The metadata records the block it replaced:
+
+{| class="wikitable"
+! Metadata !! Replaced block !! Turns back into
+|-
+| 0 || Dirt, Grass, Farmland || Dirt
+|-
+| 1 || Sand, Sandstone || Sand
+|-
+| 2 || Stone || Stone
+|-
+| 3 || Gravel || Gravel
+|-
+| 4 || Mycelium || Mycelium
+|-
+| 5 || Coal Ore || Coal Ore
+|-
+| 6 || Diamond Ore || Diamond Ore
+|-
+| 7 || Gold Ore || Gold Ore
+|-
+| 8 || Iron Ore || Iron Ore
+|-
+| 9 || Redstone Ore || Redstone Ore
+|-
+| 10 || (taint spore pod, see below) || removed (1 in 3 chance each time)
+|-
+| 11 || Lapis Lazuli Ore || never
+|-
+| 12 || [[Vis Ore]] || never
+|-
+| 15 || Netherrack, Soul Sand, Glowstone, Clay, Pumpkin, Melon, Cactus, Sponge, Wool || never
+|}
 
 === Drops ===
 
-* Metadata 0-4: No drops (taint blocks)
-* Metadata 5-9: Drops 1 Components (Taint variant) if mining level requirement is met
-* Metadata 10: Drops 1 [[Tainted Artifact]] (Intact Taintspore Pod)
-* Metadata 15: Corrupted state with no drops
+* Metadata 0–4 and 15: nothing.
+* Metadata 5–9, 11 and 12: a [[Congealed Taint]] with a chance of (metadata + Fortune level) in 16.
+* Metadata 10: an [[Intact Taintspore Pod]] (Tainted Artifact) with a chance of (Fortune level + 1) in 15.
 
-Mining fortune affects drop quantity for metadata 5-9 blocks.
+=== Entity conversion ===
 
-=== Entity Conversion ===
+Each time a living creature steps on Tainted Ground (any metadata except 10), it is converted with a chance of (1 + ''t'')%, where ''t'' = aura taint ÷ (aura maximum ÷ 30), rounded down; with the default aura maximum of 15,000 that is taint ÷ 500.
 
-When living creatures walk on Tainted Ground (all metadata except 10), there is a per-tick chance they convert to their tainted variant based on local [[Taint]] aura:
-
-Conversion Chance = (Local Taint ÷ (auraMax ÷ 30)) out of 100
-
-With default auraMax = 15,000, this is (Local Taint ÷ 500) out of 100.
-
-Creatures that can be converted:
 * [[mcw:Pig|Pig]] → [[Tainted Pig]]
 * [[mcw:Chicken|Chicken]] → [[Tainted Chicken]]
 * [[mcw:Creeper|Creeper]] → [[Tainted Creeper]]
 * [[mcw:Sheep|Sheep]] → [[Tainted Sheep]]
 * [[mcw:Cow|Cow]] → [[Tainted Cow]]
 * [[mcw:Villager|Villager]] → [[Tainted Villager]]
-* [[Wisp]] → Converts to type 5 (hostile [[Wisp]])
+* [[Wisp]] → becomes a hostile taint wisp (the same entity, changed to type 5)
 
-Converted entities immediately spawn at their current location, and the original entity is removed.
+The new mob appears at the old one's position and facing; the old one is removed.
 
-=== Taint Spore Pod ===
+=== Taint spore pod ===
 
-Metadata 10 represents a [[Intact Taintspore Pod|Taint Spore Pod]] — a swollen, bulbous version of the block that serves as a spreading mechanism. See [[Taint#Taint Spread|Taint]] for complete information.
+Metadata 10 is a taint spore pod. It has no solid top surface, and touching, walking on or hitting it makes it start deflating. See [[Taint#Taint Spread|Taint]].
 
-== Notes ==
+== Mechanics ==
 
-Tainted Ground emits its light level even in complete darkness, making tainted regions faintly visible from space at night.
-
-The block is highly resistant to explosions, making tainted regions difficult to terraform with explosives.
-
-Tainted Ground cannot be turned back into normal terrain through any standard means and must be manually broken and replaced.
+On each random tick, Tainted Ground runs the taint spread or recede check for its aura chunk. If the chunk's taint is below 25% of the aura maximum, the block turns back as shown in the table: always if the chunk's vis is above 30% of the maximum, with a 1 in 5 chance above 20%, and 1 in 10 above 10%. A splash [[Potion of Purity]] also restores taint blocks within 4 blocks, and a [[Totem of Dawn]] restores one taint block within 2 blocks on each of its random ticks.
 
 [[Category:Blocks]]
 [[Category:Taint]]

@@ -2,10 +2,10 @@
 | image      = Shovel of Renewal.png
 | type       = Tool
 | durability = 400
-| made       = Infuser
+| made       = Crafting table
 }}
 
-The '''Shovel of Renewal''' is a shovel crafted from [[Thaumium Ingot|Thaumium]] that instantly grows crops and accelerates plant growth.
+The '''Shovel of Renewal''' is a [[Thaumium Shovel]] upgrade that digs a 3×3 area of soft blocks, mines [[Tainted Ground]] quickly and makes plants grow when used on them.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -31,17 +31,25 @@ Requires the research [[List of research#Shovel of Renewal|Shovel of Renewal]].
 * {{Item|Elemental Crusher|icon=Elemental Crusher.png|size=24px}} (infusion, research Elemental Crusher)
 <!-- generated:uses end -->
 
-When right-clicked on saplings, they instantly grow into trees. Right-clicking on crops instantly matures them. Right-clicking on mushrooms, pumpkin stems, or melon stems accelerates their growth. Right-clicking on grass spreads grass to nearby blocks.
+=== Digging ===
 
-When mining tainted blocks, the shovel mines 20 times faster than normal. The shovel has 400 maximum durability and costs 0.6 vis per durability point to repair.
+It is a shovel with the Thaumium tool material (harvest level 3, efficiency 7.0). When it breaks a block of dirt-type or sand-type material, gravel, clay, soul sand or grass, it also breaks every block of the same type and metadata in the 3×3 horizontal layer around it, at 1 durability each. Sneaking turns this off (the Thaumcraft config option for tools can invert this). It mines [[Tainted Ground]] at speed 20, but never breaks it as part of the 3×3 area.
 
-== Mechanics ==
+=== Growing plants ===
 
-| Stat | Value |
-|-
-| Max durability | 400 |
-| Taint mining speed multiplier | 20x |
-| Vis per durability point | 0.6 |
+Right-clicking with it acts like bone meal and costs 8 durability when it works:
+* Saplings grow into trees.
+* Wheat crops become fully grown.
+* Melon and pumpkin stems become fully grown.
+* Mushrooms grow into huge mushrooms if there is room.
+* On a grass block, it scatters tall grass and flowers around it.
+* Other plants that respond to bone meal through Forge also grow.
+
+== Properties ==
+
+* Durability: 400
+* Vis repair cost: 0.6 per point of damage
+* Rarity: rare
 
 == See also ==
 

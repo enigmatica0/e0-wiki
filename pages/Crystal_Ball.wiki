@@ -2,10 +2,10 @@
 | image      = Crystal Ball.png
 | type       = Item
 | stack      = 1
-| made       = Infuser
+| made       = Crafting table
 }}
 
-The '''Crystal Ball''' is a magical artifact used for learning and viewing [[Seal]] rune combinations.
+The '''Crystal Ball''' is an item used to learn and look up the effects of [[Arcane Seal]] rune combinations.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -26,17 +26,17 @@ The '''Crystal Ball''' is a magical artifact used for learning and viewing [[Sea
 
 == Usage ==
 
-When right-clicked, the Crystal Ball opens an interface displaying all seal rune combinations that have been discovered. When right-clicked on a [[Seal]] block, the combination for that seal is added to the known combinations if not already discovered, and the interface opens showing that seal's runes.
+Right-clicking with the Crystal Ball opens a screen with three columns of runes, one per rune position of an [[Arcane Seal]]. Clicking runes selects a combination, and the screen shows what a seal with that combination does if the combination is known, "You do not yet know what this combination of seals do." if it is not, or "This seal has no effect." if the combination does nothing.
 
-== Properties ==
+Right-clicking a placed seal with the Crystal Ball learns that seal's combination (the chat says "You have learned a new seal combination!" the first time) and opens the screen with it selected.
 
-* Stack size: 1
-* Rarity: Uncommon
-* Durability: None
+== Notes ==
+
+* Learned combinations are stored with the world and shared by all players on the server.
 
 == See also ==
 
-* [[Seal]]
+* [[Arcane Seal]]
 * [[Crystalline Bell]]
 
 [[Category:Items]]

@@ -7,12 +7,12 @@
 | resistance =
 | stack = 1
 | durability = 2000
-| damage = 4
+| damage = 7
 | made = Crafting table
 | research =
 }}
 
-The '''Void Cutter''' is an axe crafted from [[Void Ingot|void metal]] that applies weakness to struck entities.
+The '''Void Cutter''' is an axe made from [[Void Ingot|Void Ingots]] that also works as a sword. Targets it hits are weakened.
 
 == Obtaining ==
 
@@ -37,20 +37,26 @@ Requires the research [[List of research#Void Cutter|Void Cutter]].
 * {{Item|Elemental Cutter|icon=Elemental Cutter.png|size=24px}} (infusion, research Elemental Cutter)
 <!-- generated:uses end -->
 
-The cutter mines [[mcw:Cobweb|web]] 15 times faster than normal and [[Taint|tainted]] blocks 10 times faster than normal. When striking an entity, it applies Weakness I for 3 seconds (60 ticks). Each entity hit costs 1 durability.
+=== Combat ===
+The cutter deals 7 damage (3.5 hearts), as much as a diamond sword. Each hit gives the target Weakness II for 60 ticks (3 seconds) and costs 1 durability. Right-clicking blocks, as with a sword.
 
-The cutter has 2000 maximum durability, mining efficiency of 8.0, and enchantability of 17.
-
-== Mechanics ==
-
-| Stat | Value |
+=== Mining ===
+{| class="wikitable"
+! Block !! Mining speed
 |-
-| Max durability | 2000 |
-| Mining efficiency | 8.0 |
-| Web mining speed | 15x |
-| Taint block mining speed | 10x |
-| Weakness duration | 3 seconds (60 ticks) |
-| Weakness level | I |
-| Enchantability | 17 |
+| Wood-material blocks || 8
+|-
+| [[mcw:Cobweb|Cobweb]] || 15 (drops string)
+|-
+| [[Tainted Ground]] || 10
+|-
+| Anything else || 1.5
+|}
+
+== Properties ==
+
+* Durability: 2000
+* Enchantability: 17
+* Rarity: Rare
 
 [[Category:Items]] [[Category:Tools]] [[Category:Void]]

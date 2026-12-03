@@ -1,31 +1,29 @@
-'''Flux''' is magical contamination tracked in the aura's badVibes counter (0–100). Flux-producing machines generate it; it suppresses [[Vis]] growth and accelerates [[Taint]] spread.
+'''Flux''' is the "bad vibes" value of a chunk's [[aura]], a counter from 0 to 100. Machines and other sources add to it; over time it turns into [[Taint|taint]] and drains [[vis]]. Its counterpart is the "good vibes" value, which turns into vis.
 
-== Production and Accumulation ==
+== Sources ==
 
-Machines that produce flux increase badVibes when operating. The rate and total increase per machine depends on its type and recipe; details are on each machine's page. Multiple machines operating simultaneously stack their badVibes contributions.
+Machines and items that add flux raise the bad vibes of the chunk they are in; the amounts are on each source's page. Several sources in one chunk add up. Values above 100 are cut back to 100 at the chunk's next aura update.
 
-BadVibes accumulate unbounded per update until capped at 100 during the aura update phase.
+== Aura update ==
 
-== Effects on Aura ==
+Each chunk's aura is updated in turn. One update applies these steps in order:
 
-BadVibes interacts with the aura through the aura update sequence:
+{| class="wikitable"
+! Condition !! Effect
+|-
+| Flux above 50 and good vibes 0 || Vis −1, flux −5
+|-
+| Flux and good vibes both above 0 || Both −1
+|-
+| Chance of (good vibes)% || Vis +1, good vibes − max(1, vis ÷ (aura maximum ÷ 10))
+|-
+| Chance of (flux)% || Taint +1, flux − max(1, taint ÷ (aura maximum ÷ 10))
+|}
 
-* '''Cancels goodVibes''': If badVibes > 0 and goodVibes > 0, both decrease by 1 per update. This mutual cancellation prevents vis regeneration while flux remains.
-* '''Drains vis when dominant''': If badVibes > 50 and goodVibes == 0, vis decreases by 1 per update and badVibes decreases by 5 per update.
-* '''Promotes taint''': If badVibes > 0, there is a (badVibes)% chance per update that taint increases by 1; when taint increases, badVibes decreases by max(1, taint ÷ 1,500).
+With the default aura maximum of 15,000 the divisor in the last two rows is 1,500.
 
-The result is direct vis-to-taint conversion in high-flux chunks.
+Flux therefore goes away in three ways: it cancels against good vibes, it drains vis while it is above 50 with no good vibes, and it is used up when it turns into taint. Flux left alone in a chunk becomes taint.
 
-== Flux Decay ==
-
-BadVibes decay only through two mechanisms:
-* Cancellation by goodVibes (1 per update when both are positive)
-* Reduction when badVibes exceeds 50 and goodVibes is 0 (5 per update, via vis drain)
-
-Without goodVibes present, badVibes persist indefinitely. Purification apparatus increase goodVibes to rapidly consume badVibes and restart vis regeneration.
-
-== Strategic Use ==
-
-High-flux areas deplete vis and accelerate taint spread, making them hostile for crafting. Flux-intensive operations should be isolated in chunks the player is willing to sacrifice to taint, or balanced with purification apparatus. Intentional high-taint zones can be created by allowing flux to accumulate unopposed, generating rare tainted creatures and materials.
+After the update, vis and taint also flow between neighbouring chunks. A chunk whose taint is above half the aura maximum starts to taint its blocks (see [[Taint]]).
 
 [[Category:Mechanics]]

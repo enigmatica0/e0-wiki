@@ -1,11 +1,11 @@
 {{Infobox
 | image      = Nitor.png
 | type       = Item
-| stack      = Yes
+| stack      = 64
 | made       = Thaumic Infuser
 }}
 
-The '''Nitor''' is an alchemical component made from fire essence. It is used in many crafting recipes.
+The '''Nitor''' is a crafting component made in the [[Thaumic Infuser]] from glowstone dust and redstone. It can also be placed as a light source.
 
 == Obtaining ==
 
@@ -23,9 +23,6 @@ The '''Nitor''' is an alchemical component made from fire essence. It is used in
 Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glowstone Dust|Glowstone Dust|icon=MC Glowstone Dust.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, using 10 [[vis]].
 <!-- generated:recipes end -->
 
-=== Crucible ===
-Nitor is obtained by dissolving pure flame essence in a [[Crucible]] for 30 vis each.
-
 == Usage ==
 
 <!-- generated:uses begin -->
@@ -40,7 +37,9 @@ Nitor is obtained by dissolving pure flame essence in a [[Crucible]] for 30 vis 
 * {{Item|Totem of Dawn|icon=Totem of Dawn.png|size=24px}} (infusion, research Totem of Dawn)
 <!-- generated:uses end -->
 
-Nitor is consumed in the [[Crucible]] for 30 vis per unit.
+Right-clicking a block with Nitor places a [[Glowing Nitor]] block (light level 14) on that side and uses up one Nitor.
+
+Nitor dissolved in a [[Crucible]] gives 30 vis.
 
 == See also ==
 

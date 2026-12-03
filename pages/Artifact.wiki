@@ -1,20 +1,20 @@
-An '''Artifact''' is an item used as research material in the [[Quaesitum]]. Four types of artifacts exist (Lost, Forbidden, Tainted, Eldritch), each with six variants of varying rarity. Artifacts increase research success rates when used as booster items, or generate [[Theory]] and [[Knowledge Fragment]] items when used as the primary research item.
+An '''Artifact''' is an item used as research material in the [[Quaesitum]]. Four types of artifacts exist (Lost, Forbidden, Tainted, Eldritch), each with six variants of varying rarity. Researching an artifact yields [[Knowledge Fragment]]s and [[Theory|Theories]]; artifacts in the booster slots raise the success value of the research.
 
 == Artifact Types ==
 
-Four artifact types exist, each with six variants (metadata 0–5) of increasing rarity:
+Four artifact types exist, each with six variants (metadata 0–5) of increasing rarity. The category is used to match booster items to the main item.
 
 ; [[Lost Artifact]]
-: Category 0. Ancient items from lost civilizations. Research value 10–80.
+: Category 0. Research value 10–80.
 
 ; [[Forbidden Artifact]]
-: Category 1. Dark artifacts associated with forbidden magic. Research value 10–80.
+: Category 1. Research value 10–80.
 
 ; [[Tainted Artifact]]
-: Category 2. Corrupted items associated with the [[Taint]]. Research value 10–80.
+: Category 2. Research value 10–80.
 
 ; [[Eldritch Artifact]]
-: Category 3. Alien artifacts associated with void magic. Research value 10–80.
+: Category 3. Research value 10–80.
 
 == Variants ==
 
@@ -44,18 +44,17 @@ Artifacts are used in the [[Quaesitum]] as either primary research items or boos
 
 Place an artifact in the main slot of a [[Quaesitum]]:
 
-* Each cycle generates [[Theory]] and [[Knowledge Fragment]] items as byproducts.
-* The artifact is not consumed; it can be reused indefinitely.
-* Success rate is based on the artifact's research value.
-* Category matching between booster items and the artifact increases their contribution.
+* The success value starts at the artifact's research value; results are [[Knowledge Fragment]]s, random [[Theory|Theories]] of the artifact's category, or (for artifacts linked to specific research) a Theory for that research.
+* Booster items of the same category add their full research value, others half.
+* After the research, the main item and each booster are consumed with a separate loss roll (see below), so the main artifact is not safe from loss.
 
 === Booster Items ===
 
 Place an artifact in Slots 1 or 2 of a [[Quaesitum]]:
 
 * The artifact's research value is added to the chance pool if its category matches the main item, or half its value otherwise (minimum 1).
-* Rarer artifacts reduce the item loss chance: Uncommon −5%, Rare −10%, Epic −15%.
-* Artifacts may be consumed based on the loss roll (see [[Quaesitum#Researching an item|Quaesitum]]).
+* The base loss chance for item research is 75%. Items are checked in order (main slot, slot 1, slot 2); each item's rarity lowers the loss chance by 5 (Uncommon), 10 (Rare) or 15 (Epic) percentage points for itself and for every item checked after it.
+* Rare and Epic items in any of the three slots also lower each result roll by 2 and 4, making further results more likely.
 
 == Research Value ==
 
@@ -66,12 +65,11 @@ Research value determines the artifact's effectiveness:
 * Metadata 4 (Rare): 40
 * Metadata 5 (Epic): 80
 
-Higher values increase success rates and protect booster items from consumption.
+Higher values increase the success value. Protection from loss depends on rarity, not value.
 
 == Notes ==
 
-* Artifacts stack up to 64 per inventory stack.
-* In multiplayer, each player tracks their own artifact collection independently.
+* Artifacts stack up to 64.
 
 == World generation chest loot ==
 When a chunk generates, every empty slot of every chest in it (dungeons and other structures) is filled from this table. Each slot rolls a number from 0 to 1,082; rolls of 361 or more leave the slot empty, so about two thirds of slots stay empty.

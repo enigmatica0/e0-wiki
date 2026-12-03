@@ -1,17 +1,17 @@
 {{Infobox
 | image      = Brain-in-a-Jar.png
 | type = Block
-| id = 198:0
+| id         = 198:4
 | stack = 64
-| hardness =
+| hardness = 1.0
 | resistance =
 | tool =
-| light = 0
+| light = 8
 | made =
 | research =
 }}
 
-The '''Brain-in-a-Jar''' is a decorative block that rotates to track nearby players.
+The '''Brain-in-a-Jar''' is a block that boosts the [[Quaesitum]], the [[Thaumic Enchanter]] and the [[Occultic Enchanter]] in place of bookshelves.
 
 == Obtaining ==
 
@@ -40,20 +40,22 @@ Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Zo
 
 == Mechanics ==
 
-=== Player Tracking ===
+=== Booster ===
 
-The brain detects the nearest player within 5 blocks. When a player is detected, it rotates to face them at a rate of 0.04 radians per tick. When a player is within range, the brain's engagement increases by 0.1 per tick.
+The Quaesitum and both enchanters count bookshelves and Brains-in-a-Jar placed where bookshelves would go around a vanilla enchanting table: two blocks away horizontally, at the same height or one block higher, with air in the block between. A jar counts more than a bookshelf:
 
-=== Idle Behavior ===
+{| class="wikitable"
+! Machine !! Bookshelf !! Brain-in-a-Jar
+|-
+| [[Quaesitum]] || cycle 2 ticks shorter, success bonus +1 || cycle 4 ticks shorter, success bonus +2, failure and item loss chances −1 percentage point
+|-
+| [[Thaumic Enchanter]] || 1 point (40 points maximum) || 4 points
+|-
+| [[Occultic Enchanter]] || 1 point || 4 points; the total is multiplied by 0.666
+|}
 
-When no player is nearby, the brain rotates slowly. The target rotation increments by approximately 0.01 radians per tick.
+=== Animation ===
 
-=== Head Shake ===
-
-When engagement is below 0.5 or on a random 1-in-40 chance per tick, the brain performs a head shake (changing its vertical tilt).
-
-== Notes ==
-
-The Brain-in-a-Jar is purely decorative with no functional gameplay effects.
+The brain turns to face the nearest player within 5 blocks. With no player in range it turns slowly on its own.
 
 [[Category:Blocks]]

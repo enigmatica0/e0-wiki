@@ -1,5 +1,3 @@
-The '''Theory''' is an incomplete research item used in the [[Quaesitum]]. Each Theory represents a single research project and progresses through five stages before converting to a [[Discovery]].
-
 {{Infobox
 | image      = Theory (Lost).png
 | type       = Item
@@ -8,7 +6,7 @@ The '''Theory''' is an incomplete research item used in the [[Quaesitum]]. Each 
 | rarity     = Rare
 }}
 
-A '''Theory''' is placed as the primary item in a [[Quaesitum]] to progress toward a [[Discovery]]. Each Theory has a difficulty level (Trivial to Tortuous), a current progress value (0–5), and represents a specific research project. When progress reaches 5, the Theory is consumed and a Discovery is produced.
+The '''Theory''' is an incomplete research item used in the [[Quaesitum]]. Each Theory represents a single research project and progresses through five stages before converting to a [[Discovery]]. Each Theory has a difficulty (Trivial to Tortuous) and a progress value (0 to 5).
 
 <!-- generated:variants begin -->
 == Variants ==
@@ -27,65 +25,60 @@ A '''Theory''' is placed as the primary item in a [[Quaesitum]] to progress towa
 
 == Obtaining ==
 
-Theories are generated as byproducts from the [[Quaesitum]] when researching [[Artifact|artifacts]] or [[Knowledge Fragment|knowledge fragments]]. See [[Quaesitum#Researching an item|Quaesitum]] for detailed formulas.
+Theories are produced by the [[Quaesitum]], each using one [[mcw:Paper|paper]] from its paper slot:
 
-A generated Theory has a randomly determined difficulty level (adjusted from the research project's default difficulty by −2 to +2, with probabilities 10%, 20%, 40%, 20%, 10%).
+* Researching a [[Knowledge Fragment]] gives, on success, a Theory for a random unrestricted, unresearched project of the fragment's category whose prerequisites are known. If there is no such project, it gives Knowledge Fragments instead.
+* Researching another item can give a Theory for one of the projects linked to that item (1 in 33 chance per linked project on each successful roll, 12 in 33 for restricted projects; only projects not yet researched and with known prerequisites), or, when rare or epic items in the Quaesitum push a roll below zero, a Theory for a random project of the item's category.
+
+A new Theory starts at progress 0. Its difficulty is the project's default difficulty adjusted by −2 (10%), −1 (20%), 0 (40%), +1 (20%) or +2 (10%), kept within Trivial to Tortuous. See [[Quaesitum#Researching an item|Quaesitum]] for the formulas.
 
 == Usage ==
 
-Place a Theory in Slot 0 of a [[Quaesitum]]:
+A Theory placed in the main slot of a [[Quaesitum]] (with paper in the paper slot) is worked on in cycles:
 
-* Each cycle attempts to progress the Theory (see [[Quaesitum#Researching a theory|Quaesitum]]).
-* On success: progress increases by 1. At progress 5, the Theory is consumed and a [[Discovery]] is produced in an output slot.
-* On failure: a second roll determines setback. If setback occurs, progress decreases by 1 (or difficulty increases by 1 at progress 0).
-* The cycle time depends on the Theory's difficulty: 70 ticks (Trivial) to 220 ticks (Tortuous).
-
-Booster items placed in Slots 1 or 2 increase success rate. Items are consumed based on loss roll.
-
-Each Theory stores difficulty (0–5), project index, and progress (0–5) in its metadata using bit operations:
-
-<syntaxhighlight lang="java">
-int difficulty = md >> 8 & 15;
-int project = md & 0xFF;
-int progress = md >> 12 & 15;
-</syntaxhighlight>
+* On success, progress increases by 1. At progress 5, the Theory and one paper are consumed and a [[Discovery]] for its project is placed in an output slot.
+* Otherwise a failure roll is made. On failure, progress drops by 1; at progress 0 there is instead a 1 in 20 chance that the difficulty rises by 1, or that a Tortuous Theory is destroyed.
+* After each cycle, each item in the two booster slots is consumed with a chance of 100% minus 1 point per [[Brain-in-a-Jar]] around the Quaesitum, minus 5, 10 or 15 points for an uncommon, rare or epic booster item (the first booster's reduction also applies to the second).
 
 == Mechanics ==
 
-Cycle time for each difficulty level (without boosters):
+Values without boosters:
 
 {| class="wikitable"
-! Difficulty !! Cycle time !! Base success !! Base failure
+! Difficulty !! Cycle time !! Success !! Failure
 |-
-| Trivial (0) || 70 ticks || 63% || 5%
+| Trivial (0) || 70 ticks (3.5 s) || 63% || 5%
 |-
-| Easy (1) || 100 ticks || 60% || 6%
+| Easy (1) || 100 ticks (5 s) || 60% || 6%
 |-
-| Moderate (2) || 130 ticks || 53% || 9%
+| Moderate (2) || 130 ticks (6.5 s) || 53% || 9%
 |-
-| Hard (3) || 160 ticks || 40% || 14%
+| Hard (3) || 160 ticks (8 s) || 40% || 14%
 |-
-| Tricky (4) || 190 ticks || 23% || 21%
+| Tricky (4) || 190 ticks (9.5 s) || 23% || 21%
 |-
-| Tortuous (5) || 220 ticks || 5% || 30%
+| Tortuous (5) || 220 ticks (11 s) || 5% || 30%
 |}
 
-Success rate can be modified by booster items (see [[Quaesitum#Researching a theory|Quaesitum]]). Failure at progress 0 has a 1 in 20 chance to increase difficulty by 1 (Tortuous theories are destroyed instead).
+The failure chance applies only to cycles that did not succeed.
+
+<syntaxhighlight lang="java">
+cycle   = max(20, 130 + (difficulty - 2) * 30 - (2 * bookshelves + 4 * brains))
+success = clamp(round((50 - 2 * difficulty^2) * (100 + bookshelves + 2 * brains) / 80), 5, 90)
+          + booster values
+failure = max(5, 5 + difficulty^2 - brains)
+</syntaxhighlight>
+
+Each item in a booster slot adds its research value to the success chance if it belongs to the Theory's category, otherwise half of it (at least 1). Bookshelves and Brains-in-a-Jar count when placed as around a vanilla enchanting table.
 
 == Display ==
 
-The Theory item's tooltip displays its difficulty level (Trivial through Tortuous). The display name shows the research project name:
-
-"Theory: " + ProjectName
-
-For example, a Theory for Repair Device displays as "Theory: Repair Device".
+The item's name is "Theory: " followed by the project name, for example "Theory: Thaumic Restorer". The tooltip shows the difficulty (Trivial, Easy, Moderate, Hard, Tricky or Tortuous). The icon depends on the project's category.
 
 == Notes ==
 
-* Theories do not stack; each item occupies one inventory slot.
-* Each Theory represents one research project.
-* Lower difficulty theories have higher success rates and shorter cycle times.
-* In multiplayer, each player tracks their own Theory progress independently.
+* Theories do not stack.
+* Difficulty, project and progress are stored in the item's damage value: project in bits 0–7, difficulty in bits 8–11, progress in bits 12–15.
 
 [[Category:Items]]
 [[Category:Research]]

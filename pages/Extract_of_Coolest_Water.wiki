@@ -1,10 +1,10 @@
 {{Infobox
 | image      = Extract of Coolest Water.png
 | type       = Item
-| stack      = Yes
+| stack      = 64
 }}
 
-The '''Extract of Coolest Water''' is a concentrated essence of water used in alchemical recipes.
+The '''Extract of Coolest Water''' is a crafting component made in the [[Thaumic Infuser]] and used to make the [[Elemental Cutter]].
 
 == Obtaining ==
 
@@ -23,16 +23,12 @@ The '''Extract of Coolest Water''' is a concentrated essence of water used in al
 Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}}, using 250 [[vis]].
 <!-- generated:recipes end -->
 
-Extract of Coolest Water is obtained through extraction processes or extraction magic from water sources.
-
 == Usage ==
 
 <!-- generated:uses begin -->
 === Used in ===
 * {{Item|Elemental Cutter|icon=Elemental Cutter.png|size=24px}} (infusion, research Elemental Cutter)
 <!-- generated:uses end -->
-
-Extract of Coolest Water is used as a component in various crafting recipes.
 
 == See also ==
 

@@ -1,38 +1,26 @@
-The '''Brainy Zombie''' is an enhanced zombie variant that spawns naturally in the overworld. It is faster and tougher than vanilla [[mcw:Zombie|Zombies]], with improved attack strength and armor.
-
 {{Infobox
 | type       = Mob
 | health     = 25 (12.5 hearts)
 | armor      = 3
-| spawn      = Overworld only (not Nether or Mushroom Island)
-| drops      = [[mcw:Rotten Flesh|Rotten Flesh]], [[Zombie Brain|Zombie Brain]], [[Forbidden Artifact]]
+| spawn      = Overworld, not in Mushroom Island biomes
+| drops      = [[mcw:Rotten Flesh|Rotten Flesh]], [[Zombie Brain]], [[Distorted Skull]]
 }}
+
+The '''Brainy Zombie''' is a hostile zombie variant with more health, armor and attack damage than a vanilla [[mcw:Zombie|Zombie]]. It drops [[Zombie Brain|Zombie Brains]].
 
 == Spawning ==
 
-Brainy Zombies spawn naturally in the overworld. They cannot spawn in the [[mcw:Nether|Nether]] dimension or in Mushroom Island biomes.
+Brainy Zombies spawn naturally as monsters in overworld biomes, with spawn weight 6 in groups of 0–1. They cannot spawn in Mushroom Island or Mushroom Island Shore biomes, or in the [[mcw:Nether|Nether]].
 
 == Behavior ==
 
-Brainy Zombies move at speed 0.7 and have an attack strength of 5, making them faster and stronger than vanilla [[mcw:Zombie|Zombies]]. They have 3 armor points, reducing incoming damage by 1.5 per hit.
-
-They pursue players like vanilla zombies, with improved speed making them more dangerous in melee combat.
-
-== Combat ==
-
-Brainy Zombies have 25 health (12.5 hearts), 1.5 armor damage reduction from their 3 armor value, and deal melee damage with attack strength 5.
+Brainy Zombies behave like vanilla zombies. They have 25 health, 3 armor points and an attack strength of 5 (vanilla zombie: 20 health, 2 armor, 4 attack).
 
 == Drops ==
 
-Brainy Zombies have a fixed drop pattern:
-* 50% chance: 1 [[mcw:Rotten Flesh|Rotten Flesh]]
-* 33% chance: 1 [[Zombie Brain|Zombie Brain]] (component type 1)
-* 33% chance: 1 [[Forbidden Artifact]] (type 1)
+* 0–1 [[mcw:Rotten Flesh|Rotten Flesh]] (50% chance).
+* 1 [[Zombie Brain]] (1 in 3 chance), or, if no brain dropped, 1 [[Distorted Skull]] (1 in 3 of the remaining cases, 2 in 9 overall).
 
-The two 33% chances are mutually exclusive: if the first fails, the second is attempted.
-
-== Notes ==
-
-Brainy Zombies never spawn in the [[mcw:Nether|Nether]] or [[mcw:Mushroom Island|Mushroom Island]] biomes.
+Looting does not change these drops.
 
 [[Category:Mobs]]

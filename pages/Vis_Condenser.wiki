@@ -6,7 +6,7 @@
 | vis        = 10 (capacity)
 }}
 
-The '''Vis Condenser''' is a machine that generates [[Vis]] from ambient [[Aura]] using [[Crystals]]. It stores up to 10 vis and has two inventory slots for crystals.
+The '''Vis Condenser''' is a machine that draws [[vis]] out of its chunk's [[aura]], using up [[Crystals|crystals]] as it works. It stores up to 10 vis, which [[Vis Conduit|vis conduits]] can take from its sides and bottom.
 
 == Obtaining ==
 
@@ -26,29 +26,40 @@ The '''Vis Condenser''' is a machine that generates [[Vis]] from ambient [[Aura]
 
 == Usage ==
 
-The Vis Condenser extracts [[Vis]] from the local [[Aura]] using [[Crystals]]. One crystal slot accepts input crystals (slot 0), one slot receives degraded crystals (slot 1).
+The condenser has an input slot for crystals and an output slot for [[Depleted Crystal|Depleted Crystals]]. Any crystal except a Depleted Crystal works; a [[Tainted Crystal]] works only with a [[Concentrated Evil]] upgrade. The crystal's type does not change the output otherwise.
 
-=== Condensation ===
-Base speed: 0 to 1.0 normally, 0 to 1.25 with speed upgrade. Each update (100 milliseconds), speed increases by 0.01 (or 0.005 without upgrade) until reaching maximum. Speed decreases by 0.005 when idle.
+The condenser updates every 100 milliseconds of real time, not every tick.
 
-Progress threshold: 25 progress points (20 with efficiency upgrade). When met and both slots have space, extracts 1 vis from local aura. Moon phase modifier: (3 + abs(moonPhase - 4)) * 0.2, ranges 0.2 to 1.0. Final progress per update: speed * moon.
+=== Speed ===
+Speed rises by 0.0005 per update up to 1.0, so it takes 200 seconds to reach full speed from a stop. With a [[Quicksilver Core]] it rises by 0.01 per update up to 1.25. While no crystal is in use, 0.005 is also subtracted each update, so the condenser slows down; with a Quicksilver Core it still speeds up.
 
-Crystal type determines what is condensed: type 0-4 (normal), type 5 (tainted, requires taint upgrade). Degraded crystals (type 6) produced as byproduct.
+=== Condensing ===
+While a crystal is in use, each update adds speed × moon factor to the progress:
 
-=== Inventory ===
-Slot 0: input crystal (0-5, max 64). Slot 1: output degraded crystal (type 6, max 64). Neighboring condensers equalize vis storage every 100 ms.
+<syntaxhighlight lang="java">
+moon = (3 + |moonPhase - 4|) * 0.2   // 1.4 at full moon, 0.6 at new moon
+</syntaxhighlight>
+
+When progress reaches 25 (20 with a [[Stabilized Singularity]]) and the condenser holds 9 vis or less, it takes 1 vis from the chunk's aura and stores it. With a tainted crystal and Concentrated Evil, it takes 1 taint from the aura instead and stores it as tainted vis.
+
+=== Crystals ===
+Each crystal lasts for 4550 points of wear. Wear goes down by the current speed (at least 0.25) per update, but only while progress is below the threshold, so a full condenser, or one in a chunk without vis, does not use up its crystal. At speed 1.0 a crystal lasts about 455 seconds and gives about 182 vis (at moon factor 1.0). When it is used up, a Depleted Crystal goes to the output slot (or pops out on top when the slot is full) and the next crystal is taken.
+
+=== Upgrades ===
+Two upgrade slots, accepting a [[Quicksilver Core]], a [[Stabilized Singularity]] and Concentrated Evil.
+
+=== Neighbours ===
+Condensers placed next to each other share their stored vis evenly.
 
 === Redstone ===
-No redstone response or output.
+A condenser powered by redstone stops completely.
 
-== Mechanics ==
-
-Moon phases cycle every 8 days (160000 ticks). Full moon favors condensing. Condensing causes degradation; when complete (threshold met), vis crystal produced. Tainted upgrade required to condense type 5 (tainted).
+=== Automation ===
+Items inserted from the bottom go to the output slot; from any other side, to the input slot.
 
 == See also ==
 
-* [[Vis Generator]]
-* [[Vis Crystalizer]]
+* [[Thaumic Crystalizer]]
 * [[Crystals]]
 
 [[Category:Blocks]] [[Category:Machines]]

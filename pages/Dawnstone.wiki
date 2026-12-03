@@ -5,7 +5,7 @@
 | made       = Infuser
 }}
 
-The '''Dawnstone''' is a magical artifact that advances the world time when used.
+The '''Dawnstone''' is a consumable item that fast-forwards time to the next dawn.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -27,12 +27,18 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-When right-clicked, the Dawnstone advances the world time to the next day cycle start, provided no dawn effect is already active and the world time is in an appropriate part of the day cycle. The Dawnstone is consumed on use.
+Right-clicking a Dawnstone uses it up and speeds the clock forward to the next dawn (the next multiple of 24000 ticks of world time). Time does not jump at once: each tick it advances by a share of the time left, so the sky speeds up and then slows down as dawn approaches. From midday the whole run takes about 720 ticks (36 seconds).
+
+It only works from midday on (time of day 6000 or later) and while no other Dawnstone is in effect; otherwise right-clicking does nothing and the stone is not used.
 
 == Properties ==
 
 * Stack size: 16
 * Rarity: Rare
+
+== Notes ==
+
+* In multiplayer the server advances the overworld clock, so the effect applies to everyone.
 
 == See also ==
 

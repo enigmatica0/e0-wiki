@@ -2,9 +2,10 @@
 | image      = Concentrated Evil.png
 | type       = Item
 | id         = 2401:3
+| stack      = 16
 }}
 
-The '''Concentrated Evil''' is a [[Machine Upgrades|machine upgrade]] associated with taint functions. Its specific implementation in Thaumcraft 2.1.6d is unclear.
+The '''Concentrated Evil''' is a [[Machine Upgrades|machine upgrade]] that lets machines work with [[taint]]. Its tooltip reads "Unlocks functions that involve taint".
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -25,16 +26,17 @@ Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mc
 <!-- generated:recipes end -->
 
 == Usage ==
+{| class="wikitable"
+! Machine !! Effect
+|-
+| [[Dark Infuser]] || The recipe cost is split evenly between vis and tainted vis, instead of 2/3 vis and 1/3 tainted vis
+|-
+| [[Vis Condenser]] || Accepts a [[Tainted Crystal]] as its crystal; it then draws taint from the chunk's [[aura]] and stores it as tainted vis
+|-
+| [[Thaumic Crystalizer]] || Can produce [[Tainted Crystal|tainted crystals]]
+|}
 
-According to the ItemUpgrades tooltip, Concentrated Evil "Unlocks functions that involve taint." This suggests it may:
-* Enable tainted vis processing in certain machines
-* Unlock special recipes involving [[Taint]]
-* Allow machines to process dark or forbidden materials
-
-The exact function in this version is not clearly implemented.
-
-== Notes ==
-
-This upgrade likely becomes functional through research projects or advanced game progression not fully detailed in the base code.
+== Installation ==
+Right-clicking a machine with the upgrade puts it into a free upgrade slot, if the machine accepts that upgrade and does not already have one of the same kind. A [[Wand of Reversal]] removes the last installed upgrade and drops it.
 
 [[Category:Items]] 

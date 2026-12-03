@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumic Restorer''' is a machine that repairs damaged tools and equipment using [[Vis]]. It restores durability to items without requiring material components, using [[vis]] supplied through [[Vis Conduit|vis conduits]].
+The '''Thaumic Restorer''' is a machine that repairs damaged tools and equipment using [[Vis]]. It takes its vis from [[Vis Conduit|vis conduits]] or other vis sources on any side.
 
 == Obtaining ==
 
@@ -31,30 +31,30 @@ Requires the research [[List of research#Thaumic Restorer|Thaumic Restorer]].
 
 == Usage ==
 
-The Thaumic Restorer has 12 inventory slots:
-* Slots 0-5: input (damaged items)
-* Slots 6-11: output (fully repaired items)
+The Thaumic Restorer has 12 slots:
+* Slots 0–5: input. Automation inserts here from the top and bottom.
+* Slots 6–11: output. Automation inserts and extracts here from the sides.
 
-Place damaged items in slots 0-5. The restorer automatically repairs them, moving fully repaired items to slots 6-11.
+Each tick, every damaged item in the input slots is repaired by 1 point if the restorer holds more vis than the cost. A fully repaired item is moved, one at a time, to the first empty output slot; if all output slots are full, it stays in its input slot.
 
-=== Repair mechanics ===
-Maximum stored vis: 5.0. Repair cost per point of damage: 0.25 vis (IVisRepairable items use item-specific cost). Enchanted items cost 1.5x normal. With efficiency upgrade: cost * 0.8.
+It can repair any item that can be repaired in vanilla crafting (tools, weapons, armor) and Thaumcraft items that have their own vis repair cost.
 
-Repairs 1 damage point per tick when vis available. Checks only the first occupied input slot each tick, so only one item repairs at a time (but input priority ensures consistent progression).
+=== Vis ===
 
-=== Vis consumption ===
-Checks for available vis once per slot when damaged item present: 0.5 + 0.05 * boost per tick (+ 0.5 with efficiency upgrade). Boosts cap at 10, drain at 1 per 20 ticks when not accumulating.
+The restorer stores up to 5 vis. While any input slot holds an item, it draws up to 0.5 + 0.05 × boost vis per tick (boost is taken from the aura's boost, up to 10).
+
+The cost of 1 point of repair is 0.25 vis, or the item's own vis repair cost for Thaumcraft items that have one (for example 0.05 for [[Arcane Focus|arcane foci]]). Enchanted items cost 1.5 times as much.
+
+While it is repairing, the restorer adds 1 [[flux]] to its chunk's aura every 50 ticks (2.5 s).
 
 === Upgrades ===
-One slot accepts:
-* Efficiency (0): cost * 0.8, + 0.5 vis/tick to consumption
-* Speed (1): (unused, slot reserved)
+
+The restorer takes one upgrade:
+* [[Quicksilver Core]]: draws 0.5 more vis per tick.
+* [[Stabilized Singularity]]: repairs cost 20% less vis.
 
 === Redstone ===
-No response. Repairs continue when powered.
 
-== Mechanics ==
-
-Fully repaired items move to output slots (6-11) automatically. Sound plays every 50 ticks while repairing. Damage reduction adds 1 to aura flux per item repaired. Only items implementing IVisRepairable or with vanilla repairable flag can be restored.
+The restorer ignores redstone.
 
 [[Category:Machines]]

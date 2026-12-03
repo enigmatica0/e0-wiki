@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumic Crystalizer''' is a machine that grows [[Crystals]] from ambient [[Vis]]. It has ten inventory slots and processes crystals at a rate determined by the local biome.
+The '''Thaumic Crystalizer''' is a machine that uses [[vis]] to turn [[Depleted Crystal|depleted crystals]] back into charged [[Crystals|crystals]], or one crystal type into another.
 
 == Obtaining ==
 
@@ -30,32 +30,41 @@ Requires the research [[List of research#Thaumic Crystalizer|Thaumic Crystalizer
 <!-- generated:recipes end -->
 
 == Usage ==
+The crystalizer has one input slot and six output slots, one for each crystal type. The input slot takes items from the top and bottom faces; the output slots are reached from the four sides. Vis comes from a [[Vis Conduit]] attached to any face except the top.
 
-The Crystalizer grows [[Crystals|vis crystals]] from [[Depleted Crystal|degraded crystals]] using [[vis]] supplied through [[Vis Conduit|vis conduits]]. One input slot (slot 6) accepts degraded crystals; nine output slots (0-5, type-specific) receive fully grown crystals.
+When a crystal is in the input slot, the crystalizer starts a job that needs 30 pure vis for a depleted crystal, or 20 for any other crystal. Each tick it draws up to 0.025 vis, plus 0.0025 per point of boost. When the job is done, the input crystal is used up, one crystal of a random type is added to its output slot, and the chunk's [[Aura|aura]] gains 5 bad vibes. If the input crystal is taken out during a job, the progress is lost. If the output slot for the rolled type already holds 64 crystals, the new crystal is lost but the input is still used.
 
-=== Crystallization ===
-Base crystallization time: 30 ticks (with efficiency upgrade: 25 ticks). Degraded crystals require full time; other crystal types require 2/3 time. Growth consumes: 0.025 + 0.0025 * boost vis per tick (+ 0.025 with efficiency upgrade). Cannot proceed while powered by redstone.
+A redstone signal fed directly into the crystalizer pauses it.
 
-=== Input ===
-Slot 6 accepts only [[Vis Crystal]] and [[Depleted Crystal|Degraded Crystal]]. Player must supply degraded crystals manually; they are consumed to generate new crystals.
-
-=== Output ===
-Slots 0-5: six separate stacks, one per crystal type. Crystal type determined by local biome unless type upgrade forces a specific type. Output is biome-dependent: Air (plains), Water (ocean), Fire (nether), Earth (forest), neutral otherwise. With type upgrade (3), forces output to neutral type regardless of biome.
+=== Crystal type ===
+Each type has a weight of 1, raised to 2 when the crystalizer's biome is listed for it:
+{| class="wikitable"
+! Crystal !! Biomes with weight 2
+|-
+| [[Vis Crystal]] || Plains, Jungle, Jungle Hills, Mushroom Island, Mushroom Island Shore
+|-
+| [[Vaporous Crystal]] || Desert, Extreme Hills, Ice Mountains, Plains
+|-
+| [[Aqueous Crystal]] || Ocean, Frozen Ocean, River, Ice Plains, Swampland, Ice Mountains
+|-
+| [[Earthen Crystal]] || Extreme Hills, Taiga, Forest, Ice Mountains, Jungle, Jungle Hills
+|-
+| [[Fiery Crystal]] || Desert, Desert Hills, Extreme Hills, Nether
+|}
+[[Tainted Crystal|Tainted crystals]] have weight 0, unless a [[Concentrated Evil]] upgrade is installed: then their weight is 3, or 4 in Swampland, Mushroom Island and Mushroom Island Shore.
 
 === Boost ===
-Aura boost accumulates every 20 ticks, capped at 10. Boost drains at 1 per 20 ticks when no crystal is growing. Each boost level adds 0.0025 to vis consumption rate and reduces crystallization time proportionally.
+The crystalizer takes boost from the chunk's aura, one point at a time, up to 10 points. It loses 1 point about once a second.
 
-=== Redstone ===
-No output. Stops growing while powered.
-
-== Mechanics ==
-
-Completion adds 5 to aura flux. Crystals placed in input while growing are rejected with sound. Crystal type inherited from input (degraded = random, specific = biome-specific or forced).
+=== Upgrades ===
+The crystalizer holds one upgrade.
+* [[Quicksilver Core]]: +0.025 vis drawn per tick.
+* [[Stabilized Singularity]]: a depleted crystal needs 25 vis instead of 30 (other crystals about 16.7 instead of 20).
+* [[Concentrated Evil]]: allows tainted crystals as output (see above).
 
 == See also ==
 
 * [[Vis Condenser]]
-* [[Vis Generator]]
 * [[Crystals]]
 
 [[Category:Blocks]] [[Category:Machines]]

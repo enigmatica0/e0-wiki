@@ -2,11 +2,10 @@
 | image      = Thaumium Hoe.png
 | type       = Tool
 | durability = 400
-| damage     = 2
 | made       = Crafting table
 }}
 
-The '''Thaumium Hoe''' is a tool made from [[Thaumium Ingot]]. It is used for tilling soil and harvesting crops.
+The '''Thaumium Hoe''' is a hoe made from [[Thaumium Ingot|Thaumium Ingots]]. It tills dirt and grass into farmland like a vanilla hoe.
 
 == Obtaining ==
 
@@ -28,17 +27,11 @@ The '''Thaumium Hoe''' is a tool made from [[Thaumium Ingot]]. It is used for ti
 * {{Item|Hoe of the Mystic|icon=Hoe of the Mystic.png|size=24px}} (crafting, research Hoe of the Mystic)
 <!-- generated:uses end -->
 
-The Thaumium Hoe is used to till soil and harvest crops. It has 400 uses before breaking.
+== Properties ==
 
-== Material properties ==
-
-The Thaumium material has the following properties:
-* Harvest level: 3
-* Durability: 400
-* Mining efficiency: 7.0
-* Enchantability: 22
-
-The hoe has 2 extra attack damage (3.5 total with vanilla bonus).
+* Durability: 400 (1 per block tilled)
+* Enchantability: 5
+* Rarity: Uncommon
 
 == See also ==
 

@@ -2,15 +2,18 @@
 | image      = Aqueous Crystal.png
 | type       = Item
 | stack      = Yes
-| made       = Vis Crystalizer
+| made       = Thaumic Crystalizer
 }}
 
-The '''Aqueous Crystal''' is a crafting material containing [[Vis]]. It is grown in a [[Vis Crystalizer]] and used in recipes.
+The '''Aqueous Crystal''' is the water-aligned [[Crystals|crystal]], a crafting material that holds [[Vis]].
 
 == Obtaining ==
 
-=== Vis Crystalizer ===
-Aqueous Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory slots in water-aligned biomes. The crystalizer consumes ambient vis to produce crystals over time.
+=== Natural generation ===
+Mining [[Aqueous Vis Ore]] drops one Aqueous Crystal for each crystal grown on the ore block.
+
+=== Thaumic Crystalizer ===
+The [[Thaumic Crystalizer]] turns a crystal into one of a random type. Vis, Vaporous, Aqueous, Earthen and Fiery each have a weight of 1; in Ocean, Frozen Ocean, River, Ice Plains, Swampland and Ice Mountains biomes the Aqueous weight is 2.
 
 == Usage ==
 

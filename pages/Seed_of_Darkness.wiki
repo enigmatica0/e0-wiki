@@ -2,15 +2,15 @@
 | image      = Seed of Darkness.png
 | type       = Item
 | stack      = Yes
-| made       = Crucible
+| made       = Darkness Generator
 }}
 
-The '''Seed of Darkness''' is an alchemical component extracted from tainted materials or dark sources. It is used in recipes involving shadow and decay.
+The '''Seed of Darkness''' is a crafting component made in the [[Darkness Generator]].
 
 == Obtaining ==
 
-=== Crucible ===
-Seeds of Darkness are obtained by dissolving tainted materials in a [[Crucible]] for 16 vis each.
+=== Darkness Generator ===
+A [[Darkness Generator]] with a [[Monolith|monolith]] within 5 blocks turns one Seeds, Melon Seeds, Pumpkin Seeds or Nether Wart into one Seed of Darkness. See its page for the timing.
 
 == Usage ==
 
@@ -22,11 +22,11 @@ Seeds of Darkness are obtained by dissolving tainted materials in a [[Crucible]]
 * {{Item|Void Ingot|icon=Void Ingot.png|size=24px}} (dark infusion, research Void Ingot)
 <!-- generated:uses end -->
 
-Seeds of Darkness are consumed in the [[Crucible]] for 16 vis per unit. They are used as components in recipes involving shadow and decay.
+Seeds of Darkness melt in the [[Crucible]] for 16 vis each.
 
 == See also ==
 
-* [[Congealed Taint]]
+* [[Darkness Generator]]
 * [[Crucible Recipes]]
 * [[Taint]]
 

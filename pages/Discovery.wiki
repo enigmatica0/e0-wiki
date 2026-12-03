@@ -1,5 +1,3 @@
-The '''Discovery''' is a one-time-use item that unlocks a research project recipe when right-clicked.
-
 {{Infobox
 | image      = Discovery (Lost).png
 | type       = Item
@@ -8,7 +6,7 @@ The '''Discovery''' is a one-time-use item that unlocks a research project recip
 | rarity     = Epic
 }}
 
-A '''Discovery''' represents a completed research project. When right-clicked, it unlocks the associated recipe in the crafting system, adds the research to the player's research list, opens the [[Thaumonomicon]], and is consumed.
+A '''Discovery''' is an item that unlocks one [[research]] project when right-clicked. Each Discovery belongs to one project and is named "Discovery: " followed by the project's name.
 
 <!-- generated:variants begin -->
 == Variants ==
@@ -27,10 +25,7 @@ A '''Discovery''' represents a completed research project. When right-clicked, i
 
 == Obtaining ==
 
-Discoveries are obtained from the [[Quaesitum]] by:
-
-* Completing a [[Theory]] (progress 0–5) to stage 5. The Theory is consumed and a Discovery is produced in an output slot.
-* Researching an [[Artifact]] or [[Knowledge Fragment]]. Discovery generation is rare and depends on artifact type and booster items. Restricted research projects (marked in List of research) only appear as Discoveries, not as random Theories.
+Discoveries are made in the [[Quaesitum]]. Each successful research step adds 1 to a [[Theory]]'s progress; when the progress reaches 5, the Theory is used up and the Discovery for its project is placed in an output slot. This is the only source of Discoveries.
 
 == Usage ==
 
@@ -39,29 +34,14 @@ Discoveries are obtained from the [[Quaesitum]] by:
 * {{Item|Thaumonomicon|icon=Thaumonomicon.png|size=24px}} (crafting)
 <!-- generated:uses end -->
 
-Right-click a Discovery item:
+Right-clicking a Discovery unlocks its project's recipe if it is not known yet, with a chat message ("You can now make a ''name''!") and a sound. It then opens a screen showing the recipe. The Discovery is not consumed and can be right-clicked again later to view the recipe.
 
-1. Unlocks the associated recipe (available in crafting table, [[Crucible]], [[Infuser]], or as [[Enchantment]]).
-2. Adds the research project to the player's research list.
-3. Opens the [[Thaumonomicon]].
-
-The recipe remains unlocked permanently; it needs only one Discovery per project.
-
-== Mechanics ==
-
-Each Discovery stores a research project index in its metadata (0–255). The display name is generated from the project name:
-
-"Discovery: " + ProjectName
-
-The item's icon is determined by the research project's category (category 0–3), with 16 icon indices per category.
-
-When right-clicked, the Discovery checks if the research project is already discovered. If not, it activates the research and plays a sound effect.
+In a [[Crucible]], a Discovery dissolves into 50 vis.
 
 == Notes ==
 
-* Discoveries are not consumed when used. Right-clicking one again only opens its recipe page.
-* In multiplayer, each player tracks their own research independently.
-* Restricted research projects can only be obtained as Discoveries; they are not generated as random [[Theory]] items.
+* The icon depends on the project's category (Lost, Forbidden, Tainted, Eldritch).
+* In multiplayer, research is shared by the whole server: a project unlocked by one player is unlocked for all players.
 
 [[Category:Items]]
 [[Category:Research]]

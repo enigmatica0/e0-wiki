@@ -5,7 +5,7 @@
 | made       = Infuser
 }}
 
-The '''Wand of Equal Trade''' is a wand that swaps blocks with items in the player's inventory.
+The '''Wand of Equal Trade''' is a wand that replaces blocks in the world with blocks from the player's inventory.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -24,15 +24,16 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-When right-clicked on a block, the wand swaps it with a matching item from the player's inventory. Each swap costs 1 durability, with 500 maximum durability. The wand accepts [[Self Repair]], [[mcw:Unbreaking|Durability]], and [[Potency]] enchantments. Each point of damage costs 0.2 vis to repair.
+Using the wand on a block while sneaking sets that block type (including metadata) as the wand's target; a chat message names it. The target is stored on the wand.
 
-== Mechanics ==
+Using the wand on a block without sneaking replaces it with the target block, if the player has one in the main inventory and the clicked block is not already the target. The replacement then spreads to connected blocks of the same type as the clicked block (including diagonal neighbours), one more every 4 ticks or so. Only blocks with at least one side open to a non-opaque block are replaced. For each replaced block:
+* one target block is taken from the player's inventory,
+* the replaced block's drops go to the player's inventory (or drop at the player if it is full),
+* the wand loses 1 durability.
 
-| Stat | Value |
-|-
-| Max durability | 500 |
-| Durability per swap | 1 |
-| Vis per durability point | 0.2 |
+One use replaces at most 16 blocks, plus 8 per level of [[Potency]]. It stops early when the player runs out of target blocks. Blocks that cannot be broken (such as bedrock) cannot be set as the target or replaced. The wand is destroyed when its 500 durability runs out.
+
+The wand cannot be repaired in a crafting grid. In a [[Thaumic Restorer]] each point costs 0.2 vis. It accepts the [[Self Repair]], [[mcw:Unbreaking|Unbreaking]] and [[Potency]] enchantments; its enchantability is 5.
 
 == See also ==
 

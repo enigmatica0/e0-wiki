@@ -1,28 +1,20 @@
-'''Vis''' is pure magical essence stored in each chunk's [[Aura]] on a 0–15,000 scale. Crafting recipes require minimum vis thresholds; insufficient vis causes failure or slow completion.
+'''Vis''' is magical energy. Each chunk's [[Aura]] holds a vis value from 0 to the aura maximum (15,000 by default). Separately, [[Crucible|crucibles]] melt items into pure and tainted vis, which [[Vis Conduit|vis conduits]] carry to machines.
 
 == Regeneration ==
 
-Vis regenerates through the aura's goodVibes counter (0–100). On each [[Aura#Update rate|aura update]]:
-* If goodVibes > 0, there is a (goodVibes)% chance vis increases by 1
-* When vis increases, goodVibes decreases by max(1, vis ÷ 1,500)
+Aura vis regenerates through the aura's good vibes counter (0–100). On each [[Aura#Update rate|aura update]]:
+* If good vibes > 0, there is a (good vibes)% chance that vis increases by 1. When it does, good vibes decrease by max(1, vis ÷ 1,500).
+* If both good vibes and [[Flux|flux]] (bad vibes) are above 0, each decreases by 1.
+* If flux > 50 and good vibes are 0, vis decreases by 1 and flux by 5.
 
-Vis regenerates naturally only while goodVibes remain active. When badVibes > 50 and goodVibes == 0, vis decreases instead at 1 per update (minus 5 from badVibes).
+Sources of good vibes include [[Silverwood Log|Silverwood Logs]], the [[Totem of Dawn]] and [[Vis Ore]] in low-vis chunks.
 
-Machines and purification apparatus increase goodVibes to accelerate vis recovery.
+== Chunk-to-chunk transfer ==
 
-== Chunk-to-Chunk Transfer ==
+On each update a chunk checks its four orthogonal neighbours in the same dimension. If a neighbour has more than 2,000 vis more (the aura maximum ÷ 7.5), and the chunk is below the maximum, max(1, ''difference'' × 10 ÷ 15,000) vis moves from the neighbour to the chunk.
 
-Vis spreads passively between orthogonally adjacent chunks per update when conditions are met:
-* Spreads if neighbor.vis > current.vis + margin (margin = auraMax ÷ 7.5 = 2,000 by default)
-* Transfer rate: max(1, (neighbor.vis − current.vis) × 10 ÷ auraMax) per update
-* No transfer if current chunk is already at maximum
+== Relationship to flux and taint ==
 
-Adjacent chunks to north, south, east, and west are checked. Vertical spread and cross-dimension transfer do not occur.
-
-== Relationship to Flux and Taint ==
-
-When [[Flux]] dominates (badVibes > goodVibes), vis growth slows and taint accumulates instead. Flux-producing machines suppress vis regeneration and promote taint increase. Purification apparatus increase goodVibes to counteract flux and restore vis growth.
-
-Taint converts vis into corruption within the aura: as badVibes increase, there is a (badVibes)% chance per update that taint increases by 1 instead of vis.
+Flux does not turn vis into taint directly. On each update there is a (flux)% chance that the chunk's [[taint]] increases by 1, in addition to any vis change; flux then decreases by max(1, taint ÷ 1,500).
 
 [[Category:Mechanics]]

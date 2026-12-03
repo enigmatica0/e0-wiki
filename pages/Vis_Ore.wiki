@@ -1,15 +1,15 @@
-'''Vis Ore''' is a naturally generating ore block containing [[Vis]] or [[Taint]]-aligned [[Crystals]]. Individual ore blocks grow over time when exposed to positive aura.
-
 {{Infobox
 | image      = Vis Ore.png
 | type       = Block (tile entity)
 | id         = 200
 | hardness   = 0.75
 | resistance = 2.5
-| light      = 0.8
+| light      = 12
 | tool       = Pickaxe
 | drops      = [[Crystals]]
 }}
+
+'''Vis Ore''' is a cluster of [[Crystals|crystals]] growing on a stone face. It comes in six types, one per crystal, and drops the crystals grown on it.
 
 <!-- generated:variants begin -->
 == Variants ==
@@ -133,42 +133,44 @@
 }}
 <!-- generated:recipes Vaporous Vis Ore end -->
 
-Crystal Ore generates naturally in veins scattered throughout the world. It spawns in the upper third of the world height (up to 1/3 of max world height) with 25 attempts per chunk. Each ore block generates with 1-4 crystals inside.
+=== Natural generation ===
+Each Overworld chunk gets 25 attempts. An attempt picks a random position with Y below one third of the world height; if that block is stone and touches stone, it becomes Vis Ore attached to a neighbouring stone face, with 1–4 crystals. Each attempt picks the type at random: Vis, Vaporous, Aqueous, Earthen, Fiery and Tainted each have a weight of 1, and the chunk's biome adds 1 to each type it is aligned with:
 
-Crystal Ore has 6 metadata types (0-5), representing the six types of crystals:
-* 0: Vis
-* 1: Vaporous
-* 2: Aqueous
-* 3: Earthen
-* 4: Fiery
-* 5: Tainted
+{| class="wikitable"
+! Type !! Biomes with extra weight
+|-
+| Vis || Plains, Mushroom Island, Mushroom Island Shore, Jungle, Jungle Hills
+|-
+| Vaporous || Desert, Extreme Hills, Ice Mountains, Plains
+|-
+| Aqueous || Ocean, Frozen Ocean, River, Ice Plains, Swampland, Ice Mountains
+|-
+| Earthen || Extreme Hills, Taiga, Forest, Ice Mountains, Jungle, Jungle Hills
+|-
+| Fiery || Desert, Extreme Hills, Desert Hills
+|-
+| Tainted || Mushroom Island, Mushroom Island Shore, Swampland
+|}
 
-The ore block appears as a container growing crystals in one of six directions: top, bottom, front, back, left, or right.
+== Usage ==
 
-Mining Crystal Ore yields crystals matching its metadata value and quantity.
+Mining Vis Ore with a pickaxe drops one crystal of its type per crystal grown on it. It also drops its crystals when the block it is attached to is removed.
 
 == Growth ==
 
-Crystal Ore blocks can grow additional crystals when exposed to positive [[Aura]] energy (goodVibes). Crystal growth has two rates:
+On each random block tick, a Vis Ore block with ''n'' crystals grows one more crystal:
+* with a 1 in (''n'' × 75) chance if ''n'' < 5 and its chunk has good vibes (for Tainted Vis Ore: [[Flux|flux]]);
+* failing that, with a 1 in (''n'' × 150) chance if ''n'' < 3, regardless of the aura.
 
-* If crystals < 5: Grows when random(crystals × 75) == 0 (slow growth)
-* If crystals < 3: Grows when random(crystals × 150) == 0 (very slow growth for small crystals)
+An ore block holds at most 5 crystals. On the same tick, if the chunk's vis is below 10% of the aura maximum, the ore adds a random 0 to ''n'' − 1 good vibes to the chunk (Tainted Vis Ore: adds flux if the chunk's taint is below 10%).
 
-Growth does not occur when at maximum capacity (5 crystals) or in tainted regions (metadata 5).
+== Aura interactions ==
 
-== Aura Interactions ==
-
-When a Crystal Ore block is destroyed:
-* Metadata 0-4 (Vis-aligned): Adds badVibes (negative aura) × 5 per crystal to the chunk
-* Metadata 5 (Tainted): Adds goodVibes (positive aura) × 5 per crystal to the chunk
-
-This creates an interesting dynamic: mining Vis crystals corrupts the aura, while mining Tainted crystals purifies it.
+Breaking Vis Ore adds 5 flux to the chunk per crystal; breaking Tainted Vis Ore adds 5 good vibes per crystal instead.
 
 == Notes ==
 
-Crystal Ore generates only on stone blocks, ensuring it remains underground.
-
-The emissive light level (0.8) makes veins visible in dark caves even when surrounded by stone.
+Nine crystals craft one Vis Ore of that type, but a placed ore always starts with 1 crystal, so mining it returns only one.
 
 [[Category:Blocks]]
 [[Category:Ores]]

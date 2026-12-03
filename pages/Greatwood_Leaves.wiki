@@ -6,30 +6,24 @@
 | stack = 64
 }}
 
-The '''Greatwood Leaves''' are foliage blocks that form the canopy of Greatwood trees. They are flammable and decay if not attached to wood.
+The '''Greatwood Leaves''' are the leaves of [[Greatwood Log|greatwood]] trees.
 
 == Obtaining ==
 
 === Natural generation ===
 
-Greatwood Leaves generate as part of Greatwood trees during world generation.
+Greatwood Leaves generate as part of greatwood trees, which also grow from a [[Greatwood Sapling]].
 
 === Breaking ===
 
-Greatwood Leaves drop themselves when broken with shears. They have a 1 in 50 chance of dropping [[Greatwood Sapling]] when broken by any method.
-
-== Usage ==
-
-Greatwood Leaves can be used as decorative building blocks or as fuel. They are flammable with a base flammability of 100 and fire spread speed of 3.
+Broken without shears, the leaves drop a [[Greatwood Sapling]] with a 1 in 50 chance and nothing otherwise. Shears drop the leaves block itself (and no sapling).
 
 == Mechanics ==
 
-Greatwood Leaves maintain a list of adjacent wood blocks within 4 blocks. Leaves are removed (dropped to items) if no connected wood is found. When sheared, the leaves drop themselves and are marked as having no decay stage (metadata 15).
+On every random tick, the leaves look for a Thaumcraft log or planks block (greatwood, silverwood or tainted) connected to them through other Thaumcraft leaves within 4 blocks. If there is none, they decay and drop as if broken. Unlike vanilla leaves, there is no exception for leaves placed by a player: placed Greatwood Leaves decay too unless such a block is in reach. Vanilla logs do not keep them alive.
 
-Leaves check for tree connectivity every 4 random ticks on average. When checked, they scan a 9×9×9 area for connected wood and other leaves, spreading connectivity from wood outward.
+The leaves are flammable (flammability 100, fire spread speed 3).
 
-== Notes ==
-
-The leaves provide normal light level (0) and are opaque for rendering purposes at higher graphics settings.
+Spreading [[taint]] turns Greatwood Leaves that have a Thaumcraft log or planks block within 2 blocks into [[Tainted Leaves]].
 
 [[Category:Blocks]] [[Category:World generation]]

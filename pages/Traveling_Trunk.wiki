@@ -6,7 +6,7 @@
 | drops = Inventory contents
 }}
 
-The '''Traveling Trunk''' is a mob entity that carries items, follows the player, and can be upgraded with new capabilities. It has 50 health and 27 base inventory slots.
+The '''Traveling Trunk''' is a chest creature that follows its owner and carries 27 stacks of items. It has 50 health (25 hearts) and can take [[Upgrades|upgrades]].
 
 == Obtaining ==
 
@@ -30,43 +30,48 @@ Requires the research [[List of research#Traveling Trunk|Traveling Trunk]].
 }}
 <!-- generated:recipes end -->
 
-Right-click with the crafted item to spawn a Traveling Trunk entity.
+Using the crafted item on a block places a trunk on top of it.
 
 == Behavior ==
 
-The trunk follows the player within a 64-block range. If more than 20 blocks away (or 8 blocks in water), it teleports to a nearby safe location. Right-click to open its inventory.
+=== Owner and following ===
+A trunk without an owner adopts the first player who comes within 4 blocks (normally whoever placed it); it then follows only that player (an Enigmatica Zero multiplayer change: in Thaumcraft 2 it followed the nearest player). While the owner is within 64 blocks, the trunk hops toward them when more than 5 blocks away. If the owner is more than 20 blocks away, or the trunk is in water more than 8 blocks away while the owner is not, it teleports to a free spot next to the owner.
+
+The trunk's inventory screen has a button that switches between following and staying in place.
 
 === Inventory ===
+Right-clicking opens its 27-slot inventory (36 with Contained Emptiness). Right-clicking with food while it is hurt feeds it instead.
 
-27 slots by default; 36 slots with the Roomy upgrade. Stack limit 64.
-
-=== Upgrades ===
-
-Accepts up to 2 upgrades (applied with Item Upgrades):
-
-* '''Speed (0)''': Increases jump height and forward movement
-* '''Greedy (1)''': Automatically pulls items within 3 blocks into inventory
-* '''Angry (2)''': Attacks hostile mobs within 16 blocks (5-block vertical range). Damage 4-6
-* '''Roomy (5)''': Increases inventory to 36 slots; grows to 0.9×0.9 blocks (from 0.8×0.8)
+=== Healing ===
+When its health is at or below 25, it eats the first food item in its inventory, healing by that food's value, and repeats every 10–24 ticks while it stays at or below half health.
 
 === Combat ===
+When hurt by a creature (or by an arrow from one), the trunk attacks that creature for 300 ticks (15 seconds); it never attacks its owner. Its bite deals 1 damage (2 with Harnessed Rage) every 10–14 ticks at a range of 1.5 blocks.
 
-When damaged, becomes angry (anger level 300 ticks) and attacks the attacker. Anger level and attack target persist through the duration. With Angry upgrade, hunts hostile mobs in range 16 blocks horizontally, 4 blocks vertically.
+=== Upgrades ===
+Up to two different upgrades, applied by right-clicking the trunk with them:
 
-=== Auto-Healing ===
+{| class="wikitable"
+! Upgrade !! Effect
+|-
+| [[Quicksilver Core]] || faster hops
+|-
+| [[Stabilized Singularity]] || pulls dropped items within 3 blocks toward itself while it has a free slot, and picks up items it touches
+|-
+| [[Harnessed Rage]] || picks a random creature within 16 blocks horizontally and 4 vertically; if it is a visible hostile mob, attacks it for 600 ticks (30 seconds); +1 bite damage
+|-
+| [[Contained Emptiness]] || 36 slots; the trunk grows from 0.8 to 0.9 blocks
+|}
 
-When health drops below 25 (half), eats food from inventory (10-25 tick delay between food items) to heal. Plays eating sounds.
+A [[Wand of Reversal]] used on the trunk removes an upgrade; with no upgrades left it packs the trunk back into its item and drops the inventory. Either way the removed item has a 1 in 6 chance to be destroyed.
 
 === Properties ===
-
-* Fire immunity and 10 ticks fire resistance per tick
-* Immune to drowning and fall damage
-* Drops all inventory contents when killed
-* Experience: 7 XP per kill
-* Cannot be controlled; "stay" behavior can be toggled with [[Wand of Reversal]]
+* Immune to fire and drowning; takes no fall damage.
+* Drops its whole inventory when killed, but not itself.
+* Gives 7 experience when killed.
+* Never despawns.
 
 == Notes ==
-
-The trunk never despawns and persists through save/load. Rope leads do not connect to it. It has a collision size that prevents entity spawning within it.
+* Because of an operator-precedence bug in Thaumcraft 2's damage formula, the bite deals 1 damage no matter which other upgrades the trunk has (2 with Harnessed Rage).
 
 [[Category:Mobs]] [[Category:Void]]

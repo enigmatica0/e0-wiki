@@ -1,11 +1,12 @@
 {{Infobox
 | image      = Soul Fragment.png
 | type       = Item
-| stack      = Yes
-| made       = Crucible
+| stack      = 64
+| rarity     = Uncommon
+| made       = Dark Infuser
 }}
 
-The '''Soul Fragment''' is an alchemical component extracted from entities and used in necromantic recipes.
+The '''Soul Fragment''' is a crafting component used in dark infusion and other recipes.
 
 == Obtaining ==
 
@@ -26,8 +27,9 @@ The '''Soul Fragment''' is an alchemical component extracted from entities and u
 Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}}, using 40 [[vis]] and 20 [[taint|tainted vis]].
 <!-- generated:recipes end -->
 
-=== Crucible ===
-Soul Fragments are obtained by dissolving essence of sentient matter in a [[Crucible]] for 16 vis each.
+=== Other sources ===
+* Mobs killed shortly after being hit with a [[Soulstealer]] weapon can drop Soul Fragments.
+* The [[Charm of Souls]] absorbs experience orbs near the player and gives a Soul Fragment for about every 50 experience points.
 
 == Usage ==
 
@@ -40,11 +42,11 @@ Soul Fragments are obtained by dissolving essence of sentient matter in a [[Cruc
 * {{Item|Traveling Trunk|icon=Traveling Trunk.png|size=24px}} (crafting, research Traveling Trunk)
 <!-- generated:uses end -->
 
-Soul Fragments are consumed in the [[Crucible]] for 16 vis per unit. They are used as components in recipes involving soul essence and sentient magic.
+A Soul Fragment dissolved in a [[Crucible]] gives 16 vis. It is the fuel of the [[Brazier of Souls]].
 
 == See also ==
 
+* [[Soulstealer]]
 * [[Zombie Brain]]
-* [[Crucible Recipes]]
 
 [[Category:Items]] [[Category:Alchemical components]]

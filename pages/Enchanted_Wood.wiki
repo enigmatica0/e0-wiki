@@ -4,7 +4,7 @@
 | stack      = Yes
 }}
 
-The '''Enchanted Wood''' is a magically-treated wood material used in alchemical recipes. It is obtained through infusion or extraction processes.
+'''Enchanted Wood''' is a crafting material made by infusing wood with a [[Crystals|crystal]].
 
 == Obtaining ==
 
@@ -121,7 +121,7 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Greatwood Log|icon=Greatwood Log.png|size=24px}}, using 15 [[vis]].
 <!-- generated:recipes end -->
 
-Enchanted Wood is created by infusing regular wood with magical essence or by extracting it from magical sources.
+Any crystal except the Tainted and Depleted Crystal works. Vanilla wood of any type gives 4, a [[Greatwood Log]] gives 5.
 
 == Usage ==
 
@@ -150,7 +150,7 @@ Enchanted Wood is created by infusing regular wood with magical essence or by ex
 * {{Item|Wand of Water|icon=Wand of Water.png|size=24px}} (infusion)
 <!-- generated:uses end -->
 
-Enchanted Wood is consumed in the [[Crucible]] for a small amount of vis. It is used as a component in various crafting recipes.
+In the [[Crucible]] Enchanted Wood is worth 42 vis (its first infusion recipe: 15 vis + a Vis Crystal at 25 + wood at 2).
 
 == See also ==
 

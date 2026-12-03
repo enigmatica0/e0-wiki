@@ -1,10 +1,11 @@
 {{Infobox
 | image      = Extract of Warmest Fire.png
 | type       = Item
-| stack      = Yes
+| stack      = 64
+| rarity     = Rare
 }}
 
-The '''Extract of Warmest Fire''' is a concentrated essence of flame and heat used in alchemical recipes.
+The '''Extract of Warmest Fire''' is a crafting component made in the [[Thaumic Infuser]]. It has the enchantment glint.
 
 == Obtaining ==
 
@@ -23,8 +24,6 @@ The '''Extract of Warmest Fire''' is a concentrated essence of flame and heat us
 Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}}, using 250 [[vis]].
 <!-- generated:recipes end -->
 
-Extract of Warmest Fire is obtained through extraction processes or extraction magic from fire sources.
-
 == Usage ==
 
 <!-- generated:uses begin -->
@@ -33,8 +32,6 @@ Extract of Warmest Fire is obtained through extraction processes or extraction m
 * {{Item|Elemental Crusher|icon=Elemental Crusher.png|size=24px}} (infusion, research Elemental Crusher)
 <!-- generated:uses end -->
 
-Extract of Warmest Fire is used as a component in various crafting recipes.
-
 == See also ==
 
 * [[Extract of Purest Magic]]
@@ -42,6 +39,5 @@ Extract of Warmest Fire is used as a component in various crafting recipes.
 * [[Extract of Coolest Water]]
 * [[Extract of Deepest Earth]]
 * [[Extract of Foulest Taint]]
-* [[Crucible Recipes]]
 
 [[Category:Items]] [[Category:Alchemical components]]

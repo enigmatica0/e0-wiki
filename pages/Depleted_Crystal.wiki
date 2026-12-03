@@ -1,14 +1,15 @@
 {{Infobox
 | image      = Depleted Crystal.png
 | type       = Item
-| stack      = Yes
+| stack      = 64
 }}
 
-The '''Depleted Crystal''' is a byproduct of crystalline vis that has been exhausted. It retains minimal vis and can be reprocessed in alchemical recipes.
+The '''Depleted Crystal''' is a spent vis crystal left behind by machines that use up [[Vis Crystal|crystals]].
 
 == Obtaining ==
 
-Depleted Crystals are created when vis crystals are fully consumed or when crystallization processes exhaust a crystal's vis content.
+* [[Thaumic Infuser]]: each Vis, Vaporous, Aqueous, Earthen or Fiery Crystal used as an ingredient has a 50% chance to leave a Depleted Crystal in the infuser's second output slot (or dropped on top of it if that slot is full).
+* [[Vis Condenser]]: each crystal the condenser burns up leaves a Depleted Crystal in its output slot.
 
 == Usage ==
 
@@ -18,7 +19,7 @@ Depleted Crystals are created when vis crystals are fully consumed or when cryst
 * {{Item|Void Glass|icon=Void Glass.png|size=24px}} (dark infusion, research Void Glass)
 <!-- generated:uses end -->
 
-Depleted Crystals are consumed in the [[Crucible]] for 4 vis each. They are used in recipes involving the recycling or transmutation of depleted magical materials.
+In a [[Crucible]], a Depleted Crystal is worth 4 [[vis]]. It can be used as the seed crystal of a [[Vis Crystalizer]], where each new crystal then takes 1.5 times as long as with any other seed crystal.
 
 == See also ==
 

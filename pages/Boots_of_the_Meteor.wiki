@@ -1,12 +1,12 @@
 {{Infobox
 | image      = Boots of the Meteor.png
 | type       = Armor
-| armor      = 2
-| durability = 25
+| armor      = 1
+| durability = 325
 | made       = Infuser
 }}
 
-The '''Boots of the Meteor''' are enchanted boots that enhance movement and allow the wearer to perform a devastating ground stomp attack.
+The '''Boots of the Meteor''' are boots that improve movement like the [[Seven League Boots]] and let the wearer slam into the ground with an explosion.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -30,32 +30,33 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 === Movement ===
 
-The Boots of the Meteor enhance movement similarly to [[Seven League Boots]]:
+While worn, and while the wearer is not riding a [[Flying Carpet]]:
 
-* Increases base movement speed
-* Increases air movement speed
-* Allows stepping up 1-block high obstacles without jumping
-* Jump boost: When jumping, adds 0.8 to vertical motion (maximum 1.6)
-* Reduces fall damage by two-thirds (divides fall distance by 3)
-* Increases hunger consumption by 0.15 per jump
+* Ground movement speed is 0.15 instead of the normal 0.1.
+* Air movement speed is 0.075 instead of the normal 0.02.
+* Step height is 1 block instead of 0.5, so the wearer walks up full blocks.
+* Jumping adds 0.8 to vertical motion (capped at 1.6). The boost is not applied while sneaking. Each boosted jump adds 0.15 exhaustion.
+* The fall distance used for fall damage is divided by 3.
 
-=== Meteor Stomp ===
+=== Stomp ===
 
-The boots enable a ground stomp ability when the following conditions are met:
+After a boosted jump, holding sneak while falling multiplies downward speed by 1.09 each tick, with flame particles and an ignite sound. If the wearer lands while still sneaking after falling more than 3 blocks, the boots:
 
-* Player is sneaking (holding sneak key)
-* Player is falling (motionY < 0)
-* Player lands after falling more than 3 blocks
-* 50-tick (2.5 second) cooldown between stomps
+* create an explosion of strength 2 at the wearer's position (this breaks blocks);
+* set every other living entity within a box reaching from 2 blocks below to 3 blocks above the wearer's position on each axis on fire for 3 seconds;
+* lose 1 durability.
 
-When activated, the stomp creates an explosion with radius 2.0 blocks, sets all nearby entities on fire for 3 ticks, and damages the boots by 1 durability. While falling while sneaking, fire particles and ignition sounds emit from the player.
+The stomp then has a cooldown of 50 ticks (2.5 seconds).
 
 == Properties ==
 
-* Armor: 2 points
-* Durability: 25
+* Armor: 1 point
+* Durability: 325
 * Rarity: Rare
-* Stack size: 1
+
+== Notes ==
+
+* In multiplayer the client detects the landing and the server makes the explosion. The server enforces its own cooldown of 40 ticks (2 seconds) per player.
 
 == See also ==
 

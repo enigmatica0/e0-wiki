@@ -2,7 +2,7 @@
 | image      = Thaumium Chestplate.png
 | type       = Armor
 | armor      = 6
-| durability = 25
+| durability = 400
 | made       = Crafting table
 }}
 
@@ -27,14 +27,7 @@ The '''Thaumium Chestplate''' is a chestpiece made from [[Thaumium Ingot]].
 
 == Usage ==
 
-The Thaumium Chestplate is worn as body armor and provides 6 armor points of protection, the most of any Thaumium armor piece.
-
-== Material properties ==
-
-The Thaumium armor material has the following properties:
-* Protection level: 25
-* Durability: 25
-* Enchantability: 25
+The Thaumium Chestplate gives 6 armor points (3 armor icons), the most of the Thaumium armor pieces. It has 400 durability (the Thaumium armor material's durability factor of 25 × 16) and an enchantability of 25.
 
 == See also ==
 

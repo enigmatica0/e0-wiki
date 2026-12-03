@@ -7,7 +7,7 @@
 | light = 12
 }}
 
-The '''Eldritch Stone''' is a durable block with high blast resistance and moderate light emission. It is used as a component in advanced crafting recipes.
+'''Eldritch Stone''' is a building block that gives off light and resists explosions. It is also used to craft the [[Darkness Generator]].
 
 == Obtaining ==
 
@@ -37,8 +37,6 @@ Requires the research [[List of research#Eldritch Stone|Eldritch Stone]].
 | Blast resistance || 100.0
 |-
 | Light level || 12
-|-
-| Mining time (stone pickaxe) || 1.5 seconds
 |}
 
 == Usage ==
@@ -47,7 +45,5 @@ Requires the research [[List of research#Eldritch Stone|Eldritch Stone]].
 === Used in ===
 * {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}} (crafting, research Darkness Generator)
 <!-- generated:uses end -->
-
-Eldritch Stone is used as a component in advanced crafting recipes. Its high blast resistance makes it suitable for structures in areas prone to explosions or hazardous reactions. The light emission makes it useful for illuminating enclosed spaces.
 
 [[Category:Blocks]]

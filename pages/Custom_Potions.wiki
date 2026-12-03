@@ -81,24 +81,23 @@ Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mc
 
 == Usage ==
 
-Custom potions are thrown like splash potions by right-clicking. When a potion impacts a surface or entity, it creates a splash effect and applies its unique effect to the area.
+Right-clicking throws the potion like a vanilla splash potion. When it hits a block or entity, it breaks with a splash effect and acts on the [[aura]] of the chunk where it landed.
 
-== Variants ==
+=== Effects ===
 
 ; Concentrated Vis (damage 0)
-: When thrown, adds 150 [[Vis]] to the local [[Aura|aura]].
+: Adds 150 [[vis]] to the chunk's aura.
 
 ; Concentrated Taint (damage 1)
-: When thrown, adds 25 to the aura's badVibes. Also taintifies plants within a 3-block radius of the impact location.
+: Adds 25 flux (bad vibes) to the chunk's aura and runs the [[Taint|taint-spreading]] routine at every block within 3 blocks of the impact.
 
 ; Potion of Purity (damage 2)
-: When thrown, adds 25 to the aura's goodVibes. Also cleansifies (removes taint from) plants within a 4-block radius of the impact location.
+: Adds 25 good vibes to the chunk's aura and runs the taint-removal routine at every block within 4 blocks of the impact, turning tainted blocks and plants back.
 
 == Properties ==
 
 * Stack size: 16
-* Rarity: Varies
-* Durability: None
+* All three have the enchantment glint.
 
 == See also ==
 

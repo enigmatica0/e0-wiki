@@ -2,11 +2,11 @@
 | image      = Thaumium Sword.png
 | type       = Weapon
 | durability = 400
-| damage     = 2
+| damage     = 6
 | made       = Crafting table
 }}
 
-The '''Thaumium Sword''' is a weapon made from [[Thaumium Ingot]]. It is as effective as a diamond sword in vanilla Minecraft.
+The '''Thaumium Sword''' is a sword made from [[Thaumium Ingot]]s. It deals one point less damage than a diamond sword and has much lower durability, but higher enchantability.
 
 == Obtaining ==
 
@@ -27,15 +27,16 @@ The '''Thaumium Sword''' is a weapon made from [[Thaumium Ingot]]. It is as effe
 * {{Item|Sword of the Zephyr|icon=Sword of the Zephyr.png|size=24px}} (crafting, research Sword of the Zephyr)
 <!-- generated:uses end -->
 
-The Thaumium Sword is used as a melee weapon. It has 400 uses before breaking and deals 4 attack damage (6 total with vanilla bonus).
+The Thaumium Sword deals 6 damage (3 hearts); a diamond sword deals 7. It has 400 durability, using 1 per hit and 2 per block broken like other swords.
 
 == Material properties ==
 
-The Thaumium material has the following properties:
-* Harvest level: 3
-* Durability: 400
-* Mining efficiency: 7.0
-* Enchantability: 22
+The Thaumium tool material has the following properties (diamond in brackets):
+* Harvest level: 3 (3)
+* Durability: 400 (1,561)
+* Mining efficiency: 7.0 (8.0)
+* Damage bonus: 2 (3)
+* Enchantability: 22 (10)
 
 == See also ==
 

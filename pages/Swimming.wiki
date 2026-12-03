@@ -6,11 +6,11 @@
 
 == Effect ==
 
-Increases the wearer's underwater movement speed. Higher levels provide greater increases.
+While the wearer is in water and moving forward, each tick adds extra movement in the input direction, scaled by 0.2 × level (0.04 acceleration factor), and bubbles trail behind. It does nothing when not moving forward. The effect is handled on the wearer's client.
 
 == Enchanting ==
 
-Leggings only. Maximum level 3.
+Leggings only. Maximum level 3, weight 2.
 
 Enchanting requirements:
 * Level 1: min 15, max 65

@@ -3,14 +3,14 @@
 | type = Block
 | id = 197:0
 | stack = 64
-| hardness =
-| resistance =
+| hardness = 3.0
+| resistance = 17.0
 | tool =
-| made =
+| made = Crafting table
 | research =
 }}
 
-The '''Void Chest''' is a large storage block with 72 inventory slots (stack limit 64). It can be linked to [[Void Interface]] blocks for networked access.
+The '''Void Chest''' is a storage block with 72 slots. With a [[Void Interface]] on top it joins a network of Void Chests that can be reached from any interface in that network.
 
 == Obtaining ==
 
@@ -36,12 +36,10 @@ Requires the research [[List of research#Void Chest|Void Chest]].
 
 == Usage ==
 
-72 slots with 64-item stack limit. Right-click to open. Can be accessed from up to 64 blocks away through a [[Void Interface]].
+The Void Chest holds 72 stacks of up to 64 items. Right-click opens it; the player must stay within 8 blocks. Pipes and other automation can reach all 72 slots from every side. It plays a sound when closed.
 
-Place directly below a Void Interface to link them. The Interface automatically discovers linked Chests and can access their inventories from a single GUI, sorted by distance.
+A [[Void Interface]] can only be placed on top of a Void Chest. Each interface belongs to one of six networks; the chest under it then belongs to that network, and its contents can be opened from any interface on the same network. See [[Void Interface]].
 
-== Notes ==
-
-The chest plays a sound effect on open and close. Destroying the chest or the Interface above it severs the link.
+The Void Chest is not solid on its sides, so blocks that need a solid face cannot be attached to it.
 
 [[Category:Blocks]] [[Category:Machines]] [[Category:Void]]

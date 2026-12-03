@@ -6,7 +6,7 @@
 | vis        = 500 (capacity)
 }}
 
-The '''Crucible (Tier 1)''' is a machine that dissolves items into [[Vis]] for use in alchemical processes. It stores up to 500 vis.
+The '''Crucible''' is the first of four crucibles: a block that melts items thrown into it into pure and tainted [[Vis]]. It holds up to 500 vis.
 
 == Obtaining ==
 
@@ -28,24 +28,21 @@ The '''Crucible (Tier 1)''' is a machine that dissolves items into [[Vis]] for u
 * {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}} (dark infusion, research Crucible of Souls)
 <!-- generated:uses end -->
 
-Items dropped into the crucible are processed into vis every 5 ticks. Each item yields both pure and tainted vis; conversion efficiency (0.5 or 50%) determines the split.
+=== Melting ===
+Items thrown into the crucible are melted one at a time, picked at random from those inside. Each item yields its [[Item vis values|vis value]]; 50% of it becomes pure vis and the rest tainted vis. Values of crafted items without a listed value are worked out from their recipe ingredients (Enigmatica Zero works these out through the whole recipe chain, so a value no longer depends on what was looked up earlier). Items with no vis value are thrown back out with a pop and cannot be picked up for 10 ticks.
 
-=== Processing ===
-Processing delay: 10 + round(item_value / 5.0 / speed) ticks, where speed = 0.25 by default.
+After melting an item the crucible waits 10 + round(''value'' ÷ 5 ÷ ''speed'') ticks before the next one, where ''speed'' is 0.25 plus 0.1 for each [[Arcane Bellows]] next to it (on any of the four sides). With nothing to melt it checks again every 5 ticks.
 
-When placed directly above a burning [[Arcane Furnace]], efficiency increases by 0.1 plus 0.025 per attached bellows (maximum 1.0 total). Above a furnace, processing delay is multiplied by (0.8 - bellows * 0.05).
+Each melted item adds ''value'' ÷ 10 [[Flux|flux]] to the chunk's [[aura]].
 
-Each bellows attached to the sides increases speed by 0.1 per bellows.
+=== Arcane Furnace ===
+On top of a burning [[Arcane Furnace]] the pure share rises by 0.1 plus 0.025 per bellows on the furnace (another 0.1 if the furnace is boosted), up to 100%, and the delay is multiplied by 0.8 − 0.05 × the furnace's bellows.
 
 === Overflow ===
-When total vis exceeds capacity, pure vis is ejected first at 1 per tick. Tainted vis that overflows is released to the aura as flux.
+While the crucible holds more than 500 vis, it loses up to 1 pure vis per tick, and when the excess is 2 or more it also releases 1 tainted vis per tick into the chunk's aura as [[taint]].
 
-=== Redstone ===
-No redstone output or input.
-
-== Mechanics ==
-
-Items are selected randomly from those inside. Invalid items bounce and emit a pop sound. Furnace boost applies only when furnace is actively burning.
+=== Output ===
+[[Vis Conduit|Vis conduits]] can draw from the four sides and the bottom. A draw takes half pure and half tainted vis, as far as each is available. The Crucible gives no redstone signal.
 
 == See also ==
 

@@ -1,10 +1,10 @@
 {{Infobox
 | image      = Extract of Purest Magic.png
 | type       = Item
-| stack      = Yes
+| stack      = 64
 }}
 
-The '''Extract of Purest Magic''' is a concentrated essence of refined vis used in advanced alchemical recipes.
+The '''Extract of Purest Magic''' is a crafting component made in the [[Thaumic Infuser]] from a [[Vis Crystal]], a [[Shimmerleaf]] and a water bottle.
 
 == Obtaining ==
 
@@ -23,8 +23,6 @@ The '''Extract of Purest Magic''' is a concentrated essence of refined vis used 
 Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}}, using 250 [[vis]].
 <!-- generated:recipes end -->
 
-Extract of Purest Magic is obtained through extraction processes or complex infusions.
-
 == Usage ==
 
 <!-- generated:uses begin -->
@@ -34,8 +32,6 @@ Extract of Purest Magic is obtained through extraction processes or complex infu
 * {{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}} (infusion, research Thaumic Enchanter)
 <!-- generated:uses end -->
 
-Extract of Purest Magic is used as a component in recipes involving pure magic and powerful transmutations.
-
 == See also ==
 
 * [[Extract of Lightest Air]]
@@ -43,6 +39,5 @@ Extract of Purest Magic is used as a component in recipes involving pure magic a
 * [[Extract of Deepest Earth]]
 * [[Extract of Warmest Fire]]
 * [[Extract of Foulest Taint]]
-* [[Crucible Recipes]]
 
 [[Category:Items]] [[Category:Alchemical components]]

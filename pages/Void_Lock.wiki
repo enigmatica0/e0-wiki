@@ -2,43 +2,40 @@
 | type = Block
 | id = 195:4
 | stack = 64
-| hardness =
+| hardness = 10
 | resistance =
 | tool =
-| light = 0
+| light = 10
 | made =
 | research =
 }}
 
-The '''Void Lock''' is a gate mechanism that generates Eldritch structure sections when unlocked with an [[Eldritch Keystone: Tlhutlh]].
+The '''Void Lock''' is a block in the walls of the vault under a [[Monolith]]. Using an [[Eldritch Keystone: Tlhutlh]] on it builds another vault room behind it.
 
 == Obtaining ==
 
-Generated as part of Eldritch structures by other [[Void Lock]] mechanisms.
+=== Natural generation ===
+
+Void Locks are placed in the middle of each wall of the vault room when a [[Void Cube|Void Cube]] lock is opened.
 
 == Usage ==
 
-Right-click with an active Eldritch Keystone: Tlhutlh to unlock. The lock generates a 15×15×7 chamber in its oriented direction and clears the immediate area.
+Right-clicking the lock with an Eldritch Keystone: Tlhutlh uses up the keystone and unlocks it. An [[Inert Eldritch Keystone]] does nothing.
 
-=== Orientation ===
+On unlocking, with a rumbling sound:
+* A room 15 × 15 blocks wide and 7 blocks tall (y 6 to 12) is built, centred 7 blocks from the lock in the direction it faces. Its outer layer of blocks is left as it was; inside it are walls, floor and ceiling of [[Eldritch Stone]] and a hollow, round chamber.
+* At each of four places on the bottom layer of the chamber there is a 1 in 3 chance of a [[Void Chest]] with eldritch loot. Each of these chests also has a 1 in 4 chance each of holding a [[Void Compass]], a [[Void Crusher]] and a [[Void Cutter]].
+* A [[Monolith]] block stands in the centre of the room, 3 blocks tall.
+* A 5 × 5 wall of Eldritch Stone is built in the plane of the lock, and a 3 × 3 × 3 space starting at the lock is cleared, leaving a doorway into the new room.
 
-Orientation determines structure direction:
-* 0: West (-X)
-* 1: East (+X)
-* 2: North (-Z)
-* 3: South (+Z)
-
-== Generation ==
-
-When unlocked, generates a 15×15×7 structure consisting of:
-* Arcane Stone blocks (metadata 5) for walls
-* Air blocks
-* Random Void Chests with 25% chance each for [[Void Compass]], [[Void Crusher]], or [[Void Cutter]]
-
-A 3×3×3 passage is cleared around the lock. Sound effect: "thaumcraft.rumble" (volume 4.0). Creates a 5×5 seal of Arcane Stone around the lock.
+Lock orientation and direction of the new room:
+* 0: west (−X)
+* 1: east (+X)
+* 2: north (−Z)
+* 3: south (+Z)
 
 == Notes ==
 
-Unlocks only once. The [[Eldritch Keystone]] variant must be metadata 1 (Tlhutlh); inert keystones do not work.
+* Enigmatica Zero fix: the room is built only once. In Thaumcraft 2 the lock could survive the rebuild and rebuild the room every tick, breaking and refilling the void chests each time.
 
 [[Category:Blocks]] [[Category:Void]]

@@ -5,7 +5,7 @@
 | stack      = No (1)
 }}
 
-The '''Arcane Focus: Earth''' is a specialized [[Arcane Focus]] with the widest mining area of all foci. Its 5×5 mining area makes it highly efficient for clearing large volumes.
+The '''Arcane Focus: Earth''' is a [[Arcane Focus]] for the [[Arcane Bore]] with the widest mining area of all foci.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -26,17 +26,15 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-Place this focus in the top inventory slot of the [[Arcane Bore]]. The bore will mine according to this focus's characteristics.
+Place the focus in the focus slot of the [[Arcane Bore]].
 
 == Specifications ==
 
-* Range: 40 blocks
-* Area: 5×5 (a 10-block-wide cross-section perpendicular to mining direction)
-* Delay: 4 ticks between mining attempts (5 blocks per second when powered)
-* Durability: 2000 points
-* Repair cost: 0.05 vis per damage point
-
-The Earth focus has the widest mining area of all foci, allowing it to clear large volumes in a single direction. The 5×5 area makes it ideal for rapid excavation of tunnels or large chambers, though it covers the same distance as the generic focus per tick.
+* Range: 40 blocks along the bore's facing.
+* Area: each mining attempt picks an offset of −4 to +4 blocks on each of the two cross axes (a 9×9 cross-section, weighted towards the centre).
+* Delay: one mining attempt every 5 ticks (0.25 s), the same as the generic, Water and Fire foci.
+* Durability: 2000; each mined block costs 1 point. The focus is destroyed when the damage exceeds 2000.
+* Vis repair cost: 0.05 vis per point.
 
 == See also ==
 

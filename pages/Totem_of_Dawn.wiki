@@ -4,10 +4,9 @@
 | id = 196:3
 | hardness = 2.0
 | resistance = 10.0
-| light = 5
 }}
 
-The '''Totem of Dawn''' is a magical wooden block that generates white aura wisps and emits light. It has positive magical properties.
+The '''Totem of Dawn''' is a wooden block that improves the [[aura]] of its chunk and clears [[taint]] around it.
 
 == Obtaining ==
 
@@ -30,17 +29,15 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-The Totem of Dawn is a cosmetic block that provides moderate light (level 5) and benefits the local [[Aura]].
+On each random block tick the totem:
+* adds 1 or 2 good vibes to its chunk's aura (good vibes make the aura regenerate [[vis]]);
+* cleans up one tainted block within 2 blocks of it (a 5×5×5 cube): the first one found is turned back into what it was or, for taintweed and tainted logs or leaves with no record of the original block, removed.
 
-=== Aura effects ===
-Every random tick (average 20 ticks):
-* Increases goodVibes by 1-2
-* Decreases tainted plants within 2 blocks
+[[Taint]] does not spread to blocks within 3 blocks of a Totem of Dawn.
 
-Positive magical influence: reduces tainted plant spread and increases purity in the area. No inventory required; benefit applies passively.
+The totem shows white wisp particles. It gives no light and has no inventory.
 
-== Mechanics ==
-
-Updates approximately every 20 ticks on average. Checks local aura chunk and applies goodVibes boost. Coordinates floor-divided by 16 to find aura chunk. Removes (burns) tainted plants up to 2 blocks away if aura is present. No particle effects or animations.
+== See also ==
+* [[Totem of Dusk]]
 
 [[Category:Blocks]]

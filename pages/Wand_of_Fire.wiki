@@ -5,7 +5,7 @@
 | made       = Infuser
 }}
 
-The '''Wand of Fire''' is a wand that fires a stream of fire while held.
+The '''Wand of Fire''' is a wand that sprays a stream of fire while the use button is held.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -23,20 +23,11 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 <!-- generated:recipes end -->
 
 == Usage ==
+While the use button is held, the wand costs 1 durability per tick and sends out three fire particles per tick in the direction the player looks. With 1000 durability, a full wand lasts 1000 ticks (50 seconds) of use; the wand is destroyed when it runs out.
 
-When right-clicked, the Wand of Fire fires continuously while held, consuming 1 durability per tick (50 ms). It has 1000 maximum durability, allowing 50 seconds of continuous use. Each fire hit deals 3 damage, plus 1 per level of Potency.
+A particle that touches a living entity other than a player sets it on fire for 2 seconds and deals 3 damage, plus 1 per level of [[Potency]], counted as damage from the player. The particles slow down over their lifetime of up to 100 ticks and die out quickly inside solid blocks.
 
-The wand accepts three types of enchantments: [[Self Repair]], [[mcw:Unbreaking|Durability]], and [[Potency]]. Each point of damage costs 0.15 vis to repair.
-
-== Mechanics ==
-
-| Stat | Value |
-|-
-| Max durability | 1000 ticks (50 seconds) |
-| Durability per tick | 1 |
-| Base damage | 3 |
-| Damage per Potency level | +1 |
-| Vis per durability point | 0.15 |
+The wand accepts the [[Self Repair]], [[mcw:Unbreaking|Unbreaking]] and [[Potency]] enchantments (enchantability 5). It cannot be repaired in a crafting grid, but a [[Thaumic Restorer]] repairs it at 0.15 vis per point of durability.
 
 == See also ==
 

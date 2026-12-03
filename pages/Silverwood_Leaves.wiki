@@ -8,17 +8,17 @@
 | stack = 64
 }}
 
-The '''Silverwood Leaves''' are luminous foliage blocks that form the canopy of Silverwood trees. They emit moderate light and are shearable.
+The '''Silverwood Leaves''' are glowing leaves that form the canopy of Silverwood trees. They emit light level 10 and slowly remove [[flux]] from the aura.
 
 == Obtaining ==
 
 === Natural generation ===
 
-Silverwood Leaves generate as part of Silverwood trees during world generation.
+Silverwood Leaves generate as part of Silverwood trees.
 
 === Breaking ===
 
-Silverwood Leaves drop themselves when broken with shears. They have a 1 in 30 chance of dropping 1 [[Zombie Brain|Zombie Brain]] (component type 0) when harvested naturally.
+Silverwood Leaves drop themselves only when sheared. When broken any other way or when they decay, they have a 1 in 30 chance of dropping a [[Quicksilver]].
 
 == Properties ==
 
@@ -36,14 +36,14 @@ Silverwood Leaves drop themselves when broken with shears. They have a 1 in 30 c
 
 == Mechanics ==
 
-Silverwood Leaves emit level 10 light and produce sparkle particles with a 1 in 8 chance each random tick, creating a magical shimmer effect.
+On each random tick, a Silverwood Leaves block lowers the [[flux]] of its aura chunk by 1 (if above 0).
 
-When updating, Silverwood Leaves check the local aura chunk and decrease badVibes if present.
+On each random tick the leaves also check for a Thaumcraft log (any type, e.g. [[Greatwood Log]] or [[Silverwood Log]]) within 4 blocks, connected through other Thaumcraft leaves. If none is found, the leaves decay. There is no "placed by player" flag, so placed leaves decay the same way.
 
-Leaves maintain connectivity to adjacent wood blocks within a 4-block radius. Leaves are removed if no connected wood is found. The connectivity check scans a 9×9×9 area centered on the leaf block.
+On the client, they show sparkle particles with a 1 in 8 chance per display tick.
 
 == Notes ==
 
-Silverwood Leaves are significantly brighter than [[Greatwood Leaves|Greatwood]] or [[Tainted Leaves|Tainted]] leaves due to their light emission level 10. The sparkle particles create a distinctive visual effect.
+Silverwood Leaves are brighter than [[Greatwood Leaves]] (no light) and [[Tainted Leaves]] (light level 7).
 
 [[Category:Blocks]] [[Category:World generation]]

@@ -5,7 +5,7 @@
 | made       = Infuser
 }}
 
-The '''Wand of Lightning''' is a wand that fires lightning bolts at targets up to 25 blocks away.
+The '''Wand of Lightning''' is a wand that strikes the entity the player is looking at, up to 25 blocks away, with an electric bolt.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -24,19 +24,17 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-When right-clicked on an entity within 25 blocks, the wand fires a lightning bolt, dealing 5 damage plus 1 per level of Potency. Each shot costs 1 durability, with 100 maximum durability.
+Right-clicking while pointing at an entity within 25 blocks fires a bolt at it and costs 1 durability; with no entity in sight nothing happens. Living entities touched by the bolt take 5 magic damage plus 1 per level of [[Potency]], which ignores armor, and get Slowness for 6 seconds on Normal difficulty or 12 seconds on Hard (none on Easy or Peaceful).
 
-The wand accepts three types of enchantments: [[Self Repair]], [[mcw:Unbreaking|Durability]], and [[Potency]]. Each point of damage costs 1.0 vis to repair.
+The wand cannot be repaired by crafting; vis repair (e.g. [[Self Repair]] or a [[Thaumic Restorer]]) costs 1.0 vis per point of damage.
 
-== Mechanics ==
+== Properties ==
 
-| Stat | Value |
-|-
-| Max durability | 100 |
-| Range | 25 blocks |
-| Base damage | 5 |
-| Damage per Potency level | +1 |
-| Vis per durability point | 1.0 |
+* Durability: 100
+* Stack size: 1
+* Rarity: rare
+* Enchantability: 5
+* Enchantments: [[Self Repair]], [[mcw:Unbreaking|Unbreaking]], [[Potency]]
 
 == See also ==
 

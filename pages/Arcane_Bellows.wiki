@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Arcane Bellows''' is a small machine that accelerates adjacent machines when powered. It faces a single direction and can boost [[Crucible|Crucibles]], the [[Arcane Furnace]], and certain conduit-related devices.
+The '''Arcane Bellows''' is a block that speeds up an adjacent [[Crucible]] or [[Arcane Furnace]] and adds suction to vis transport blocks.
 
 == Obtaining ==
 
@@ -30,27 +30,20 @@ The '''Arcane Bellows''' is a small machine that accelerates adjacent machines w
 * {{Item|Vis Pump|icon=Vis Pump.png|size=24px}} (crafting)
 <!-- generated:uses end -->
 
-The Arcane Bellows face one of four horizontal directions (north, south, east, west). Placement orients them in the direction the player faces. Use [[Arcane Tinkering Tool]] to rotate; each use cycles to next direction (4 total).
+When placed, the bellows faces the player; if a crucible, arcane furnace, [[Vis Conduit]], [[Vis Pump]] or [[Vis Storage Tank]] is beside it, it turns to face that block. The [[Arcane Tinkering Tool]] rotates it through the four horizontal directions.
 
-Bellows passively boost the one machine block directly in front of them. No redstone input required. Suction (vis pumping suction) = 10 when not powered, 0 when powered by redstone.
+=== Crucible and arcane furnace ===
+A crucible or arcane furnace counts every bellows on its four horizontal sides, whichever way the bellows faces. The count is updated when a neighbouring block changes. Redstone has no effect here.
 
-=== Supported machines ===
-Boosts: [[Crucible]] (all tiers), [[Arcane Furnace]], [[Vis Conduit]], [[Vis Pump]], [[Vis Storage Tank|Vis Tank]]. Does not boost itself or other adjacent machines; only the single block directly ahead.
+* Crucible: the smelting speed factor rises by 0.1 per bellows. The delay after melting an item is 10 + (item vis ÷ 5 ÷ speed) ticks.
+* Crucible on top of a burning arcane furnace: each bellows on the furnace adds 0.025 to the crucible's pure vis conversion (capped at 100%) and lowers its delay multiplier from 0.8 by 0.05.
+* Arcane furnace: the cook time (100 ticks while the furnace has vis, 180 without) is reduced by 20% per bellows, or by 10% per bellows for the first item after new fuel is lit. The chance of a bonus output per smelted item is (5 + 7 × bellows) in 90, using 0.5 vis.
 
-=== Boost mechanics ===
-Scale animation: 0.35–1.0 (cosmetic). When boosting target, counts as 1 attached bellows to that machine. Effects vary by machine:
-* Crucible: +0.1 speed per bellows (additive with furnace)
-* Furnace: cooking time reduced by bellows factor; fuel burn time reduced by bellows factor
-* Conduit/pump/tank: each bellows increases suction when not redstone-powered
-
-Bellows continue operating passively; they do not require active state or consume resources.
-
-== Mechanics ==
-
-Bellows apply suction which increases vis flow through adjacent pipes. Each bellows facing a machine increments its bellows counter by 1. Scale cycles 0.075 per tick (compression) down to 0.35, then 0.025 per tick (expansion) up to 1.0.
-
-== Notes ==
-
-Bellows detect supported machine types on each tick. Repositioning a bellows or placing/breaking an adjacent machine updates immediately. Only the single block directly ahead is affected.
+=== Vis transport ===
+The bellows connects only on its front face. While it is not powered by redstone:
+* its front face has a suction of 10, which an attached vis conduit takes up (as 9);
+* a [[Vis Pump]] it faces gets +10 suction;
+* a vis storage tank it faces gets +10 suction.
+A redstone signal to the bellows turns this off.
 
 [[Category:Machines]] 

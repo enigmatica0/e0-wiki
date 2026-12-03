@@ -7,30 +7,26 @@
 | stack = 64
 }}
 
-The '''Tainted Leaves''' are corrupted foliage blocks that form the canopy of Tainted trees. They emit an eerie light and spread taint to surrounding areas.
+The '''Tainted Leaves''' are leaves corrupted by [[taint]]. They give off light and keep spreading taint while the chunk's taint is high.
 
 == Obtaining ==
 
-=== Natural generation ===
+=== Taint spread ===
 
-Tainted Leaves generate as part of Tainted trees during world generation in heavily tainted areas.
+Spreading taint turns vanilla leaves and [[Greatwood Leaves]] into Tainted Leaves when a Thaumcraft log or planks block (such as a [[Tainted Log]]) is within 2 blocks. The block remembers what it was before.
 
 === Breaking ===
 
-Tainted Leaves drop themselves when broken with shears. They have a 1 in 100 chance of dropping tainted artifacts when broken.
-
-== Usage ==
-
-Tainted Leaves can be used as building material or fuel. They are flammable with a base flammability of 100 and fire spread speed of 3. The light emission of level 7 provides eerie illumination with a sickly hue.
+Broken without shears, Tainted Leaves drop a [[Tainted Fruit]] or a [[Tainted Branch]] (equal odds) with a 1 in 100 chance, and nothing otherwise. Shears drop the leaves block itself.
 
 == Mechanics ==
 
-Tainted Leaves emit level 7 light and have corrupting properties. When updating, they handle tainted plant growth in the surrounding area, spreading corruption and increasing badVibes in the local aura.
+On each random tick the leaves act on the chunk's [[aura]] (percentages of the aura maximum, 15,000 by default):
+* Taint below 25%: if vis is above 30% the leaves revert, always; above 20%, with a 1 in 5 chance; above 10%, with a 1 in 10 chance. Reverting restores the block they were made from, or air if there is no record.
+* Taint 25% or higher: they taint one block next to them, with a 1 in 6 chance below 37.5% taint, 1 in 3 below 50%, and every time above that. Nothing spreads if a [[Silverwood Log]] or a [[Totem of Dawn]] is within 3 blocks.
 
-Leaves maintain a list of adjacent wood blocks within 4 blocks. Leaves are removed if no connected wood is found. The connectivity check scans a 9×9×9 area for connected wood and other leaves.
+Like [[Greatwood Leaves]], they decay unless a Thaumcraft log or planks block is connected to them through Thaumcraft leaves within 4 blocks, also when placed by a player.
 
-== Notes ==
-
-Tainted Leaves represent areas of severe magical corruption. Their presence is an indicator of a Tainted biome or region affected by Taint exposure. Players should be cautious when harvesting from these trees, as the corruption may spread.
+The leaves give light level 7 and are flammable (flammability 100, fire spread speed 3).
 
 [[Category:Blocks]] [[Category:World generation]]

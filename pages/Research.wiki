@@ -18,10 +18,10 @@ Every research entry, research item and knowledge fragment belongs to one of fou
 Items without a fixed category (most ordinary items) are assigned one at random each time they are researched: Lost 94%, Forbidden 3%, Tainted 2%, Eldritch 1%. Fixed values are listed under [[List of research#Research items|research items]].
 
 == Process ==
-# '''Researching items.''' Any item that can be melted in a [[Crucible]] can be put in the Quaesitum's main slot. Its research value (the square root of its [[Item vis values|vis value]], or a fixed value for artifacts and other research items) decides how many knowledge fragments it yields per cycle. Some items, mainly artifacts, can also produce a theory for specific research directly.
+# '''Researching items.''' Any item can be put in the Quaesitum's main slot. Its research value (the square root of its [[Item vis values|vis value]], at least 1, or a fixed value for artifacts and other research items) decides how many knowledge fragments it yields per cycle. Some items, mainly artifacts, can also produce a theory for specific research directly.
 # '''Researching fragments.''' A knowledge fragment in the main slot has a chance each cycle to produce a theory for a random research entry of its category that is not yet known, not restricted, and whose prerequisites are known.
-# '''Researching theories.''' A theory has a difficulty (Trivial to Tortuous) and a progress of 0–5. Each successful cycle adds one progress; failures can remove progress or raise the difficulty. At progress 5 it becomes a discovery.
-# '''Using the discovery.''' Right-clicking a [[Discovery]] adds the research to the list of known research and unlocks its recipe; the chat shows "You can now make a ''name''!". The discovery is not used up and opens a page showing the recipe. Discoveries can be bound into a [[Thaumonomicon]].
+# '''Researching theories.''' A theory has a difficulty (Trivial to Tortuous) and a progress of 0–5. Each successful cycle adds one progress; a failure removes one progress, or at progress 0 has a 1 in 20 chance to raise the difficulty (a Tortuous theory is destroyed instead). At progress 5 it becomes a discovery.
+# '''Using the discovery.''' Right-clicking a [[Discovery]] adds the research to the list of known research and unlocks its recipe; the chat shows "You can now make a ''name''!" ("You now know how to build the ''name''!" for knowledge entries). The discovery is not used up and opens a page showing the recipe. Four discoveries (or eight knowledge fragments) around a [[mcw:Book|book]] craft a [[Thaumonomicon]].
 
 Every step uses one sheet of [[mcw:Paper|paper]] per result. Success chances, timings, boosters and item loss are described on the [[Quaesitum]] page.
 

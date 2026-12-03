@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumic Infuser''' is a machine that infuses items by combining a central item with up to six ingredients and consuming [[Vis]] supplied through [[Vis Conduit|vis conduits]]. It produces a single infused result.
+The '''Thaumic Infuser''' is a machine that combines up to six ingredients into a new item, using [[vis]] supplied through [[Vis Conduit|vis conduits]].
 
 == Obtaining ==
 
@@ -30,47 +30,36 @@ The '''Thaumic Infuser''' is a machine that infuses items by combining a central
 === Inventory ===
 
 The infuser has 8 slots:
-* Slot 0: Output slot (holds the infused result)
-* Slot 1: Void fragment slot (byproduct)
-* Slots 2–7: Ingredient slots (up to 6 ingredients)
+* 6 ingredient slots. Every item placed here is an ingredient; the order does not matter.
+* 1 output slot.
+* 1 byproduct slot for [[Depleted Crystal|Depleted Crystals]].
 
-Place ingredients in slots 2–7 and the base item in one of the remaining slots. When a valid recipe is detected, infusion begins.
+When the ingredients match an infusion recipe and the output slot has room for the result, the infuser starts drawing vis. When it has collected the recipe's vis cost, one of each ingredient is used up and the result goes to the output slot.
 
-=== Infusion Process ===
+=== Vis ===
 
-The infuser draws pure vis from [[Vis Conduit|vis conduits]], tanks or other vis sources on any of its six sides, at up to:
-* Base rate: 0.5 vis per tick
-* Boost bonus: +0.05 vis per tick per boost level (up to 10 levels maximum)
-* With [[Quicksilver Core]] upgrade: +0.5 vis per tick
+The infuser draws pure vis from conduits, tanks or other vis sources on any of its six sides, up to 0.5 + 0.05 × boost vis per tick (+0.5 with a [[Quicksilver Core]]). Progress is kept when the vis supply stops. If the ingredients change to a recipe with a different cost, progress resets with a fizz sound.
 
-Infusion completes when accumulated vis reaches the recipe's total cost. The recipe cost is applied before infusion begins. If the recipe changes while infusion is in progress, all progress resets.
+While working, the infuser adds 1 [[flux]] to its chunk every 62 ticks (3.1 seconds).
 
-=== Redstone ===
+=== Boost ===
 
-The infuser ignores redstone signals and operates continuously when a valid recipe is loaded.
+Every 10 ticks, if the chunk's [[aura]] has boost, the infuser moves 1 point of it into itself, up to 10. It loses 1 point every 20 ticks.
 
 === Upgrades ===
 
-The infuser accepts 1 upgrade:
-* [[Quicksilver Core]]: Increases vis pull rate by 0.5 per tick
-* [[Stabilized Singularity]]: Multiplies recipe cost by 0.8
+One upgrade slot, accepting a [[Quicksilver Core]] (+0.5 vis per tick) or a [[Stabilized Singularity]] (recipe costs × 0.8).
 
-=== Void Fragments ===
+=== Redstone ===
 
-When a basic [[Vis Crystal]] (metadata 0–4) is consumed as an ingredient, it has a 50% chance to produce a [[Cracked Wisp Shell]] in slot 1. The machine continues processing until slot 1 is full (stack limit 64).
+The infuser stops drawing vis while it is powered by redstone.
 
-== Mechanics ==
+=== Depleted Crystals ===
 
-=== Boost Levels ===
+Each basic crystal used as an ingredient ([[Vis Crystal]], [[Vaporous Crystal|Vaporous]], [[Aqueous Crystal|Aqueous]], [[Earthen Crystal|Earthen]] or [[Fiery Crystal]]) has a 50% chance to leave a [[Depleted Crystal]] in the byproduct slot. If that slot is full or holds something else, the Depleted Crystal pops out on top of the infuser.
 
-The infuser can take [[Aura#Boost|boost]] from the [[aura]] of its chunk: while the chunk has boost, the infuser moves 1 point of it into itself periodically, up to 10. Each point raises the draw rate by 0.05 vis per tick; the infuser's boost drops by 1 every 20 ticks when it is not being replenished. While working, the infuser adds 1 [[flux]] to its chunk every 62 ticks.
+=== Automation ===
 
-=== Sound ===
-
-The infuser plays the "thaumcraft.infuser" sound when absorbing vis, but sound plays only once per 62 ticks of operation to avoid spam.
-
-== Notes ==
-
-Changing ingredients in slots 2–7 while infusion is in progress causes the process to reset, losing all accumulated progress.
+Items inserted from the top or bottom go to the ingredient slots; from the sides, to the output and byproduct slots.
 
 [[Category:Machines]]

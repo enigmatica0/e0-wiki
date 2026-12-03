@@ -2,15 +2,15 @@
 | image      = Quicksilver.png
 | type       = Item
 | stack      = Yes
-| made       = Crucible
+| made       = Furnace
 }}
 
-The '''Quicksilver''' is a liquid metal component used in alchemical recipes. It is extracted from [[Cinnabar Ore]] in a [[Crucible]].
+'''Quicksilver''' is a crafting component obtained by smelting [[Cinnabar Ore]].
 
 == Obtaining ==
 
-=== Crucible ===
-Quicksilver is obtained by dissolving [[Cinnabar Ore]] in a [[Crucible]] for 17 vis.
+=== Smelting ===
+Smelting one [[Cinnabar Ore]] in a furnace gives one Quicksilver.
 
 == Usage ==
 
@@ -20,7 +20,7 @@ Quicksilver is obtained by dissolving [[Cinnabar Ore]] in a [[Crucible]] for 17 
 * {{Item|Void Ingot|icon=Void Ingot.png|size=24px}} (dark infusion, research Void Ingot)
 <!-- generated:uses end -->
 
-Quicksilver is consumed in the [[Crucible]] for 17 vis per unit. It serves as a component in various transmutation and infusion recipes.
+In a [[Crucible]], Quicksilver is worth 17 [[vis]].
 
 == See also ==
 

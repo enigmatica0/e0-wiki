@@ -2,15 +2,18 @@
 | image      = Tainted Crystal.png
 | type       = Item
 | stack      = Yes
-| made       = Vis Crystalizer
+| made       = Tainted Vis Ore, Vis Crystalizer
 }}
 
-The '''Tainted Crystal''' is a crafting material containing corrupted [[Vis]]. It is grown in a [[Vis Crystalizer]] and used in dark alchemical recipes.
+The '''Tainted Crystal''' is a crystal dropped by [[Tainted Vis Ore]] and grown in a [[Vis Crystalizer]] fitted with [[Concentrated Evil]].
 
 == Obtaining ==
 
+=== Mining ===
+[[Tainted Vis Ore]] drops Tainted Crystals. When vis ore generates, each ore is tainted with a weight of 1 against 1 for each other crystal type (each doubled in its own biomes); the tainted weight is 2 in mushroom island, mushroom island shore and swamp biomes (and the wasteland biome when Extra Biomes XL is installed).
+
 === Vis Crystalizer ===
-Tainted Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory slots in tainted or corrupted biomes. The crystalizer consumes ambient vis to produce crystals over time.
+A [[Vis Crystalizer]] only grows Tainted Crystals with a [[Concentrated Evil]] upgrade, which gives them a weight of 3 (4 in the biomes above) against 1 or 2 for each other crystal type.
 
 == Usage ==
 
@@ -29,7 +32,7 @@ Tainted Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory
 * {{Item|Wand of Bone|icon=Wand of Bone.png|size=24px}} (dark infusion, research Wand of Bone)
 <!-- generated:uses end -->
 
-Tainted Crystals are consumed in the [[Crucible]] for 9 vis each. They are used as components in recipes involving taint and corruption.
+Tainted Crystals melt in the [[Crucible]] for 9 vis each.
 
 == See also ==
 

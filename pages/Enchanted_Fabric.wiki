@@ -1,10 +1,10 @@
 {{Infobox
 | image      = Enchanted Fabric.png
 | type       = Item
-| stack      = Yes
+| stack      = 64
 }}
 
-The '''Enchanted Fabric''' is a magically-treated cloth material used in alchemical recipes. It is obtained through infusion or extraction processes.
+The '''Enchanted Fabric''' is a crafting component made in the [[Thaumic Infuser]] from string, wool and any [[Vis Crystal|vis crystal]] except the tainted one.
 
 == Obtaining ==
 
@@ -71,8 +71,6 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:String|String|icon=MC String.png|size=24px}}, {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} (any), using 25 [[vis]].
 <!-- generated:recipes end -->
 
-Enchanted Fabric is created by infusing cloth with magical essence or by extracting it from magical sources.
-
 == Usage ==
 
 <!-- generated:uses begin -->
@@ -80,11 +78,5 @@ Enchanted Fabric is created by infusing cloth with magical essence or by extract
 * {{Item|Inert Carpet|icon=Inert Carpet.png|size=24px}} (crafting, research Inert Carpet)
 * {{Item|Portable Hole|icon=Portable Hole.png|size=24px}} (infusion)
 <!-- generated:uses end -->
-
-Enchanted Fabric is consumed in the [[Crucible]] for a small amount of vis. It is used as a component in various crafting recipes.
-
-== See also ==
-
-* [[Crucible Recipes]]
 
 [[Category:Items]] [[Category:Alchemical components]]

@@ -5,7 +5,7 @@
 | stack      = No (1)
 }}
 
-The '''Arcane Focus: Fire''' is a specialized [[Arcane Focus]] that consumes low-value items to improve mining efficiency. It offers a unique trade-off: provide unwanted items to extend mining duration or reduce focus wear.
+The '''Arcane Focus: Fire''' is an [[Arcane Focus]] for the [[Arcane Bore]] that destroys low-value mined items and turns them into extra mining time.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -26,25 +26,17 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-Place this focus in the top inventory slot of the [[Arcane Bore]]. The bore will mine according to this focus's characteristics. Low-value items placed in the bore's top inventory slot with the focus will be consumed to boost efficiency.
+Placed in the focus slot of a powered [[Arcane Bore]], it sets the bore to:
 
-== Specifications ==
+* Range: 40 blocks along the bore's facing.
+* Spread: each attempt picks a column offset by −2 to +2 blocks on both cross axes, weighted toward the centre (a 5×5 cross-section).
+* Speed: one mining cycle every 5 ticks (0.25 seconds), the same as the plain [[Arcane Focus]].
 
-* Range: 40 blocks
-* Area: 3×3 (a 6-block-wide cross-section perpendicular to mining direction)
-* Delay: 4 ticks between mining attempts (5 blocks per second when powered)
-* Durability: 2000 points
-* Repair cost: 0.05 vis per damage point
+Each block mined costs the focus 1 durability; it has 2,000 durability (the plain Arcane Focus has 2,500) and is destroyed when it runs out. Repairing costs 0.05 vis per point of damage.
 
-The Fire focus has identical speed and range to the [[Arcane Focus|generic focus]], but adds a unique item consumption mechanic.
+=== Item consumption ===
 
-== Item Consumption (Conservation) ==
-
-The Fire focus can consume low-value items placed in the [[Arcane Bore]]'s top inventory slot alongside the focus itself. Items that smelt for 0 to 2 [[Vis]] in the [[Crucible]] (such as dirt, stone, gravel, and other common blocks) are consumed automatically as the bore mines.
-
-When an item is consumed, its smelting value is added directly to the bore's remaining mining duration. For example, an item worth 1 vis adds 1 tick to the duration counter.
-
-This allows the bore to extend mining operations indefinitely if a supply of low-value items is available, trading ore-like materials for extended mining time.
+When mined items reach the bore, any item whose listed [[Crucible]] value is above 0 and below 2 vis is destroyed instead of being ejected. Each destroyed item adds one mining cycle to the bore's remaining duration (an [[Arcane Singularity]] gives 250). Items are only consumed while the remaining duration plus the stack size does not exceed 250; otherwise they are ejected normally.
 
 == See also ==
 

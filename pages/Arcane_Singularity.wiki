@@ -27,8 +27,6 @@ The '''Arcane Singularity''' is a throwable item that creates a temporary destru
 Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Alumentum|icon=Alumentum.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 10 [[vis]].
 <!-- generated:recipes end -->
 
-Stackable up to 64. Has enchanted glow effect.
-
 == Usage ==
 
 <!-- generated:uses begin -->
@@ -38,26 +36,19 @@ Stackable up to 64. Has enchanted glow effect.
 * {{Item|Wand of Reversal|icon=Wand of Reversal.png|size=24px}} (infusion, research Wand of Reversal)
 <!-- generated:uses end -->
 
-Right-click to throw. The singularity travels through the air for 60 ticks (3 seconds), bouncing with a 0.25 bounce factor. It then explodes and enters a suction phase for 170 ticks (8.5 seconds), despawning after 230 ticks total (11.5 seconds).
+Right-clicking throws the singularity and uses up one item. It flies forward, falls under gravity and bounces off blocks (each bounce keeps 25% of the speed). After 60 ticks (3 seconds) it explodes, or earlier if it is hit. It then stays in place and pulls things in for about 170 ticks (8.5 seconds) before it disappears.
 
 === Explosion ===
 
-Explosion radius: 4 blocks, expanding to 8 blocks after block destruction calculations. Destroys blocks based on blast resistance with 90% drop chance. Deals explosion damage to entities scaled by distance.
+The explosion breaks blocks like a vanilla explosion of power 4; broken blocks drop with a 90% chance. Entities within 8 blocks take explosion damage that falls off with distance and are knocked back.
 
-=== Suction Phase ===
+=== Suction ===
 
-Pulls in blocks, items, and entities within 10 blocks radius. Single nearest non-air block is destroyed each tick (if not bedrock or obsidian-level). Collects items, smelt them for vis values, and pulls living entities toward the singularity, dealing 3 magic damage per tick to creatures in contact.
+Every tick during the suction phase:
+* The nearest non-air block within 10 blocks is broken (90% drop chance), unless it is bedrock, unbreakable, or has a blast resistance of 100 or more (such as obsidian).
+* All entities within about 10 blocks are pulled toward the singularity, more strongly the closer they are.
+* Dropped items that reach the singularity are destroyed and their [[Item vis values|crucible vis value]] is added to a counter. Other entities touching it take 3 damage; each living one also adds 1 to the counter.
 
-=== Aura Deposit ===
-
-Upon despawn, adds accumulated vis to the aura chunk as:
-* Badvibes: 25% of collected vis
-* Goodvibes: 33% of collected vis
-
-Triggered immediately by damage (entity.attackEntityFrom).
-
-== Notes ==
-
-The singularity is affected by gravity, bounces off surfaces, and cannot distinguish between player-placed and naturally generated blocks. It affects undead creatures normally.
+When the singularity disappears, the chunk's [[Aura|badVibes]] rise by a quarter of the counter and its goodVibes by a third.
 
 [[Category:Items]] [[Category:Void]]

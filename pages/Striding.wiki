@@ -2,20 +2,20 @@
 | type       = Enchantment
 }}
 
-'''Striding''' is an enchantment for boots that increases movement speed.
+'''Striding''' is an enchantment for boots that increases walking speed.
 
 == Effect ==
 
-Increases the wearer's movement speed. Higher levels provide greater increases.
+Multiplies the wearer's movement speed on the ground by 1 + 0.2 × level: +20% at level I, +40% at level II, +60% at level III.
 
 == Enchanting ==
 
-Boots only. Maximum level 3.
+Boots only, maximum level III. Enchantment ID 207 by default.
 
-Enchanting requirements:
-* Level 1: min 15, max 65
-* Level 2: min 30, max 80
-* Level 3: min 45, max 95
+Enchantability range:
+* Level I: 15–65
+* Level II: 30–80
+* Level III: 45–95
 
 == See also ==
 

@@ -2,10 +2,10 @@
 | image      = Bow of Bone.png
 | type       = Weapon
 | durability = 440
-| made       = Infuser
+| made       = Crafting table
 }}
 
-The '''Bow of Bone''' is a bow that fires bone arrows with damage that scales with charge time.
+The '''Bow of Bone''' is a bow that reaches full draw in half the time of a vanilla bow and can raise slain mobs as temporary skeleton allies.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -26,28 +26,18 @@ Requires the research [[List of research#Bow of Bone|Bow of Bone]].
 <!-- generated:recipes end -->
 
 == Usage ==
+The bow fires ordinary [[mcw:Arrow|arrows]] as bone arrows. Each shot costs 1 durability; the bow has 440 durability. It reaches full draw after 10 ticks (0.5 seconds) and fires on its own once it has been drawn for 19 ticks. A draw shorter than 2 ticks fires nothing.
 
-The bow charges over 18 ticks (0.9 seconds) maximum. Arrow damage scales with charge time according to a formula. The bow has 440 maximum durability and costs 0.6 vis per durability point to repair.
+A bone arrow that hits a living mob that is not undead marks it for 2 seconds. If the mob dies within that time, a [[Skeleton Ally]] rises where it died. The skeleton has 20 health, shoots hostile mobs within 16 blocks, burns in sunlight and crumbles after 300 ticks (15 seconds).
 
-The bow supports [[Enchantments|Power]], [[Enchantments|Punch]], [[Enchantments|Flame]], and [[Enchantments|Infinity]] enchantments.
+The bow reads the [[mcw:Power|Power]], [[mcw:Punch|Punch]], [[mcw:Flame|Flame]] and [[mcw:Infinity|Infinity]] enchantments like a vanilla bow. Its enchantability is 5. It can be repaired in a [[Thaumic Restorer]] at 0.6 vis per point of durability.
 
 == Mechanics ==
-
-Arrow damage scales with charge time:
-
-<syntaxhighlight lang="java">damage = ((charge / 10) ^ (2/3) + charge / 15) * 2.5</syntaxhighlight>
-
-| Charge time | Damage |
-|-
-| 0 ticks | 0 |
-| 9 ticks (0.45 sec) | ~2.5 |
-| 18 ticks (0.9 sec, fully charged) | ~5.7 |
-
-| Stat | Value |
-|-
-| Max durability | 440 |
-| Charge time | 18 ticks (0.9 seconds) |
-| Vis per durability point | 0.6 |
+With the draw time ''t'' in ticks:
+<syntaxhighlight lang="java">f = t / 10;
+f = min((f * f + 2 * f) / 3, 1);
+arrowSpeed = f * 2.5;   // vanilla bow: f * 3.0, with f = t / 20</syntaxhighlight>
+Arrow damage depends on the arrow's speed at impact, as for vanilla arrows. A fully drawn bone arrow leaves the bow at 2.5 instead of 3.0, so it hits slightly weaker than a fully drawn vanilla arrow.
 
 == See also ==
 

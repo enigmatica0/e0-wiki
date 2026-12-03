@@ -1,5 +1,3 @@
-The '''Knowledge Fragment''' is a reusable research item obtained as a byproduct from the [[Quaesitum]]. Each fragment represents one of the four research categories and can be used as a primary research item to generate [[Theory]] items.
-
 {{Infobox
 | image      = Fragment of Eldritch Knowledge.png
 | type       = Item
@@ -8,26 +6,26 @@ The '''Knowledge Fragment''' is a reusable research item obtained as a byproduct
 | rarity     = Uncommon
 }}
 
-A '''Knowledge Fragment''' represents incomplete knowledge in one of the four research categories: Lost (0), Forbidden (1), Tainted (2), or Eldritch (3). It is obtained as a byproduct when researching artifacts, theories, or other Knowledge Fragments in the [[Quaesitum]]. Each variant has a research value of 10 and can be reused indefinitely.
+A '''Knowledge Fragment''' is a [[research]] item produced by the [[Quaesitum]]. There are four kinds, one for each research category.
 
 == Obtaining ==
-
-Knowledge Fragments are generated as byproducts from the [[Quaesitum]] when researching [[Artifact|artifacts]], [[Theory|theories]], or other Knowledge Fragments. The category of the fragment generated matches the category of the main item. See [[Quaesitum#Researching an item|Quaesitum]] for detailed formulas.
+The [[Quaesitum]] produces fragments when it researches an ordinary item (anything that is not a fragment or a [[Theory]]): each successful roll that does not produce a theory gives a fragment of the main item's research category. A fragment in the main slot produces fragments only when no research of its category is left to give a theory for. See [[Quaesitum#Researching an item|Quaesitum]] for the formulas.
 
 == Usage ==
-
 <!-- generated:uses begin -->
 === Used in ===
 * {{Item|Thaumonomicon|icon=Thaumonomicon.png|size=24px}} (crafting)
 <!-- generated:uses end -->
 
 === Research ===
-A knowledge fragment in the [[Quaesitum]]'s main slot has a 25% chance per cycle (before boosters and secondary items) to produce a [[Theory]] for a random available research entry of its category. Each cycle, the fragment is consumed with an 80% chance (lower with Brains-in-a-Jar and rarer items). See [[Quaesitum#Researching a knowledge fragment]] for the formulas.
+A fragment in the Quaesitum's main slot has a 25% chance per cycle without boosters to produce a [[Theory]] for a random research of its category that is not restricted, not yet known, and whose prerequisites are met. Secondary items add half their research value if their category matches the fragment's, or a third otherwise (at least 1). After each cycle the fragment is used up with a chance of 80%, minus 1% per [[Brain-in-a-Jar]]; because fragments are uncommon, this is lowered by 5% to 75%. See [[Quaesitum#Researching a knowledge fragment]].
+
+As a secondary item, a fragment has a research value of 10.
+
+=== Crafting ===
+Eight fragments of any kind around a [[mcw:Book|book]] make a [[Thaumonomicon]].
 
 == Mechanics ==
-
-Each Knowledge Fragment is associated with one of the four research categories based on its metadata value:
-
 {| class="wikitable"
 ! Metadata !! Display Name !! Category
 |-
@@ -39,17 +37,6 @@ Each Knowledge Fragment is associated with one of the four research categories b
 |-
 | 3 || [[File:Fragment of Eldritch Knowledge.png|32px|link=|Fragment of Eldritch Knowledge]] Fragment of Eldritch Knowledge || Eldritch
 |}
-
-When a Knowledge Fragment is the primary research item in a [[Quaesitum]], the base success rate is 12.5%. Booster items in matching category add their research value ÷ 2; non-matching add value ÷ 3 (minimum 1). Loss chance is 80% (before booster modifications), reduced by rarity (Uncommon −5%, Rare −10%, Epic −15%).
-
-== Notes ==
-
-* Knowledge Fragments are reusable; placing one in a [[Quaesitum]] does not consume it.
-* Knowledge Fragments are stackable (up to 64 per stack).
-* Knowledge Fragments have a lower base success rate than [[Theory]] research, making them less efficient for generating Theories.
-* In multiplayer, each player can collect and use Knowledge Fragments independently.
-* Knowledge Fragments are useful for converting artifact research byproducts into usable Theories.
-* The Thaumonomicon crafting recipe is the primary use for Knowledge Fragment collection (requires 9 fragments).
 
 [[Category:Items]]
 [[Category:Research]]

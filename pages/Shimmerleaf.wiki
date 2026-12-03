@@ -1,34 +1,23 @@
-The '''Shimmerleaf''' is a glowing plant that generates naturally in areas with moderate [[Vis]] aura. It is decorative and can be harvested for the item form.
-
 {{Infobox
 | image      = Shimmerleaf.png
 | type       = Block / Item
 | id         = Block 212 (metadata 0), Item 2405 (metadata 0)
 | hardness   = 0.0
 | light      = 7
-| drops      = [[Shimmerleaf|Shimmerleaf (item)]]
+| drops      = [[Shimmerleaf]]
 }}
 
-== Spawning ==
+The '''Shimmerleaf''' is a glowing plant that generates around [[Silverwood Log|Silverwood]] trees. It is an ingredient of the elemental extracts.
 
-Shimmerleaf plants generate naturally in the world during chunk generation in areas with sufficient [[Vis]] aura. They appear as individual plants rather than in clusters.
+== Obtaining ==
 
-=== Harvesting ===
+=== Natural generation ===
 
-Shimmerleaf blocks can be:
-* Broken by hand, tools, or projectiles and drop the item form
-* Sheared with shears to produce the item without breaking the block
-* Bone-mealed (vanilla growth) but have no special growth behavior
+Shimmerleaf generates in the Overworld only next to a [[Silverwood Log|Silverwood]] tree generated with the world. When a chunk does not get a [[Monolith]], a random column is chosen; if it is in a Forest, Forest Hills, Taiga, Taiga Hills or Jungle Hills biome (or one of several Extrabiomes XL forest biomes) and the chunk's [[aura]] holds more than 58.5% of the aura maximum in [[vis]], a Silverwood tree is attempted there. If the tree generates, 18 attempts are made to place Shimmerleaf in an air block on grass or sand within 7 blocks horizontally and 3 blocks vertically.
 
-=== Light ===
+=== Breaking ===
 
-Shimmerleaf emits light level 7 (between torches at level 14 and normal ambient light). This makes them useful for decorative lighting in natural areas, though not as bright as other options.
-
-=== Appearance ===
-
-Shimmerleaf plants display white wisp particle effects around them, creating a shimmering visual effect. The particles are peaceful and don't indicate any danger or special mechanic.
-
-The block texture shows a stylized plant with a blue-white coloration matching [[Vis]] aura.
+Breaking a Shimmerleaf drops it as an item; [[mcw:Shears|shears]] give the same item. The item can be planted again by right-clicking the top of a block.
 
 == Usage ==
 <!-- generated:uses begin -->
@@ -40,12 +29,6 @@ The block texture shows a stylized plant with a blue-white coloration matching [
 * {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}} (infusion)
 * {{Item|Extract of Warmest Fire|icon=Extract of Warmest Fire.png|size=24px}} (infusion)
 <!-- generated:uses end -->
-
-== Notes ==
-
-Shimmerleaf is primarily decorative and cosmetic. It has no special crafting uses but generates freely in the world, making it abundant in high-aura areas.
-
-The shimmering particle effect is purely visual and has no mechanical effect.
 
 [[Category:Blocks]]
 [[Category:Plants]]

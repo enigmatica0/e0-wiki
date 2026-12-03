@@ -1,43 +1,27 @@
-The '''Tainted Pig''' is a corrupted pig monster that spawns naturally in the overworld. It is hostile and attacks players, villagers, and animals.
-
 {{Infobox
 | type       = Mob
 | health     = 20 (10 hearts)
 | armor      = 2
-| experience = 0
-| spawn      = Natural spawn
-| drops      = [[Tainted Artifact]]
+| experience = 5
+| spawn      = Conversion of pigs on [[Tainted Ground]]
+| drops      = [[Taint Spores]], [[Tainted Organ]], [[Writhing Taint Tendrils]]
 }}
+
+The '''Tainted Pig''' is a hostile mob created when a [[mcw:Pig|pig]] is corrupted by [[taint]].
 
 == Spawning ==
 Tainted Pigs do not spawn naturally. A [[mcw:Pig|pig]] that walks on [[Tainted Ground]] is replaced by one with a chance of (1 + ''taint'' ÷ 500)% per step, where ''taint'' is the taint in that chunk's [[aura]] (with the default aura maximum of 15,000). They do not despawn.
 
 == Behavior ==
+Tainted Pigs are hostile. They target [[mcw:Player|players]], [[mcw:Villager|villagers]] and animals within 16 blocks (players only when in line of sight) and fight back when attacked. They walk at AI speed 0.2 and chase at 0.4, and avoid water.
 
-Tainted Pigs are hostile and actively attack:
-* Players within 16 blocks
-* [[mcw:Villager|Villagers]] within 16 blocks
-* Other animals within 16 blocks
-
-They pursue targets with melee attacks at speed 0.4 blocks per tick. Tainted Pigs emit purple taint particles every 5 ticks.
-
-== Combat ==
-
-Tainted Pigs have 20 health (10 hearts) and 2 armor points. They deal 4 damage per melee attack.
-
-They grant 0 experience when defeated.
+They have 20 health (10 hearts) and 2 armor points, and deal 4 damage per hit. They give off wisp particles.
 
 == Drops ==
-
-Tainted Pigs have a fixed drop pattern:
-* 1 in 3 chance: 1 [[Tainted Artifact]] (type 0)
-* 1 in 3 chance (if first fails): 1 [[Tainted Artifact]] (type 1)
-* 1 in 50 chance: 1 [[Tainted Artifact]] (type 5)
-
-The 1 in 3 chances are mutually exclusive checks.
-
-== Notes ==
-
-Tainted Pigs are standalone hostile mobs and cannot be lured with carrots or befriended like vanilla [[mcw:Pig|Pigs]].
+One roll on death:
+* 1 in 3: [[Taint Spores]]
+* otherwise 1 in 3 (2 in 9 overall): [[Tainted Organ]]
+* otherwise 1 in 50 (about 0.9% overall): [[Writhing Taint Tendrils]]
+The mob also gives 5 experience.
 
 [[Category:Mobs]]

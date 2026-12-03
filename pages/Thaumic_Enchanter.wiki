@@ -2,10 +2,10 @@
 | image      = Thaumic Enchanter.png
 | type       = Machine
 | id         = 199:3
-| made       = Crafting table
+| made       = Infuser
 }}
 
-The '''Thaumic Enchanter''' is a machine that generates random enchantments for items and applies them using [[Vis]] supplied through [[Vis Conduit|vis conduits]].
+The '''Thaumic Enchanter''' is a machine that enchants items like an [[mcw:Enchantment Table|Enchantment Table]], but is paid in [[vis]] from [[Vis Conduit|vis conduits]] instead of experience levels.
 
 == Obtaining ==
 
@@ -33,26 +33,25 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 * {{Item|Occultic Enchanter|icon=Occultic Enchanter.png|size=24px}} (infusion, research Occultic Enchanter)
 <!-- generated:uses end -->
 
-=== Inventory ===
+The enchanter has one slot, holding one unenchanted, enchantable item. When an item is placed, it offers three enchantment levels, as an Enchantment Table does. Clicking one starts the enchantment; the enchanter then draws pure vis from conduits or other vis sources on its four horizontal sides and its bottom, up to 10 vis per tick. When it has collected the full cost, the item is enchanted and three new levels are offered. If the vis supply stops, progress waits.
 
-The enchanter has 1 slot that accepts any enchantable item.
+=== Levels ===
+The offered levels depend on nearby boosters, placed like bookshelves around an Enchantment Table (2 blocks away, on the same level or one up, with air in between). Each [[mcw:Bookshelf|Bookshelf]] counts 1 and each [[Brain-in-a-Jar]] counts 4, up to a total of 40 (boost). The three levels are rolled as follows (divisions rounded down):
 
-=== Enchantment Selection ===
+<syntaxhighlight lang="java">
+base  = 1 + boost / 2 + random(0..boost)
+roll  = random(0..4) + base
+slot1 = roll / 2 + 1
+slot2 = roll * 2 / 3 + 1
+slot3 = roll
+</syntaxhighlight>
 
-When an item is placed, the enchanter generates three random enchantment options with their associated vis costs. Click one of the three options to apply that enchantment. The costs are based on the item's enchantability and nearby [[Crucible|research boosters]].
+With 40 boost the third option can reach level 65; a vanilla Enchantment Table stops at 30.
 
-Enchantment cost formula: enchantmentLevel × 2 × (enchantmentLevel ÷ 2).
-
-=== Enchantment Application ===
-
-The enchanter draws up to 10 vis per tick from connected [[Vis Conduit|vis conduits]] and other vis sources to apply the selected enchantment. When accumulated vis equals the enchantment cost, the enchantment applies and three new options generate.
+=== Cost ===
+The vis cost of an option of level ''L'' is L × 2 × (L ÷ 2), with the division rounded down. For example, level 30 costs 900 vis and level 65 costs 4160 vis. Each enchantment also adds L ÷ 2 to the chunk's [[flux]].
 
 === Display ===
-
-An animated book rotates to face nearby players within 3 blocks. When no players are nearby, the book rotates slowly on its own.
-
-== Notes ==
-
-If the connected vis supply runs dry, progress pauses until more vis arrives.
+The book on top turns towards the nearest player within 3 blocks.
 
 [[Category:Machines]]

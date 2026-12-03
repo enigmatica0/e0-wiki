@@ -6,7 +6,7 @@
 | resistance = 17.0
 }}
 
-The '''Thaumium Reinforced Tank''' is a vis storage block that can hold 1000 vis. It is stackable vertically to increase total storage capacity.
+The '''Thaumium Reinforced Tank''' is an upgraded [[Vis Storage Tank]] that stores up to 1000 pure and tainted [[vis]] combined and never explodes from taint.
 
 == Obtaining ==
 
@@ -28,19 +28,9 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-The Thaumium Reinforced Tank stores up to 1000 units of vis (pure and/or tainted, combined). It acts as both a storage vessel and a transport block, connecting to vis-connecting blocks on all six sides.
-
-=== Stacking ===
-
-Multiple Thaumium Reinforced Tanks can be placed vertically, one directly above another. When stacked, they form a single connected unit that shares vis across the entire stack, distributing it proportionally based on capacity and the ratio of pure to tainted vis. The stack transfers vis to and from adjacent sources on all faces.
-
-When the stacked tanks are completely full, the suction becomes 0.
-
-=== Connection and Suction ===
-
-The tank connects on all six sides to adjacent vis-connecting blocks (including other tanks above and below). The tank has a base suction of 10 for both pure and tainted vis. Each adjacent [[Arcane Bellows]] actively boosting the tank increases suction by 10.
+It works like the [[Vis Storage Tank]] in every way except capacity and overfill: it connects on all six sides, has a suction of 10 (+10 per [[Arcane Bellows]] blowing into it from a horizontal side, 0 while its stack is full), pulls up to 1 vis per tick from each non-tank neighbour with lower suction, and stacks with other tanks of either kind, with the contents settling at the bottom of the stack. It is also a ComputerCraft peripheral of type <code>vis_tank</code>; see [[Vis Storage Tank#ComputerCraft|Vis Storage Tank]].
 
 === Overfill ===
-When [[Taint|tainted vis]] in the tank exceeds 90% of its capacity (900), it creaks with a 1 in 416 chance per check (every 10 ticks). Unlike the [[Vis Storage Tank]], it never explodes.
+Every 10 ticks, if the tainted vis in the tank is more than 90% of its capacity (900), it creaks with a 1 in 416 chance. Unlike the Vis Storage Tank, it never explodes.
 
 [[Category:Blocks]] [[Category:Machines]]

@@ -5,7 +5,7 @@
 | made       = Crafting table
 }}
 
-The '''Thaumic Generator''' is a machine that converts [[Vis]] into Buildcraft and IC2-compatible energy. It stores up to 5000 energy units and emits power to adjacent machines.
+The '''Thaumic Generator''' is a machine that converts [[Vis]] into BuildCraft MJ, IndustrialCraft 2 EU and RedPower 2 blutricity. It stores up to 5,000 energy units and powers adjacent machines.
 
 == Obtaining ==
 
@@ -31,23 +31,29 @@ Requires the research [[List of research#Thaumic Generator|Thaumic Generator]].
 
 == Usage ==
 
-The generator extracts [[Vis]] from adjacent [[Vis Conduit|conduits]] and other [[Vis]] sources, converting it to energy for Buildcraft and IC2 machines. Only pure vis is used; tainted vis is ignored.
+The generator draws pure [[Vis]] from adjacent [[Vis Conduit|conduits]] and other vis-connected blocks; tainted vis is not used.
 
 === Energy storage ===
-Stores up to 5000 energy (10000 with capacity upgrade). Conversion: 1 vis = 150 energy. Each tick, while not powered by redstone and not full, it draws 0.000667 × min(75 × moon, free capacity) pure vis (×0.8 with the efficiency upgrade) and adds 150 energy per vis drawn, so it gains up to 7.5 × moon energy per tick. Moon = (2 + |moon phase − 4|) × 0.2, which is 0.4 at new moon and 1.2 at full moon (+0.2 with the lunar upgrade). It does not draw if the amount would be below 0.00667 vis.
+Stores up to 5,000 energy (10,000 with [[Contained Emptiness]]). Each tick, while not powered by redstone and not full, it draws 0.000667 × min(75 × moon, free capacity) vis and adds 150 energy per vis drawn, so it gains up to 7.5 × moon energy (0.05 × moon vis) per tick. Moon = (2 + |moon phase − 4|) × 0.2: 1.2 at full moon, 0.4 at new moon. It does not draw when the amount would be 0.00667 vis or less (10 or less free capacity).
 
 === Power output ===
-Buildcraft: 2 energy per tick to any adjacent machine. IC2: 15 EU per tick via EnergyNet. RedPower 2 blutricity (if installed): up to 8 energy per tick. Output stops if powered by redstone.
+Every tick, in this order:
+* BuildCraft: up to 2 MJ to the first adjacent machine that accepts power; each MJ costs 3 stored energy.
+* IndustrialCraft 2: up to 15 EU into the energy net, 1 stored energy per EU; unused EU returns to storage.
+* RedPower 2 (if installed): up to 8 energy into the first adjacent blutricity conductor whose voltage is 100 or less.
 
 === Upgrades ===
-Lunar upgrade: moon value + 0.2. Efficiency upgrade: consumption * 0.8. Capacity upgrade: storage * 2 (10000 max).
+Two upgrade slots:
+* [[Quicksilver Core]]: moon value +0.2.
+* [[Stabilized Singularity]]: vis drawn ×0.8. The energy gained is reduced by the same factor, so energy per vis stays 150.
+* [[Contained Emptiness]]: storage 10,000.
 
 === Redstone ===
-Stops accepting and emitting when powered. Output does not drive redstone, but arc particles indicate active output.
+While the generator or the block above it is powered by redstone, it neither draws vis nor outputs energy.
 
 == Mechanics ==
 
-Highest priority output is Buildcraft first, then IC2, then RedPower 2 blutricity. Lightning arc particles scale with output (1 arc per 2 or 3 energy on fancy graphics). Aura flux increases by 1 when emitting power (every 70 ticks).
+Lightning arcs are drawn to the machines it powers. When it outputs power on the first tick of each 70-tick cycle, it adds 1 [[flux]] to its aura chunk, i.e. at most 1 flux per 3.5 seconds.
 
 == See also ==
 

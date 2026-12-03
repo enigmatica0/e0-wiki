@@ -1,16 +1,14 @@
 {{Infobox
 | image      = Zombie Brain.png
 | type       = Item
-| stack      = Yes
-| made       = Crucible
+| stack      = 64
 }}
 
-The '''Zombie Brain''' is an alchemical component extracted from rotting flesh. It is obtained by dissolving zombie flesh in a [[Crucible]].
+The '''Zombie Brain''' is an item dropped by [[Brainy Zombie|Brainy Zombies]], used in recipes and in research.
 
 == Obtaining ==
 
-=== Crucible ===
-Zombie Brains are obtained by dissolving zombie-related materials in a [[Crucible]] for 25 vis each.
+A [[Brainy Zombie]] drops a Zombie Brain with a 1 in 3 chance when killed.
 
 == Usage ==
 
@@ -21,10 +19,8 @@ Zombie Brains are obtained by dissolving zombie-related materials in a [[Crucibl
 * {{Item|Collected Wisdom|icon=Collected Wisdom.png|size=24px}} (infusion, research Collected Wisdom)
 <!-- generated:uses end -->
 
-Zombie Brains are consumed in the [[Crucible]] for 25 vis per unit. They are used as components in necromantic recipes.
+In the [[Quaesitum]], a Zombie Brain is a Forbidden research item with research value 20 (see [[List of research#Research items|research items]]).
 
-== See also ==
-
-* [[Crucible Recipes]]
+A Zombie Brain melted in a [[Crucible]] gives 25 vis.
 
 [[Category:Items]] [[Category:Alchemical components]]

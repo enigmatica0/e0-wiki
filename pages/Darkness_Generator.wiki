@@ -5,7 +5,7 @@
 | stack      = Yes (64)
 }}
 
-The '''Darkness Generator''' is a machine that converts crop seeds into void essence using moon phase and ambient darkness. It requires a [[Monolith]] structure to operate.
+The '''Darkness Generator''' is a machine that turns seeds into [[Seed of Darkness|Seeds of Darkness]]. It works only near a [[Monolith]] and runs fastest in darkness at new moon.
 
 == Obtaining ==
 
@@ -30,44 +30,24 @@ Requires the research [[List of research#Darkness Generator|Darkness Generator]]
 == Usage ==
 
 === Inventory ===
+* Input slot (filled from the top or bottom): [[mcw:Seeds|Seeds]], [[mcw:Melon Seeds|Melon Seeds]], [[mcw:Pumpkin Seeds|Pumpkin Seeds]] or [[mcw:Nether Wart|Nether Wart]].
+* Output slot (filled from the sides): Seeds of Darkness, up to 64.
 
-* Slot 0: Input. Accepts seeds: wheat seeds, melon seeds, pumpkin seeds, or nether wart seeds.
-* Slot 1: Output. Produces void essence (stack limit 64).
+=== Monolith ===
+On the first tick after it is placed or loaded, the generator searches the 11×11×11 cube around itself (5 blocks in each direction) for a [[Monolith]] block. If none is found it does nothing until it is loaded again (for example after a chunk reload or server restart).
 
-=== Monolith Requirement ===
+=== Processing ===
+While a valid seed is in the input slot, progress rises every tick by:
 
-The generator requires a valid [[Monolith]] within a ±5 block search radius in all axes. The monolith must be a vertical stack with the generator one block above the bottom of the stack.
+: 32 − ''moon'' − ''light''
 
-If no monolith is found on the first activation, the generator stores this state and does not process seeds.
+* ''moon'' = 4 × |phase − 4|, where phase is the moon phase (0 = full moon, 4 = new moon): 16 at full moon, 0 at new moon.
+* ''light'' = the light level at the generator (0–15, including sunlight and moonlight).
 
-=== Processing Rate ===
+At 90,000 progress one seed is consumed, one Seed of Darkness is added to the output slot, and progress resets. In darkness at new moon this takes 2,813 ticks (about 2 minutes 21 seconds); at the slowest rate (1 per tick) it takes 90,000 ticks (75 minutes).
 
-Progress accumulates at:
+Removing the seeds resets progress to 0. If the output slot is full, progress stops at 89,999. If the output slot holds some other item, the seed is consumed without output.
 
-Progress per tick: 32 − moon_penalty − light_penalty
-
-Where:
-* moon_penalty: |moonPhase − 4| × 4 (range 0–16)
-* light_penalty: Current ambient light level at the generator (range 0–15)
-
-Optimal conditions (full moon, complete darkness): +32 progress per tick.
-Worst conditions (new moon, bright daylight): +1 progress per tick.
-
-=== Conversion ===
-
-When progress reaches 90,000:
-* One void essence item is produced in slot 1 (if not full)
-* The seed in slot 0 is consumed
-* Progress resets to 0
-
-If slot 1 is full (64 items), processing pauses and progress is capped at 89,999.
-
-=== Lightning ===
-
-Each tick during processing, there is a 1-in-(50 + penalty) chance a lightning bolt spawns between the monolith and generator.
-
-== Notes ==
-
-Moon phase has a greater impact than light level on processing speed. Processing speed peaks at full moon with no ambient light.
+Each tick while processing there is a 1 in (50 + ''moon'' + ''light'') chance of a lightning effect between the monolith and the generator; it is only visual.
 
 [[Category:Blocks]] [[Category:Machines]]

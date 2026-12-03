@@ -2,9 +2,10 @@
 | image      = Stabilized Singularity.png
 | type       = Item
 | id         = 2401:1
+| stack      = 16
 }}
 
-The '''Stabilized Singularity''' is a [[Machine Upgrades|machine upgrade]] that reduces the [[Vis]] cost of recipes in compatible machines. It is obtained through advanced research.
+The '''Stabilized Singularity''' is a [[Machine Upgrades|machine upgrade]] that makes machines use less vis. Its tooltip reads "Improves efficiency".
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -31,17 +32,29 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 * {{Item|Thaumic Generator|icon=Thaumic Generator.png|size=24px}} (crafting, research Thaumic Generator)
 <!-- generated:uses end -->
 
-The Stabilized Singularity is installed in machines that support efficiency upgrades:
-* [[Thaumic Infuser]]: Reduces recipe vis cost by 20% (cost × 0.8)
-* [[Dark Infuser]]: Reduces recipe vis cost by 20%
-* [[Thaumic Duplicator]]: Reduces recipe vis cost by 20%
+{| class="wikitable"
+! Machine !! Effect
+|-
+| [[Thaumic Infuser]] || Recipe vis cost × 0.8
+|-
+| [[Dark Infuser]] || Recipe vis cost × 0.8
+|-
+| [[Thaumic Duplicator]] || Copy cost is 4 × the item's vis value instead of 5 ×
+|-
+| [[Thaumic Restorer]] || Vis per repaired point × 0.8
+|-
+| [[Thaumic Crystalizer]] || Vis per crystal 25 instead of 30 (depleted crystal input)
+|-
+| [[Vis Condenser]] || Condenses a point of vis at 20 progress instead of 25
+|-
+| [[Thaumic Generator]] || Vis per unit of energy × 0.8
+|-
+| [[Occultic Enchanter]] || Enchanting cost × 0.85 (minimum 25 still applies)
+|-
+| [[Traveling Trunk]] || Picks up dropped items: pulls items within 3 blocks towards itself while it has a free slot
+|}
 
 == Installation ==
-
-Right-click on a compatible machine with the Stabilized Singularity in hand to install it. The machine must have an empty upgrade slot and must support efficiency upgrades.
-
-== Notes ==
-
-Efficiency upgrades reduce the total vis consumed by recipes, The cost reduction applies directly to the recipe cost before vis accumulation begins.
+Right-clicking a machine with the upgrade puts it into a free upgrade slot, if the machine accepts that upgrade and does not already have one of the same kind. A [[Wand of Reversal]] removes the last installed upgrade and drops it. For the [[Traveling Trunk]], right-click the trunk.
 
 [[Category:Items]]

@@ -1,11 +1,11 @@
 {{Infobox
 | image      = Charm of Souls.png
 | type       = Charm
-| durability = 51
-| made       = Infuser
+| stack      = 1
+| made       = Dark Infuser
 }}
 
-The '''Charm of Souls''' is a charm that absorbs experience orbs when carried.
+The '''Charm of Souls''' is a charm that absorbs experience orbs and turns them into [[Soul Fragment|Soul Fragments]].
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -26,13 +26,12 @@ Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Ex
 
 == Usage ==
 
-When carried in the inventory, the Charm of Souls automatically absorbs experience orbs within 2 blocks of the player. The charm stores the absorbed experience as charge. When enough experience has been collected to reach a threshold, the charm creates a [[Soul Fragment]] and resets its charge, allowing it to collect more experience. This process can repeat indefinitely.
+While the Charm of Souls is anywhere in a player's inventory, it absorbs experience orbs within 2 blocks of the player (a 4×4×4 box around the player). Absorbed orbs are destroyed and their experience goes to the charm instead of the player. Every 50 experience points absorbed produce one [[Soul Fragment]], which is added to the player's inventory. The charm keeps count in its damage value: a new charm starts at 50 and counts down.
 
-== Properties ==
+== Notes ==
 
-* Charge capacity: 51
-* Stack size: 1
-* Cannot be repaired through normal means
+* At most one orb is absorbed per tick.
+* If the inventory is full, the Soul Fragment is lost.
 
 == See also ==
 

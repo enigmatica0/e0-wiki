@@ -2,10 +2,10 @@
 | image      = Occultic Enchanter.png
 | type       = Machine
 | id         = 199:7
-| made       = Crafting table
+| made       = Infuser
 }}
 
-The '''Occultic Enchanter''' is an advanced enchanting machine that generates and applies random enchantments including dark and forbidden variants.
+The '''Occultic Enchanter''' is an enchanting machine that lets the player pick the enchantments to apply, paid for with [[Vis]].
 
 == Obtaining ==
 
@@ -30,29 +30,29 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 === Inventory ===
 
-The enchanter has 1 slot that accepts any enchantable item.
+The enchanter has one slot that holds one enchantable item.
 
-=== Enchantment Options ===
+=== Choosing enchantments ===
 
-The Occultic Enchanter displays four enchantment options (or three without an upgrade), including access to dark and forbidden enchantments not available from the [[Thaumic Enchanter]]. Each option has a vis cost based on the item's enchantability and research boosters.
+The GUI lists every enchantment (and level) that can go on the item and whose minimum enchantability is at most ''boost'' + the item's enchantability. The player picks up to 3 of them (4 with [[Collected Wisdom]]). An enchantment cannot be picked twice or together with one it conflicts with, and the sum of the minimum enchantability of all picked enchantments may not exceed the capacity:
 
-Enchantment cost formula: enchantmentLevel × 2 × (enchantmentLevel ÷ 2).
+capacity = (''boost'' + item enchantability) × 2 (× 2.5 with [[Contained Emptiness]])
 
-=== Enchantment Application ===
+''boost'' = (bookshelves + 4 × [[Brain-in-a-Jar|brains in jars]]) × 0.666, counted in the same positions as bookshelves around a vanilla enchantment table (two blocks away, with air in between).
 
-The enchanter draws 10 vis per tick to apply the selected enchantment. When accumulated vis reaches the enchantment cost, the enchantment applies and new options generate.
+=== Cost ===
+
+With ''L'' the summed minimum enchantability of the picked enchantments, the cost is ''L'' × √''L'' × 3 vis, at least 25 (× 0.85 with a [[Stabilized Singularity]], before the minimum is applied). After starting, the enchanter draws up to 10 pure vis per tick from adjacent conduits (all sides except the top). When the cost is reached, all picked enchantments are applied and each adds its minimum enchantability ÷ 3 [[flux]] to the aura chunk. Changing the item resets the selection and progress.
 
 === Upgrades ===
 
-The Occultic Enchanter accepts 1 upgrade:
-* [[Collected Wisdom]] (upgrade 6): Unlocks a fourth enchantment option
+One upgrade slot, accepting:
+* [[Collected Wisdom]]: a fourth enchantment.
+* [[Contained Emptiness]]: capacity × 2.5 instead of × 2.
+* [[Stabilized Singularity]]: cost × 0.85.
 
 === Display ===
 
-An animated brain rotates to face nearby players within 5 blocks. When no players are nearby, the brain rotates slowly.
-
-== Notes ==
-
-Dark and forbidden enchantments are only available from the Occultic Enchanter. Standard enchantments are also available.
+The brain turns to face the nearest player within 5 blocks, and turns slowly when no player is near.
 
 [[Category:Machines]]

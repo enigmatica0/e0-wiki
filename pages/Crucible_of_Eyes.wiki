@@ -2,11 +2,11 @@
 | image      = Crucible of Eyes.png
 | type       = Block
 | id         = 197:1
-| made       = Crafting table
+| made       = Infuser
 | vis        = 600 (capacity)
 }}
 
-The '''Crucible (Tier 2)''' is an improved crucible that dissolves [[:Category:Items|Items]] into [[Vis]] more efficiently than the Tier 1 version. It stores up to 600 vis.
+The '''Crucible of Eyes''' is an improved [[Crucible]] that dissolves items into [[vis]] faster and with less tainted vis than the basic crucible. It holds 600 vis and gives a redstone signal when nearly full.
 
 == Obtaining ==
 
@@ -34,30 +34,27 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 * {{Item|Thaumium Crucible|icon=Thaumium Crucible.png|size=24px}} (infusion, research Thaumium Crucible)
 <!-- generated:uses end -->
 
-Items dropped into the crucible are processed into vis every 5 ticks. Each item yields both pure and tainted vis; conversion efficiency (0.6 or 60%) determines the split.
+Items thrown into the crucible are dissolved one at a time. When idle, the crucible checks its contents every 5 ticks and picks one item at random. Items with no vis value are thrown back out with a pop sound.
 
-=== Processing ===
-Processing delay: 10 + round(item_value / 5.0 / speed) ticks, where speed = 0.5 by default.
+Each dissolved item gives its vis value split into pure and tainted vis: 60% pure, 40% tainted (basic crucible: 50%). It also adds a tenth of the item's value to the chunk's [[flux]].
 
-When placed directly above a burning [[Arcane Furnace]], efficiency increases by 0.1 plus 0.025 per attached bellows (maximum 1.0 total). Above a furnace, processing delay is multiplied by (0.8 - bellows * 0.05).
+=== Speed ===
+After dissolving an item the crucible waits 10 + round(value ÷ 5 ÷ speed) ticks before the next one. Speed is 0.5 (basic crucible: 0.25), plus 0.1 for each [[Arcane Bellows]] placed against one of its four sides.
 
-Each bellows attached to the sides increases speed by 0.1 per bellows.
+=== Arcane Furnace ===
+On top of a burning [[Arcane Furnace]], the pure share rises by 0.1 + 0.025 per bellows on the furnace (another 0.1 if the furnace is boosted), up to 100%, and the wait is multiplied by 0.8 − 0.05 per bellows on the furnace.
 
 === Overflow ===
-When total vis exceeds capacity, pure vis is ejected first at 1 per tick. Tainted vis that overflows is released to the aura as flux.
+While the crucible holds more than 600 vis, it loses up to 1 pure vis per tick. While the excess is at least 2, it also releases 1 tainted vis per tick into the chunk's [[taint]]. Unlike the [[Thaumium Crucible]], it accepts items even when they would overfill it.
 
 === Redstone ===
-Emits redstone signal (15) to adjacent blocks and redstone dust when at or above 540 vis (90% capacity).
-
-== Mechanics ==
-
-Items are selected randomly from those inside. Invalid items bounce and emit a pop sound. Furnace boost applies only when furnace is actively burning.
+The crucible gives a redstone signal while it holds at least 540 vis (90% of capacity). It does not power an Arcane Furnace directly below it.
 
 == See also ==
 
-* [[Crucible|Crucible (Tier 1)]]
-* [[Thaumium Crucible|Crucible (Tier 3)]]
-* [[Crucible of Souls|Crucible (Tier 4)]]
+* [[Crucible]]
+* [[Thaumium Crucible]]
+* [[Crucible of Souls]]
 * [[Crucible Recipes]]
 
 [[Category:Blocks]] [[Category:Machines]]

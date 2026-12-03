@@ -26,18 +26,18 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-When carried in the inventory, the Charm of Vigor performs two effects every 1 second:
-* If the player is hungry, it restores 1 food point.
-* If the player's air meter is below 150 ticks (while underwater), it restores the air meter to 300 ticks (full).
+When carried anywhere in the inventory, the Charm of Vigor checks once per second (real time, one timer per player):
+* If the player's food level is below 20, it restores 1 food point (half a shank, no saturation).
+* If the player's air is below 150 (half the bubble bar), it refills air to 300 (full).
 
-Each action costs 1 durability. The charm is destroyed when durability reaches 100.
+Each of these costs 1 durability. The charm breaks after 100 uses.
 
 == Properties ==
 
 * Durability: 100
 * Stack size: 1
 * Vis repair cost: 0.5 per point of damage
-* Enchantment: Can be enchanted with [[Enchantments|Self Repair]]
+* Enchantments: [[Self Repair]] only (enchantability 5)
 
 == See also ==
 

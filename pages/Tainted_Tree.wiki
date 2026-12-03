@@ -1,55 +1,38 @@
-The '''Tainted Tree''' is a large immobile monster made of corrupted wood that spawns only in highly [[Taint|tainted]] areas. It reflects arrows and spawns [[Grub|Grubs]] when attacked. Tainted Trees do not move.
-
 {{Infobox
 | type       = Mob
 | health     = 75 (37.5 hearts)
 | armor      = 1
 | experience = 15
-| spawn      = High taint areas only
-| drops      = [[Tainted Artifact]]
+| spawn      = Chunks with taint of at least 40% of the aura maximum
+| drops      = [[Tainted Branch]]
 }}
+
+The '''Tainted Tree''' is a stationary hostile mob that spawns in heavily [[Taint|tainted]] areas. It reflects arrows and spawns [[Grub|Grubs]] when angered.
 
 == Spawning ==
 
-Tainted Trees spawn only in areas where local [[Taint]] aura exceeds 40% of aura maximum. They require a 3×3×5 column of mostly air blocks to spawn (tall grass is ignored). At most one Tainted Tree can exist per 128×24×128 area; they check within 128 blocks horizontally and 12 blocks vertically.
+Tainted Trees spawn like other hostile mobs (spawn weight 3, groups of 1) in the standard Overworld biomes, but only where:
+* the chunk's [[aura]] has taint of at least 40% of the aura maximum (6,000 by default);
+* the usual hostile-mob light rule is met;
+* the 3×3 area 5 blocks tall at the spawn spot holds only air or tall grass;
+* no other Tainted Tree is within 64 blocks horizontally and 12 blocks vertically.
 
-Tainted Trees cannot despawn.
+They do not despawn.
 
 == Behavior ==
 
-Tainted Trees are entirely stationary; they do not move or strafe. They maintain yaw rotation of 0 degrees.
+Tainted Trees never move or turn. With a 1 in 100 chance each tick a tree runs the [[Taint|taint spread]] routine at its own position.
 
-Each update at 1 in 100 chance, they convert tainted plants on their tile.
+=== Arrows ===
 
-=== Arrow Reflection ===
+Every tick, each arrow within about 6 blocks of the tree has its velocity and rotation reversed. If the arrow was shot by a living entity, the tree targets that shooter with an anger of 500.
 
-Tainted Trees reflect all arrows within a 6-block radius. When an arrow enters this zone:
-* Velocity is reversed in all axes
-* Rotation angles are reversed
-* Sound and particle effect play
+=== Anger ===
 
-If the shooter is a living entity, the tree becomes angry with angerLevel = 500.
-
-=== Anger State ===
-
-When angry (angerLevel > 0), texture changes to "treeangry.png". Anger decays at 1 per tick. Initial hit sets angerLevel = 1000.
-
-If angry and an enemy is in range, the tree attacks once per 25 ticks with a 1 in 3 chance to spawn a [[Grub]]. Attack range is 10 blocks. Grub spawns cause shuddering for 6 + rand(5) ticks.
-
-== Combat ==
-
-Tainted Trees have 75 health (37.5 hearts) and 1 armor point. Attack distance is 10 blocks; they attack once per 25 ticks.
+Taking damage sets the tree's anger to 1,000 and makes it target the damage source; each hit also has a 1 in 3 chance to spawn a [[Grub]]. While it has a target and anger above 0, the tree looks angry, anger drops by 1 per tick, and every 25 ticks (1.25 seconds), if the target is within 10 blocks and level with it, there is a 1 in 3 chance to spawn a Grub. Grubs appear 4 blocks above the tree, within 2 blocks horizontally. The tree has no attack of its own.
 
 == Drops ==
 
-When a Tainted Tree is attacked and angry, it has a 1 in 3 chance to spawn a [[Grub]].
-
-When defeated, the tree drops 2 + looting items, each with 50% chance to drop 1 [[Tainted Artifact]] (type 3).
-
-Each Tainted Tree grants 15 experience points when defeated.
-
-== Notes ==
-
-Tainted Trees persist indefinitely and cannot despawn. Each has a unique model variant determined by a 0-9 random seed at spawn.
+On death the tree makes 2 + (Looting level) rolls, each with a 50% chance to drop one [[Tainted Branch]]. It gives 15 experience.
 
 [[Category:Mobs]]

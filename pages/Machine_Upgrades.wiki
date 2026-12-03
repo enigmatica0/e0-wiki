@@ -2,51 +2,91 @@
 | image      = Quicksilver Core.png
 | type       = Item
 | id         = 2401
-| made       = Various machines
+| stack      = 16
 }}
 
-'''Machine Upgrades''' are items that enhance the performance of Thaumcraft machines. Each upgrade is installed into a compatible machine by right-clicking with the upgrade item in hand.
+'''Machine Upgrades''' are items that change how some Thaumcraft machines and the [[Traveling Trunk]] work. All seven share one item ID (metadata 0–6). An upgrade is installed by right-clicking the machine (or the trunk) with it; this uses up the item. A machine takes only upgrades it accepts, at most one of each type, and only as many as it has slots.
 
-== Upgrade Types ==
+== Upgrade types ==
 
 {| class="wikitable"
-! Upgrade !! ID !! Effect !! Machines
+! Upgrade !! Meta !! Tooltip
 |-
-| [[File:Quicksilver Core.png|32px|link=Quicksilver Core|Quicksilver Core]] [[Quicksilver Core]] || 0 || Speed +50% || [[Thaumic Infuser]], [[Dark Infuser]]
+| [[File:Quicksilver Core.png|32px|link=Quicksilver Core|Quicksilver Core]] [[Quicksilver Core]] || 0 || Improves speed
 |-
-| [[File:Stabilized Singularity.png|32px|link=Stabilized Singularity|Stabilized Singularity]] [[Stabilized Singularity]] || 1 || Vis cost −20% || [[Thaumic Infuser]], [[Dark Infuser]]
+| [[File:Stabilized Singularity.png|32px|link=Stabilized Singularity|Stabilized Singularity]] [[Stabilized Singularity]] || 1 || Improves efficiency
 |-
-| [[File:Harnessed Rage.png|32px|link=Harnessed Rage|Harnessed Rage]] [[Harnessed Rage]] || 2 || Unknown || None in TC 2.1.6d
+| [[File:Harnessed Rage.png|32px|link=Harnessed Rage|Harnessed Rage]] [[Harnessed Rage]] || 2 || Increases aggression and damage
 |-
-| [[File:Concentrated Evil.png|32px|link=Concentrated Evil|Concentrated Evil]] [[Concentrated Evil]] || 3 || Unknown || None in TC 2.1.6d
+| [[File:Concentrated Evil.png|32px|link=Concentrated Evil|Concentrated Evil]] [[Concentrated Evil]] || 3 || Unlocks functions that involve taint
 |-
-| [[File:Infinite Sadness.png|32px|link=Infinite Sadness|Infinite Sadness]] [[Infinite Sadness]] || 4 || Unknown || None in TC 2.1.6d
+| [[File:Infinite Sadness.png|32px|link=Infinite Sadness|Infinite Sadness]] [[Infinite Sadness]] || 4 || Upgrades ?
 |-
-| [[File:Contained Emptiness.png|32px|link=Contained Emptiness|Contained Emptiness]] [[Contained Emptiness]] || 5 || Unknown || None in TC 2.1.6d
+| [[File:Contained Emptiness.png|32px|link=Contained Emptiness|Contained Emptiness]] [[Contained Emptiness]] || 5 || Increases capacity
 |-
-| [[File:Collected Wisdom.png|32px|link=Collected Wisdom|Collected Wisdom]] [[Collected Wisdom]] || 6 || Unknown || None in TC 2.1.6d
+| [[File:Collected Wisdom.png|32px|link=Collected Wisdom|Collected Wisdom]] [[Collected Wisdom]] || 6 || Increases mystical capacity or knowledge
 |}
 
-== Installation ==
+Infinite Sadness has no recipe, is not in the creative inventory and no machine accepts it.
 
-To install an upgrade, right-click on a compatible machine with the upgrade item in hand. The machine must accept the upgrade type and have an empty upgrade slot. A sound plays when the upgrade installs successfully. The machine's upgrade limit determines the maximum number of upgrades it can hold. Most machines accept 1 upgrade slot.
+== Effects by machine ==
 
-== Upgrade Effects ==
+{| class="wikitable"
+! Machine !! Slots !! Upgrade !! Effect
+|-
+| rowspan=2 | [[Thaumic Infuser]] || rowspan=2 | 1 || Quicksilver Core || Draws 0.5 more vis per tick (base 0.5)
+|-
+| Stabilized Singularity || Recipe vis cost × 0.8
+|-
+| rowspan=3 | [[Dark Infuser]] || rowspan=3 | 1 || Quicksilver Core || Draws 0.25 more vis and taint per tick (base 0.25 each)
+|-
+| Stabilized Singularity || Recipe cost × 0.8
+|-
+| Concentrated Evil || The cost is split half vis, half taint instead of two thirds vis, one third taint
+|-
+| rowspan=2 | [[Thaumic Restorer]] || rowspan=2 | 1 || Quicksilver Core || Draws 0.5 more vis per tick (base 0.5)
+|-
+| Stabilized Singularity || Vis per repaired point × 0.8
+|-
+| rowspan=2 | [[Thaumic Duplicator]] || rowspan=2 | 1 || Quicksilver Core || Draws 0.5 more vis per tick (base 0.5)
+|-
+| Stabilized Singularity || Duplication cost × 4/5
+|-
+| rowspan=3 | [[Thaumic Crystalizer]] || rowspan=3 | 1 || Quicksilver Core || Draws 0.025 more vis per tick (base 0.025)
+|-
+| Stabilized Singularity || A crystal from a [[Depleted Crystal]] takes 25 vis instead of 30 (from any other crystal, two thirds of that)
+|-
+| Concentrated Evil || Can produce [[Tainted Crystal|tainted crystals]] (weight 3, or 4 in taint biomes)
+|-
+| rowspan=3 | [[Vis Condenser]] || rowspan=3 | 2 || Quicksilver Core || Top spin speed 1.25 instead of 1, and spins up 20 times faster
+|-
+| Stabilized Singularity || Needs 20 progress per unit instead of 25
+|-
+| Concentrated Evil || Can condense taint when given a tainted crystal
+|-
+| rowspan=3 | [[Thaumic Generator]] || rowspan=3 | 2 || Quicksilver Core || Moon-phase output factor +0.2
+|-
+| Stabilized Singularity || Vis per unit of energy × 0.8
+|-
+| Contained Emptiness || Energy storage 10,000 instead of 5,000
+|-
+| rowspan=3 | [[Occultic Enchanter]] || rowspan=3 | 1 || Stabilized Singularity || Enchanting cost × 0.85
+|-
+| Contained Emptiness || Maximum enchantment level factor 2.5 instead of 2
+|-
+| Collected Wisdom || Four enchantments per item instead of three
+|-
+| rowspan=4 | [[Traveling Trunk]] || rowspan=4 | 2 || Quicksilver Core || Moves faster
+|-
+| Stabilized Singularity || Pulls in nearby dropped items
+|-
+| Harnessed Rage || Attacks hostile mobs within 16 blocks and deals 1 more damage
+|-
+| Contained Emptiness || 36 inventory slots instead of 27
+|}
 
-=== Speed Upgrade (Quicksilver Core, ID 0) ===
+== Removal ==
 
-Increases the vis pull rate of the machine:
-* [[Thaumic Infuser]]: Base rate increases from 0.5 per tick to 1.0 per tick
-* [[Dark Infuser]]: Base rate increases from 0.25 per tick to 0.5 per tick (for both vis and taint components)
-
-=== Cost Reduction Upgrade (Stabilized Singularity, ID 1) ===
-
-Multiplies the total vis cost of a recipe by 0.8:
-* Original cost: 100 vis → Reduced cost: 80 vis
-* The reduction applies to the entire recipe cost before infusion begins
-
-== Notes ==
-
-Upgrades are stored in NBT data and persist through world saves. Installed upgrades cannot be removed without destroying the machine.
+A [[Wand of Reversal]] used on a machine or trunk removes one installed upgrade and costs 1 durability. The upgrade drops toward the player, but is destroyed with a 1 in 6 chance. On a machine block, the [[Potency]] enchantment lowers this to 1 in (6 + 2 × level).
 
 [[Category:Items]]

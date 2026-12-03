@@ -1,10 +1,11 @@
 {{Infobox
 | image      = Mask of Cruelty.png
 | type       = Armor
-| made       = Infuser
+| durability = 275
+| made       = Crafting
 }}
 
-The '''Mask of Cruelty''' is a mask that inflicts random harmful effects on targeted entities when worn.
+The '''Mask of Cruelty''' is a helmet that hexes the creature its wearer looks at.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -29,20 +30,19 @@ Requires the research [[List of research#Mask of Cruelty|Mask of Cruelty]].
 
 == Usage ==
 
-When worn, the Mask of Cruelty inflicts a random harmful effect on entities the wearer looks at within 24 blocks. Each targeted entity receives one effect:
-* [[mcw:Slowness|Slowness]] VI (100 ticks)
-* [[mcw:Poison|Poison]] I (100 ticks)
-* [[mcw:Weakness|Weakness]] VI (100 ticks)
-* 1 point direct damage
+Once per second while the mask is worn in the helmet slot, if the wearer is looking directly at a living entity within 24 blocks, the entity gets one of these at random (1 in 4 each):
+* [[mcw:Slowness|Slowness]] VII for 100 ticks (5 seconds)
+* [[mcw:Poison|Poison]] I for 100 ticks (5 seconds)
+* [[mcw:Weakness|Weakness]] VII for 100 ticks (5 seconds)
+* 1 damage, dealt by the wearer
 
-Each effect inflicted costs 1 durability. The mask is destroyed when durability is exhausted.
+Each hex costs the mask 1 durability. It breaks when its durability runs out.
 
 == Properties ==
 
-* Armor piece: Helmet
-* Rarity: Rare
-* Vis repair cost: 0.75 per point of damage
-* Enchantment: Can be enchanted with [[Enchantments|Self Repair]]
+* Armor slot: helmet, 1 armor point
+* Durability: 275
+* The [[Thaumic Restorer]] repairs it for 0.75 vis per point of durability.
 
 == See also ==
 

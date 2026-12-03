@@ -2,10 +2,10 @@
 | image      = Pickaxe of the Core.png
 | type       = Tool
 | durability = 400
-| made       = Infuser
+| made       = Crafting table
 }}
 
-The '''Pickaxe of the Core''' is a pickaxe crafted from [[Thaumium Ingot|Thaumium]] that auto-smelts ores when mined and sets targets on fire.
+The '''Pickaxe of the Core''' is an elemental [[Thaumium Pickaxe]] that smelts what it mines, sets struck mobs on fire and can point to valuable blocks nearby.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -31,19 +31,27 @@ Requires the research [[List of research#Pickaxe of the Core|Pickaxe of the Core
 * {{Item|Elemental Crusher|icon=Elemental Crusher.png|size=24px}} (infusion, research Elemental Crusher)
 <!-- generated:uses end -->
 
-When breaking ores, the pickaxe automatically smelts them and drops the smelted result instead of the raw ore, costing 1 durability per ore. When striking an entity, the target is set on fire for 3 seconds (60 ticks).
+When a block is broken with the pickaxe and every item it drops has a furnace result, the block drops the smelted items instead (Fortune applies to the drops before smelting). Each smelted item costs 1 durability. Blocks with a drop that cannot be smelted break normally. Sneaking suppresses smelting; with the config option toolShift set to true, it only works while sneaking.
 
-The pickaxe has 400 maximum durability, mining efficiency of 8.0 (1.0 above normal), and costs 0.7 vis per durability point to repair.
+Hitting a mob sets it on fire for 3 seconds.
+
+Using the pickaxe (right-click) costs 8 durability and searches the blocks within 8 blocks of the player for the one with the highest [[Crucible]] vis value ([[Vis Ore]] counts as 50); a wisp then flies from the player to the nearest block with that value.
 
 == Mechanics ==
 
-| Stat | Value |
+{| class="wikitable"
+! Stat !! Value
 |-
-| Max durability | 400 |
-| Mining efficiency | 8.0 |
-| Fire duration | 3 seconds (60 ticks) |
-| Durability per ore | 1 |
-| Vis per durability point | 0.7 |
+| Durability || 400
+|-
+| Mining efficiency || 8.0 (Thaumium 7.0 + 1)
+|-
+| Harvest level || 3
+|-
+| Fire duration || 3 seconds
+|-
+| Repair cost in the [[Thaumic Restorer]] || 0.7 vis per point
+|}
 
 == See also ==
 

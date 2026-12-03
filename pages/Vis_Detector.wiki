@@ -5,7 +5,7 @@
 | made       = Infuser
 }}
 
-The '''Vis Detector''' is a tool that measures [[Vis]] levels in [[Thaumcraft]] machines and storage blocks.
+The '''Vis Detector''' is an item that shows the [[aura]]'s [[vis]] in the current chunk and reads the vis stored in machines, conduits and tanks. It has two variants, the [[Taint Detector]] and the [[Thaumometer]].
 
 <!-- generated:variants begin -->
 == Variants ==
@@ -89,16 +89,24 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 * {{Item|Thaumometer|icon=Thaumometer.png|size=24px}} (infusion)
 <!-- generated:uses end -->
 
-The Vis Detector has three variants, each showing different information when right-clicked on a [[Thaumcraft]] block or machine:
+=== Aura display ===
+While a detector is anywhere in the player's inventory, a bar in the bottom right corner of the screen shows the current chunk's aura:
 
-; Vis Detector (damage 0)
-: Shows the amount of pure [[Vis]] stored and the vis transfer rate.
+* Vis Detector: vis.
+* Taint Detector: taint.
+* Thaumometer, or a Vis Detector and a Taint Detector carried together: both. The Thaumometer also shows an arrow when the value is rising or falling.
 
-; Taint Detector (damage 1)
-: Shows the amount of [[Taint]] stored and the taint transfer rate.
+An icon below a bar shows when the chunk has good vibes (vis bar) or bad vibes (taint bar); see [[Aura#Vibes|Aura]].
 
-; Thaumometer (damage 2)
-: Shows the amounts of pure [[Vis]] and [[Taint]], both as absolute values and as percentages of maximum capacity. Also shows the transfer rates for both.
+=== Reading blocks ===
+Using a detector on a block that holds vis (a machine, conduit or tank) prints its contents in chat:
+
+; Vis Detector (metadata 0)
+: The pure vis stored, and the block's vis suction if above 0.
+; Taint Detector (metadata 1)
+: The tainted vis stored, and the block's taint suction if above 0.
+; Thaumometer (metadata 2)
+: Pure and tainted vis, each also as a percentage of the block's capacity, the total fill percentage, and both suctions if either is above 0.
 
 == Properties ==
 

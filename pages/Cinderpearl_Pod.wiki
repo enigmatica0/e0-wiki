@@ -1,16 +1,14 @@
 {{Infobox
 | image      = Cinderpearl Pod.png
 | type       = Item
-| stack      = Yes
-| made       = Crucible
+| stack      = 64
 }}
 
-The '''Cinderpearl Pod''' is an alchemical component used in fire-related recipes. It is extracted from cinderpearl plants or obtained through the [[Crucible]].
+The '''Cinderpearl Pod''' is an item dropped by the [[Cinderpearl]] plant. It is used to make [[mcw:Blaze Powder|Blaze Powder]] and the [[Charm of Cleansing]].
 
 == Obtaining ==
 
-=== Crucible ===
-Cinderpearl Pods are obtained by dissolving cinderpearl materials in a [[Crucible]] for 9 vis each.
+Breaking a cinderpearl plant without shears drops one pod. Shearing the plant gives the [[Cinderpearl]] plant item instead, and no pod.
 
 == Usage ==
 
@@ -20,7 +18,7 @@ Cinderpearl Pods are obtained by dissolving cinderpearl materials in a [[Crucibl
 * {{Item|Charm of Cleansing|icon=Charm of Cleansing.png|size=24px}} (infusion, research Charm of Cleansing)
 <!-- generated:uses end -->
 
-Cinderpearl Pods are consumed in the [[Crucible]] for 9 vis per unit. They are used as components in recipes involving fire and heat.
+A pod dissolved in a [[Crucible]] gives 9 vis.
 
 == See also ==
 

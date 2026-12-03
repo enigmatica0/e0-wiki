@@ -2,21 +2,25 @@
 | type       = Enchantment
 }}
 
-'''Venom Aspect''' is a weapon enchantment that poisons struck enemies.
+'''Venom Aspect''' is a sword enchantment that poisons the target when a player hits it.
 
 == Effect ==
 
-On hit, applies poison effect for 80 ticks (4 seconds) with amplifier equal to the enchantment level. Poison damage increases with level.
-
-Applies only to EntityLiving targets.
+When a player hits a living entity with a Venom Aspect weapon, the target gets Poison for 80 ticks (4 seconds). The Poison amplifier equals the enchantment level, so Venom Aspect I gives Poison II and Venom Aspect II gives Poison III.
 
 == Enchanting ==
 
-Weapon enchantment. Maximum level 2.
+Venom Aspect is a normal enchantment of the weapon type, so it can come from an [[mcw:Enchantment Table|Enchantment Table]] or a [[Thaumic Enchanter]] on swords. It needs no research. It has weight 2 (vanilla Sharpness: 10) and a maximum level of 2.
 
-Enchanting requirements:
-* Level 1: min 10, max 60
-* Level 2: min 30, max 80
+{| class="wikitable"
+! Level !! Enchantment level range
+|-
+| I || 10–61
+|-
+| II || 30–71
+|}
+
+The enchantment ID is 203 by default (config option <code>enchantment.id.venomaspect</code>).
 
 == See also ==
 

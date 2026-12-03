@@ -1,9 +1,9 @@
-The '''vis value''' of an item is the amount of [[vis]] it gives when melted in a [[Crucible]], before the crucible's conversion rate is applied. It also sets the item's research value in the [[Quaesitum]] (see [[List of research#Research items|research items]]).
+The '''vis value''' of an item is the amount of [[vis]] it gives when melted in a [[Crucible]], before the crucible's conversion rate is applied. Unless an item has its own research value (see [[List of research#Research items|research items]]), its research value in the [[Quaesitum]] is the square root of its vis value, rounded, and at least 1.
 
 == Derived values ==
-Items not in the table below get a value from their recipe the first time they are melted, and the result is cached:
+Items not in the table below get a value from their recipe when it is first asked for (melting, research), and a positive result is kept for the rest of the session:
 * An item made in the [[Thaumic Infuser]] or [[Dark Infuser]] is worth the infusion's vis cost plus the value of each ingredient.
-* Otherwise the first crafting recipe that makes the item is used: the values of its ingredients are added up and divided by the number of items the recipe makes. Ingredients are not derived in turn, so each one needs a listed value or a value cached from being melted earlier. If any ingredient is worth 0, the item is worth 0.
+* Otherwise the first crafting recipe that makes the item is used: the values of its ingredients are added up and divided by the number of items the recipe makes. Ingredients without a listed value are worked out from their own recipes in the same way, up to 8 levels deep; an ingredient that leads back to an item already being worked out counts as 0. If any ingredient is worth 0, the item is worth 0. (Original TC2 went only one level deep, so values depended on what had been melted before; Enigmatica Zero changed this.)
 * Items with no recipe and no listed value are worth 0 and cannot be melted.
 
 == Base values ==

@@ -4,7 +4,7 @@
 | stack      = Yes
 }}
 
-The '''Extract of Lightest Air''' is a concentrated essence of wind and air used in alchemical recipes.
+'''Extract of Lightest Air''' is an infusion ingredient made in the [[Thaumic Infuser]].
 
 == Obtaining ==
 
@@ -23,8 +23,6 @@ The '''Extract of Lightest Air''' is a concentrated essence of wind and air used
 Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}}, using 250 [[vis]].
 <!-- generated:recipes end -->
 
-Extract of Lightest Air is obtained through extraction processes or extraction magic from air sources.
-
 == Usage ==
 
 <!-- generated:uses begin -->
@@ -32,8 +30,6 @@ Extract of Lightest Air is obtained through extraction processes or extraction m
 * {{Item|Elemental Cutter|icon=Elemental Cutter.png|size=24px}} (infusion, research Elemental Cutter)
 * {{Item|Flying Carpet|icon=Flying Carpet.png|size=24px}} (infusion, research Inert Carpet)
 <!-- generated:uses end -->
-
-Extract of Lightest Air is used as a component in various crafting recipes.
 
 == See also ==
 

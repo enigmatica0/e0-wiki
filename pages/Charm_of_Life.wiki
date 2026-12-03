@@ -26,14 +26,14 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-When carried in the inventory, the Charm of Life automatically restores 1 health point to the player every 1 second, provided the player's health is below their maximum. Each healing action costs 1 durability. The charm is destroyed when durability reaches 100.
+While the charm is anywhere in a player's inventory, once per second (real time) it heals the player by 1 health (half a heart) if the player is below maximum health. Each heal costs 1 durability. After 100 heals the charm breaks.
 
 == Properties ==
 
 * Durability: 100
 * Stack size: 1
-* Vis repair cost: 1.0 per point of damage
-* Enchantment: Can be enchanted with [[Enchantments|Self Repair]]
+* The [[Thaumic Restorer]] repairs it for 1 vis per point of durability.
+* Can carry the [[Self Repair]] enchantment.
 
 == See also ==
 

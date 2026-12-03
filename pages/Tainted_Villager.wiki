@@ -1,45 +1,28 @@
-The '''Tainted Villager''' is a corrupted villager monster that spawns naturally in the overworld. It is hostile and attacks players and other creatures.
-
 {{Infobox
 | type       = Mob
 | health     = 20 (10 hearts)
 | armor      = 0
-| experience = 0
-| spawn      = Natural spawn
-| drops      = [[Tainted Artifact]]
+| experience = 5
+| spawn      = Villager converted on [[Tainted Ground]]
+| drops      = [[Taint Spores]], [[Tainted Organ]], [[Writhing Taint Tendrils]]
 }}
 
+The '''Tainted Villager''' is a hostile mob: a [[mcw:Villager|villager]] corrupted by [[taint]].
+
 == Spawning ==
-Tainted Villagers do not spawn naturally. A [[mcw:Villager|villager]] that walks on [[Tainted Ground]] is replaced by one with a chance of (1 + ''taint'' ÷ 500)% per step, where ''taint'' is the taint in that chunk's [[aura]] (with the default aura maximum of 15,000). They do not despawn.
+Tainted Villagers do not spawn naturally. A villager that walks on [[Tainted Ground]] is replaced by one with a chance of (1 + ''taint'' ÷ 500, rounded down)% per step, where ''taint'' is the taint in that chunk's [[aura]] (with the default aura maximum of 15,000). They do not despawn.
 
 == Behavior ==
 
-Tainted Villagers are hostile and actively attack:
-* Players within 16 blocks
+Tainted Villagers attack the nearest player within 16 blocks, and anything that hurts them, in melee. They can open doors and avoid water. Like a vanilla villager, every 70–119 ticks one registers its position with the village system and, if a [[mcw:Village|village]] is within 32 blocks, stays within that village's radius.
 
-They pursue targets with melee attacks at speed 0.5 blocks per tick. Tainted Villagers emit purple taint particles every 5 ticks. They can open doors and move indoors.
-
-Like a vanilla villager, it registers its position with the village system every 70–119 ticks and, if a [[mcw:Village|village]] is within 32 blocks, stays within that village's radius.
-
-When they emit their living sound, they create 50 purple taint particles at the source, increase badVibes in the aura, and trigger tainted plant conversion.
-
-== Combat ==
-
-Tainted Villagers have 20 health (10 hearts). They deal melee damage based on inherited zombie-like combat.
-
-They grant 0 experience when defeated.
+When it makes its idle sound, a Tainted Villager adds 0–3 to the chunk's badVibes (see [[Aura]]) and spreads taint to one block next to it, as [[Tainted Leaves]] do.
 
 == Drops ==
 
-Tainted Villagers have a fixed drop pattern:
-* 1 in 3 chance: 1 [[Tainted Artifact]] (type 0)
-* 1 in 3 chance (if first fails): 1 [[Tainted Artifact]] (type 1)
-* 1 in 50 chance: 1 [[Tainted Artifact]] (type 5)
-
-The 1 in 3 chances are mutually exclusive checks.
-
-== Notes ==
-
-Tainted Villagers are standalone hostile mobs and cannot trade or interact with players like vanilla [[mcw:Villager|Villagers]].
+Only one of these, checked in order:
+* 1 in 3: [[Taint Spores]]
+* otherwise 1 in 3 (2 in 9 overall): [[Tainted Organ]]
+* otherwise 1 in 50 (about 1 in 112 overall): [[Writhing Taint Tendrils]]
 
 [[Category:Mobs]]

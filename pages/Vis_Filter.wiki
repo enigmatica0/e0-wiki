@@ -2,11 +2,11 @@
 | image      = Vis Filter.png
 | type       = Block / Machine
 | id         = 198:1
-| vis        = 4 max (pure + tainted)
-| stack      = Yes (64)
+| vis        = 4 pure, 4 tainted
+| stack      = 64
 }}
 
-The '''Vis Filter''' is a [[Vis]] transport block that actively draws [[Taint]] from adjacent blocks and converts it into [[Aura|aura]] corruption in the region. It continuously filters tainted vis at a rate that increases with stacked filters.
+The '''Vis Filter''' is a [[Vis Conduit|vis conduit]] block that pulls [[Taint|tainted vis]] out of a conduit network and releases it into the chunk's [[aura]] as taint.
 
 == Obtaining ==
 
@@ -27,29 +27,25 @@ The '''Vis Filter''' is a [[Vis]] transport block that actively draws [[Taint]] 
 <!-- generated:recipes end -->
 
 == Usage ==
+The filter works like a vis conduit: it holds up to 4 pure vis and 4 tainted vis and passes both on. Its suction for tainted vis is at least 15, so it draws tainted vis towards itself.
 
-The Vis Filter stores up to 4 units of vis and has a minimum taint suction of 15, making it strongly attractive to tainted vis sources. It continuously accumulates tainted vis and converts it to regional [[Aura|aura taint]].
+It connects on the bottom and the four sides, not the top. A filter placed directly on top of another filter connects on no side. Filters stacked above the bottom filter change how it releases taint (see below).
 
-=== Connection Rules ===
+=== Releasing taint ===
+Each tick, while it holds at least 0.025 tainted vis, the filter destroys 0.025 tainted vis and adds 1 to an internal counter. When the counter reaches 40 + 4 × ''n'', where ''n'' is the number of filters stacked directly above it, the counter resets and the chunk's aura taint rises by 1.
 
-The filter connects on five sides: all faces except the top. This prevents filters stacked vertically from connecting upward through the stack below. Filters can connect below and to the sides without restriction.
+{| class="wikitable"
+! Filters above !! Ticks per point of aura taint !! Tainted vis destroyed per point
+|-
+| 0 || 40 (2 seconds) || 1.0
+|-
+| 1 || 44 || 1.1
+|-
+| ''n'' || 40 + 4''n'' || 1 + 0.1''n''
+|}
+Every 16 counts, a wisp rises from the top of the stack.
 
-=== Taint Accumulation ===
-
-Each tick, if tainted vis is present in the filter (≥ 0.025), the filter:
-1. Increments its internal taint counter by 1
-2. Removes 0.025 tainted vis
-3. Counts how many filters are stacked above it (stack height)
-
-When the counter reaches 40 + (stack_height × 4):
-* The filter transfers 1 taint to the regional [[Aura|aura chunk]]
-* The counter resets to 0
-
-Every time the counter reaches a multiple of 16, a wisp particle effect spawns at the top of the filter stack (or at this filter if it is the topmost in its column).
-
-=== Stack Effect ===
-
-Each filter stacked above increases the accumulation threshold by 4 units. A single filter needs 40 units of tainted vis; two stacked filters allow 44 units total before the first transfer.
+Breaking a filter adds the tainted vis it holds to the chunk's taint.
 
 == See also ==
 

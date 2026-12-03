@@ -1,46 +1,33 @@
-The '''Tainted Creeper''' is a corrupted creeper monster that spawns naturally in the overworld. It retains explosive abilities and spreads [[Taint]] when it detonates.
-
 {{Infobox
 | type       = Mob
 | health     = 30 (15 hearts)
 | armor      = 0
-| experience = 0
-| spawn      = Natural spawn
+| experience = 5
+| spawn      = Conversion of a creeper on [[Tainted Ground]]
 | drops      = [[Tainted Artifact]]
 }}
+
+The '''Tainted Creeper''' is a creeper changed by [[Taint]]. It has more health than a normal creeper, explodes with a smaller blast and adds taint to the aura when it explodes.
 
 == Spawning ==
 Tainted Creepers do not spawn naturally. A [[mcw:Creeper|creeper]] that walks on [[Tainted Ground]] is replaced by one with a chance of (1 + ''taint'' ÷ 500)% per step, where ''taint'' is the taint in that chunk's [[aura]] (with the default aura maximum of 15,000). They do not despawn.
 
 == Behavior ==
 
-Tainted Creepers retain standard [[mcw:Creeper|creeper]] behavior: they silently approach players and detonate explosively. They pursue targets within 16 blocks. Tainted Creepers emit purple taint particles every 5 ticks.
+Tainted Creepers use the normal creeper AI. Their fuse lasts 30 ticks (1.5 seconds). They give off wisp particles (1 in 5 chance each tick).
 
-Tainted Creepers have special explosion mechanics that differ from vanilla creepers: when they detonate, they spread [[Taint]] to the aura chunk and convert tainted plants within 2 blocks.
+When the fuse runs out:
+* Normal: explosion of power 2 (a creeper's is 3), adds 100–199 taint to the aura chunk.
+* Charged (struck by lightning, as with normal creepers): explosion of power 4 (a charged creeper's is 6), adds 200–399 taint.
 
-== Combat ==
-
-Tainted Creepers have 30 health (15 hearts). They self-destruct when within range of a player, entering a fuse state that lasts exactly 30 ticks.
-
-When detonating:
-* Unpowered Tainted Creepers: explosion radius 2.0, add 100 + rand(100) taint to aura
-* Powered (charged) Tainted Creepers: explosion radius 4.0, add 200 + rand(200) taint to aura
-
-They increase tainted plants within a 2-block radius and spawn 100 purple taint particles on detonation.
+The explosion also tries to spread taint to each block within 2 blocks.
 
 == Drops ==
 
-Tainted Creepers have a fixed drop pattern:
-* 1 in 3 chance: 1 [[Tainted Artifact]] (type 0)
-* 1 in 3 chance (if first fails): 1 [[Tainted Artifact]] (type 1)
-* 1 in 50 chance: 1 [[Tainted Artifact]] (type 5)
+* 1 in 3: one [[Tainted Artifact]] (variant 0)
+* Otherwise 1 in 3 (2 in 9 overall): one Tainted Artifact (variant 1)
+* Otherwise 1 in 50 (about 0.9% overall): one Tainted Artifact (variant 5)
 
-The 1 in 3 chances are mutually exclusive checks.
-
-They grant 0 experience when defeated.
-
-== Notes ==
-
-Tainted Creepers are standalone hostile mobs. Charged Tainted Creepers can spawn when struck by lightning, creating larger explosions that spread more taint.
+At most one artifact drops. They do not drop gunpowder.
 
 [[Category:Mobs]]

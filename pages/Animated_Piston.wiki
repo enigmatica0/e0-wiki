@@ -4,7 +4,7 @@
 | stack      = Yes
 }}
 
-The '''Animated Piston''' is a component used in recipes involving moving parts.
+The '''Animated Piston''' is a crafting component used in Thaumcraft machines.
 
 == Obtaining ==
 
@@ -31,8 +31,6 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 * {{Item|Thaumic Duplicator|icon=Thaumic Duplicator.png|size=24px}} (crafting, research Thaumic Duplicator)
 * {{Item|Thaumic Restorer|icon=Thaumic Restorer.png|size=24px}} (crafting, research Thaumic Restorer)
 <!-- generated:uses end -->
-
-Animated Pistons are used as components in recipes involving moving parts.
 
 == See also ==
 

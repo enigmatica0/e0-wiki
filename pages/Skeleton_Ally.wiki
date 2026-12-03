@@ -1,31 +1,31 @@
-The '''Skeleton Ally''' is a temporary undead companion that hunts monsters. It is an ally, not an enemy, and attacks hostile mobs in a 16-block range. Skeleton Allies have a fixed lifespan of exactly 1200 ticks (60 seconds).
-
 {{Infobox
 | type       = Mob (ally)
 | health     = 20 (10 hearts)
-| spawn      = Summoned only (never natural)
+| spawn      = Summoned only
 | experience = 0
 | drops      = None
 }}
 
+The '''Skeleton Ally''' is a summoned skeleton archer that shoots hostile mobs and disappears after a fixed time.
+
+== Spawning ==
+
+Skeleton Allies never spawn naturally. They are created by:
+* the [[Wand of Bone]], used on the top of a block: the skeleton appears on that block and lasts 1200 ticks (60 seconds);
+* the [[Bow of Bone]]: a mob that is not undead and dies within 2 seconds of being hit by its arrow (counted until the death animation ends) rises as a Skeleton Ally that lasts 300 ticks (15 seconds).
+
 == Behavior ==
 
-Skeleton Allies are intelligent AI-driven skeletons that attack monsters (EntityMob and IMob types) within 16 blocks. They use [[mcw:Arrow|bow attacks]] with a base attack frequency of 40 ticks between shots.
+The Skeleton Ally targets the nearest hostile mob within 16 blocks and shoots it with arrows, at most once every 40 ticks (2 seconds). It does not attack players or passive mobs. Its movement speed is 0.275.
 
-They flee from direct sunlight during daytime. If forced into sunlight with brightness > 0.5 and clear line to sky, they take burn damage. Movement speed is 0.275.
+Like a [[mcw:Skeleton|skeleton]], it is undead, avoids sunlight, and catches fire in direct sunlight during the day.
 
-They grant 0 experience points when defeated and drop no items.
+When its time runs out it disappears in a puff of smoke with a skeleton sound, regardless of its health.
 
-== Lifespan ==
+The [[Crucible of Souls]] does not harm Skeleton Allies.
 
-Skeleton Allies have a maximum age of 1200 ticks (60 seconds). When their age exceeds maxage, they play their death sound, spawn explosion particles, and disappear.
+== Drops ==
 
-They cannot be despawned by normal means while their timer is active.
-
-== Notes ==
-
-Skeleton Allies are created only through Thaumcraft summoning mechanisms. They expire automatically and disappear in an explosion particle effect after 1200 ticks, regardless of remaining health.
-
-Skeleton Allies are undead and use standard [[mcw:Skeleton|skeleton]] sounds and AI.
+None, and no experience.
 
 [[Category:Mobs]]

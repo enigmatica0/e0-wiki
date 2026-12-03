@@ -5,7 +5,7 @@
 | stack      = No (1)
 }}
 
-The '''Arcane Focus: Air''' is a specialized [[Arcane Focus]] optimized for speed. It has the fastest mining rate among all foci, making it ideal for rapidly clearing areas.
+The '''Arcane Focus: Air''' is an [[Arcane Focus]] for the [[Arcane Bore]] that mines faster than the other foci.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -26,17 +26,13 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-Place this focus in the top inventory slot of the [[Arcane Bore]]. The bore will mine according to this focus's characteristics.
+Placed in the focus slot of a powered [[Arcane Bore]], it sets the bore to:
 
-== Specifications ==
+* Range: 40 blocks along the bore's facing.
+* Spread: each attempt picks a column offset by −2 to +2 blocks on both cross axes, weighted toward the centre (a 5×5 cross-section).
+* Speed: one mining cycle every 3 ticks (0.15 seconds), against every 5 ticks for the other foci.
 
-* Range: 40 blocks
-* Area: 3×3 (a 6-block-wide cross-section perpendicular to mining direction)
-* Delay: 2 ticks between mining attempts (10 blocks per second when powered)
-* Durability: 2000 points
-* Repair cost: 0.05 vis per damage point
-
-The Air focus mines twice as fast as the [[Arcane Focus|generic focus]] (every 2 ticks vs. every 4), making it ideal for rapid area clearing. The wider 3×3 area combined with fast speed makes it efficient for bulk mining.
+Each block mined costs the focus 1 durability; it has 2,000 durability (the plain Arcane Focus has 2,500) and is destroyed when it runs out. Each mining cycle also uses one of the bore's 250 cycles per [[Arcane Singularity]], so a singularity lasts 750 ticks (37.5 seconds) with this focus. Repairing costs 0.05 vis per point of damage.
 
 == See also ==
 

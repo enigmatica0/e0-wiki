@@ -6,28 +6,14 @@
 | tool = Axe
 }}
 
-The '''Petrified Log''' is an ancient, fossilized form of magical wood that is non-flammable. It may appear in certain magical biomes or be created through long-term decay.
-
-== Obtaining ==
-
-=== Natural generation ===
-
-Petrified Logs may generate naturally in certain areas of the world, often associated with ancient or heavily corrupted magical zones.
-
-=== Breaking ===
-
-Petrified Logs drop themselves when broken by hand or with an axe.
+The '''Petrified Log''' is a non-flammable log block. It has no survival source and is available only from the creative inventory.
 
 == Usage ==
 
-Petrified Logs can be used as building material for fireproof structures. Unlike other magical woods, they are completely non-flammable with 0 flammability and 0 fire spread speed, making them ideal for constructing in fire-hazard areas.
-
-== Mechanics ==
-
-Petrified Logs are non-flammable and do not spread fire. They maintain the same physical structure and hardness as other magical logs but have undergone a petrification process that removed their flammability.
+Petrified Logs do not burn and do not spread fire (flammability 0, fire spread 0). Broken, a Petrified Log drops itself. It cannot be crafted into planks.
 
 == Notes ==
 
-Petrified Logs are valuable for constructing fireproof magical structures or for use near high-temperature magical apparatus. Their rarity and non-flammable nature make them precious resources.
+Thaumcraft 2 contains unused code that turns vanilla and Greatwood logs into Petrified Logs (and another routine that turns them back); nothing runs it, so Petrified Logs never form in the world.
 
-[[Category:Blocks]] [[Category:World generation]]
+[[Category:Blocks]]

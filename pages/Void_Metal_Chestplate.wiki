@@ -4,12 +4,12 @@
 | id = 2459
 | armor = 8
 | stack = 1
-| durability =
+| durability = 720
 | made = Crafting table
 | research =
 }}
 
-The '''Void Metal Chestplate''' is a chestplate made from void metal.
+The '''Void Metal Chestplate''' is a chestplate made from eight [[Void Ingot|Void Ingots]].
 
 == Obtaining ==
 
@@ -34,10 +34,12 @@ Requires the research [[List of research#Void Ingot|Void Ingot]].
 
 == Usage ==
 
-The Void Metal Chestplate provides 8 armor points (equivalent to [[mcw:Iron Chestplate|iron chestplate]]), has durability 45, and enchantability 17. It renders using the void armor texture.
+The Void Metal Chestplate gives 8 armor points (4 armor icons), the same as a [[mcw:Diamond Chestplate|diamond chestplate]]. It has 720 durability (diamond: 528) and enchantability 17 (diamond: 10).
 
 == Notes ==
 
-The Void Metal Chestplate is part of the complete [[Category:Void|Void]] armor set, which includes helmet, chestplate, leggings, and boots. All pieces are made from the same void metal ingots and have equivalent protection and durability ratings.
+The other pieces of void metal armor are the [[Void Metal Helm]] (3 armor, 495 durability), [[Void Metal Leggings]] (6 armor, 675 durability) and [[Void Metal Boots]] (3 armor, 585 durability). Wearing the full set gives no extra effect.
+
+[[Category:Void|Void]] armor set, which includes helmet, chestplate, leggings, and boots. All pieces are made from the same void metal ingots and have equivalent protection and durability ratings.
 
 [[Category:Items]] [[Category:Armor]] [[Category:Void]]

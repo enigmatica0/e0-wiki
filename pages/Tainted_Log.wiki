@@ -2,31 +2,21 @@
 | image      = Tainted Log.png
 | type = Block
 | hardness = 2.5
-| tool = Axe
-| flammability = 0
-| fire spread = 0
+| flammability = 75
+| fire spread = 2
 }}
 
-The '''Tainted Log''' is corrupted magical wood that is completely non-flammable. It is associated with areas of high taint.
+The '''Tainted Log''' is a log corrupted by [[taint]]. It keeps spreading taint around it.
 
 == Obtaining ==
 
 === Natural generation ===
 
-Tainted Logs may generate in highly tainted areas. These blocks are part of the Tainted biome structure.
+Tainted Logs do not generate with the world. When taint spreads through a chunk (see [[Taint]]), it turns vanilla logs and [[Greatwood Log|Greatwood]] logs into Tainted Logs. Each Tainted Log remembers the log it replaced: removing the taint (for example with a [[Potion of Purity]]) turns it back into that log.
 
 === Breaking ===
 
-Tainted Logs drop themselves when broken by hand or with an axe.
-
-== Properties ==
-
-* Hardness: 2.5
-* Material: Wood
-* Flammability: 0 - NOT flammable
-* Fire spread speed: 0 - cannot spread fire
-
-Tainted Logs are immune to fire and cannot be set ablaze, unlike other wood types.
+A Tainted Log drops itself.
 
 == Usage ==
 <!-- generated:uses begin -->
@@ -34,13 +24,11 @@ Tainted Logs are immune to fire and cannot be set ablaze, unlike other wood type
 * {{Item|Totem of Dusk|icon=Totem of Dusk.png|size=24px}} (dark infusion, research Totem of Dusk)
 <!-- generated:uses end -->
 
+In a [[Crucible]], a Tainted Log is worth 10 [[vis]].
+
 == Mechanics ==
-On each random block tick, a Tainted Log spreads taint to nearby plants (the same routine used by other tainted blocks; see [[Taint]]). In addition, with a 1 in 10 chance it worsens the [[aura]] of its chunk: if the chunk has good vibes, it removes 1; otherwise it adds 1 flux (bad vibe).
+On each random block tick, a Tainted Log runs the taint spread routine at its position (the same routine used by other tainted blocks; see [[Taint]]). In addition, with a 1 in 10 chance it worsens the [[aura]] of its chunk: if the chunk has good vibes, it removes 1; otherwise it adds 1 [[flux]] (bad vibe).
 
-Tainted Logs do not burn: fire does not spread to them.
-
-== Notes ==
-
-Tainted Logs are the only wood variant that is completely non-flammable. This distinguishes them from Greatwood and Silverwood logs.
+Tainted Logs burn: their flammability is 75 and their fire spread speed 2. Purple drops fall from a Tainted Log that has air below it.
 
 [[Category:Blocks]] [[Category:World generation]]

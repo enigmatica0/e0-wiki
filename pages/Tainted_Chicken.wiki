@@ -1,45 +1,26 @@
-The '''Tainted Chicken''' is a corrupted chicken monster that spawns naturally in the overworld. It is hostile and attacks players, villagers, and animals.
-
 {{Infobox
 | type       = Mob
 | health     = 8 (4 hearts)
 | armor      = 2
-| experience = 0
-| spawn      = Natural spawn
-| drops      = [[Tainted Artifact]]
+| spawn      = Conversion of chickens on Tainted Ground
+| drops      = [[Taint Spores]], [[Tainted Organ]], [[Writhing Taint Tendrils]]
 }}
 
+The '''Tainted Chicken''' is a hostile mob created when a chicken is corrupted by [[taint]]. It attacks players, villagers and animals.
+
 == Spawning ==
-Tainted Chickens do not spawn naturally. A [[mcw:Chicken|chicken]] that walks on [[Tainted Ground]] is replaced by one with a chance of (1 + ''taint'' ÷ 500)% per step, where ''taint'' is the taint in that chunk's [[aura]] (with the default aura maximum of 15,000). They do not despawn.
+
+Tainted Chickens do not spawn naturally. A [[mcw:Chicken|chicken]] that walks on [[Tainted Ground]] is replaced by one with a chance of (1 + ''taint'' ÷ 500)% per step (rounded down), where ''taint'' is the taint in that chunk's [[aura]] (with the default aura maximum of 15,000). They do not despawn.
 
 == Behavior ==
 
-Tainted Chickens are hostile and actively attack:
-* Players within 16 blocks
-* [[mcw:Villager|Villagers]] within 16 blocks
-* Other animals within 16 blocks
-
-They pursue targets with melee attacks and can leap at targets. Tainted Chickens take no fall damage and emit purple taint particles every 5 ticks.
-
-Attack speed toward targets is 0.4 blocks per tick.
-
-== Combat ==
-
-Tainted Chickens have 8 health (4 hearts) and 2 armor points. They deal 3 damage per melee attack.
-
-They grant 0 experience when defeated.
+Tainted Chickens target players and villagers within 16 blocks, and other animals within 16 blocks. They also fight back against whatever hurts them. They chase targets, leap at them and attack in melee for 3 damage (1.5 hearts). Like vanilla chickens they fall slowly, and they take no fall damage. Taint wisps appear around them.
 
 == Drops ==
 
-Tainted Chickens have a fixed drop pattern:
-* 1 in 3 chance: 1 [[Tainted Artifact]] (type 0)
-* 1 in 3 chance (if first fails): 1 [[Tainted Artifact]] (type 1)
-* 1 in 50 chance: 1 [[Tainted Artifact]] (type 5)
-
-The 1 in 3 chances are mutually exclusive checks.
-
-== Notes ==
-
-Tainted Chickens are standalone hostile mobs and cannot be tamed or befriended like vanilla [[mcw:Chicken|Chickens]].
+Drops are checked in order; at most one item drops:
+* 1 in 3: [[Taint Spores]]
+* otherwise 1 in 3: [[Tainted Organ]] (2 in 9 overall)
+* otherwise 1 in 50: [[Writhing Taint Tendrils]] (2 in 225 overall)
 
 [[Category:Mobs]]

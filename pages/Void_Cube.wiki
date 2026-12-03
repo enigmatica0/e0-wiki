@@ -2,22 +2,24 @@
 | type = Block
 | id = 195:3
 | stack = 64
-| hardness =
+| hardness = Unbreakable
 | resistance =
 | tool =
-| light = 0
+| light = 10
 | made =
 | research =
 }}
 
-The '''Void Cube''' is a solid block found in Eldritch structures. It is primarily decorative and part of the complex structure layout.
+The '''Void Cube''' is an unbreakable block at the base of a [[Monolith]]. The four cubes around the monolith's base act as a lock: filling each with the right [[Crystals|crystal]] opens the vault under the monolith.
 
 == Obtaining ==
 
-Generated as part of [[Void Lock]] structures when unlocked with an [[Eldritch Keystone]].
+Four Void Cubes generate with every monolith, one on each side of a central block at the monolith's base. They cannot be mined or obtained as items.
 
-== Notes ==
+== Usage ==
 
-The Void Cube is a structural component of Eldritch ruins, generated alongside [[Void Lock]] mechanisms and containing loot chests.
+Each Void Cube gets one of six runes at random when it generates. Right-clicking a cube with a crystal places that crystal in it and uses up the crystal; a cube holds only one. The crystal must match the cube's rune (runes 0 to 5 stand for the vis, vaporous, aqueous, earthen, fiery and tainted crystal). A wrong crystal is lost, the cube empties, and a small explosion (power 1) goes off above it.
+
+When all four cubes hold the right crystal, the central block disappears and the vault is built: a one-block-wide shaft lined with [[Eldritch Stone]] leads from there down to a room at y 6 to 13. The room contains [[Void Chest|Void Chests]] with loot (each of four places has a 3 in 4 chance), sometimes [[Void Interface|Void Interfaces]], and a [[Void Lock]] in the middle of each wall. The four Void Cubes and the blocks between them become eldritch stone.
 
 [[Category:Blocks]] [[Category:Void]]

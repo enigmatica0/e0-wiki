@@ -17,13 +17,11 @@ Requires the research [[List of research#Vampiric|Vampiric]].
 
 == Effect ==
 
-On hit, heals the wielder 1 health point with a chance of 12.5% × enchantment level per hit. Only applies to living, non-undead targets (EntityLiving that are not undead).
-
-Higher levels increase the chance of healing.
+When the wielder hits a living creature that is not undead, there is a ''level'' in 8 chance (12.5% per level, 37.5% at level III) to heal the wielder by 1 health (half a heart).
 
 == Enchanting ==
 
-Weapon enchantment.
+Weapon enchantment, maximum level 3.
 
 == See also ==
 

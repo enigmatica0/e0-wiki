@@ -7,17 +7,15 @@
 | fire spread = 2
 }}
 
-The '''Silverwood Log''' is magical wood that grows in [[Silverwood Log|Silverwood]] trees. It is moderately flammable and interacts with the local aura.
+The '''Silverwood Log''' is the log of Silverwood trees. It slowly improves the [[aura]] of its chunk.
 
 == Obtaining ==
 
 === Natural generation ===
-
-Silverwood Logs generate naturally as part of Silverwood trees during world generation.
+Silverwood trees generate in Forest, Forest Hills, Taiga, Taiga Hills and Jungle Hills biomes in chunks with more than 58.5% of the maximum aura vis (see [[World generation]]). There is no Silverwood sapling.
 
 === Breaking ===
-
-Silverwood Logs drop themselves when broken by hand or with an axe.
+A Silverwood Log drops itself.
 
 == Properties ==
 
@@ -35,11 +33,11 @@ Silverwood Logs drop themselves when broken by hand or with an axe.
 * {{Item|Vis Purifier|icon=Vis Purifier.png|size=24px}} (crafting, research Vis Purifier)
 <!-- generated:uses end -->
 
+One log crafts into 4 [[Silverwood Planks]] (a recipe added by Enigmatica Zero). It smelts into 2 [[mcw:Charcoal|charcoal]], burns for 600 ticks (30 seconds) as furnace fuel, and is worth 25 vis in the [[Crucible]].
+
 == Mechanics ==
-On each random block tick, a Silverwood Log improves the [[aura]] of its chunk: if the chunk has any flux (bad vibes), it removes 1; otherwise it adds 1 good vibe, which helps the aura regenerate [[vis]].
+On each random block tick, a Silverwood Log improves the [[aura]] of its chunk: if the chunk has any [[Flux|flux]], it removes 1; otherwise it adds 1 good vibe, which helps the aura regenerate [[vis]].
 
-== Notes ==
-
-Silverwood Logs are part of the Silverwood tree generation system within Thaumcraft.
+[[Taint]] does not spread to blocks within 3 blocks of a Silverwood Log.
 
 [[Category:Blocks]] [[Category:World generation]]

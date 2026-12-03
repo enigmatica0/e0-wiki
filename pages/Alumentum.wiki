@@ -2,10 +2,10 @@
 | image      = Alumentum.png
 | type       = Item
 | stack      = Yes
-| made       = Crucible
+| made       = Infuser
 }}
 
-The '''Alumentum''' is a component used in recipes.
+'''Alumentum''' is a crafting component and furnace fuel made in the [[Thaumic Infuser]].
 
 == Obtaining ==
 
@@ -23,9 +23,6 @@ The '''Alumentum''' is a component used in recipes.
 Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Coal|Coal|icon=MC Coal.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, using 9 [[vis]].
 <!-- generated:recipes end -->
 
-=== Crucible ===
-Alumentum is obtained by transmuting materials in a [[Crucible]].
-
 == Usage ==
 
 <!-- generated:uses begin -->
@@ -35,7 +32,7 @@ Alumentum is obtained by transmuting materials in a [[Crucible]].
 * {{Item|Vis Filter|icon=Vis Filter.png|size=24px}} (crafting)
 <!-- generated:uses end -->
 
-Alumentum is used as a component in recipes involving fire.
+Alumentum is a furnace fuel: one item burns for 16,000 ticks (800 seconds), enough to smelt 80 items.
 
 == See also ==
 

@@ -1,97 +1,47 @@
-The '''Portal Seal''' is a specialized [[Seal|seal]] configuration using Magic (rune 0) and Air (rune 1) runes, allowing bidirectional teleportation between two linked seals. The tertiary rune determines the portal network: seals with the same tertiary rune (0–5) can teleport between each other.
-
-== Overview ==
-
-A portal seal creates a warp gate transporting entities between two locations. Unlike other seals, portal seals:
-* Activate regardless of redstone power (Magic + Air always overrides redstone suppression)
-* Trigger when any entity is on the seal block
-* Add +1 or +4 badVibes to auras at both ends, depending on entity type
-* Have a 40-tick cooldown after each teleport
+The '''Portal Seal''' is a [[Seal|seal]] with [[Runic Essence: Magic|Magic]] as its first rune and [[Runic Essence: Air|Air]] as its second. It teleports entities that touch it to another portal seal in the same dimension. The third rune selects the network: portal seals only link to portal seals with the same third rune.
 
 == Creation ==
 
-Portal seals are created with a special rune combination:
+# Place a [[Seal]].
+# Right-click it with a [[Runic Essence: Magic]], then a [[Runic Essence: Air]].
+# Right-click it with any [[Runic Essence]] as the third rune. Seals with the same third rune form one network. A seal with no third rune also works and links to other portal seals that have none.
 
-# Place a [[Seal]] block.
-# Add a [[Runic Essence: Magic|Magic essence]] to slot 0 (primary).
-# Add a [[Runic Essence: Air|Air essence]] to slot 1 (secondary).
-# Add any [[Runic Essence]] to slot 2 (tertiary). The type of tertiary essence determines which other portal seals this seal links to.
-
-All seals with the same tertiary rune type (e.g., all using Fire as the tertiary rune) form a network of linked portals. The seal searches for other portal seals in the same dimension and chooses a random one to link to.
+Each rune added pauses the seal for 60 ticks (3 seconds).
 
 == Mechanics ==
 
-=== Linking and Portal Networks ===
+=== Destinations ===
 
-When a tertiary rune (0–5) is placed in a portal seal, it creates a special tile entry. All seals with the same tertiary rune in the same dimension form a network. The seal maintains a portal window counter; each teleport advances this counter to cycle through available destination seals (or wraps around).
-
-Linked seals must both be:
-* Portal seals (Magic + Air)
-* Have matching tertiary rune values (0–5)
-* In the same dimension
-
-If a destination seal is destroyed or deactivated, it is automatically removed from the network.
-
-=== Activation ===
-
-Portal seals activate when an entity (excluding visual effects) is directly on the seal block (within the block's boundaries: x, y, z to x+1, y+1, z+1). The portal window cycles through networks on each right-click.
+Every portal seal of the same network in the same dimension is a possible destination. The seal sends to one of them at a time; right-clicking the seal moves to the next one (with a closing sound). The order is the order of the game's internal list, not distance or placement order. Seals that no longer exist are dropped from the list when the seal next finds them.
 
 === Teleportation ===
 
-When an entity is detected on a portal seal:
+Every tick that the seal is active, the first entity inside the seal's block is teleported (particles are ignored):
+* It appears one block in front of the destination seal, at the centre of that block. For a seal on a wall, it is placed one block lower if the block below that spot is air.
+* For a seal on a wall, the entity's yaw is turned to face away from the wall; for a floor or ceiling seal it keeps its yaw.
+* Its horizontal motion is turned to match the change in facing between the two seals: reversed when both seals face the same way, unchanged when two wall seals face opposite ways, rotated 90° otherwise. When both seals are floor seals or both are ceiling seals, vertical motion is reversed as well.
+* An entity it is riding is moved with it.
+* The destination seal is paused for 40 ticks (2 seconds), so it does not send the entity straight back. The sending seal has no cooldown.
+* The aura chunks of both seals gain [[flux]]: 1 for a dropped item, 4 for any other entity.
 
-1. The seal locates the next linked seal using the portal window counter.
-2. The entity is teleported to the destination seal.
-3. Entity placement: 0.5 blocks away from destination seal center (shifted by xm, ym, zm based on seal orientation).
-4. The destination seal delay is set to 40 ticks, preventing immediate reteleportation.
-5. Both source and destination chunks receive badVibes: +4 for living entities, +1 for item entities.
-6. Motion adjustment: based on orientation difference, entity velocity is rotated or negated appropriately.
+The destination's chunk is loaded if needed.
 
-=== Motion Adjustment ===
+=== Redstone ===
 
-Entity velocity is adjusted based on orientation difference (dest.orientation − src.orientation):
+Like most seals, a portal seal does nothing while it receives redstone power: it neither opens nor sends. A powered seal can still be the destination of another portal.
 
-* Difference = 0 (same orientation): Reverse velocity on X/Z; reverse Y if seal is horizontal (0–1)
-* Difference = ±1 and sum ≠ 5, 9: Negate velocity X/Z; reverse Y for vertical seals
-* Difference = ±2 or ±3: Rotate velocity 90° (swap and negate: new X = −old Z, new Z = old X)
+=== Display ===
 
-This ensures entities exit facing the correct direction relative to the destination seal.
-
-== Requirements ==
-
-* Destination seal must be a portal seal with matching tertiary rune value.
-* Destination seal must be in the same dimension.
-* Entity must be directly on the seal block to trigger teleportation.
-* Destination seal delay must be 0 (not in cooldown).
-* Teleportation only works when entity is in 1 block vicinity of entry seal.
-
-== Visual Indication ==
-
-Portal seals display a visual portal ring at the linked destination while a player is nearby. This requires the client to have portal graphics enabled (server-side graphics configuration). The portal preview shrinks and grows based on player proximity.
-
-=== Portal Network ===
-
-Multiple portal seals can share the same tertiary rune, creating a network. When an entity on a portal seal is teleported, it uses the portal window counter to cycle through available linked seals. Pressing use (right-clicking the seal) advances the portal window counter, allowing selection of different destination seals in the network.
-
-== Uses ==
-
-* Fast travel between distant locations.
-* Dimension-locked transportation hubs.
-* Entrance/exit control via orientation.
+When something is next to the seal and a destination exists, the portal opens with a sound and players see a view of the destination through it. It closes again (with a sound) when nothing is near, and shrinks while the seal is paused.
 
 == Notes ==
 
-* Portal seals do not respect redstone suppression, unlike other seal types.
-* Entities retain their facing direction upon teleportation (yaw is adjusted to the destination seal's facing).
-* Items teleported through portals count as "badVibes" (environmental corruption).
-* Portal seals create temporary special tile entries that persist until the seal is destroyed or the linked seal is removed.
-* If a destination seal is destroyed or becomes non-functional, it is automatically removed from the portal network.
-* Each portal pair has a 40-tick cooldown after use, preventing infinite loops.
+* In multiplayer, the destination selection does not wrap around on the server: right-clicking past the last destination leaves the seal without a destination until it is broken and placed again, or until a seal in its network is removed.
 
 == See also ==
 
-* [[Seal]] (general seal mechanics)
-* [[Runic Essence]] (rune types)
-* [[List of seal combinations]] (portal seal entry)
+* [[Seal]]
+* [[Runic Essence]]
+* [[List of seal combinations]]
 
 [[Category:Seals]] [[Category:Mechanics]]

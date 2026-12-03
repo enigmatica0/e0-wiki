@@ -5,7 +5,7 @@
 | made       = Infuser
 }}
 
-The '''Crystalline Bell''' is a tool used for harvesting [[Crystals]] from crystal ore blocks.
+The '''Crystalline Bell''' is a tool that takes single [[Crystals|crystals]] from crystal clusters without breaking them.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -24,16 +24,19 @@ Requires the research [[List of research#Crystalline Bell|Crystalline Bell]].
 Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Diamond|Diamond|icon=MC Diamond.png|size=24px}}, using 150 [[vis]].
 <!-- generated:recipes end -->
 
+=== Research ===
+The Crystalline Bell project (difficulty Tricky) is restricted: its [[Theory]] never comes from a [[Knowledge Fragment]] and can only be found by researching an item linked to it in the [[Quaesitum]]. The linked items are the seven kinds of [[Crystals|crystal]] (including tainted and depleted crystals) and the [[Arcane Tinkering Tool]]; each successful roll on such an item has a 12 in 33 chance to give the Theory.
+
 == Usage ==
 
-When right-clicked on a [[Crystals|crystal ore]] block, the Crystalline Bell removes one crystal from the ore and damages itself by 1. The crystal is dropped at the ore block location and pulled toward the player. If all crystals are removed from the ore, the block is destroyed. Each harvest affects the local [[Aura|aura's]] vibes.
+Right-clicking a [[Crystals|crystal cluster]] with the Crystalline Bell removes one crystal from it and damages the bell by 1. The crystal is dropped at the cluster and thrown toward the player. The bell does nothing on a cluster with only one crystal left, so it cannot remove a cluster.
 
 == Properties ==
 
 * Durability: 100
 * Stack size: 1
-* Vis repair cost: 0.5 per point of damage
-* Enchantment: Can be enchanted with [[Enchantments|Self Repair]] and [[Enchantments|Durability]]
+* Can be repaired in the [[Thaumic Restorer]] at 0.5 [[vis]] per point of damage; it cannot be repaired by crafting.
+* Accepts the [[Enchantments|Self Repair]] and Unbreaking enchantments from the [[Thaumic Enchanter]] and [[Occultic Enchanter]] (enchantability 5).
 
 == See also ==
 

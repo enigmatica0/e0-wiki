@@ -2,7 +2,7 @@
 | image      = Thaumium Leggings.png
 | type       = Armor
 | armor      = 5
-| durability = 25
+| durability = 375
 | made       = Crafting table
 }}
 
@@ -26,13 +26,13 @@ The '''Thaumium Leggings''' are leg armor made from [[Thaumium Ingot]].
 
 == Usage ==
 
-The Thaumium Leggings are worn as leg armor and provide 5 armor points of protection.
+The Thaumium Leggings are worn as leg armor and give 5 armor points (2.5 armor icons). They have 375 durability.
 
 == Material properties ==
 
 The Thaumium armor material has the following properties:
-* Protection level: 25
-* Durability: 25
+* Durability multiplier: 25 (helmet 275, chestplate 400, leggings 375, boots 325)
+* Armor points: helmet 2, chestplate 6, leggings 5, boots 2
 * Enchantability: 25
 
 == See also ==

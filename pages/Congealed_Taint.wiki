@@ -1,16 +1,34 @@
 {{Infobox
 | image      = Congealed Taint.png
 | type       = Item
-| stack      = Yes
-| made       = Crucible
+| stack      = 64
 }}
 
-The '''Congealed Taint''' is a solidified form of tainted vis used in dark alchemical recipes. It is extracted from heavily corrupted sources.
+'''Congealed Taint''' is an item dropped by [[Tainted Ground]] that has replaced an ore.
 
 == Obtaining ==
 
-=== Crucible ===
-Congealed Taint is obtained by dissolving tainted materials in a [[Crucible]] for 16 vis each.
+When [[taint]] spreads into an ore block, the ore becomes a tainted ore variant of Tainted Ground. Breaking one drops 1 Congealed Taint with a chance of (variant + Fortune level) in 16:
+
+{| class="wikitable"
+! Original ore !! Chance without Fortune
+|-
+| [[mcw:Coal Ore|Coal Ore]] || 5 in 16
+|-
+| [[mcw:Diamond Ore|Diamond Ore]] || 6 in 16
+|-
+| [[mcw:Gold Ore|Gold Ore]] || 7 in 16
+|-
+| [[mcw:Iron Ore|Iron Ore]] || 8 in 16
+|-
+| [[mcw:Redstone Ore|Redstone Ore]] || 9 in 16
+|-
+| [[mcw:Lapis Lazuli Ore|Lapis Lazuli Ore]] || 11 in 16
+|-
+| Thaumcraft vis ores || 12 in 16
+|}
+
+Other Tainted Ground drops nothing.
 
 == Usage ==
 
@@ -19,7 +37,7 @@ Congealed Taint is obtained by dissolving tainted materials in a [[Crucible]] fo
 * {{Item|Concentrated Taint|icon=Concentrated Taint.png|size=24px}} (dark infusion, research Concentrated Taint)
 <!-- generated:uses end -->
 
-Congealed Taint is consumed in the [[Crucible]] for 16 vis per unit. It is used as a component in recipes involving taint, corruption, and void.
+In a [[Crucible]], Congealed Taint dissolves into 16 vis.
 
 == See also ==
 

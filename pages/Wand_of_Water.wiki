@@ -5,7 +5,7 @@
 | made       = Infuser
 }}
 
-The '''Wand of Water''' is a wand that fires a continuous spray of water while held.
+The '''Wand of Water''' is a wand that sprays a stream of water orbs while the use button is held.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -24,18 +24,18 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-When right-clicked, the wand fires continuously while held, consuming 1 durability per 500 ms (10 ticks). It has 200 maximum durability, allowing 100 seconds of continuous use. The wand does not benefit from Potency enchantment.
+While the use button is held, the wand shoots one water orb per tick in the direction the player looks. Orbs fly at about 0.5 blocks per tick, fall slowly, and last 48–68 ticks. An orb stops at the first thing it hits:
+* A mob (not players, tamed animals or [[Traveling Trunk|Traveling Trunks]]): 1 damage, or 5 to blazes and endermen. The mob is slowed (horizontal movement × 0.67 each tick) for 4 seconds.
+* Lava: a source becomes [[mcw:Obsidian|obsidian]], flowing lava (levels 1–4) becomes cobblestone.
+* Still water: a water source becomes [[mcw:Ice|ice]].
+* [[mcw:Farmland|Farmland]]: it becomes fully hydrated.
+* Sand or gravel: it becomes dirt.
+* Any other solid block except ice: water is placed in the air block in front of it.
+* A solid block reached from a block of fire: the fire is put out.
 
-The wand accepts two types of enchantments: [[Self Repair]] and [[mcw:Unbreaking|Durability]]. Each point of damage costs 0.5 vis to repair.
+The wand loses 1 durability every 500 ms (10 ticks) of use, so its 200 durability lasts 100 seconds. It is destroyed when the durability runs out.
 
-== Mechanics ==
-
-| Stat | Value |
-|-
-| Max durability | 200 |
-| Durability cost interval | 500 ms (10 ticks) |
-| Max continuous use time | 100 seconds |
-| Vis per durability point | 0.5 |
+The wand cannot be repaired in a crafting grid. In a [[Thaumic Restorer]] each point costs 0.5 vis. It accepts the [[Self Repair]] and [[mcw:Unbreaking|Unbreaking]] enchantments; its enchantability is 5.
 
 == See also ==
 

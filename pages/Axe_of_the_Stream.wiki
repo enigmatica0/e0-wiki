@@ -2,10 +2,10 @@
 | image      = Axe of the Stream.png
 | type       = Tool
 | durability = 400
-| made       = Infuser
+| made       = Crafting
 }}
 
-The '''Axe of the Stream''' is an axe crafted from [[Thaumium Ingot|Thaumium]] that automatically fells trees and pulls items.
+The '''Axe of the Stream''' is a [[Thaumium Axe]] upgraded with [[Aqueous Crystal|aqueous crystals]]. It breaks connected wooden blocks and pulls dropped items toward the player.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -31,19 +31,21 @@ Requires the research [[List of research#Axe of the Stream|Axe of the Stream]].
 * {{Item|Elemental Cutter|icon=Elemental Cutter.png|size=24px}} (infusion, research Elemental Cutter)
 <!-- generated:uses end -->
 
-When breaking a log, the axe automatically fells all connected logs of the same type, costing 1 durability per 3 logs. Right-clicking pulls all items within 8 blocks toward the player, with motion capped at 0.35 blocks per second on each axis. The right-click ability costs 1 durability per use.
+The axe uses the Thaumium tool material: 400 durability, harvest level 3, mining speed 7.
 
-The axe has 400 maximum durability and costs 0.7 vis per durability point to repair.
+=== Felling ===
 
-== Mechanics ==
+When the axe breaks a block made of wood material (logs, planks and other wooden blocks), it keeps breaking blocks of the same ID and metadata that touch it, including diagonally, spreading from each broken block. A new block is broken every few ticks. Each extra block costs 1 durability, and its drops go straight into the player's inventory (or drop at the player's feet if it is full). The chain stops when the axe breaks.
 
-| Stat | Value |
-|-
-| Max durability | 400 |
-| Auto-chop cost | 1 durability per 3 logs |
-| Item pull range | 8 blocks |
-| Item pull speed cap | 0.35 blocks/sec per axis |
-| Vis per durability point | 0.7 |
+Sneaking while breaking the block disables felling. With the config option <code>tools.shift.enables=true</code> this is reversed: felling only happens while sneaking.
+
+=== Item pull ===
+
+Using the axe (right-click) pulls all dropped items within 8 blocks toward the player. The pull speed of each item is capped at 0.35 blocks per tick on each axis. Each use has a 1 in 3 chance to cost 1 durability.
+
+=== Repair ===
+
+The [[Thaumic Restorer]] repairs the axe for 0.7 vis per point of durability (1.5 times that if the axe is enchanted).
 
 == See also ==
 

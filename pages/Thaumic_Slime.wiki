@@ -1,51 +1,47 @@
-The '''Thaumic Slime''' is a monster that spawns in the overworld. It absorbs [[Vis]] and [[Taint]] from the environment and grows larger as it accumulates them. Larger slimes deal more damage to players on contact.
+The '''Thaumic Slime''' is a hostile slime that feeds on the [[flux]] and goodVibes of its [[aura]] chunk and grows as it does.
 
 {{Infobox
 | type       = Mob
-| health     = size² (starting 4 at size 2)
-| spawn      = Difficulty 1+, 1 in 8 chance
-| drops      = [[Crystals]], [[Lost Artifact]]
+| health     = size² (4 at spawn)
+| experience = size (2 at spawn)
+| spawn      = Overworld, 1 chunk in 10
+| drops      = [[Vis Crystal]], [[Lost Artifact]]
 }}
 
 == Spawning ==
 
-Thaumic Slimes spawn only on difficulties above peaceful. Base spawn rate is 1 in 8 chance per entity spawn attempt. Chunk random seed must also roll 1 in 10 on the chunk seed before spawning is allowed.
+Thaumic Slimes spawn as monsters (spawn weight 4, groups of up to 4) in the overworld biomes, on any difficulty except Peaceful. They spawn only in one chunk in ten, picked from the chunk's position, and each spawn attempt there succeeds only 1 time in 8. There is no light level requirement.
 
-All Thaumic Slimes spawn at size 2. At size 2, health = 4 and experience value = 2.
+Every Thaumic Slime spawns at size 2. They can despawn, and are removed in Peaceful difficulty.
 
 == Behavior ==
 
-Thaumic Slimes are gravity-affected, ground-bound creatures that jump periodically. Jump delay is 10-29 ticks (0.5-1.45 seconds), or divided by 3 if a player is within 16 blocks.
+A Thaumic Slime is 0.2 × size blocks wide and tall. It turns to face the nearest player within 16 blocks and hops every 10–29 ticks (0.5–1.45 s), three times as often when a player is within 16 blocks. Its forward speed when hopping grows with its size.
 
-Slimes accumulate [[Vis]] (currentVis) and [[Taint]] (currentTaint) from the local aura at a rate of 1 per tick when goodVibes or badVibes are present in the aura chunk. When either value reaches or exceeds 50 × size, the slime's size increases by 1 and currentVis/currentTaint are halved. Maximum size is 15.
+=== Feeding and growth ===
 
-Slimes are colored based on which resource dominates: blue for [[Vis]], purple for [[Taint]].
+Each tick, the slime takes 1 goodVibes and 1 badVibes ([[flux]]) from its aura chunk, if the chunk has any, and stores them as vis and taint. When the larger of the two reaches 50 × size, it grows by one size and both stores are halved. It stops growing at size 15.
 
-== Combat ==
+=== Attack ===
 
-A Thaumic Slime deals damage on contact with players:
-* Damage = min(10, size)
-* Damage range = 0.6 × size blocks
+A slime of size 2 or more hurts a player it touches and can see, if the player is closer than 0.6 × size blocks. The damage is equal to its size, at most 10.
 
-If a player is within contact range and the slime can see them, they take the damage.
+A size 15 slime causes an explosion of power 1 each time it lands.
 
-When a slime reaches size 15 and jumps, it creates an explosion with power 1.0 at the slime's position.
+=== Splitting ===
+
+When a slime larger than size 1 dies, it makes two tries to spawn a smaller slime, each with a 3 in 4 chance, so 0–2 slimes appear. Each has size (parent size ÷ 2, rounded down), at least 1, and starts with empty stores.
 
 == Drops ==
 
-* Size 3+: 50% chance to drop 1 [[Vis Crystal|Crystal]] (type 0), plus looting bonus
-* Size 3+: 1 in 9 chance to drop 1 [[Lost Artifact]] of random variant 0-4
+Only slimes of size 3 or more drop items:
+* 50% chance: [[Vis Crystal]], 1 plus a random 0 to (Looting level) extra.
+* 1 in 9 chance: one random [[Lost Artifact]] (Ancient Pottery, Tarnished Chalice, Worn Statuette, Ancient Weapon or Ancient Seal).
 
-Slimes grant experience equal to their current size.
-
-== Division ==
-
-When a slime of size > 1 is killed, it splits into exactly 2 baby slimes. Each baby has a 3 in 4 chance (75%) to spawn; if either dies, only 1 baby results. Each baby is size max(1, parent_size / 2), and inherits the parent's color based on which resource the parent had more of.
+Experience equals the slime's size.
 
 == Notes ==
 
-Slimes must be on difficulty 1 or higher to spawn. They die immediately if the world difficulty is set to peaceful.
-
-Health formula: health = size × size.
+Thaumic Slimes are not hurt by standing in a [[Crucible]], unlike other mobs.
 
 [[Category:Mobs]]

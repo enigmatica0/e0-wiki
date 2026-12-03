@@ -61,7 +61,7 @@ A cycle takes 130 ticks (6.5 s). For a theory, it takes 130 + 30 × (difficulty 
 The success bonus is a percentage multiplier, applied differently per mode (below).
 
 == Mechanics ==
-Each cycle works in one of three modes, depending on the main item. "Value" is the item's research value and "category" its research category (see [[List of research#Research items]]); items without fixed values use the square root of their [[Item vis values|vis value]] and a random category.
+Each cycle works in one of three modes, depending on the main item. "Value" is the item's research value and "category" its research category (see [[List of research#Research items]]); items that are not listed there use the square root of their [[Item vis values|vis value]] (at least 1) and a random category: Lost 94%, Forbidden 3%, Tainted 2%, Eldritch 1%.
 
 === Researching an item ===
 For any item that is not a fragment or theory:
@@ -74,7 +74,7 @@ For any item that is not a fragment or theory:
 * Afterwards, each item in the main and secondary slots is consumed with a chance of 75%, minus 1% per Brain-in-a-Jar, minus 5% for each uncommon, 10% for each rare and 15% for each epic item checked so far. The slots are checked in order and the reductions accumulate, so a rare item in the main slot also protects the secondary items.
 
 === Researching a knowledge fragment ===
-* Chance = 12.5 × (100 + success bonus) / 50 (25% without boosters), plus for each secondary item half its value if its category matches the fragment's, or a third (minimum 1) otherwise.
+* Chance = 12.5 × (100 + success bonus) / 50 (25% without boosters), plus for each secondary item half its value if its category matches the fragment's, or a third otherwise (each at least 1).
 * On success, it produces a theory for a random research of the fragment's category that is not restricted, not yet known, and whose prerequisites are met. If no such research is left, it produces a fragment of the same category instead, plus a 50% chance of a fragment of a random category.
 * Each item in the main and secondary slots is then consumed with a chance of 80%, with the same reductions as above.
 

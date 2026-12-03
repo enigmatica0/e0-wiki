@@ -2,11 +2,11 @@
 | image      = Thaumium Crucible.png
 | type       = Block
 | id         = 197:2
-| made       = Crafting table
+| made       = Infuser
 | vis        = 750 (capacity)
 }}
 
-The '''Thaumium Crucible''' is a high-capacity crucible that dissolves items into [[Vis]] with high efficiency. It stores up to 750 vis.
+The '''Thaumium Crucible''' is the third [[Crucible]] tier. It melts items into [[Vis]], holds up to 750 vis, converts 70% of each item's value into pure vis, never overflows and gives a redstone signal when nearly full.
 
 == Obtaining ==
 
@@ -29,24 +29,22 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-Items dropped into the crucible are processed into vis every 5 ticks. Each item yields both pure and tainted vis; conversion efficiency (0.7 or 70%) determines the split.
+Items thrown into the crucible melt one at a time. When it is idle, it checks every 5 ticks and picks a random item inside it. Items with no crucible value are bounced out with a pop sound.
 
-=== Processing ===
-Processing delay: 10 + round(item_value / 5.0 / speed) ticks, where speed = 0.75 by default.
+=== Melting ===
+* Each item's value is split into pure vis (value × 0.7) and tainted vis (the rest).
+* After an item melts, the next one waits 10 + round(value ÷ 5 ÷ speed) ticks, with speed = 0.75 + 0.1 per [[Arcane Bellows]] on its four sides (any facing; counted when a neighbouring block changes).
+* Each melted item adds value ÷ 10 [[flux]] to the aura chunk.
+* An item is not melted while its value would push the total (pure + tainted) above 750; it stays in the crucible until there is room. The crucible therefore does not overflow.
 
-When placed directly above a burning [[Arcane Furnace]], efficiency increases by 0.1 plus 0.025 per attached bellows (maximum 1.0 total). Above a furnace, processing delay is multiplied by (0.8 - bellows * 0.05).
-
-Each [[Arcane Bellows]] attached to the sides increases speed by 0.1 per bellows.
-
-=== Overflow ===
-When total vis exceeds capacity, pure vis is ejected first at 1 per tick. Tainted vis that overflows is released to the aura as flux.
+=== Arcane Furnace ===
+Above a burning [[Arcane Furnace]], the pure share rises by 0.1 + 0.025 per bellows on the furnace, and by another 0.1 if the furnace is boosted (at most 1.0, i.e. all pure). The wait between items is multiplied by 0.8 − 0.05 per bellows on the furnace.
 
 === Redstone ===
-Emits redstone signal (15) to adjacent blocks and redstone dust when at or above 675 vis (90% capacity).
+At 675 vis (90% of capacity) or more, it powers adjacent blocks with redstone, except an Arcane Furnace below it.
 
-== Mechanics ==
-
-Items are selected randomly from those inside. Invalid items bounce and emit a pop sound. Furnace boost applies only when furnace is actively burning.
+=== Vis output ===
+Pure and tainted vis are taken out through [[Vis Conduit|conduits]] connected to its sides or bottom.
 
 == See also ==
 

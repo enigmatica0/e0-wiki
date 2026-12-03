@@ -1,12 +1,12 @@
 {{Infobox
 | image      = Boots of Striding.png
 | type       = Armor
-| armor      = 2
-| durability = 25
+| armor      = 1
+| durability = 325
 | made       = Infuser
 }}
 
-The '''Boots of Striding''' are enchanted boots that enhance movement and jumping abilities.
+The '''Boots of Striding''' are boots that make the wearer move faster, step up full blocks and jump higher.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -31,23 +31,19 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 * {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}} (infusion, research Seven League Boots)
 <!-- generated:uses end -->
 
-When worn, the Boots of Striding enhance the wearer's movement in multiple ways:
+While worn, and while the wearer is not riding a [[Flying Carpet]]:
 
-* Increases base movement speed
-* Increases air movement speed
-* Allows stepping up 1-block high obstacles without jumping
-* Jump boost: When jumping, adds 0.3 to vertical motion (maximum 0.85)
-* Reduces fall damage by half (divides fall distance by 2)
-* Increases hunger consumption by 0.1 per jump
-
-The effects are automatically applied while the boots are equipped in the armor slot and the player is not mounted on a [[Flying Carpet]].
+* Ground movement speed is 0.15 instead of the normal 0.1.
+* Air movement speed is 0.04 instead of the normal 0.02.
+* Step height is 1 block instead of 0.5, so the wearer walks up full blocks.
+* Jumping adds 0.3 to vertical motion (capped at 0.85). The boost is not applied while sneaking. Each boosted jump adds 0.1 exhaustion.
+* The fall distance used for fall damage is divided by 2.
 
 == Properties ==
 
-* Armor: 2 points
-* Durability: 25
+* Armor: 1 point
+* Durability: 325
 * Rarity: Uncommon
-* Stack size: 1
 
 == See also ==
 

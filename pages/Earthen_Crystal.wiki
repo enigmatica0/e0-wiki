@@ -1,16 +1,16 @@
 {{Infobox
 | image      = Earthen Crystal.png
 | type       = Item
-| stack      = Yes
-| made       = Vis Crystalizer
+| stack      = 64
 }}
 
-The '''Earthen Crystal''' is a crafting material containing [[Vis]]. It is grown in a [[Vis Crystalizer]] and used in alchemical recipes.
+The '''Earthen Crystal''' is one of the [[Crystals|vis crystals]]. It is an ingredient in many infusion recipes.
 
 == Obtaining ==
 
-=== Vis Crystalizer ===
-Earthen Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory slots in earth-aligned biomes. The crystalizer consumes ambient vis to produce crystals over time.
+* Breaking an earthen [[Crystal Ore|crystal cluster]] drops one crystal per crystal left in the cluster; the [[Crystalline Bell]] takes them off one at a time.
+* Earth-type (brown) [[Wisp|wisps]] drop them.
+* The [[Thaumic Crystalizer]] turns a crystal into a random crystal type. Each of the five non-tainted types has weight 1, raised to 2 if the machine stands in one of the type's biomes. For earthen crystals these are Extreme Hills, Taiga, Forest, Ice Mountains, Jungle and Jungle Hills.
 
 == Usage ==
 
@@ -33,7 +33,7 @@ Earthen Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory
 * {{Item|Wand of Equal Trade|icon=Wand of Equal Trade.png|size=24px}} (infusion)
 <!-- generated:uses end -->
 
-Earthen Crystals are consumed in the [[Crucible]] for 25 vis each. They are used as components in earth-related recipes.
+An earthen crystal dissolved in a [[Crucible]] gives 25 vis.
 
 == See also ==
 

@@ -3,12 +3,11 @@
 | type = Item
 | id = 2486
 | stack = 1
-| durability = 0
-| made =
-| research =
+| made = Crafting table
+| research = Inert Carpet
 }}
 
-The '''Inert Carpet''' is a non-functional variant of the [[Flying Carpet]]. It is obtained when a Flying Carpet is fully exhausted and breaks.
+The '''Inert Carpet''' is an uncharged [[Flying Carpet]]. It is crafted, and a Flying Carpet turns back into one when its charge runs out.
 
 == Obtaining ==
 
@@ -32,7 +31,8 @@ Requires the research [[List of research#Inert Carpet|Inert Carpet]].
 }}
 <!-- generated:recipes end -->
 
-The Inert Carpet is dropped when a [[Flying Carpet]] entity reaches maximum endurance (600+ ticks of flight). It can also be obtained as a crafting result or through creative mode.
+=== Exhausted Flying Carpet ===
+A placed [[Flying Carpet]] uses up 1 point of charge for every 20 ticks it moves faster than 0.15 blocks per tick. When it has used 600 points (600 seconds of such flight), it breaks and drops an Inert Carpet.
 
 == Usage ==
 
@@ -41,10 +41,6 @@ The Inert Carpet is dropped when a [[Flying Carpet]] entity reaches maximum endu
 * {{Item|Flying Carpet|icon=Flying Carpet.png|size=24px}} (infusion, research Inert Carpet)
 <!-- generated:uses end -->
 
-The Inert Carpet cannot fly and has no functionality. It serves as a crafting component or can be repaired back into a [[Flying Carpet]] through [[Infusion]] crafting.
-
-== Notes ==
-
-The Inert Carpet represents a broken Flying Carpet that must be repaired or recrafted to be usable again. It has an epic rarity rating but no interactive capabilities.
+The Inert Carpet cannot be placed or flown. Infusing it with an [[Extract of Lightest Air]] in the [[Thaumic Infuser]] (300 vis) makes a fully charged Flying Carpet.
 
 [[Category:Items]] [[Category:Void]]

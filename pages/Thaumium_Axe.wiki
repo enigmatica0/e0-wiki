@@ -2,11 +2,11 @@
 | image      = Thaumium Axe.png
 | type       = Tool
 | durability = 400
-| damage     = 2
+| damage     = 5
 | made       = Crafting table
 }}
 
-The '''Thaumium Axe''' is a tool made from [[Thaumium Ingot]]. It is as effective as a diamond axe in vanilla Minecraft.
+The '''Thaumium Axe''' is an axe made from [[Thaumium Ingot|Thaumium Ingots]].
 
 == Obtaining ==
 
@@ -29,17 +29,21 @@ The '''Thaumium Axe''' is a tool made from [[Thaumium Ingot]]. It is as effectiv
 * {{Item|Axe of the Stream|icon=Axe of the Stream.png|size=24px}} (crafting, research Axe of the Stream)
 <!-- generated:uses end -->
 
-The Thaumium Axe is used to cut wood and mine wood-type blocks faster than pickaxes. It has a harvest level of 3, equal to diamond tools in vanilla Minecraft, and has 400 uses before breaking.
+It works like a vanilla axe with the Thaumium tool material:
 
-== Material properties ==
-
-The Thaumium material has the following properties:
-* Harvest level: 3
-* Durability: 400
-* Mining efficiency: 7.0
-* Enchantability: 22
-
-The axe has 2 extra attack damage (3.5 total with vanilla bonus).
+{| class="wikitable"
+! Stat !! Value
+|-
+| Durability || 400
+|-
+| Mining efficiency || 7.0 (iron 6.0, diamond 8.0)
+|-
+| Harvest level || 3 (same as diamond)
+|-
+| Attack damage || 5 (3 for an axe + 2 for the material)
+|-
+| Enchantability || 22
+|}
 
 == See also ==
 

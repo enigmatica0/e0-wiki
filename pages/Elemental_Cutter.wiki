@@ -1,10 +1,12 @@
 {{Infobox
 | image      = Elemental Cutter.png
 | type       = Weapon
+| durability = 2000
+| damage     = 7
 | made       = Infuser
 }}
 
-The '''Elemental Cutter''' is an axe that strikes multiple enemies with lightning when swung.
+The '''Elemental Cutter''' is an axe that strikes nearby enemies with lightning when it hits, pulls entities toward the player and fells trees.
 
 == Obtaining ==
 <!-- generated:recipes begin -->
@@ -28,19 +30,37 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 
 == Usage ==
 
-When striking an entity, the cutter strikes all living entities within 4 blocks with lightning bolts dealing 4 damage each. While held, the cutter pulls nearby entities toward the player and can be held defensively.
+=== Combat ===
 
-The cutter has enhanced mining speeds: spider webs 15 times faster than normal, tainted blocks 10 times faster than normal. The cutter costs 1.0 vis per durability point to repair.
+The Elemental Cutter deals 7 damage (3.5 hearts). When it hits an entity, lightning bolts arc from that entity to every other living entity within 4 blocks horizontally and 2 blocks vertically of it, dealing 4 damage each. Players, [[Traveling Trunk|traveling trunks]] and [[Flying Carpet|flying carpets]] are not targeted.
 
-== Mechanics ==
+=== Pulling ===
 
-| Stat | Value |
+Holding right-click pulls all entities within 10 blocks (except players, traveling trunks and flying carpets) toward a point in front of the player, items included. Each tick that something is pulled, the cutter has a 50% chance to lose 1 durability.
+
+=== Chopping ===
+
+The cutter mines wood at speed 8 and breaks cobwebs (speed 15, and they drop string) and [[Tainted Ground|taint blocks]] (speed 10); other blocks mine at speed 1.5. Breaking a wooden block without sneaking also breaks, one after another, every touching block of the same type and metadata (including diagonally), so a whole tree trunk comes down. Each extra block costs 1 durability, and the drops go straight into the player's inventory (or drop at the player if it is full). If the tool-sneak config option is set, this happens only while sneaking instead.
+
+=== Falling ===
+
+While the cutter is the held item, the player falls more slowly: each tick, downward speed is multiplied by 0.9 and the fall distance by 0.75.
+
+== Properties ==
+
+{| class="wikitable"
+! Stat !! Value
 |-
-| Lightning damage radius | 4 blocks |
-| Lightning damage per hit | 4 |
-| Web mining speed | 15x |
-| Taint block mining speed | 10x |
-| Vis per durability point | 1.0 |
+| Attack damage || 7
+|-
+| Durability || 2,000
+|-
+| Enchantability || 17
+|-
+| Lightning damage || 4, within 4 blocks of the struck entity
+|-
+| Vis repair cost || 1 vis per point of damage
+|}
 
 == See also ==
 

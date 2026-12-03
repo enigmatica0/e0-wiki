@@ -1,24 +1,19 @@
 {{Infobox
-| type       = Projectile/Item
+| type       = Projectile
 }}
 
-'''Bone Arrows''' are projectiles fired by the [[Bow of Bone]].
+'''Bone Arrows''' are the projectiles fired by the [[Bow of Bone]]. They are not an item: the bow uses ordinary [[mcw:Arrow|Arrows]] as ammunition and turns them into bone arrows when it fires.
 
-== Usage ==
+== Behavior ==
 
-Bone Arrows are automatically fired by the Bow of Bone when the bow is drawn and released. They function similarly to regular arrows but are crafted from bone and arcane materials.
-
-== Properties ==
-
-Bone Arrows have the following characteristics:
-* Base damage: 2.0
-* Can be enchanted with Power, Punch, and Flame enchantments
-* Work with the Infinity enchantment for infinite supply
-* Support all standard arrow mechanics and interactions
+* Base damage is 2.0, multiplied by the arrow's speed and rounded up, as with vanilla arrows. A fully drawn Bow of Bone launches them at speed 3.75 (a fully drawn vanilla bow: 3.0).
+* A burning bone arrow (from a bow with Flame) sets the target on fire for 5 seconds.
+* They leave a trail of wisp particles in flight, and give off wisp particles while stuck in a block. A bone arrow stuck in a block disappears after 600 ticks (30 seconds).
+* When a bone arrow hits a living entity that is not undead, the entity is marked for 2 seconds. If it dies within that time, a [[Skeleton Ally]] spawns at its position and lasts 300 ticks (15 seconds).
 
 == See also ==
 
 * [[Bow of Bone]]
-* [[Wand of Bone]]
+* [[Skeleton Ally]]
 
 [[Category:Weapons]] [[Category:Items]]
