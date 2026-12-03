@@ -364,12 +364,30 @@
      11
     ],
     "faces": {
-     "down": 147,
-     "up": 147,
-     "north": 147,
-     "south": 147,
-     "east": 147,
-     "west": 147
+     "down": {
+      "sheet": "conduits",
+      "index": 1
+     },
+     "up": {
+      "sheet": "conduits",
+      "index": 1
+     },
+     "north": {
+      "sheet": "conduits",
+      "index": 0
+     },
+     "south": {
+      "sheet": "conduits",
+      "index": 0
+     },
+     "east": {
+      "sheet": "conduits",
+      "index": 0
+     },
+     "west": {
+      "sheet": "conduits",
+      "index": 0
+     }
     }
    }
   ]
