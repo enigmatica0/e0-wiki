@@ -1,0 +1,67 @@
+{
+ "e0:advanced_vis_purifier": {
+  "name": "Advanced Vis Purifier",
+  "layers": [
+   {
+    "rows": [
+     "WWW",
+     "WIW",
+     "WWW"
+    ]
+   },
+   {
+    "rows": [
+     "GGG",
+     "GPG",
+     "GGG"
+    ],
+    "repeat": [
+     1,
+     8
+    ]
+   },
+   {
+    "rows": [
+     "WWW",
+     "WOW",
+     "WWW"
+    ]
+   }
+  ],
+  "key": {
+   "W": {
+    "blocks": [
+     "Silverwood Planks"
+    ]
+   },
+   "G": {
+    "blocks": [
+     "Glass",
+     "Crystalline Glass",
+     "Void Glass"
+    ]
+   },
+   "P": {
+    "blocks": [
+     "Vis Purifier (vertical)"
+    ],
+    "items": [
+     "Vis Purifier"
+    ],
+    "note": "Lies along the machine"
+   },
+   "I": {
+    "blocks": [
+     "Vis Intake Port"
+    ]
+   },
+   "O": {
+    "blocks": [
+     "Vis Outlet Port"
+    ]
+   }
+  },
+  "uniform": "G",
+  "research": "Advanced Vis Purifier"
+ }
+}

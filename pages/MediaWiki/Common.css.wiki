@@ -16,6 +16,14 @@ table.tc2-grid td.tc2-out { width: 52px; height: 52px; }
 .tc2-infobox-image { text-align: center; }
 .tc2-viewer, .tc2-block3d { width: 240px; height: 240px; margin: 0 auto; cursor: grab; }
 .tc2-3d-toggle { display: block; margin: 0.4em auto 0; font-size: 85%; padding: 0.2em 0.8em; cursor: pointer; }
+/* structure view (Template:Structure, TC2Viewer.structure) */
+.tc2-structure { max-width: 480px; margin: 0.5em 0 1em; padding: 6px; border: 1px solid #a2a9b1; background: #f8f9fa; }
+.tc2sv-view { background: #1e1e28; cursor: grab; }
+.tc2sv-bar { margin: 6px 0; display: flex; gap: 6px; align-items: center; }
+.tc2sv-bar .tc2sv-sections { margin-left: auto; }
+.tc2sv-parts { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.tc2sv-part { display: inline-flex; align-items: center; gap: 4px; }
+.tc2sv-research { margin-top: 6px; color: #54595d; font-size: 90%; }
 
 /* Thaumonomicon-style recipe scroll (Template:Scroll); positions are GUI pixels x1.5 */
 .tc2-scroll { position: relative; width: 291px; height: 384px; display: inline-block; vertical-align: top; margin: 0.5em 1em 0.5em 0; overflow: hidden; }

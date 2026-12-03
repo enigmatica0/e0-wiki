@@ -758,7 +758,13 @@
      }
     }
    }
-  ]
+  ],
+  "cullSame": true,
+  "translucent": true,
+  "connected": {
+   "sheet": "blocks2",
+   "base": 0
+  }
  },
  "Void Glass": {
   "boxes": [
@@ -800,7 +806,13 @@
      }
     }
    }
-  ]
+  ],
+  "cullSame": true,
+  "translucent": true,
+  "connected": {
+   "sheet": "blocks2",
+   "base": 16
+  }
  },
  "Vis Intake Port": {
   "boxes": [
@@ -885,5 +897,48 @@
     }
    }
   ]
+ },
+ "Glass": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": {
+      "sheet": "terrain",
+      "index": 49
+     },
+     "up": {
+      "sheet": "terrain",
+      "index": 49
+     },
+     "north": {
+      "sheet": "terrain",
+      "index": 49
+     },
+     "south": {
+      "sheet": "terrain",
+      "index": 49
+     },
+     "west": {
+      "sheet": "terrain",
+      "index": 49
+     },
+     "east": {
+      "sheet": "terrain",
+      "index": 49
+     }
+    }
+   }
+  ],
+  "cullSame": true
  }
 }

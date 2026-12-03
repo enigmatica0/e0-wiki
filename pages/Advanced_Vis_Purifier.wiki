@@ -11,6 +11,8 @@ The machine works only once the research [[List of research#Advanced Vis Purifie
 
 == Structure ==
 
+{{Structure|e0:advanced_vis_purifier}}
+
 Three 3×3 layer types, built along one axis:
 
 {| class="wikitable"

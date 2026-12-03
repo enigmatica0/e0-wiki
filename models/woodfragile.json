@@ -869,5 +869,29 @@
     }
    }
   ]
+ },
+ "Vis Purifier (vertical)": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 116,
+     "up": 116,
+     "north": 118,
+     "south": 118,
+     "east": 118,
+     "west": 118
+    }
+   }
+  ]
  }
 }

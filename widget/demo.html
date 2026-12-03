@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TC2Viewer demo</title>
+<style>
+  body { font: 14px sans-serif; background: #f4f4f4; margin: 16px; }
+  .viewer { width: 480px; background: #fff; border: 1px solid #ccc; padding: 8px; display: inline-block; vertical-align: top; }
+  .block { width: 200px; height: 200px; display: inline-block; }
+  .tc2sv-view { background: #1e1e28; }
+  .tc2sv-bar { margin: 6px 0; display: flex; gap: 6px; align-items: center; }
+  .tc2sv-bar .tc2sv-sections { margin-left: auto; }
+  .tc2sv-parts { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+  .tc2sv-part { display: inline-flex; align-items: center; gap: 4px; }
+  .tc2sv-research { margin-top: 6px; color: #555; }
+</style>
+</head>
+<body>
+<!-- Serve the repository root over HTTP (python3 -m http.server) and open /widget/demo.html. -->
+<div class="viewer" id="structure"></div>
+<div class="block" id="block"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="tc2-viewer.js"></script>
+<script>
+  var opts = {
+    textureUrl: function ( sheet ) { return '../files/TC2 ' + sheet; },
+    iconUrl: function ( name ) { return '../files/' + name + '.png'; }
+  };
+  Promise.all( [ fetch( 'data/structures.json' ).then( function ( r ) { return r.json(); } ),
+    fetch( 'data/models.json' ).then( function ( r ) { return r.json(); } ) ] ).then( function ( d ) {
+    TC2Viewer.structure( document.getElementById( 'structure' ), d[ 0 ][ 'e0:advanced_vis_purifier' ], d[ 1 ], opts );
+    TC2Viewer.block( document.getElementById( 'block' ), d[ 1 ][ 'Crystalline Glass' ], opts );
+  } );
+</script>
+</body>
+</html>
