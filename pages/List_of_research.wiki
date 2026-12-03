@@ -148,6 +148,8 @@ Every research entry in Thaumcraft as played in Enigmatica Zero (2.1.6d with the
 | {{anchor|Void Glass}}{{Item|Void Glass|icon=Void Glass.png|size=24px}} || Eldritch || Tricky || Dark infusion (15 vis) || {{Item|Crystalline Glass|icon=Crystalline Glass.png|size=24px}}, {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || —
 |-
 | {{anchor|Advanced Vis Purifier}}[[Advanced Vis Purifier]] || Tainted || Hard || Building it (no recipe) || {{Item|Vis Purifier|icon=Vis Purifier.png|size=24px}} || —
+|-
+| {{anchor|Reanimation Chamber}}[[Reanimation Chamber]] || Forbidden || Hard || Building it (no recipe) || {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}} || {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}
 |}
 
 == Research items ==
@@ -334,7 +336,7 @@ Any other item that can be melted in a [[Crucible]] has a research value of the 
 |-
 | {{Item|Writhing Taint Tendrils|icon=Writhing Taint Tendrils.png|size=24px}} || 80 || Tainted || —
 |-
-| {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}} || 20 || Forbidden || {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}, {{Item|Occultic Enchanter|icon=Occultic Enchanter.png|size=24px}}, {{Item|Collected Wisdom|icon=Collected Wisdom.png|size=24px}}
+| {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}} || 20 || Forbidden || {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}, {{Item|Occultic Enchanter|icon=Occultic Enchanter.png|size=24px}}, {{Item|Collected Wisdom|icon=Collected Wisdom.png|size=24px}}, [[Reanimation Chamber]]
 |}
 
 [[Category:Research]] [[Category:Lists]]

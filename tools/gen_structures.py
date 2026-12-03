@@ -20,7 +20,9 @@ import tcnames  # noqa: E402  (TC_SRC: the port's source, for block localization
 SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / "enigmatica-zero" / "pack" / "overrides" / "config" / "e0struct"
 E0SRC = SRC.parents[3] / "src" / "struct" / "net" / "minecraft" / "src" / "E0StructPortBlock.java"
 
-VANILLA_BLOCKS = {"tile.glass": "Glass", "tile.wood": "Oak Wood Planks", "tile.stone": "Stone"}
+VANILLA_BLOCKS = {"tile.glass": "Glass", "tile.wood": "Oak Wood Planks", "tile.stone": "Stone", "tile.blockIron": "Block of Iron",
+                  "tile.blockFenceIron": "Iron Fence"}   # the last from IndustrialCraft 2
+ORES = {"blockCopper": "Copper Block"}   # IC2's, under the ore name E0Struct gives it
 # tile entity classes -> the block that has them, and its model for each axis the rule asks for
 TILES = {"thaumcraft.machine.TilePurifier": ("Vis Purifier", {"Y": "Vis Purifier (vertical)", "Z": "Vis Purifier"})}
 MODELS = {}
@@ -57,6 +59,10 @@ def block_names(name, meta):
 
 def resolve(rule):
     """-> (models, items, note)"""
+    if isinstance(rule, dict) and rule.get("preview") == "first":   # shown as its first block; the rest in the note
+        models, items, note = resolve({k: v for k, v in rule.items() if k != "preview"})
+        rest = [i for i in dict.fromkeys(items[1:]) if i != items[0]]
+        return models[:1], items[:1], note or ("Any of these may instead be: " + ", ".join(rest) if rest else None)
     if rule == "air":
         return [], [], None
     if "any" in rule:
@@ -71,6 +77,10 @@ def resolve(rule):
     if "block" in rule:
         names = block_names(rule["block"], rule.get("meta"))
         models, items = names, names
+    elif "ore" in rule:
+        models = items = [ORES[rule["ore"]]]
+    elif "spawner" in rule:
+        models = items = ["Monster Spawner"]
     elif "port" in rule:
         models = items = [PORTS[rule["port"]]]
     elif "tile" in rule:
@@ -83,6 +93,8 @@ def resolve(rule):
     if missing or not models:
         sys.exit(f"gen_structures: no model for {missing or rule} (add one to models/*.json)")
     note = None
+    if "spawner" in rule:
+        note = "Spawns " + rule["spawner"] + "s (as in a dungeon)"
     if "axis" in rule:
         note = "Lies along the machine"
     elif "facing" in rule:

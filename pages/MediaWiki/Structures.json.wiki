@@ -63,5 +63,245 @@
   },
   "uniform": "G",
   "research": "Advanced Vis Purifier"
+ },
+ "e0:reanimation_chamber": {
+  "name": "Reanimation Chamber",
+  "layers": [
+   {
+    "rows": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "     S",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "rows": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "rows": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "     I",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "rows": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "     I",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "rows": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "     I",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "rows": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "     I",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "rows": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "     I",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "rows": [
+     "   RRRRR",
+     "  RR   RR",
+     " RR     RR",
+     "RR       RR",
+     "R         R",
+     "R    I    R",
+     "R         R",
+     "RR       RR",
+     " RR     RR",
+     "  RR   RR",
+     "   RRRRR"
+    ]
+   },
+   {
+    "rows": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "     I",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "rows": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "     I",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "rows": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "     I",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "rows": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "     I",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "rows": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "     I",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "rows": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "     F",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   }
+  ],
+  "key": {
+   "S": {
+    "blocks": [
+     "Monster Spawner"
+    ],
+    "note": "Spawns Zombies (as in a dungeon)"
+   },
+   "I": {
+    "blocks": [
+     "Block of Iron"
+    ]
+   },
+   "F": {
+    "blocks": [
+     "Iron Fence"
+    ]
+   },
+   "R": {
+    "blocks": [
+     "Copper Block"
+    ],
+    "note": "Any of these may instead be: Vis Intake Port, Item Intake Port, EU Intake Port, Vis Outlet Port, Taint Vent"
+   }
+  },
+  "research": "Reanimation Chamber"
  }
 }
