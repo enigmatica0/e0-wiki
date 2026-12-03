@@ -3,15 +3,15 @@
 | type       = Multiblock / Machine
 }}
 
-The '''Reanimation Chamber''' is a multiblock built over a zombie [[mcw:Monster Spawner|Monster Spawner]] that turns the zombies it spawns into [[Brainy Zombie|Brainy Zombies]], a steady source of [[Zombie Brain|Zombie Brains]]. Each conversion costs [[vis]], [[taint]], iron nuggets and EU, and releases taint. It is an Enigmatica Zero addition (E0Struct).
+The '''Cerebral Enhancer''' is a multiblock built over a zombie [[mcw:Monster Spawner|Monster Spawner]] that turns the zombies it spawns into [[Brainy Zombie|Brainy Zombies]], a steady source of [[Zombie Brain|Zombie Brains]]. Each conversion costs [[vis]], [[taint]], iron nuggets and EU, and releases taint. It is an Enigmatica Zero addition (E0Struct).
 
 == Research ==
 
-The machine works only once the research [[List of research#Reanimation Chamber|Reanimation Chamber]] is known (Forbidden, Hard; requires [[Brain-in-a-Jar]]). A [[Zombie Brain]] in the [[Quaesitum]] can lead to it. Research is shared by all players on the server. A machine finished before that stays plain blocks, and players within 16 blocks are told in chat which research it needs. The research grants no recipe; its page shows the machine from the side.
+The machine works only once the research [[List of research#Cerebral Enhancer|Cerebral Enhancer]] is known (Forbidden, Tortuous; requires [[Brain-in-a-Jar]]). A [[Zombie Brain]] in the [[Quaesitum]] can lead to it. Research is shared by all players on the server. A machine finished before that stays plain blocks, and players within 16 blocks are told in chat which research it needs. The research grants no recipe; its page shows the machine from the side.
 
 == Structure ==
 
-{{Structure|e0:reanimation_chamber}}
+{{Structure|e0:cerebral_enhancer}}
 
 From the bottom up:
 

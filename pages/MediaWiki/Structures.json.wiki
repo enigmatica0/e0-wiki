@@ -64,8 +64,8 @@
   "uniform": "G",
   "research": "Advanced Vis Purifier"
  },
- "e0:reanimation_chamber": {
-  "name": "Reanimation Chamber",
+ "e0:cerebral_enhancer": {
+  "name": "Cerebral Enhancer",
   "layers": [
    {
     "rows": [
@@ -302,6 +302,6 @@
     "note": "Any of these may instead be: Vis Intake Port, Item Intake Port, EU Intake Port, Vis Outlet Port, Taint Vent"
    }
   },
-  "research": "Reanimation Chamber"
+  "research": "Cerebral Enhancer"
  }
 }

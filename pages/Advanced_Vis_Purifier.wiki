@@ -39,7 +39,7 @@ Three 3×3 layer types, built along one axis:
 |Output={{Slot|Vis Intake Port|icon=Vis Intake Port.png}}
 }}
 
-The Thaumcraft ports turn into each other in the crafting grid, one for one: Vis Intake Port → Vis Outlet Port → [[Reanimation Chamber#Ports|Taint Vent]] → Vis Intake Port. None needs research. They are block 3001 (metadata 0, 1 and 4) in the pack's config, hardness 2.0.
+The Thaumcraft ports turn into each other in the crafting grid, one for one: Vis Intake Port → Vis Outlet Port → [[Cerebral Enhancer#Ports|Taint Vent]] → Vis Intake Port. None needs research. They are block 3001 (metadata 0, 1 and 4) in the pack's config, hardness 2.0.
 
 * '''Vis Intake Port:''' takes pure vis and taint from the conduits next to it the way machines do (suction 50). It does not connect on the side facing into the machine.
 * '''Vis Outlet Port:''' a vis source on every side except the one facing into the machine (suction 0 outwards). Conduits, tanks and machines drain it like a [[Crucible]]; it never gives vis back into the machine.
@@ -70,7 +70,7 @@ While it works, purple particles flow through the glass from the intake to the o
 
 * [[Vis Purifier]]
 * [[Vis Conduit]]
-* [[Reanimation Chamber]], the other E0Struct machine
+* [[Cerebral Enhancer]], the other E0Struct machine
 
 [[Category:Blocks]]
 [[Category:Machines]]

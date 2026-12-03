@@ -10,7 +10,7 @@ The '''Brainy Zombie''' is a hostile zombie variant with more health, armor and 
 
 == Spawning ==
 
-Brainy Zombies spawn naturally as monsters in overworld biomes, with spawn weight 6 in groups of 0–1. They cannot spawn in Mushroom Island or Mushroom Island Shore biomes, or in the [[mcw:Nether|Nether]]. A [[Reanimation Chamber]] turns the zombies of a zombie spawner into Brainy Zombies.
+Brainy Zombies spawn naturally as monsters in overworld biomes, with spawn weight 6 in groups of 0–1. They cannot spawn in Mushroom Island or Mushroom Island Shore biomes, or in the [[mcw:Nether|Nether]]. A [[Cerebral Enhancer]] turns the zombies of a zombie spawner into Brainy Zombies.
 
 == Behavior ==
 
