@@ -77,6 +77,7 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 === Used in ===
 * {{Item|Inert Carpet|icon=Inert Carpet.png|size=24px}} (crafting, research Inert Carpet)
 * {{Item|Portable Hole|icon=Portable Hole.png|size=24px}} (infusion)
+* {{Item|Thaumium Conduit|icon=Thaumium Conduit.png|size=24px}} (crafting)
 <!-- generated:uses end -->
 
 [[Category:Items]] [[Category:Alchemical components]]

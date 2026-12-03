@@ -75,6 +75,7 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 * {{Item|Thaumium Axe|icon=Thaumium Axe.png|size=24px}} (crafting)
 * {{Item|Thaumium Boots|icon=Thaumium Boots.png|size=24px}} (crafting)
 * {{Item|Thaumium Chestplate|icon=Thaumium Chestplate.png|size=24px}} (crafting)
+* {{Item|Thaumium Conduit|icon=Thaumium Conduit.png|size=24px}} (crafting)
 * {{Item|Thaumium Crucible|icon=Thaumium Crucible.png|size=24px}} (infusion, research Thaumium Crucible)
 * {{Item|Thaumium Helm|icon=Thaumium Helm.png|size=24px}} (crafting)
 * {{Item|Thaumium Hoe|icon=Thaumium Hoe.png|size=24px}} (crafting)

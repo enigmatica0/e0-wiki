@@ -1,0 +1,73 @@
+{{Infobox
+| image      = Thaumium Conduit.png
+| type       = Block / Machine
+| id         = 198:11
+| vis        = 9 pure + 9 taint
+| hardness   = 0.25
+| light      = 5
+| stack      = Yes (64)
+}}
+
+The '''Thaumium Conduit''' is a wider [[Vis Conduit]]: it carries [[vis]] and [[taint]] the same way, but holds and moves 2.25 times as much. It is not part of the original Thaumcraft 2.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Crystalline Glass|icon=Crystalline Glass.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Crystalline Glass|icon=Crystalline Glass.png}}
+|B2={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png}}
+|C2={{Slot|Crystalline Glass|icon=Crystalline Glass.png}}
+|A3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B3={{Slot|Crystalline Glass|icon=Crystalline Glass.png}}
+|C3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|Output={{Slot|Thaumium Conduit|icon=Thaumium Conduit.png|n=16}}
+}}
+<!-- generated:recipes end -->
+
+It needs no research.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+<!-- generated:uses end -->
+
+A Thaumium Conduit behaves like a [[Vis Conduit]] in everything but its size. It connects to the same blocks on all six sides, sets its suction the same way (the highest suction among its neighbours minus 1, for pure vis and taint separately) and moves vis only towards higher suction. Vis Conduits and Thaumium Conduits can be joined in one line.
+
+=== Capacity and transfer ===
+
+The conduit is 6 pixels wide, a Vis Conduit 4. Its cross section is 36 square pixels against 16, so it holds and moves 2.25 times as much:
+
+{| class="wikitable"
+! !! [[Vis Conduit]] !! Thaumium Conduit
+|-
+| Width || 4 pixels || 6 pixels
+|-
+| Holds || 4 pure + 4 taint || 9 pure + 9 taint
+|-
+| Draws per neighbour per tick (at most) || 4 || 9
+|-
+| Made per craft || 8 || 16
+|}
+
+As with the Vis Conduit, a conduit takes from one neighbour per tick at most a quarter of what that neighbour holds (pure and taint together), no more than 9 and no more than its free space. A line of full Thaumium Conduits (9 + 9 each) therefore passes about 2.25 pure vis and 2.25 taint per tick (45 of each per second); a line of full Vis Conduits passes 1 of each. A source holding 36 or more fills the first conduit at 9 per tick.
+
+In a mixed line each conduit takes a quarter of what its neighbour holds, so a Vis Conduit section, which holds less, limits the flow through the Thaumium Conduits behind it.
+
+=== Display ===
+
+Like the Vis Conduit, it shows its fill level, pure vis in blue and tainted vis in purple, through a 4 pixel window in its sides. It gives off light level 5.
+
+== See also ==
+
+* [[Vis Conduit]]
+* [[Vis Valve]]
+* [[Advanced Vis Valve]]
+* [[Vis Pump]]
+* [[Vis Storage Tank]]
+
+[[Category:Blocks]]
+[[Category:Machines]]

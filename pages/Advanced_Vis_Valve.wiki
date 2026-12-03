@@ -2,7 +2,7 @@
 | image      = Advanced Vis Valve.png
 | type       = Block / Machine
 | id         = 198:8
-| vis        = 4 max (pure + tainted)
+| vis        = 16 pure + 16 taint
 | stack      = Yes (64)
 }}
 
@@ -28,7 +28,7 @@ Requires the research [[List of research#Advanced Vis Valve|Advanced Vis Valve]]
 
 == Usage ==
 
-A conduit that can be set to pass only one kind of vis. It holds 4 pure vis and 4 taint like a [[Vis Conduit]] and connects on all six sides.
+A conduit that can be set to pass only one kind of vis. It connects on all six sides like a [[Vis Conduit]]. Like the [[Vis Valve]] it holds 16 pure vis and 16 taint and draws up to 16 per neighbour per tick, four times a Vis Conduit (its 8 pixel body has four times a conduit's cross section).
 
 === Settings ===
 
@@ -58,6 +58,7 @@ A redstone signal on the valve or on the block above it closes it (setting 0). W
 
 * [[Vis Valve]]
 * [[Vis Conduit]]
+* [[Thaumium Conduit]]
 * [[Vis Filter]]
 
 [[Category:Blocks]]

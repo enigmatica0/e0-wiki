@@ -2,7 +2,7 @@
 | image      = Vis Pump.png
 | type       = Block / Machine
 | id         = 198:9
-| vis        = 4 max (pure + tainted)
+| vis        = 16 pure + 16 taint
 | stack      = Yes (64)
 }}
 
@@ -28,7 +28,7 @@ The '''Vis Pump''' is a directional transport block that actively draws [[Vis]] 
 
 == Usage ==
 
-The Vis Pump moves [[vis]] along one axis. Each tick it takes 1 vis (split between pure and taint where both are there) straight from the conduit or source in front of it, whatever their suction, and holds up to 4 pure and 4 taint. Conduits behind it drain it like a source.
+The Vis Pump moves [[vis]] along one axis. Each tick it takes 1 vis (split between pure and taint where both are there) straight from the conduit or source in front of it, whatever their suction, and holds up to 16 pure and 16 taint, as much as a [[Vis Valve]]. Conduits behind it drain it like a source.
 
 === Redstone ===
 
@@ -45,6 +45,7 @@ The [[Arcane Tinkering Tool]] turns it through all six directions, two per axis.
 == See also ==
 
 * [[Vis Conduit]]
+* [[Thaumium Conduit]]
 * [[Vis Storage Tank]]
 * [[Arcane Bellows]]
 

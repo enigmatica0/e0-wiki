@@ -103,6 +103,8 @@ Like glass it drops nothing, except when broken with a [[mcw:Silk Touch|Silk Tou
 == Usage ==
 
 <!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Thaumium Conduit|icon=Thaumium Conduit.png|size=24px}} (crafting)
 <!-- generated:uses end -->
 
 Built entirely from Crystalline Glass, an [[Advanced Vis Purifier]] destroys taint 50% faster than with plain glass.

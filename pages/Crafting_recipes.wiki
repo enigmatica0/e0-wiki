@@ -429,6 +429,19 @@ The following items are made on a crafting table. Recipes marked with a research
 |Output={{Slot|Thaumium Chestplate|icon=Thaumium Chestplate.png}}
 }} || —
 |-
+| {{Item|Thaumium Conduit|icon=Thaumium Conduit.png|size=24px}} || {{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Crystalline Glass|icon=Crystalline Glass.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Crystalline Glass|icon=Crystalline Glass.png}}
+|B2={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png}}
+|C2={{Slot|Crystalline Glass|icon=Crystalline Glass.png}}
+|A3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B3={{Slot|Crystalline Glass|icon=Crystalline Glass.png}}
+|C3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|Output={{Slot|Thaumium Conduit|icon=Thaumium Conduit.png|n=16}}
+}} || —
+|-
 | {{Item|Thaumium Helm|icon=Thaumium Helm.png|size=24px}} || {{Crafting
 |A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
 |B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}

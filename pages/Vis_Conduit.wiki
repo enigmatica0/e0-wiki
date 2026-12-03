@@ -69,6 +69,8 @@ A conduit with suction above 0 takes from each neighbour whose suction for a kin
 
 A line of full conduits (4 + 4 each) therefore passes about 1 pure vis and 1 taint per tick (20 of each per second), less when it runs part full. A large source such as a crucible or tank can fill the first conduit at 4 per tick. Parallel lines add up.
 
+The [[Thaumium Conduit]] holds 9 + 9 and draws up to 9 per neighbour per tick, so a line of them passes 2.25 times as much. [[Vis Valve|Vis Valves]], [[Advanced Vis Valve|Advanced Vis Valves]] and the [[Vis Pump]] hold 16 + 16; the valves draw up to 16 per neighbour per tick.
+
 === Tanks ===
 
 A tank pulls from any neighbour that is not a tank and has lower suction, and gives to any neighbour with higher suction. A conduit fed only by tanks has suction 9, so a conduit line between two tanks moves nothing. A tank is drained through conduits only by something whose suction still exceeds 10 at the tank: a filter within 4 conduits, a machine within 39, or anything once the tank is full (suction 0). A [[Vis Purifier]] (taint suction 5) never drains a tank that is not full.
@@ -79,9 +81,11 @@ At a junction, a branch receives vis only if its first conduit has higher suctio
 
 == See also ==
 
+* [[Thaumium Conduit]]
 * [[Vis Storage Tank]]
 * [[Vis Pump]]
 * [[Vis Valve]]
+* [[Advanced Vis Valve]]
 
 [[Category:Blocks]]
 [[Category:Machines]]

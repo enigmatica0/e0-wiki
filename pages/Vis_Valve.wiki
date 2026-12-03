@@ -2,7 +2,7 @@
 | image      = Vis Valve.png
 | type       = Block / Machine
 | id         = 198:5
-| vis        = 4 max (pure + tainted)
+| vis        = 16 pure + 16 taint
 | stack      = Yes (64)
 }}
 
@@ -27,7 +27,7 @@ The '''Vis Valve''' is a [[Vis]] transport block with a simple on/off gate contr
 * {{Item|Advanced Vis Valve|icon=Advanced Vis Valve.png|size=24px}} (crafting, research Advanced Vis Valve)
 <!-- generated:uses end -->
 
-A conduit that can be closed. It holds 4 pure vis and 4 taint like a [[Vis Conduit]] and connects on all six sides. While closed its suction is 0, so it stops pulling; what is inside can still be drained from the far side.
+A conduit that can be closed. It connects on all six sides like a [[Vis Conduit]]. Its body is 8 pixels wide, four times a conduit's cross section, so it holds 16 pure vis and 16 taint (a Vis Conduit 4 and 4) and draws up to 16 per neighbour per tick (a Vis Conduit 4). As in a conduit, it takes from one neighbour per tick at most a quarter of what that neighbour holds. While closed its suction is 0, so it stops pulling; what is inside can still be drained from the far side.
 
 === Opening and closing ===
 
@@ -41,6 +41,7 @@ A conduit that can be closed. It holds 4 pure vis and 4 taint like a [[Vis Condu
 == See also ==
 
 * [[Vis Conduit]]
+* [[Thaumium Conduit]]
 * [[Advanced Vis Valve]]
 * [[Vis Pump]]
 

@@ -15,7 +15,7 @@ This wiki is a reference for [[Thaumcraft 2]] (2.1.6d, a magic mod for Minecraft
 ; Vis production and storage
 : [[Vis Condenser]] · [[Thaumic Generator]] · [[Thaumic Crystalizer]] · [[Vis Storage Tank]] · [[Thaumium Reinforced Tank]]
 ; Vis transport
-: [[Vis Conduit]] · [[Vis Pump]] · [[Vis Valve]] · [[Advanced Vis Valve]] · [[Vis Filter]] · [[Vis Purifier]]
+: [[Vis Conduit]] · [[Thaumium Conduit]] · [[Vis Pump]] · [[Vis Valve]] · [[Advanced Vis Valve]] · [[Vis Filter]] · [[Vis Purifier]]
 ; Infusion and enchanting
 : [[Thaumic Infuser]] · [[Dark Infuser]] · [[Thaumic Enchanter]] · [[Occultic Enchanter]] · [[Infusion recipes]]
 ; Other
