@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Crucible of Eyes.png
 | type       = Block
-| id         = BlockApparatusMetal:1
+| id         = 197:1
 | made       = Crafting table
 | vis        = 600 (capacity)
 }}

@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Vis Valve.png
 | type       = Block / Machine
-| id         = 243:5
+| id         = 198:5
 | vis        = 4 max (pure + tainted)
 | stack      = Yes (64)
 }}
@@ -27,24 +27,16 @@ The '''Vis Valve''' is a [[Vis]] transport block with a simple on/off gate contr
 * {{Item|Advanced Vis Valve|icon=Advanced Vis Valve.png|size=24px}} (crafting, research Advanced Vis Valve)
 <!-- generated:uses end -->
 
-The Vis Valve stores up to 4 units of vis and permits or blocks vis flow based on redstone power. It toggles between open and closed on power state changes.
+A conduit that can be closed. It holds 4 pure vis and 4 taint like a [[Vis Conduit]] and connects on all six sides. While closed its suction is 0, so it stops pulling; what is inside can still be drained from the far side.
 
-=== Redstone Control ===
+=== Opening and closing ===
 
-* '''Unpowered (open):''' Vis flows freely through the valve. The valve inherits suction from the network.
-* '''Powered (closed):''' The valve blocks all vis transfer. Suction becomes 0.
+* Right-click (not sneaking) toggles it open or closed. It is placed closed.
+* A redstone signal on the valve or on the block above it closes it. When the signal goes, it opens, whatever it was before.
 
-The valve detects redstone power directly above it and from adjacent blocks (indirect power).
+== Notes ==
 
-=== Connection Rules ===
-
-The valve connects to [[Vis#Vis Transfer|IConnection]] blocks on all six sides without restriction, like a standard [[Vis Conduit]].
-
-== Mechanics ==
-
-When powered, the valve sets <code>open = false</code> and suction to 0, blocking all transfer. When power is removed, it sets <code>open = true</code> and resumes normal operation. The state change triggers a block update, which allows the valve to participate in suction propagation again.
-
-The valve stores suction from network neighbors only when open.
+* In Thaumcraft 2 a valve that was powered when its chunk unloaded stayed closed after the signal went. Enigmatica Zero saves the powered state. A valve stuck before the fix needs one right-click.
 
 == See also ==
 

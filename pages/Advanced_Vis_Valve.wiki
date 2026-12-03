@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Advanced Vis Valve.png
 | type       = Block / Machine
-| id         = 243:8
+| id         = 198:8
 | vis        = 4 max (pure + tainted)
 | stack      = Yes (64)
 }}
@@ -28,27 +28,31 @@ Requires the research [[List of research#Advanced Vis Valve|Advanced Vis Valve]]
 
 == Usage ==
 
-The Advanced Vis Valve stores up to 4 units of vis and allows three distinct operating modes controlled by redstone power pulses.
+A conduit that can be set to pass only one kind of vis. It holds 4 pure vis and 4 taint like a [[Vis Conduit]] and connects on all six sides.
 
-=== Modes ===
+=== Settings ===
 
-* '''Mode 0 (blocked):''' All vis is blocked. Both suctions set to 0.
-* '''Mode 1 (pure only):''' Pure [[Vis]] flows; tainted vis is blocked. Taint suction set to 0.
-* '''Mode 2 (tainted only):''' Tainted vis flows; pure vis is blocked. Pure suction set to 0.
+Right-click (not sneaking) cycles the setting:
 
-=== Redstone Control ===
+{| class="wikitable"
+! Setting !! Passes
+|-
+| 0 (placed like this) || nothing
+|-
+| 1 || pure vis only
+|-
+| 2 || taint only
+|}
 
-When redstone power is applied, the valve stores its current mode and sets <code>setting = 0</code>, blocking all vis. When power is removed, it restores to the stored mode. Each power pulse (application followed by removal) cycles through the three modes in sequence: 0 → 1 → 2 → 0.
+A blocked kind gets suction 0 in the valve, so the valve stops pulling it. What is already inside can still be drained by a conduit on the far side.
 
-The valve detects redstone power directly above it and from adjacent blocks (indirect power).
+=== Redstone ===
 
-=== Connection Rules ===
+A redstone signal on the valve or on the block above it closes it (setting 0). When the signal goes, it returns to the setting it had. A right-click while it is powered chooses the setting it will return to.
 
-The valve connects to [[Vis#Vis Transfer|IConnection]] blocks on all six sides without restriction, like a standard [[Vis Conduit]].
+== Notes ==
 
-== Mechanics ==
-
-The Advanced Vis Valve independently controls suction for pure and tainted vis types. When a mode disables a type, that type's suction is set to 0. When enabled, it inherits suction from the network. The valve stores mode state in NBT data.
+* In Thaumcraft 2 the valve forgot that redstone had closed it when its chunk unloaded or the server stopped, and then stayed closed for good. Enigmatica Zero saves it, and valves stuck that way reopen once unpowered.
 
 == See also ==
 

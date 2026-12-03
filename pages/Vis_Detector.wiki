@@ -12,11 +12,11 @@ The '''Vis Detector''' is a tool that measures [[Vis]] levels in [[Thaumcraft]] 
 {| class="wikitable"
 ! Icon !! Name !! Metadata
 |-
-| [[File:Vis Detector.png|32px|link=|Vis Detector]] || '''Vis Detector''' || 0
+| [[File:Vis Detector.png|32px|link=|Vis Detector]] || [[File:Vis Detector.png|32px|link=|Vis Detector]] '''Vis Detector''' || 0
 |-
-| [[File:Taint Detector.png|32px|link=Taint Detector|Taint Detector]] || [[Taint Detector]] || 1
+| [[File:Taint Detector.png|32px|link=Taint Detector|Taint Detector]] || [[File:Taint Detector.png|32px|link=Taint Detector|Taint Detector]] [[Taint Detector]] || 1
 |-
-| [[File:Thaumometer.png|32px|link=Thaumometer|Thaumometer]] || [[Thaumometer]] || 2
+| [[File:Thaumometer.png|32px|link=Thaumometer|Thaumometer]] || [[File:Thaumometer.png|32px|link=Thaumometer|Thaumometer]] [[Thaumometer]] || 2
 |}
 <!-- generated:variants end -->
 

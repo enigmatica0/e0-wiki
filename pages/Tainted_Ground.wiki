@@ -3,7 +3,7 @@ The '''Tainted Ground''' block (also called Taint block) represents corrupted te
 {{Infobox
 | image      = Tainted Ground.png
 | type       = Block
-| id         = 250
+| id         = 213
 | hardness   = 5.0
 | resistance = 10.0
 | light      = 0.15

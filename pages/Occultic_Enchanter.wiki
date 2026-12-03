@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Occultic Enchanter.png
 | type       = Machine
-| id         = 244:7
+| id         = 199:7
 | made       = Crafting table
 }}
 

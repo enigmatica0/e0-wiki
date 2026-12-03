@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Everfull Urn.png
 | type = Block
-| id = 244:8
+| id = 199:8
 | stack = 64
 | hardness =
 | resistance =

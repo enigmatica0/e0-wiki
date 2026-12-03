@@ -3,7 +3,7 @@
 {{Infobox
 | image      = Vis Ore.png
 | type       = Block (tile entity)
-| id         = 245
+| id         = 200
 | hardness   = 0.75
 | resistance = 2.5
 | light      = 0.8
@@ -16,17 +16,17 @@
 {| class="wikitable"
 ! Icon !! Name
 |-
-| [[File:Aqueous Vis Ore.png|32px|link=Aqueous Vis Ore|Aqueous Vis Ore]] || [[Aqueous Vis Ore]]
+| [[File:Aqueous Vis Ore.png|32px|link=Aqueous Vis Ore|Aqueous Vis Ore]] || [[File:Aqueous Vis Ore.png|32px|link=Aqueous Vis Ore|Aqueous Vis Ore]] [[Aqueous Vis Ore]]
 |-
-| [[File:Earthen Vis Ore.png|32px|link=Earthen Vis Ore|Earthen Vis Ore]] || [[Earthen Vis Ore]]
+| [[File:Earthen Vis Ore.png|32px|link=Earthen Vis Ore|Earthen Vis Ore]] || [[File:Earthen Vis Ore.png|32px|link=Earthen Vis Ore|Earthen Vis Ore]] [[Earthen Vis Ore]]
 |-
-| [[File:Fiery Vis Ore.png|32px|link=Fiery Vis Ore|Fiery Vis Ore]] || [[Fiery Vis Ore]]
+| [[File:Fiery Vis Ore.png|32px|link=Fiery Vis Ore|Fiery Vis Ore]] || [[File:Fiery Vis Ore.png|32px|link=Fiery Vis Ore|Fiery Vis Ore]] [[Fiery Vis Ore]]
 |-
-| [[File:Tainted Vis Ore.png|32px|link=Tainted Vis Ore|Tainted Vis Ore]] || [[Tainted Vis Ore]]
+| [[File:Tainted Vis Ore.png|32px|link=Tainted Vis Ore|Tainted Vis Ore]] || [[File:Tainted Vis Ore.png|32px|link=Tainted Vis Ore|Tainted Vis Ore]] [[Tainted Vis Ore]]
 |-
-| [[File:Vaporous Vis Ore.png|32px|link=Vaporous Vis Ore|Vaporous Vis Ore]] || [[Vaporous Vis Ore]]
+| [[File:Vaporous Vis Ore.png|32px|link=Vaporous Vis Ore|Vaporous Vis Ore]] || [[File:Vaporous Vis Ore.png|32px|link=Vaporous Vis Ore|Vaporous Vis Ore]] [[Vaporous Vis Ore]]
 |-
-| [[File:Vis Ore.png|32px|link=|Vis Ore]] || '''Vis Ore'''
+| [[File:Vis Ore.png|32px|link=|Vis Ore]] || [[File:Vis Ore.png|32px|link=|Vis Ore]] '''Vis Ore'''
 |}
 <!-- generated:variants end -->
 

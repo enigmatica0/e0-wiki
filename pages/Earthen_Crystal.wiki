@@ -18,7 +18,7 @@ Earthen Crystals are grown in a [[Vis Crystalizer]] when placed in its inventory
 === Used in ===
 * {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}} (infusion, research Arcane Focus: Earth)
 * {{Item|Boots of Striding|icon=Boots of Striding.png|size=24px}} (infusion)
-* [[Crystalline Glass]] (infusion, research Crystalline Glass)
+* {{Item|Crystalline Glass|icon=Crystalline Glass.png|size=24px}} (infusion, research Crystalline Glass)
 * {{Item|Earthen Vis Ore|icon=Earthen Vis Ore.png|size=24px}} (crafting)
 * {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}} (infusion)
 * {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} (infusion)

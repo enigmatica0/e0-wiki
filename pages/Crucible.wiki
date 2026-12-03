@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Crucible.png
 | type       = Block
-| id         = BlockApparatusMetal:0
+| id         = 197:0
 | made       = Crafting table
 | vis        = 500 (capacity)
 }}

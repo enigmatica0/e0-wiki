@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Crucible of Souls.png
 | type       = Block
-| id         = BlockApparatusMetal:3
+| id         = 197:3
 | made       = Crafting table
 | vis        = 750 (capacity)
 }}

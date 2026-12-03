@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Thaumium Reinforced Tank.png
 | type = Block
-| id = 242:10
+| id = 197:10
 | hardness = 3.0
 | resistance = 17.0
 }}

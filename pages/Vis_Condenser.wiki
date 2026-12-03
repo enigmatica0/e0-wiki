@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Vis Condenser.png
 | type       = Block
-| id         = BlockApparatusMetal:5
+| id         = 197:5
 | made       = Crafting table
 | vis        = 10 (capacity)
 }}

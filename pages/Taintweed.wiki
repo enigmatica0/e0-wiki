@@ -3,7 +3,7 @@ The '''Taintweed''' is a poisonous plant that grows on [[Taint]] blocks in corru
 {{Infobox
 | image      = Taintweed.png
 | type       = Block / Item
-| id         = Block 249 (metadata 4), Item 2405 (metadata 4)
+| id         = Block 212 (metadata 4), Item 2405 (metadata 4)
 | hardness   = 0.0
 | light      = 0
 | drops      = [[Tainted Artifact]] (10% chance)

@@ -143,9 +143,9 @@ Every research entry in Thaumcraft as played in Enigmatica Zero (2.1.6d with the
 |-
 | {{anchor|Dawnstone}}{{Item|Dawnstone|icon=Dawnstone.png|size=24px}} || Lost || Moderate || Infusion (10 vis) || — || —
 |-
-| {{anchor|Crystalline Glass}}[[Crystalline Glass]] || Lost || Easy || Infusion (5 vis) || — || —
+| {{anchor|Crystalline Glass}}{{Item|Crystalline Glass|icon=Crystalline Glass.png|size=24px}} || Lost || Easy || Infusion (5 vis) || — || —
 |-
-| {{anchor|Void Glass}}[[Void Glass]] || Eldritch || Tricky || Dark infusion (15 vis) || [[Crystalline Glass]], {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || —
+| {{anchor|Void Glass}}{{Item|Void Glass|icon=Void Glass.png|size=24px}} || Eldritch || Tricky || Dark infusion (15 vis) || {{Item|Crystalline Glass|icon=Crystalline Glass.png|size=24px}}, {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || —
 |-
 | {{anchor|Advanced Vis Purifier}}[[Advanced Vis Purifier]] || Tainted || Hard || Building it (no recipe) || {{Item|Vis Purifier|icon=Vis Purifier.png|size=24px}} || —
 |}

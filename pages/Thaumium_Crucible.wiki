@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Thaumium Crucible.png
 | type       = Block
-| id         = BlockApparatusMetal:2
+| id         = 197:2
 | made       = Crafting table
 | vis        = 750 (capacity)
 }}

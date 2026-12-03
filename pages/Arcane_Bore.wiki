@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Arcane Bore.png
 | type       = Block / Machine
-| id         = 242:7
+| id         = 197:7
 | stack      = Yes (64)
 }}
 

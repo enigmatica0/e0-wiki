@@ -1,8 +1,8 @@
 {{Infobox
 | image      = Vis Conduit.png
 | type       = Block / Machine
-| id         = 243:0
-| vis        = 4 max (pure + tainted)
+| id         = 198:0
+| vis        = 4 pure + 4 taint
 | stack      = Yes (64)
 }}
 
@@ -37,7 +37,7 @@ The '''Vis Conduit''' is a basic transport block for [[Vis]] and [[Taint]]. It c
 * {{Item|Vis Valve|icon=Vis Valve.png|size=24px}} (crafting)
 <!-- generated:uses end -->
 
-A conduit holds up to 4 [[vis]] in total (pure and tainted together) and connects on all six sides. It moves vis only towards higher [[#Suction|suction]]; it has no direction of its own.
+A conduit holds up to 4 pure [[vis]] and, separately, up to 4 taint, and connects on all six sides. (In Thaumcraft 2 the 4 were shared, so taint stranded in a conduit blocked the pure vis behind it.) It moves vis only towards higher [[#Suction|suction]]; it has no direction of its own.
 
 === Display ===
 
@@ -65,9 +65,9 @@ Each tick a conduit sets its pure and taint suction to the highest suction among
 
 === Transfer ===
 
-A conduit with suction above 0 takes from each neighbour whose suction for a kind is lower than its own. From one neighbour per tick it takes at most a quarter of what that neighbour holds, no more than 4 and no more than its free space. The amount is split evenly between pure and tainted vis where the neighbour has both; a kind the conduit has no suction for goes back to the neighbour.
+A conduit with suction above 0 takes from each neighbour whose suction for a kind is lower than its own. From one neighbour per tick it takes at most a quarter of what that neighbour holds (pure and taint together), no more than 4 and no more than its free space for the kind it wants. The amount is split evenly between pure and tainted vis where the neighbour has both; a kind the conduit has no suction for goes back to the neighbour.
 
-A line of full conduits therefore passes about 1 vis per tick (20 per second), less when it runs part full. A large source such as a crucible or tank can fill the first conduit at 4 per tick. Parallel lines add up.
+A line of full conduits (4 + 4 each) therefore passes about 1 pure vis and 1 taint per tick (20 of each per second), less when it runs part full. A large source such as a crucible or tank can fill the first conduit at 4 per tick. Parallel lines add up.
 
 === Tanks ===
 

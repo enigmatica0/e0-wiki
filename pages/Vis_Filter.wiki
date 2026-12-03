@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Vis Filter.png
 | type       = Block / Machine
-| id         = 243:1
+| id         = 198:1
 | vis        = 4 max (pure + tainted)
 | stack      = Yes (64)
 }}

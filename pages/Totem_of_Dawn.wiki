@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Totem of Dawn.png
 | type = Block
-| id = 241:3
+| id = 196:3
 | hardness = 2.0
 | resistance = 10.0
 | light = 5

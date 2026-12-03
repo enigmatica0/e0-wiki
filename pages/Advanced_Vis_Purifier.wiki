@@ -1,0 +1,73 @@
+{{Infobox
+| image      = Vis Purifier.png
+| type       = Multiblock / Machine
+}}
+
+The '''Advanced Vis Purifier''' is a multiblock that works like a large [[Vis Purifier]]: [[vis]] and [[taint]] go in at one end and come out at the other, minus the taint destroyed on the way. It is an Enigmatica Zero addition (E0Struct).
+
+== Research ==
+
+The machine works only once the research [[List of research#Advanced Vis Purifier|Advanced Vis Purifier]] is known (Tainted, Hard; requires [[Vis Purifier]]). Research is shared by all players on the server. A machine finished before that stays plain blocks, and players within 16 blocks are told in chat which research it needs. The research grants no recipe; its page shows the machine's cross-section.
+
+== Structure ==
+
+Three 3×3 layer types, built along one axis:
+
+{| class="wikitable"
+! Layer !! Count !! Pattern
+|-
+| Cap || 1 || [[Silverwood Planks]] with a [[#Ports|Vis Intake Port]] in the centre
+|-
+| Section || 1 to 8 || Glass ring around a [[Vis Purifier]]
+|-
+| Cap || 1 || [[Silverwood Planks]] with a [[#Ports|Vis Outlet Port]] in the centre
+|}
+
+* The glass is ordinary glass, [[Crystalline Glass]] or [[Void Glass]], all of one kind.
+* Each purifier must point along the machine: connect towards the caps. For an upright machine that is a vertical purifier, placed while looking more than 50° up or down. On its side, the purifiers' usual horizontal orientations.
+* It can face any of the 6 directions, turned any way: upright, upside down or on its side.
+* There is no controller. The intake port checks for the structure every 20 ticks and when a block next to it changes. Breaking any block stops it.
+
+== Ports ==
+
+{{Crafting
+|A1={{Slot|Silverwood Planks|icon=Silverwood Planks.png}}|B1={{Slot|Silverwood Planks|icon=Silverwood Planks.png}}|C1={{Slot|Silverwood Planks|icon=Silverwood Planks.png}}
+|A2={{Slot|Silverwood Planks|icon=Silverwood Planks.png}}|B2={{Slot|Vis Conduit|icon=Vis Conduit.png}}|C2={{Slot|Silverwood Planks|icon=Silverwood Planks.png}}
+|A3={{Slot|Silverwood Planks|icon=Silverwood Planks.png}}|B3={{Slot|Silverwood Planks|icon=Silverwood Planks.png}}|C3={{Slot|Silverwood Planks|icon=Silverwood Planks.png}}
+|Output={{Slot|Vis Intake Port|icon=Vis Intake Port.png}}
+}}
+
+A Vis Intake Port and a Vis Outlet Port turn into each other in the crafting grid, one for one. Neither needs research. They are block 3001 (metadata 0 and 1) in the pack's config, hardness 2.0.
+
+* '''Vis Intake Port:''' takes pure vis and taint from the conduits next to it the way machines do (suction 50). It does not connect on the side facing into the machine.
+* '''Vis Outlet Port:''' a vis source on every side except the one facing into the machine (suction 0 outwards). Conduits, tanks and machines drain it like a [[Crucible]]; it never gives vis back into the machine.
+
+== Mechanics ==
+
+{| class="wikitable"
+! Glass !! Taint destroyed per tick, per section !! At 8 sections
+|-
+| Glass || 0.015 || 0.12 per tick (2.4 per second)
+|-
+| [[File:Crystalline Glass.png|32px|link=Crystalline Glass|Crystalline Glass]] [[Crystalline Glass]] || 0.0225 || 0.18 per tick
+|-
+| [[File:Void Glass.png|32px|link=Void Glass|Void Glass]] [[Void Glass]] || 0.03 || 0.24 per tick
+|}
+
+A single [[Vis Purifier]] destroys 0.01 per tick.
+
+Each tick the intake destroys that much of the taint it holds, moves what it holds to the outlet as far as the outlet has room, then fills up from its conduits: pure vis first, taint into the space left. Each port holds up to 10 vis (pure and taint together) per section.
+
+While it works, purple particles flow through the glass from the intake to the outlet and grow lighter. Up to 10 are in flight, as many as the rate of destruction calls for (10 at 0.12 per tick).
+
+== Notes ==
+
+* Because the intake takes pure vis before taint, a line with plenty of pure vis lets little taint into the machine. The taint stays in the conduits before the intake.
+
+== See also ==
+
+* [[Vis Purifier]]
+* [[Vis Conduit]]
+
+[[Category:Blocks]]
+[[Category:Machines]]

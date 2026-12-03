@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Totem of Dusk.png
 | type = Block
-| id = 241:4
+| id = 196:4
 | hardness = 2.0
 | resistance = 10.0
 }}

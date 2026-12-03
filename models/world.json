@@ -801,5 +801,89 @@
     }
    }
   ]
+ },
+ "Vis Intake Port": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": {
+      "sheet": "e0struct",
+      "index": 0
+     },
+     "up": {
+      "sheet": "e0struct",
+      "index": 0
+     },
+     "north": {
+      "sheet": "e0struct",
+      "index": 0
+     },
+     "south": {
+      "sheet": "e0struct",
+      "index": 0
+     },
+     "west": {
+      "sheet": "e0struct",
+      "index": 0
+     },
+     "east": {
+      "sheet": "e0struct",
+      "index": 0
+     }
+    }
+   }
+  ]
+ },
+ "Vis Outlet Port": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": {
+      "sheet": "e0struct",
+      "index": 1
+     },
+     "up": {
+      "sheet": "e0struct",
+      "index": 1
+     },
+     "north": {
+      "sheet": "e0struct",
+      "index": 1
+     },
+     "south": {
+      "sheet": "e0struct",
+      "index": 1
+     },
+     "west": {
+      "sheet": "e0struct",
+      "index": 1
+     },
+     "east": {
+      "sheet": "e0struct",
+      "index": 1
+     }
+    }
+   }
+  ]
  }
 }

@@ -3,7 +3,7 @@ The '''Quaesitum''' is the block in which [[research]] is done. It turns researc
 {{Infobox
 | image      = Quaesitum.png
 | type       = Machine
-| id         = 244:4
+| id         = 199:4
 | hardness   = 2.0
 | resistance = 15.0
 | stack      = 64

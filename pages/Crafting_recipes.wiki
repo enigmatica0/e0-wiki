@@ -199,29 +199,29 @@ The following items are made on a crafting table. Recipes marked with a research
 |Output={{Slot|Goggles of Revealing|icon=Goggles of Revealing.png}}
 }} || Goggles of Revealing
 |-
-| [[Greatwood Planks]] || {{Crafting
+| {{Item|Greatwood Planks|icon=Greatwood Planks.png|size=24px}} || {{Crafting
 |A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
-|Output={{Slot|Greatwood Planks|n=4}}
+|Output={{Slot|Greatwood Planks|icon=Greatwood Planks.png|n=4}}
 }} || —
 |-
-| [[Greatwood Planks]] || {{Crafting
+| {{Item|Greatwood Planks|icon=Greatwood Planks.png|size=24px}} || {{Crafting
 |A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
-|Output={{Slot|Greatwood Planks|n=4}}
+|Output={{Slot|Greatwood Planks|icon=Greatwood Planks.png|n=4}}
 }} || —
 |-
-| [[Greatwood Planks]] || {{Crafting
+| {{Item|Greatwood Planks|icon=Greatwood Planks.png|size=24px}} || {{Crafting
 |A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
-|Output={{Slot|Greatwood Planks|n=4}}
+|Output={{Slot|Greatwood Planks|icon=Greatwood Planks.png|n=4}}
 }} || —
 |-
-| [[Greatwood Planks]] || {{Crafting
+| {{Item|Greatwood Planks|icon=Greatwood Planks.png|size=24px}} || {{Crafting
 |A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
-|Output={{Slot|Greatwood Planks|n=4}}
+|Output={{Slot|Greatwood Planks|icon=Greatwood Planks.png|n=4}}
 }} || —
 |-
-| [[Greatwood Planks]] || {{Crafting
+| {{Item|Greatwood Planks|icon=Greatwood Planks.png|size=24px}} || {{Crafting
 |A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
-|Output={{Slot|Greatwood Planks|n=4}}
+|Output={{Slot|Greatwood Planks|icon=Greatwood Planks.png|n=4}}
 }} || —
 |-
 | {{Item|Hoe of the Mystic|icon=Hoe of the Mystic.png|size=24px}} || {{Crafting
@@ -297,20 +297,20 @@ The following items are made on a crafting table. Recipes marked with a research
 |Output={{Slot|Shovel of Renewal|icon=Shovel of Renewal.png}}
 }} || Shovel of Renewal
 |-
-| [[Silverwood Planks]] || {{Crafting
+| {{Item|Silverwood Planks|icon=Silverwood Planks.png|size=24px}} || {{Crafting
 |A1={{Slot|Silverwood Log|icon=Silverwood Log.png}}
-|Output={{Slot|Silverwood Planks|n=4}}
+|Output={{Slot|Silverwood Planks|icon=Silverwood Planks.png|n=4}}
 }} || —
 |-
 | {{Item|mcw:Stick|Stick|icon=MC Stick.png|size=24px}} || {{Crafting
-|A1={{Slot|Greatwood Planks}}
-|A2={{Slot|Greatwood Planks}}
+|A1={{Slot|Greatwood Planks|icon=Greatwood Planks.png}}
+|A2={{Slot|Greatwood Planks|icon=Greatwood Planks.png}}
 |Output={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png|n=4}}
 }} || —
 |-
 | {{Item|mcw:Stick|Stick|icon=MC Stick.png|size=24px}} || {{Crafting
-|A1={{Slot|Silverwood Planks}}
-|A2={{Slot|Silverwood Planks}}
+|A1={{Slot|Silverwood Planks|icon=Silverwood Planks.png}}
+|A2={{Slot|Silverwood Planks|icon=Silverwood Planks.png}}
 |Output={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png|n=4}}
 }} || —
 |-

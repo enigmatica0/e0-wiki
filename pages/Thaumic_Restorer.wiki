@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Thaumic Restorer.png
 | type       = Machine
-| id         = 241:2
+| id         = 196:2
 | made       = Crafting table
 }}
 

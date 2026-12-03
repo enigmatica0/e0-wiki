@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Vis Storage Tank.png
 | type       = Block / Machine
-| id         = 243:3
+| id         = 198:3
 | vis        = 500 max
 | stack      = Yes (64)
 }}

@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Brazier of Souls.png
 | type = Block
-| id = 242:11
+| id = 197:11
 | stack = 64
 | hardness =
 | resistance =

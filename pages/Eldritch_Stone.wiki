@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Eldritch Stone.png
 | type = Block
-| id = 244:5
+| id = 199:5
 | hardness = 10.0
 | resistance = 100.0
 | light = 12

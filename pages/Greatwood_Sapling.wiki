@@ -3,7 +3,7 @@ The '''Greatwood Sapling''' is a young tree seedling that grows into a large [[G
 {{Infobox
 | image      = Greatwood Sapling.png
 | type       = Block / Item
-| id         = Block 249 (metadata 3), Item 2405 (metadata 3)
+| id         = Block 212 (metadata 3), Item 2405 (metadata 3)
 | hardness   = 0.0
 | light      = 0
 | drops      = [[Greatwood Sapling|Greatwood Sapling (item)]]

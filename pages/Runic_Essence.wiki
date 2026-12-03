@@ -5,17 +5,17 @@ The '''Runic Essence''' is a family of items used to configure the effects of [[
 {| class="wikitable"
 ! Icon !! Name !! Metadata
 |-
-| [[File:Runic Essence- Magic.png|32px|link=Runic Essence: Magic|Runic Essence: Magic]] || [[Runic Essence: Magic]] || 0
+| [[File:Runic Essence- Magic.png|32px|link=Runic Essence: Magic|Runic Essence: Magic]] || [[File:Runic Essence- Magic.png|32px|link=Runic Essence: Magic|Runic Essence: Magic]] [[Runic Essence: Magic]] || 0
 |-
-| [[File:Runic Essence- Air.png|32px|link=Runic Essence: Air|Runic Essence: Air]] || [[Runic Essence: Air]] || 1
+| [[File:Runic Essence- Air.png|32px|link=Runic Essence: Air|Runic Essence: Air]] || [[File:Runic Essence- Air.png|32px|link=Runic Essence: Air|Runic Essence: Air]] [[Runic Essence: Air]] || 1
 |-
-| [[File:Runic Essence- Water.png|32px|link=Runic Essence: Water|Runic Essence: Water]] || [[Runic Essence: Water]] || 2
+| [[File:Runic Essence- Water.png|32px|link=Runic Essence: Water|Runic Essence: Water]] || [[File:Runic Essence- Water.png|32px|link=Runic Essence: Water|Runic Essence: Water]] [[Runic Essence: Water]] || 2
 |-
-| [[File:Runic Essence- Earth.png|32px|link=Runic Essence: Earth|Runic Essence: Earth]] || [[Runic Essence: Earth]] || 3
+| [[File:Runic Essence- Earth.png|32px|link=Runic Essence: Earth|Runic Essence: Earth]] || [[File:Runic Essence- Earth.png|32px|link=Runic Essence: Earth|Runic Essence: Earth]] [[Runic Essence: Earth]] || 3
 |-
-| [[File:Runic Essence- Fire.png|32px|link=Runic Essence: Fire|Runic Essence: Fire]] || [[Runic Essence: Fire]] || 4
+| [[File:Runic Essence- Fire.png|32px|link=Runic Essence: Fire|Runic Essence: Fire]] || [[File:Runic Essence- Fire.png|32px|link=Runic Essence: Fire|Runic Essence: Fire]] [[Runic Essence: Fire]] || 4
 |-
-| [[File:Runic Essence- Dark.png|32px|link=Runic Essence: Dark|Runic Essence: Dark]] || [[Runic Essence: Dark]] || 5
+| [[File:Runic Essence- Dark.png|32px|link=Runic Essence: Dark|Runic Essence: Dark]] || [[File:Runic Essence- Dark.png|32px|link=Runic Essence: Dark|Runic Essence: Dark]] [[Runic Essence: Dark]] || 5
 |}
 <!-- generated:variants end -->
 

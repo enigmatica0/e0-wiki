@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Brain-in-a-Jar.png
 | type = Block
-| id = 243:0
+| id = 198:0
 | stack = 64
 | hardness =
 | resistance =

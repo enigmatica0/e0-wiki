@@ -1,6 +1,6 @@
 # tc2-wiki
 
-Source of [tc2.wiki.varnaparna.fun](https://tc2.wiki.varnaparna.fun), a wiki for Thaumcraft 2 (2.1.6d, Minecraft 1.2.5).
+Source of [tc2.wiki.varnaparna.fun](https://tc2.wiki.varnaparna.fun), a wiki for Thaumcraft 2 (2.1.6d, Minecraft 1.2.5) as played in Enigmatica Zero (the multiplayer port with the pack's fixes and additions).
 
 ## Two-way sync
 

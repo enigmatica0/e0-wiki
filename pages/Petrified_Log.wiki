@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Petrified Log.png
 | type = Block
-| id = 247:14
+| id = 206:14
 | hardness = 2.5
 | tool = Axe
 }}

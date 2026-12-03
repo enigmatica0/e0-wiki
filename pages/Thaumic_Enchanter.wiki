@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Thaumic Enchanter.png
 | type       = Machine
-| id         = 244:3
+| id         = 199:3
 | made       = Crafting table
 }}
 

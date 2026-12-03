@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Greatwood Leaves.png
 | type = Block
-| id = 248:0
+| id = 211:0
 | hardness = 0.2
 | stack = 64
 }}

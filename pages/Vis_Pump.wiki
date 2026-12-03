@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Vis Pump.png
 | type       = Block / Machine
-| id         = 243:9
+| id         = 198:9
 | vis        = 4 max (pure + tainted)
 | stack      = Yes (64)
 }}
@@ -28,32 +28,19 @@ The '''Vis Pump''' is a directional transport block that actively draws [[Vis]] 
 
 == Usage ==
 
-The Vis Pump draws [[Vis]] from a single direction (determined by its rotation) into itself, then outputs to other connected [[Vis#Vis Transfer|IConnection]] blocks. It stores up to 4 units of vis and can transfer 1 unit per tick when powered.
+The Vis Pump moves [[vis]] along one axis. Each tick it takes 1 vis (split between pure and taint where both are there) straight from the conduit or source in front of it, whatever their suction, and holds up to 4 pure and 4 taint. Conduits behind it drain it like a source.
 
-=== Redstone Control ===
+=== Redstone ===
 
-The pump only draws vis when powered by redstone. While powered, it pulls vis from the block facing its front side. When unpowered, suction is 0 and no transfer occurs.
+A redstone signal on the pump stops it; unpowered it runs.
+
+=== Connections and suction ===
+
+It connects only on its front and back. Towards the front it has suction 20, plus 10 for each [[Arcane Bellows]] boosting it from one of its four horizontal sides; towards the back 0, so the line in front of it flows towards it and the line behind it is fed from it. While powered its suction is 0 on both sides.
 
 === Rotation ===
 
-The pump can be rotated to face any of six directions: up, down, north, south, east, or west. It draws from the block it faces and outputs to its four perpendicular sides.
-
-=== Connection Rules ===
-
-The pump connects on five faces:
-* The block it faces (front side): always
-* The four perpendicular sides (left, right, top, bottom): always
-* The block behind it (back side): never
-
-=== Suction and Transfer Rate ===
-
-When powered, the pump generates a suction of 20. Each adjacent [[Arcane Bellows]] actively boosting the pump increases suction by 10 (up to +40 with four bellows).
-
-The pump draws 1 unit of vis per tick when powered and not at capacity.
-
-=== Vis Distribution ===
-
-Vis is split 50/50 between pure and tainted when pulled. If one type is depleted, the pump takes more of the remaining type, up to the total amount requested.
+The [[Arcane Tinkering Tool]] turns it through all six directions, two per axis.
 
 == See also ==
 

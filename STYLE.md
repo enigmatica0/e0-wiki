@@ -1,6 +1,6 @@
 # Writing style
 
-This wiki is a technical reference for Thaumcraft 2.1.6d (Minecraft 1.2.5). Write like the Minecraft Wiki: plain, factual, specific.
+This wiki is a technical reference for Thaumcraft 2.1.6d (Minecraft 1.2.5) as played in Enigmatica Zero: the multiplayer port (tc-mp-port, `build/port`), with the pack's fixes and additions. Document what that game does, not original TC2; where Enigmatica Zero changed or added something, say so in a sentence (a Notes line for fixes). Write like the Minecraft Wiki: plain, factual, specific.
 
 ## Tone
 

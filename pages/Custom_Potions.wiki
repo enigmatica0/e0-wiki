@@ -12,11 +12,11 @@
 {| class="wikitable"
 ! Icon !! Name !! Metadata
 |-
-| [[File:Concentrated Vis.png|32px|link=Concentrated Vis|Concentrated Vis]] || [[Concentrated Vis]] || 0
+| [[File:Concentrated Vis.png|32px|link=Concentrated Vis|Concentrated Vis]] || [[File:Concentrated Vis.png|32px|link=Concentrated Vis|Concentrated Vis]] [[Concentrated Vis]] || 0
 |-
-| [[File:Concentrated Taint.png|32px|link=Concentrated Taint|Concentrated Taint]] || [[Concentrated Taint]] || 1
+| [[File:Concentrated Taint.png|32px|link=Concentrated Taint|Concentrated Taint]] || [[File:Concentrated Taint.png|32px|link=Concentrated Taint|Concentrated Taint]] [[Concentrated Taint]] || 1
 |-
-| [[File:Potion of Purity.png|32px|link=Potion of Purity|Potion of Purity]] || [[Potion of Purity]] || 2
+| [[File:Potion of Purity.png|32px|link=Potion of Purity|Potion of Purity]] || [[File:Potion of Purity.png|32px|link=Potion of Purity|Potion of Purity]] [[Potion of Purity]] || 2
 |}
 <!-- generated:variants end -->
 

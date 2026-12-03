@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Dark Infuser.png
 | type       = Machine
-| id         = 244:2
+| id         = 199:2
 | made       = Crafting table
 }}
 

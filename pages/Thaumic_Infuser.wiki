@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Thaumic Infuser.png
 | type       = Machine
-| id         = 244:1
+| id         = 199:1
 | made       = Crafting table
 }}
 

@@ -1,6 +1,6 @@
 {{Infobox
 | type = Block
-| id = 240:3
+| id = 195:3
 | stack = 64
 | hardness =
 | resistance =

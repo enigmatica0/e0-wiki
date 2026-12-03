@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Thaumic Generator.png
 | type       = Block
-| id         = BlockApparatusMetal:5
+| id         = 197:5
 | made       = Crafting table
 }}
 

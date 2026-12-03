@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Arcane Bellows.png
 | type       = Machine
-| id         = 243:2
+| id         = 198:2
 | made       = Crafting table
 }}
 

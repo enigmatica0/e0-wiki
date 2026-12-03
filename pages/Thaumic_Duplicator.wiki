@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Thaumic Duplicator.png
 | type       = Machine
-| id         = 241:1
+| id         = 196:1
 | made       = Crafting table
 }}
 

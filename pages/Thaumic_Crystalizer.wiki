@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Thaumic Crystalizer.png
 | type       = Block
-| id         = BlockApparatusMetal:6
+| id         = 197:6
 | made       = Crafting table
 }}
 

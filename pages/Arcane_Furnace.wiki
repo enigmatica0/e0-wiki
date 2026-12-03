@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Arcane Furnace.png
 | type       = Machine
-| id         = 242:4
+| id         = 197:4
 | made       = Crafting table
 }}
 

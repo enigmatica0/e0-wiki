@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Darkness Generator.png
 | type       = Block / Machine
-| id         = 244:6
+| id         = 199:6
 | stack      = Yes (64)
 }}
 
