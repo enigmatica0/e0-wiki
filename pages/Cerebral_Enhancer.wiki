@@ -74,11 +74,6 @@ The Thaumcraft ports turn into each other in the crafting grid, one for one: Vis
 
 A Vis Outlet Port on the ring is a taint source on every side, holding up to 100; drain it with conduits, for example into an [[Advanced Vis Purifier]].
 
-== Gallery ==
-
-[[File:Cerebral Enhancer artwork.png|600px|thumb|left|The Cerebral Enhancer 5000 on a stormy night (artwork, drawn from in-game renders)]]
-<div style="clear:both"></div>
-
 == See also ==
 
 * [[Brainy Zombie]]
