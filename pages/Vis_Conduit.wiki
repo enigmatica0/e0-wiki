@@ -37,21 +37,45 @@ The '''Vis Conduit''' is a basic transport block for [[Vis]] and [[Taint]]. It c
 * {{Item|Vis Valve|icon=Vis Valve.png|size=24px}} (crafting)
 <!-- generated:uses end -->
 
-The Vis Conduit stores up to 4 units of vis (pure or tainted, combined) and transmits vis between adjacent [[Vis#Vis Transfer|IConnection]] blocks. It connects on all six sides without restriction.
-
-The conduit automatically equalizes vis with connected sources and other conduits based on suction values. When the conduit has suction greater than zero, it draws vis from adjacent blocks each tick.
-
-=== Transfer Rate ===
-
-The conduit draws up to 4 units of vis per transfer tick when it has suction. Vis is split 50/50 between pure and tainted when both are available. If one type is depleted, the conduit takes more of the remaining type, up to the total amount requested.
+A conduit holds up to 4 [[vis]] in total (pure and tainted together) and connects on all six sides. It moves vis only towards higher [[#Suction|suction]]; it has no direction of its own.
 
 === Display ===
 
-The conduit displays a fill level: blue for pure vis, purple for tainted vis. The display lingers and only updates when the actual stored amounts change.
+The fill level shows pure vis in blue and tainted vis in purple.
+
+== Mechanics ==
 
 === Suction ===
 
-Conduits have 0 suction by default. During each tick, they check all adjacent IConnection blocks and copy suction from the highest-suction neighbor minus 1. If multiple neighbors have suction, the conduit takes the highest value minus 1.
+Each tick a conduit sets its pure and taint suction to the highest suction among its neighbours minus 1 (each kind separately), or 0 with no such neighbour. Suction therefore falls by 1 per conduit away from whatever creates it, and a line stops working where it reaches 0.
+
+{| class="wikitable"
+! Block !! Pure suction !! Taint suction !! Reach (conduits)
+|-
+| [[Vis Storage Tank]] || 10, +10 per boosting [[Arcane Bellows]]; 0 while full || same || 9
+|-
+| [[Vis Filter]] || – || 15 || 14
+|-
+| [[Vis Purifier]] || – || 5 || 4
+|-
+| Machines drawing vis or taint ([[Infuser]], [[Dark Infuser]], etc.) || 50 while drawing || 50 while drawing || 49
+|-
+| Sources ([[Crucible]], a tank being emptied) || 0 || 0 || –
+|}
+
+=== Transfer ===
+
+A conduit with suction above 0 takes from each neighbour whose suction for a kind is lower than its own. From one neighbour per tick it takes at most a quarter of what that neighbour holds, no more than 4 and no more than its free space. The amount is split evenly between pure and tainted vis where the neighbour has both; a kind the conduit has no suction for goes back to the neighbour.
+
+A line of full conduits therefore passes about 1 vis per tick (20 per second), less when it runs part full. A large source such as a crucible or tank can fill the first conduit at 4 per tick. Parallel lines add up.
+
+=== Tanks ===
+
+A tank pulls from any neighbour that is not a tank and has lower suction, and gives to any neighbour with higher suction. A conduit fed only by tanks has suction 9, so a conduit line between two tanks moves nothing. A tank is drained through conduits only by something whose suction still exceeds 10 at the tank: a filter within 4 conduits, a machine within 39, or anything once the tank is full (suction 0). A [[Vis Purifier]] (taint suction 5) never drains a tank that is not full.
+
+=== Branching ===
+
+At a junction, a branch receives vis only if its first conduit has higher suction than the junction conduit. The junction takes the highest branch value minus 1, so only branches whose suction arrives at the junction equal to the highest get any. The arriving value is the consumer's suction minus its distance in conduits. A branch that arrives even 1 lower gets nothing until the stronger branch stops pulling (a tank filling up, a machine finishing). Pure and tainted vis are routed separately, so one junction can send pure vis to a tank and taint to a filter.
 
 == See also ==
 
