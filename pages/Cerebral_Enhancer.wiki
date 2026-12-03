@@ -77,7 +77,7 @@ A Vis Outlet Port on the ring is a taint source on every side, holding up to 100
 == Gallery ==
 
 [[File:Cerebral Enhancer artwork.png|600px|thumb|left|The Cerebral Enhancer 5000 on a stormy night (artwork, drawn from in-game renders)]]
-{{clear}}
+<div style="clear:both"></div>
 
 == See also ==
 
