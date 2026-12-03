@@ -1,0 +1,20 @@
+{{Infobox
+| image      = Block of Thaumium.png
+| type       = Block
+| id         = 3017
+| hardness   = 5.0
+| resistance = 10.0
+}}
+
+A '''Block of Thaumium''' is a storage block of nine [[Thaumium Ingot|Thaumium Ingots]]. It is an Enigmatica Zero addition, with the texture of later Thaumcraft versions.
+
+== Obtaining ==
+
+Crafted from 9 [[Thaumium Ingot|Thaumium Ingots]] in a 3×3 grid; it crafts back into 9 ingots. It needs no research.
+
+== Usage ==
+
+* The lower half of the [[Cerebral Enhancer]]'s spike is made of Blocks of Thaumium.
+* Melted in a [[Crucible]] it gives the vis of its nine ingots.
+
+[[Category:Blocks]]

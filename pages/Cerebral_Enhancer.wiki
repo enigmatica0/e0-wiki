@@ -13,29 +13,24 @@ The machine works only once the research [[List of research#Cerebral Enhancer|Ce
 
 {{Structure|e0:cerebral_enhancer}}
 
-From the bottom up:
+Built around the spawner, 29 blocks wide and 22 tall:
 
-{| class="wikitable"
-! Height above the spawner !! Blocks
-|-
-| 0 || A Monster Spawner that spawns zombies (from a dungeon; spawners cannot be moved or crafted)
-|-
-| 1 || Anything
-|-
-| 2 to 12 || A column of 11 [[mcw:Block of Iron|Blocks of Iron]] straight above the spawner
-|-
-| 7 || Around the column, not touching it: a ring of 40 IndustrialCraft 2 Copper Blocks, 11 blocks across, each joined to the next by a face
-|-
-| 13 || An IndustrialCraft 2 Iron Fence on top of the column
-|}
+* '''Ring:''' 88 IndustrialCraft 2 Copper Blocks in a ring 23 blocks across, each joined to the next by a face, three blocks above the spawner.
+* '''Pylons:''' four [[mcw:Stone Bricks|Stone Brick]] pylons on 3×3 bases, two blocks high, under the ring's north, east, south and west points.
+* '''Hoops:''' each pylon rises into a vertical hoop of [[Eldritch Stone]], 7 across, that the ring passes through the middle of. Nothing else passes through a hoop, and the ring touches no other block.
+* '''Dome:''' from each hoop's top, the pylon curves inward and meets the other three 17 blocks above the spawner.
+* '''Spike:''' from the top hangs a spike: [[mcw:Block of Iron|Blocks of Iron]] in a cross for its upper half, then a single line of [[Block of Thaumium|Blocks of Thaumium]] ending one block below the ring, two above the spawner.
+
+Materials: 160 Stone Bricks, 96 Eldritch Stone, 88 Copper Blocks (or ports), 40 Blocks of Iron, 8 Blocks of Thaumium and the spawner.
 
 * Ports take the place of ring blocks, anywhere on the ring: exactly one [[Vis Intake Port]], at least one [[#Ports|Item Intake Port]] and [[#Ports|EU Intake Port]], and at least one [[#Ports|Taint Vent]] or [[Vis Outlet Port]].
 * It is built upright only. There is no controller: the intake port checks for the structure every 20 ticks and when a block next to it changes. Breaking any block stops it.
+* The spawner must be a zombie spawner from a dungeon; spawners cannot be moved or crafted.
 * With the wrong ports, players within 16 blocks are told in chat what is missing.
 
 == Mechanics ==
 
-Every 10 ticks at most, the machine looks for a plain [[mcw:Zombie|Zombie]] (not a variant) within 5 blocks of the spawner horizontally, from one block below it to two above. If it has everything for a conversion, it replaces the zombie with a Brainy Zombie at full health, and four lightning bolts jump from the foot of the iron column to it with a thunderclap. The bolts do no damage.
+Every 10 ticks at most, the machine looks for a plain [[mcw:Zombie|Zombie]] (not a variant) within 5 blocks of the spawner horizontally, from one block below it to two above. If it has everything for a conversion, it replaces the zombie with a Brainy Zombie at full health, and four lightning bolts jump from the tip of the spike to it with a thunderclap. The bolts do no damage.
 
 {| class="wikitable"
 ! Per conversion !! Amount !! From
@@ -52,7 +47,7 @@ Every 10 ticks at most, the machine looks for a plain [[mcw:Zombie|Zombie]] (not
 |}
 
 * The intake holds up to 50 pure vis and 50 taint and fills from the conduits next to it like other machines (suction 50).
-* During a thunderstorm, if lightning could strike the Iron Fence (open sky above it), conversions need no EU.
+* During a thunderstorm, if lightning could strike the top of the spike (open sky above it), conversions need no EU.
 * The conversion waits while anything is missing or no taint output has room for 60. Zombies stay unconverted until then.
 * Brainy Zombies drop a Zombie Brain 1 time in 3, so one brain costs about 150 vis, 150 taint, 6 Iron Nuggets and 6000 EU, and releases 180 taint. The spawner's rate limits how fast it works.
 

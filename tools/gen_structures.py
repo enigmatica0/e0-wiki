@@ -21,7 +21,9 @@ SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / "enigmatica-zero
 E0SRC = SRC.parents[3] / "src" / "struct" / "net" / "minecraft" / "src" / "E0StructPortBlock.java"
 
 VANILLA_BLOCKS = {"tile.glass": "Glass", "tile.wood": "Oak Wood Planks", "tile.stone": "Stone", "tile.blockIron": "Block of Iron",
-                  "tile.blockFenceIron": "Iron Fence"}   # the last from IndustrialCraft 2
+                  "tile.blockFenceIron": "Iron Fence",   # IndustrialCraft 2
+                  "tile.stonebricksmooth": "Stone Bricks", "tile.tcbthaumium": "Block of Thaumium",
+                  "tile.tcbappstone@5": "Eldritch Stone"}
 ORES = {"blockCopper": "Copper Block"}   # IC2's, under the ore name E0Struct gives it
 # tile entity classes -> the block that has them, and its model for each axis the rule asks for
 TILES = {"thaumcraft.machine.TilePurifier": ("Vis Purifier", {"Y": "Vis Purifier (vertical)", "Z": "Vis Purifier"})}
@@ -47,6 +49,8 @@ PORTS = ports()
 
 def block_names(name, meta):
     """Display names of a block by unlocalized name (meta None: every meta that has a name)."""
+    if f"{name}@{meta}" in VANILLA_BLOCKS:
+        return [VANILLA_BLOCKS[f"{name}@{meta}"]]
     if name in VANILLA_BLOCKS:
         return [VANILLA_BLOCKS[name]]
     if meta is not None:
