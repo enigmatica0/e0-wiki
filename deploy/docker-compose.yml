@@ -1,0 +1,13 @@
+name: e0-wiki
+services:
+  mediawiki:
+    build: .
+    image: e0-wiki:latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8096:80"
+    volumes:
+      - /srv/e0-wiki/data:/var/www/data            # SQLite database
+      - /srv/e0-wiki/images:/var/www/html/images   # uploads
+      - /srv/e0-wiki/LocalSettings.php:/var/www/html/LocalSettings.php:ro
+      - .:/var/www/extra:ro   # directory, not file: git pull replaces files (new inode)

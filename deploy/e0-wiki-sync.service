@@ -1,0 +1,9 @@
+[Unit]
+Description=Two-way sync of e0.wiki.varnaparna.fun with the enigmatica0/e0-wiki git repo
+After=network-online.target docker.service
+
+[Service]
+Type=oneshot
+EnvironmentFile=/srv/e0-wiki/sync.env
+Environment=GIT_SSH_COMMAND="ssh -i /srv/e0-wiki/deploy_key -o IdentitiesOnly=yes -o UserKnownHostsFile=/srv/e0-wiki/known_hosts"
+ExecStart=/usr/bin/python3 /srv/e0-wiki/repo/tools/sync.py

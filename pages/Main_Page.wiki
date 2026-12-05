@@ -1,0 +1,5 @@
+'''Enigmatica Zero Wiki'''
+
+This wiki documents the Enigmatica Zero modpack (Minecraft 1.2.5) as played on the server.
+
+* [[Terrain generation]]
