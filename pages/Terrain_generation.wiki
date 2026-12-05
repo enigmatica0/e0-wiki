@@ -1,0 +1,113 @@
+Overworld terrain in Enigmatica Zero comes from vanilla Minecraft 1.2.5's generator. The server runs it through '''E0Core''' (module <code>terrain</code>), which generates the terrain on worker threads and can make new terrain wilder with the '''strangeness''' setting.
+
+== Generation ==
+A chunk is made in two stages.
+
+# '''Terrain''': biomes, the shape of the land (3D density noise), the biome's surface blocks (grass, sand, snow), caves and ravines. A chunk's terrain depends only on the world seed and the chunk's position.
+# '''Population''': ores, trees, lakes, dungeons, villages, mineshafts and strongholds, then each mod's world generation: Millénaire villages and lone buildings, Battle Towers, Thaumcraft monoliths and ores, RedPower ores and volcanoes, IndustrialCraft rubber trees and ores. A chunk is populated once the chunks next to it exist, because population reaches into them.
+
+E0Core runs the terrain stage on three worker threads (<code>core.terrain.threads</code>) for the chunks around each player before they are needed. Population and lighting stay on the server thread. With strangeness 0 the result is block for block the same as vanilla.
+
+Other changes to generation in this pack:
+* Millénaire looks for village and lone building sites every 32 blocks instead of every 16.
+* Battle Towers are written straight into the chunks and lit once.
+* Chunks are sent to a player as fast as the player's connection takes them (up to 256 KB queued), compressed off the server thread.
+
+== Strangeness ==
+Strangeness goes from 0 (vanilla) to 100. It works like the Amplified world type of later Minecraft versions, scaled down by the setting:
+
+* Each land biome's base height ''h'' and height variation ''v'' (vanilla's biome values) become ''h'' + ''s''(1 + ''h'') and ''v'' + ''s''(1 + 3''v''), with ''s'' = strangeness / 100. At 100 that is Amplified's 1 + 2''h'' and 1 + 4''v''.
+* Biomes with a base height of 0 or below keep their values: Ocean, Frozen Ocean, River, Frozen River, Swampland, Beach and Mushroom Island Shore. Their edges still rise with the land next to them, because heights are averaged over neighbouring biomes.
+* A larger variation weakens the pull of the land towards its base height, so the 3D noise shows: cliffs, overhangs, arches and floating rock.
+* The land may reach the top of the world (y 256). Vanilla 1.2.5 terrain stops at y 128. The cap rises with strangeness and reaches the top of the world at 25.
+* Caves and ravines stay below y 128, as in vanilla.
+* Jungle Hills has a base height of 1.8 and a variation of 0.2 in vanilla 1.2.5. Strangeness raises it into a high plateau.
+* Battle Towers are not built on land at y 126 or higher (their floors only go up to about y 127).
+
+Strangeness only changes chunks generated after it is set. To keep the land players have explored as it is, it starts at a distance from the world spawn and rises smoothly to the full value. There are no seams where it changes.
+
+{| class="wikitable"
+! <code>config/e0.cfg</code> key !! Default !! Meaning
+|-
+| <code>core.terrain.strangeness</code> || 0 || Strangeness at full strength, 0 to 100.
+|-
+| <code>core.terrain.strangeness.from</code> || 4000 || Distance from spawn (blocks, straight line) where strangeness starts rising from 0.
+|-
+| <code>core.terrain.strangeness.full</code> || 5000 || Distance from spawn where it reaches the full value.
+|-
+| <code>core.terrain.threads</code> || 3 || Terrain worker threads.
+|}
+
+Strangeness is in E0Core 1.6, which is not on the server yet. The server currently generates vanilla terrain.
+
+== Examples ==
+Each picture is a 96 × 96 block area around the given point (x, z) of a test world with seed 424242, generated at the strangeness in the column header everywhere. The point and the biomes are the same in every column, because strangeness does not change where biomes are. The view is from the south-east, cut open at the front edges so caves and the underground show. Plants, torches and other small blocks are left out.
+
+{| class="wikitable"
+! Biome !! 0 !! 25 !! 50 !! 75 !! 100
+|-
+! Ocean<br /><small>-384, 0</small>
+| [[File:E0 terrain s0 Ocean.png|150px]] || [[File:E0 terrain s25 Ocean.png|150px]] || [[File:E0 terrain s50 Ocean.png|150px]] || [[File:E0 terrain s75 Ocean.png|150px]] || [[File:E0 terrain s100 Ocean.png|150px]]
+|-
+! Plains<br /><small>-576, 192</small>
+| [[File:E0 terrain s0 Plains.png|150px]] || [[File:E0 terrain s25 Plains.png|150px]] || [[File:E0 terrain s50 Plains.png|150px]] || [[File:E0 terrain s75 Plains.png|150px]] || [[File:E0 terrain s100 Plains.png|150px]]
+|-
+! Desert<br /><small>64, -288</small>
+| [[File:E0 terrain s0 Desert.png|150px]] || [[File:E0 terrain s25 Desert.png|150px]] || [[File:E0 terrain s50 Desert.png|150px]] || [[File:E0 terrain s75 Desert.png|150px]] || [[File:E0 terrain s100 Desert.png|150px]]
+|-
+! Extreme Hills<br /><small>-512, -256</small>
+| [[File:E0 terrain s0 Extreme Hills.png|150px]] || [[File:E0 terrain s25 Extreme Hills.png|150px]] || [[File:E0 terrain s50 Extreme Hills.png|150px]] || [[File:E0 terrain s75 Extreme Hills.png|150px]] || [[File:E0 terrain s100 Extreme Hills.png|150px]]
+|-
+! Forest<br /><small>256, -192</small>
+| [[File:E0 terrain s0 Forest.png|150px]] || [[File:E0 terrain s25 Forest.png|150px]] || [[File:E0 terrain s50 Forest.png|150px]] || [[File:E0 terrain s75 Forest.png|150px]] || [[File:E0 terrain s100 Forest.png|150px]]
+|-
+! Taiga<br /><small>-448, 704</small>
+| [[File:E0 terrain s0 Taiga.png|150px]] || [[File:E0 terrain s25 Taiga.png|150px]] || [[File:E0 terrain s50 Taiga.png|150px]] || [[File:E0 terrain s75 Taiga.png|150px]] || [[File:E0 terrain s100 Taiga.png|150px]]
+|-
+! Swampland<br /><small>-288, 1024</small>
+| [[File:E0 terrain s0 Swampland.png|150px]] || [[File:E0 terrain s25 Swampland.png|150px]] || [[File:E0 terrain s50 Swampland.png|150px]] || [[File:E0 terrain s75 Swampland.png|150px]] || [[File:E0 terrain s100 Swampland.png|150px]]
+|-
+! River<br /><small>-1088, 96</small>
+| [[File:E0 terrain s0 River.png|150px]] || [[File:E0 terrain s25 River.png|150px]] || [[File:E0 terrain s50 River.png|150px]] || [[File:E0 terrain s75 River.png|150px]] || [[File:E0 terrain s100 River.png|150px]]
+|-
+! Frozen Ocean<br /><small>-2176, 5184</small>
+| [[File:E0 terrain s0 Frozen Ocean.png|150px]] || [[File:E0 terrain s25 Frozen Ocean.png|150px]] || [[File:E0 terrain s50 Frozen Ocean.png|150px]] || [[File:E0 terrain s75 Frozen Ocean.png|150px]] || [[File:E0 terrain s100 Frozen Ocean.png|150px]]
+|-
+! Frozen River<br /><small>-1184, -4480</small>
+| [[File:E0 terrain s0 Frozen River.png|150px]] || [[File:E0 terrain s25 Frozen River.png|150px]] || [[File:E0 terrain s50 Frozen River.png|150px]] || [[File:E0 terrain s75 Frozen River.png|150px]] || [[File:E0 terrain s100 Frozen River.png|150px]]
+|-
+! Ice Plains<br /><small>-1824, -1728</small>
+| [[File:E0 terrain s0 Ice Plains.png|150px]] || [[File:E0 terrain s25 Ice Plains.png|150px]] || [[File:E0 terrain s50 Ice Plains.png|150px]] || [[File:E0 terrain s75 Ice Plains.png|150px]] || [[File:E0 terrain s100 Ice Plains.png|150px]]
+|-
+! Ice Mountains<br /><small>-1696, -1984</small>
+| [[File:E0 terrain s0 Ice Mountains.png|150px]] || [[File:E0 terrain s25 Ice Mountains.png|150px]] || [[File:E0 terrain s50 Ice Mountains.png|150px]] || [[File:E0 terrain s75 Ice Mountains.png|150px]] || [[File:E0 terrain s100 Ice Mountains.png|150px]]
+|-
+! Mushroom Island<br /><small>-256, 2272</small>
+| [[File:E0 terrain s0 Mushroom Island.png|150px]] || [[File:E0 terrain s25 Mushroom Island.png|150px]] || [[File:E0 terrain s50 Mushroom Island.png|150px]] || [[File:E0 terrain s75 Mushroom Island.png|150px]] || [[File:E0 terrain s100 Mushroom Island.png|150px]]
+|-
+! Mushroom Island Shore<br /><small>-5824, -9472</small>
+| [[File:E0 terrain s0 Mushroom Island Shore.png|150px]] || [[File:E0 terrain s25 Mushroom Island Shore.png|150px]] || [[File:E0 terrain s50 Mushroom Island Shore.png|150px]] || [[File:E0 terrain s75 Mushroom Island Shore.png|150px]] || [[File:E0 terrain s100 Mushroom Island Shore.png|150px]]
+|-
+! Beach<br /><small>-2656, -1184</small>
+| [[File:E0 terrain s0 Beach.png|150px]] || [[File:E0 terrain s25 Beach.png|150px]] || [[File:E0 terrain s50 Beach.png|150px]] || [[File:E0 terrain s75 Beach.png|150px]] || [[File:E0 terrain s100 Beach.png|150px]]
+|-
+! Desert Hills<br /><small>-96, -384</small>
+| [[File:E0 terrain s0 Desert Hills.png|150px]] || [[File:E0 terrain s25 Desert Hills.png|150px]] || [[File:E0 terrain s50 Desert Hills.png|150px]] || [[File:E0 terrain s75 Desert Hills.png|150px]] || [[File:E0 terrain s100 Desert Hills.png|150px]]
+|-
+! Forest Hills<br /><small>-448, -736</small>
+| [[File:E0 terrain s0 Forest Hills.png|150px]] || [[File:E0 terrain s25 Forest Hills.png|150px]] || [[File:E0 terrain s50 Forest Hills.png|150px]] || [[File:E0 terrain s75 Forest Hills.png|150px]] || [[File:E0 terrain s100 Forest Hills.png|150px]]
+|-
+! Taiga Hills<br /><small>-32, -1216</small>
+| [[File:E0 terrain s0 Taiga Hills.png|150px]] || [[File:E0 terrain s25 Taiga Hills.png|150px]] || [[File:E0 terrain s50 Taiga Hills.png|150px]] || [[File:E0 terrain s75 Taiga Hills.png|150px]] || [[File:E0 terrain s100 Taiga Hills.png|150px]]
+|-
+! Extreme Hills Edge<br /><small>5664, 6496</small>
+| [[File:E0 terrain s0 Extreme Hills Edge.png|150px]] || [[File:E0 terrain s25 Extreme Hills Edge.png|150px]] || [[File:E0 terrain s50 Extreme Hills Edge.png|150px]] || [[File:E0 terrain s75 Extreme Hills Edge.png|150px]] || [[File:E0 terrain s100 Extreme Hills Edge.png|150px]]
+|-
+! Jungle<br /><small>-160, -544</small>
+| [[File:E0 terrain s0 Jungle.png|150px]] || [[File:E0 terrain s25 Jungle.png|150px]] || [[File:E0 terrain s50 Jungle.png|150px]] || [[File:E0 terrain s75 Jungle.png|150px]] || [[File:E0 terrain s100 Jungle.png|150px]]
+|-
+! Jungle Hills<br /><small>8992, -11680</small>
+| [[File:E0 terrain s0 Jungle Hills.png|150px]] || [[File:E0 terrain s25 Jungle Hills.png|150px]] || [[File:E0 terrain s50 Jungle Hills.png|150px]] || [[File:E0 terrain s75 Jungle Hills.png|150px]] || [[File:E0 terrain s100 Jungle Hills.png|150px]]
+|}
+
+[[Category:World generation]]
