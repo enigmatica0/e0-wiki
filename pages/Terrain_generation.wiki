@@ -24,21 +24,34 @@ Strangeness goes from 0 (vanilla) to 100. It works like the Amplified world type
 * Jungle Hills has a base height of 1.8 and a variation of 0.2 in vanilla 1.2.5. Strangeness raises it into a high plateau.
 * Battle Towers are not built on land at y 126 or higher (their floors only go up to about y 127).
 
-Strangeness only changes chunks generated after it is set. To keep the land players have explored as it is, it starts at a distance from the world spawn and rises smoothly to the full value. There are no seams where it changes.
+Strangeness only changes chunks generated after it is set. It depends on the straight-line distance from the world spawn, so the land players have already explored keeps vanilla terrain and new land gets stranger farther out. Between the distances in the setting it rises smoothly, so there are no seams where it changes.
+
+On the server (since pack version 0.12.33):
+{| class="wikitable"
+! Distance from spawn (blocks) !! Strangeness
+|-
+| up to 4000 || 0 (vanilla)
+|-
+| 4000–5000 || rising to 50
+|-
+| 5000–10000 || 50
+|-
+| 10000–11000 || rising to 75
+|-
+| 11000–20000 || 75
+|-
+| 20000–21000 || rising to 100
+|-
+| beyond 21000 || 100
+|}
 
 {| class="wikitable"
 ! <code>config/e0.cfg</code> key !! Default !! Meaning
 |-
-| <code>core.terrain.strangeness</code> || 0 || Strangeness at full strength, 0 to 100.
-|-
-| <code>core.terrain.strangeness.from</code> || 4000 || Distance from spawn (blocks, straight line) where strangeness starts rising from 0.
-|-
-| <code>core.terrain.strangeness.full</code> || 5000 || Distance from spawn where it reaches the full value.
+| <code>core.terrain.strangeness</code> || <code>4000:0 5000:50 10000:50 11000:75 20000:75 21000:100</code> || Points <code>distance:strangeness</code>, distances increasing. Before the first point the first value applies, after the last the last value. A single number (e.g. <code>0</code>) is that strangeness everywhere.
 |-
 | <code>core.terrain.threads</code> || 3 || Terrain worker threads.
 |}
-
-Strangeness is in E0Core 1.6, which is not on the server yet. The server currently generates vanilla terrain.
 
 == Examples ==
 Each picture is a 96 × 96 block area around the given point (x, z) of a test world with seed 424242, generated at the strangeness in the column header everywhere. The point and the biomes are the same in every column, because strangeness does not change where biomes are. The view is from the south-east, cut open at the front edges so caves and the underground show. Plants, torches and other small blocks are left out.
