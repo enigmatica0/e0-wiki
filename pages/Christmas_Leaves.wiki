@@ -1,0 +1,20 @@
+{{Infobox
+| image      = Christmas Leaves.png
+| type       = Block
+| id         = 417:0 (Christmas Leaves), 417:1 (Decorative Leaves)
+| hardness   = 0.2
+| stack      = 64
+}}
+
+'''Christmas Leaves''' and '''Decorative Leaves''' are the leaves of the Aether's Christmas trees, which give off snow particles. They only generate when the Aether's ''christmasContent'' setting is on; it is off by default and Enigmatica Zero does not change it, so they do not generate on the server.
+
+== Obtaining ==
+Christmas Leaves drop nothing when broken.
+
+=== Natural generation ===
+With ''christmasContent'' on, a Christmas tree (a [[Skyroot Log]] trunk with Christmas and Decorative Leaves) generates in 1 of 64 chunks, with [[Present]]s on the ground around it.
+
+== Mechanics ==
+They decay like [[Skyroot Leaves]] when no Aether log is reachable within 4 blocks.
+
+[[Category:Blocks]] [[Category:Plants]] [[Category:The Aether]]

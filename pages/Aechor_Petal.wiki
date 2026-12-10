@@ -1,0 +1,24 @@
+{{Infobox
+| image      = Aechor Petal.png
+| type       = Item
+| id         = 17262
+| stack      = 64
+| drops      = [[Aechor Plant]]
+}}
+
+The '''Aechor Petal''' is an [[The Aether|Aether]] item dropped by [[Aechor Plant]]s. It is food for baby [[Moa]]s and an ingredient of the [[Poison Shooter]].
+
+== Obtaining ==
+An Aechor Plant drops 2 Aechor Petals when killed.
+
+== Usage ==
+=== Moa ===
+Right-clicking a baby Moa (hatched, not saddled, not grown) with a petal feeds it if it is hungry: the petal is used up and counted, and the Moa is then fed until it gets hungry again (a 1 in 2000 chance each tick, on average after 100 seconds). When a Moa has eaten more petals than its colour's number of jumps, it grows up. See [[Moa]].
+
+=== Crafting ===
+{{Crafting|A1={{Slot|Dart Shooter|icon=Dart Shooter.png}}|B1={{Slot|Aechor Petal|icon=Aechor Petal.png}}|shapeless=1|Output={{Slot|Poison Shooter|icon=Poison Shooter.png}}}}
+
+== Notes ==
+* Enigmatica Zero gives it an EMC value of 64, like [[mcw:Leather|Leather]].
+
+[[Category:The Aether]] [[Category:Items]]

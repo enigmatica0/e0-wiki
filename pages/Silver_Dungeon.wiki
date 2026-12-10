@@ -1,0 +1,26 @@
+The '''Silver Dungeon''' is a temple of [[Angelic Stone]] standing on a holystone platform in the open sky of the Aether. Its boss is the [[Valkyrie Queen]], and its [[Treasure Chest]] is opened with the [[Silver Key]] she drops.
+
+== Generation ==
+Each chunk has a 1 in 500 chance of an attempt, at a random spot at a height of 64 to 95. The attempt succeeds only if a box of 55×20×30 blocks there is completely empty. If any corner of the platform has nothing under it 5 blocks down, 100 small clusters of [[Cold Aercloud]] are added below the platform.
+
+== Layout ==
+; Platform and outside
+: A 55×5×30 platform of [[Holystone]] (1 in 30 [[Mossy Holystone]]), lined with columns: 3×3 bases and caps of Angelic Stone (1 in 20 [[Light Angelic Stone]]) around a [[Pillar]] shaft with a [[Pillar Top]]. The building is 47×16×22, walls of [[Locked Angelic Stone]] with 1 in 20 [[Locked Light Angelic Stone]], under a stepped roof of 7 tiers. The entrance is a 2-wide stair cut into the west side of the platform.
+; Rooms
+: The western part holds 3×3 rooms of 7×7 on 3 floors, separated by Locked Angelic Stone walls and floors; the two upper floors have 1 in 15 [[Angelic Trap]]s among their floor blocks. Staircases connect the floors, and doorways are opened between rooms at random. A room with a doorway gets one of: an [[Angelic Trap]] in the floor, a small platform with a chest (3 to 5 rolls of the [[Aether dungeon loot#Normal chests|normal loot table]]), or a small platform with up to two [[Chest Mimic]]s.
+; Hall
+: The eastern part is the queen's hall, 24×20 blocks. Its floor has a pattern of Locked Angelic Stone and Locked Light Angelic Stone. At the east end is a throne with a seat of [[mcw:Wool|blue wool]], flanked by [[Ambrosium Torch]]es; two pools of water lie along the side walls; four chandeliers of [[mcw:Glowstone|glowstone]] hang on [[mcw:Fence|fences]] from the ceiling; and two [[Golden Oak Sapling]]s grow on [[Aether Dirt]], each ringed by four Ambrosium Torches. Below the floor in front of the throne is a small chamber with the [[Treasure Chest]].
+
+== Fighting the Valkyrie Queen ==
+The [[Valkyrie Queen]] only fights a player who has shown her 10 [[Victory Medal]]s; [[Valkyrie]]s from the [[Angelic Trap]]s each drop one. When the fight starts, the doorway into the hall is closed with Locked Angelic Stone. When she dies, all locked blocks and traps of the dungeon become breakable stone and four trapdoors open in the floor over the Treasure Chest.
+
+== Mobs ==
+* [[Valkyrie]] – from [[Angelic Trap]]s
+* [[Mimic]] – from [[Chest Mimic]]s
+* [[Valkyrie Queen]] – the boss
+
+== Loot ==
+* Room chests: the [[Aether dungeon loot#Normal chests|normal table]].
+* [[Treasure Chest]]: 3 rolls of the [[Aether dungeon loot#Silver table|silver table]] when opened with a [[Silver Key]].
+
+[[Category:The Aether]] [[Category:Dungeons]] [[Category:Structures]] [[Category:World generation]]

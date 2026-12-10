@@ -1,0 +1,18 @@
+{{Infobox
+| image      = Candy Sword.png
+| type       = Weapon
+| id         = 17355
+| damage     = 4
+| durability = 59
+| stack      = 1
+}}
+
+The '''Candy Sword''' is a sword with the stats of a vanilla wooden sword that sometimes drops a [[Candy Cane]].
+
+== Obtaining ==
+Breaking a [[Present]]: one present in four gives food, and of those one in nine gives a Candy Sword instead (1 in 36 per present).
+
+== Usage ==
+Damage 4 (2 hearts), durability 59. Each hit on a mob that takes damage (or is dying) has a 1 in 25 chance to drop a [[Candy Cane]]; such a hit costs one extra point of durability.
+
+[[Category:Weapons]] [[Category:Items]] [[Category:The Aether]]

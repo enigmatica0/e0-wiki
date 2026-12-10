@@ -1,0 +1,20 @@
+{{Infobox
+| image      = White Apple.png
+| type       = Item (food)
+| id         = 17356
+| stack      = 64
+}}
+
+The '''White Apple''' is an [[The Aether|Aether]] fruit that cures [[Aether poison]].
+
+== Obtaining ==
+Breaking a [[Crystal Fruit Leaves]] block drops one White Apple (plain Crystal Leaves drop nothing). Crystal leaves grow on the floating trees generated in the Aether (see [[Aether world generation]]).
+
+== Usage ==
+The White Apple can be eaten at any time and restores no hunger. Eating it cures Aether poison: the poison ends and the player is immune to it for 1500 ticks (75 seconds). If the cure fails (the player's poison time is exactly −500, near the end of an earlier immunity), the apple is not used up.
+
+== Notes ==
+* The item's internal name is WhiteBerry.
+* Enigmatica Zero gives it an EMC value of 128, like a vanilla apple.
+
+[[Category:The Aether]] [[Category:Items]]

@@ -1,0 +1,19 @@
+{{Infobox
+| image      = Blue Berry.png
+| type       = Item
+| id         = 17352
+| stack      = 64
+}}
+
+The '''Blue Berry''' is a food that grows on [[Berry Bush]]es.
+
+== Obtaining ==
+Breaking a [[Berry Bush]] drops 0 to 2 Blue Berries, or 1 to 3 if the bush stands on [[Enchanted Aether Grass]].
+
+== Usage ==
+Eating a Blue Berry restores 2 hunger points (one hunger icon).
+
+== Notes ==
+* EMC value 16 (Enigmatica Zero).
+
+[[Category:Items]] [[Category:The Aether]]

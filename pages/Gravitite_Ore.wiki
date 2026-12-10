@@ -1,0 +1,29 @@
+{{Infobox
+| image      = Gravitite Ore.png
+| type       = Block
+| id         = 402
+| tool       = Pickaxe (Zanite or better)
+| hardness   = 5.0
+| stack      = 64
+}}
+
+'''Gravitite Ore''' is the rarest ore of the Aether. It floats upwards when the space above it is open, and is enchanted into [[Enchanted Gravitite]] at the [[Altar]].
+
+== Obtaining ==
+Mined with a [[Zanite Pickaxe]] or [[Gravitite Pickaxe]], it drops itself.
+
+=== Natural generation ===
+8 veins of up to 7 blocks per chunk, at heights 0 to 31, replacing plain [[Holystone]]. See [[Aether world generation]].
+
+== Usage ==
+=== Altar ===
+One Gravitite Ore is enchanted into one [[Enchanted Gravitite]] in 1000 ticks (50 seconds), which takes two [[Ambrosium Shard]]s of fuel.
+
+== Mechanics ==
+3 ticks after Gravitite Ore is placed or a neighbouring block changes, it checks the block above. If that block is air, fire, water or lava (and the ore is below height 128), the ore turns into a rising block entity. The entity accelerates upwards (0.04 blocks per tick per tick, with drag) until it hits a block above; there it places itself as a block again. If it cannot be placed there, it is lost. If it rises for more than 100 ticks (5 seconds) without hitting anything, it disappears and the ore is lost.
+
+== Notes ==
+* Enigmatica Zero: the rising block is a registered entity, so it is saved with the chunk (the original lost it on save), and it stores its block ID as a short (the Aether's block IDs are above 255 in the pack).
+* Gravitite Ore has no EMC value; [[Enchanted Gravitite]] has one.
+
+[[Category:Blocks]] [[Category:Ores]] [[Category:The Aether]]

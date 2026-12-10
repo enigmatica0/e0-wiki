@@ -40,6 +40,10 @@ The goggles work only in the helmet slot. While they are worn:
 * Rarity: Rare
 * Stack size: 1
 
+== Notes ==
+
+* Enigmatica Zero: the goggles also work when worn in the glasses slot of [[The Aether|the Aether]]'s [[Accessories|accessory inventory]], which leaves the helmet slot free. Worn there, they are drawn on the player, over a helmet if one is worn.
+
 == See also ==
 
 * [[Mask of Cruelty]]

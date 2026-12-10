@@ -1,0 +1,20 @@
+{{Infobox
+| type       = Mob
+| health     = 40
+| damage     = 5 (melee), 4 (contact)
+| spawn      = [[Chest Mimic]]s in [[Bronze Dungeon]]s and [[Silver Dungeon]]s
+| drops      = 0–2 [[mcw:Chest|Chest]]s
+}}
+
+The '''Mimic''' is a chest with legs and teeth that comes out of a [[Chest Mimic]].
+
+== Spawning ==
+Right-clicking or breaking a [[Chest Mimic]] removes the block and spawns a Mimic in its place.
+
+== Behavior ==
+It goes for the nearest player within 16 blocks that it can see. It attacks in melee for 5 damage (once per 20 ticks), and anything that touches it takes 4 damage.
+
+== Drops ==
+0 to 2 [[mcw:Chest|Chest]]s.
+
+[[Category:The Aether]] [[Category:Mobs]]

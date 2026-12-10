@@ -1,0 +1,213 @@
+{{Infobox
+| image      = Altar.png
+| type       = Block, Machine
+| id         = 391:0
+| hardness   = 2.0
+| made       = Crafting table
+}}
+
+The '''Altar''' (the Enchanter in the code) is an Aether machine that turns one item into another, using [[Ambrosium Shard]]s as fuel. It makes [[Enchanted Gravitite]], [[Quicksoil Glass]] and a few other enchanted items, and repairs tools and armor.
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Holystone|icon=Holystone.png}}|B1={{Slot|Holystone|icon=Holystone.png}}|C1={{Slot|Holystone|icon=Holystone.png}}
+|A2={{Slot|Holystone|icon=Holystone.png}}|B2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|C2={{Slot|Holystone|icon=Holystone.png}}
+|A3={{Slot|Holystone|icon=Holystone.png}}|B3={{Slot|Holystone|icon=Holystone.png}}|C3={{Slot|Holystone|icon=Holystone.png}}
+|Output={{Slot|Altar|icon=Altar.png}}
+}}
+Taking an Altar out of the crafting grid gives the achievement "Do you believe in magic?" (Craft an enchanter).
+
+== Usage ==
+The Altar has three slots, laid out like a furnace: the item to enchant (top left), the fuel (bottom left) and the result (right). Only [[Ambrosium Shard]]s are accepted as fuel. Each shard adds 500 ticks (25 seconds) of power. A new shard is taken only when the power has run out and a recipe is in progress; once lit, the power runs down every tick whether or not anything is being enchanted.
+
+While there is power and a recipe is in progress, the progress rises by 1 per tick. When it reaches the recipe's time, one input item is used up and one result is added to the output slot. A recipe starts only if the output slot is empty or holds the same item with room for one more. Tools and armor stack to 1, so a repaired item has to be taken out before the next one starts. Taking the input out resets the progress.
+
+The result is a new item: a repaired tool or armor piece comes out with full durability. If the input has vanilla enchantments and the result can be enchanted, they are copied to the result (for an enchantment both have, the higher level is kept).
+
+Recipes are matched by item ID only, not by metadata. Every kind of dart ([[Golden Dart|golden]], [[Poison Dart|poison]], enchanted) becomes an [[Enchanted Dart]], every [[Skyroot Bucket]] (empty, water, milk or poison) becomes a [[Remedy Bucket]], every [[Dart Shooter]] becomes an [[Enchanted Shooter]], and [[Mossy Holystone]] becomes a [[Healing Stone]] as [[Holystone]] does.
+
+=== Recipes ===
+Times are in ticks of power (20 ticks per second); 500 ticks use one [[Ambrosium Shard]].
+{| class="wikitable sortable"
+! Input !! Output !! Ticks !! Seconds
+|-
+| {{Item|Gravitite Ore|icon=Gravitite Ore.png|size=24px}} || {{Item|Enchanted Gravitite|icon=Enchanted Gravitite.png|size=24px}} || 1000 || 50
+|-
+| {{Item|Quicksoil|icon=Quicksoil.png|size=24px}} || {{Item|Quicksoil Glass|icon=Quicksoil Glass.png|size=24px}} || 250 || 12.5
+|-
+| {{Item|Holystone|icon=Holystone.png|size=24px}} (any) || {{Item|Healing Stone|icon=Healing Stone.png|size=24px}} || 750 || 37.5
+|-
+| any dart ({{Item|Golden Dart|icon=Golden Dart.png|size=24px}}, {{Item|Poison Dart|icon=Poison Dart.png|size=24px}}, {{Item|Enchanted Dart|icon=Enchanted Dart.png|size=24px}}) || {{Item|Enchanted Dart|icon=Enchanted Dart.png|size=24px}} || 250 || 12.5
+|-
+| any {{Item|Skyroot Bucket|icon=Skyroot Bucket.png|size=24px}} || {{Item|Remedy Bucket|icon=Remedy Bucket.png|size=24px}} || 1000 || 50
+|-
+| any {{Item|Dart Shooter|icon=Dart Shooter.png|size=24px}} || {{Item|Enchanted Shooter|icon=Enchanted Shooter.png|size=24px}} || 2000 || 100
+|-
+| any vanilla music disc || {{Item|Blue Music Disk|icon=Blue Music Disk.png|size=24px}} || 2500 || 125
+|}
+
+=== Repairs ===
+These recipes give the same item back with full durability.
+{| class="wikitable sortable"
+! Item !! Ticks !! Seconds
+|-
+| {{Item|Skyroot Pickaxe|icon=Skyroot Pickaxe.png|size=24px}} || 250 || 12.5
+|-
+| {{Item|Skyroot Sword|icon=Skyroot Sword.png|size=24px}} || 250 || 12.5
+|-
+| {{Item|Skyroot Shovel|icon=Skyroot Shovel.png|size=24px}} || 200 || 10
+|-
+| {{Item|Skyroot Axe|icon=Skyroot Axe.png|size=24px}} || 200 || 10
+|-
+| {{Item|Holystone Pickaxe|icon=Holystone Pickaxe.png|size=24px}} || 600 || 30
+|-
+| {{Item|Holystone Sword|icon=Holystone Sword.png|size=24px}} || 600 || 30
+|-
+| {{Item|Holystone Shovel|icon=Holystone Shovel.png|size=24px}} || 500 || 25
+|-
+| {{Item|Holystone Axe|icon=Holystone Axe.png|size=24px}} || 500 || 25
+|-
+| {{Item|Zanite Pickaxe|icon=Zanite Pickaxe.png|size=24px}} || 2500 || 125
+|-
+| {{Item|Zanite Sword|icon=Zanite Sword.png|size=24px}} || 2500 || 125
+|-
+| {{Item|Zanite Shovel|icon=Zanite Shovel.png|size=24px}} || 2000 || 100
+|-
+| {{Item|Zanite Axe|icon=Zanite Axe.png|size=24px}} || 2000 || 100
+|-
+| {{Item|Gravitite Pickaxe|icon=Gravitite Pickaxe.png|size=24px}} || 6000 || 300
+|-
+| {{Item|Gravitite Sword|icon=Gravitite Sword.png|size=24px}} || 6000 || 300
+|-
+| {{Item|Gravitite Shovel|icon=Gravitite Shovel.png|size=24px}} || 5000 || 250
+|-
+| {{Item|Gravitite Axe|icon=Gravitite Axe.png|size=24px}} || 5000 || 250
+|-
+| {{Item|Gravitite Helmet|icon=Gravitite Helmet.png|size=24px}} || 12000 || 600
+|-
+| {{Item|Gravitite Chestplate|icon=Gravitite Chestplate.png|size=24px}} || 20000 || 1000
+|-
+| {{Item|Gravitite Leggings|icon=Gravitite Leggings.png|size=24px}} || 15000 || 750
+|-
+| {{Item|Gravitite Boots|icon=Gravitite Boots.png|size=24px}} || 12000 || 600
+|-
+| {{Item|Gravitite Gloves|icon=Gravitite Gloves.png|size=24px}} || 10000 || 500
+|-
+| {{Item|Zanite Helmet|icon=Zanite Helmet.png|size=24px}} || 6000 || 300
+|-
+| {{Item|Zanite Chestplate|icon=Zanite Chestplate.png|size=24px}} || 10000 || 500
+|-
+| {{Item|Zanite Leggings|icon=Zanite Leggings.png|size=24px}} || 8000 || 400
+|-
+| {{Item|Zanite Boots|icon=Zanite Boots.png|size=24px}} || 5000 || 250
+|-
+| {{Item|Zanite Gloves|icon=Zanite Gloves.png|size=24px}} || 4000 || 200
+|-
+| {{Item|Zanite Ring|icon=Zanite Ring.png|size=24px}} || 2000 || 100
+|-
+| {{Item|Zanite Pendant|icon=Zanite Pendant.png|size=24px}} || 2000 || 100
+|-
+| {{Item|Leather Gloves|icon=Leather Gloves.png|size=24px}} || 300 || 15
+|-
+| {{Item|Iron Gloves|icon=Iron Gloves.png|size=24px}} || 1200 || 60
+|-
+| {{Item|Gold Gloves|icon=Gold Gloves.png|size=24px}} || 800 || 40
+|-
+| {{Item|Diamond Gloves|icon=Diamond Gloves.png|size=24px}} || 4000 || 200
+|-
+| [[mcw:Leather Cap|Leather Cap]] || 400 || 20
+|-
+| [[mcw:Leather Tunic|Leather Tunic]] || 500 || 25
+|-
+| [[mcw:Leather Pants|Leather Pants]] || 500 || 25
+|-
+| [[File:MC Leather Boots.png|24px|link=mcw:Leather Boots]] [[mcw:Leather Boots|Leather Boots]] || 400 || 20
+|-
+| [[mcw:Wooden Pickaxe|Wooden Pickaxe]] || 500 || 25
+|-
+| [[mcw:Wooden Shovel|Wooden Shovel]] || 400 || 20
+|-
+| [[mcw:Wooden Sword|Wooden Sword]] || 500 || 25
+|-
+| [[mcw:Wooden Axe|Wooden Axe]] || 400 || 20
+|-
+| [[mcw:Wooden Hoe|Wooden Hoe]] || 300 || 15
+|-
+| [[mcw:Stone Pickaxe|Stone Pickaxe]] || 1000 || 50
+|-
+| [[mcw:Stone Shovel|Stone Shovel]] || 750 || 37.5
+|-
+| [[mcw:Stone Sword|Stone Sword]] || 1000 || 50
+|-
+| [[mcw:Stone Axe|Stone Axe]] || 750 || 37.5
+|-
+| [[mcw:Stone Hoe|Stone Hoe]] || 750 || 37.5
+|-
+| [[mcw:Iron Helmet|Iron Helmet]] || 1500 || 75
+|-
+| [[mcw:Iron Chestplate|Iron Chestplate]] || 2000 || 100
+|-
+| [[mcw:Iron Leggings|Iron Leggings]] || 2000 || 100
+|-
+| [[mcw:Iron Boots|Iron Boots]] || 1500 || 75
+|-
+| [[mcw:Iron Pickaxe|Iron Pickaxe]] || 2500 || 125
+|-
+| [[mcw:Iron Shovel|Iron Shovel]] || 2000 || 100
+|-
+| [[mcw:Iron Sword|Iron Sword]] || 2500 || 125
+|-
+| [[mcw:Iron Axe|Iron Axe]] || 1500 || 75
+|-
+| [[mcw:Iron Hoe|Iron Hoe]] || 1500 || 75
+|-
+| [[mcw:Golden Helmet|Golden Helmet]] || 1000 || 50
+|-
+| [[mcw:Golden Chestplate|Golden Chestplate]] || 1200 || 60
+|-
+| [[mcw:Golden Leggings|Golden Leggings]] || 1200 || 60
+|-
+| [[mcw:Golden Boots|Golden Boots]] || 1000 || 50
+|-
+| [[mcw:Golden Pickaxe|Golden Pickaxe]] || 1500 || 75
+|-
+| [[mcw:Golden Shovel|Golden Shovel]] || 1000 || 50
+|-
+| [[mcw:Golden Sword|Golden Sword]] || 1500 || 75
+|-
+| [[mcw:Golden Axe|Golden Axe]] || 1000 || 50
+|-
+| [[mcw:Golden Hoe|Golden Hoe]] || 1000 || 50
+|-
+| [[mcw:Diamond Helmet|Diamond Helmet]] || 5000 || 250
+|-
+| [[mcw:Diamond Chestplate|Diamond Chestplate]] || 6000 || 300
+|-
+| [[mcw:Diamond Leggings|Diamond Leggings]] || 6000 || 300
+|-
+| [[mcw:Diamond Boots|Diamond Boots]] || 5000 || 250
+|-
+| [[mcw:Diamond Pickaxe|Diamond Pickaxe]] || 7000 || 350
+|-
+| [[mcw:Diamond Shovel|Diamond Shovel]] || 6000 || 300
+|-
+| [[mcw:Diamond Sword|Diamond Sword]] || 6500 || 325
+|-
+| [[mcw:Diamond Axe|Diamond Axe]] || 6000 || 300
+|-
+| [[mcw:Diamond Hoe|Diamond Hoe]] || 6000 || 300
+|-
+| [[mcw:Fishing Rod|Fishing Rod]] || 500 || 25
+|}
+
+== Notes ==
+* The block's display name is "Altar"; the code, the achievement and older guides call it the Enchanter.
+* Enigmatica Zero: the machine runs on the server. [[mcw:Not Enough Items|NEI]] shows its recipes on a page titled Altar.
+* Breaking the Altar drops the items in it.
+
+== See also ==
+* [[Freezer]]
+* [[Incubator]]
+
+[[Category:The Aether]] [[Category:Blocks]] [[Category:Machines]]

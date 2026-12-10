@@ -1,0 +1,16 @@
+{{Infobox
+| image      = Lightning Knife.png
+| type       = Weapon
+| id         = 17292
+| stack      = 16
+}}
+
+The '''Lightning Knife''' is a throwing knife that calls down lightning where it lands.
+
+== Obtaining ==
+Treasure chest of the [[Bronze Dungeon]] (weight 8 of 86 per item drawn), as a stack of 1 to 15 knives. The stack size is rolled once when the loot table is built (at server start), so every Lightning Knife entry until the next restart has the same size. See [[Aether dungeon loot]].
+
+== Usage ==
+Right-clicking throws one knife from the stack (speed 1.5 blocks per tick). When it hits an entity or a block, a vanilla lightning bolt strikes there: at the feet of the entity hit, or at the point where it hit the block. The knife itself deals no damage and is used up.
+
+[[Category:Weapons]] [[Category:Items]] [[Category:The Aether]]

@@ -1,0 +1,26 @@
+{{Infobox
+| image      = Bronze Key.png
+| type       = Item
+| id         = 17257 (metadata 0–2)
+| stack      = 1
+}}
+
+A '''Dungeon Key''' opens a [[Treasure Chest]]. There are three, one dropped by each Aether boss.
+
+{| class="wikitable"
+! Key !! Metadata !! Dropped by !! Loot table
+|-
+| {{Item|Bronze Key|icon=Bronze Key.png|size=24px}} || 0 || [[Slider]] || [[Aether dungeon loot#Bronze table|Bronze]]
+|-
+| {{Item|Silver Key|icon=Silver Key.png|size=24px}} || 1 || [[Valkyrie Queen]] || [[Aether dungeon loot#Silver table|Silver]]
+|-
+| {{Item|Gold Key|icon=Gold Key.png|size=24px}} || 2 || [[Sun Spirit]] || [[Aether dungeon loot#Gold table|Gold]]
+|}
+
+== Usage ==
+Right-clicking a locked [[Treasure Chest]] with a key uses up the key and fills the chest with 3 rolls of that key's loot table. The table depends on the key, not on the dungeon the chest is in.
+
+== Notes ==
+* Enigmatica Zero: fixed a mismatch in the original between the Gold Key (metadata 2) and the chest kind the code checked (3): a chest opened with a Gold Key stayed empty.
+
+[[Category:The Aether]] [[Category:Items]] [[Category:Dungeons]]

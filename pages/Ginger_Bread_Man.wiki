@@ -1,0 +1,16 @@
+{{Infobox
+| image      = Ginger Bread Man.png
+| type       = Item (food)
+| id         = 17353
+| stack      = 64
+}}
+
+The '''Ginger Bread Man''' is a Christmas food from the [[The Aether|Aether]].
+
+== Obtaining ==
+Breaking a [[Present]] has a 1 in 4 chance to give gifts: then either (1 in 9) a [[Candy Sword]], or 6 to 9 Ginger Bread Men. Christmas content (Christmas trees with presents, generated in 1 of 64 chunks) is switched off by default (<code>christmasContent=false</code> in config/Aether.cfg), and Enigmatica Zero does not switch it on.
+
+== Usage ==
+Eating a Ginger Bread Man restores 2 hunger (one shank).
+
+[[Category:The Aether]] [[Category:Items]]

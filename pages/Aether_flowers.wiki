@@ -1,0 +1,35 @@
+{{Infobox
+| image      = White Flower.png
+| type       = Block
+| id         = 415 (White Flower), 416 (Purple Flower)
+| hardness   = 0.0
+| stack      = 64
+}}
+
+The '''White Flower''' and the '''Purple Flower''' are the flowers of the Aether.
+
+== Obtaining ==
+Both drop themselves.
+
+=== Natural generation ===
+Per chunk, 2 patches of White Flowers and 2 tries at a patch of Purple Flowers, each placed with a chance of 1 in 2. A patch is 64 attempts around a random point (up to 7 blocks away horizontally and 3 vertically) that place a flower on free [[Aether Grass]] or [[Aether Dirt]]. See [[Aether world generation]].
+
+=== Bone Meal ===
+[[mcw:Bone Meal|Bone Meal]] used on Aether Grass grows both kinds around the block (see [[Aether Grass]]); Purple Flowers are much more likely.
+
+== Usage ==
+Both can be planted on Aether Grass and Aether Dirt only.
+
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Purple Flower|icon=Purple Flower.png}}
+|Output={{Slot|Purple Dye|link=mcw:Purple Dye|icon=MC Purple Dye.png|n=2}}
+|shapeless=1
+}}
+
+The White Flower has no recipe.
+
+== Notes ==
+* EMC value 16 for both (Enigmatica Zero).
+
+[[Category:Blocks]] [[Category:Plants]] [[Category:The Aether]]

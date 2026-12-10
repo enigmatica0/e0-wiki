@@ -1,0 +1,46 @@
+{{Infobox
+| image      = Aether Portal.png
+| type       = Block
+| id         = 386:0
+| hardness   = Unbreakable
+| resistance = 6000000.0
+}}
+
+The '''Aether Portal''' is the block inside a lit frame of [[mcw:Glowstone|Glowstone]]. A player who stands in it for 4 seconds travels between the Overworld and the [[Aether dimension]].
+
+== Building ==
+
+The frame is built like a Nether portal, with glowstone instead of obsidian: a ring 4 blocks wide and 5 tall, standing upright along the X or the Z axis, around an opening 2 blocks wide and 3 tall. The four corner blocks are not needed. The opening must hold only air or flowing water.
+
+The portal is lit with a [[mcw:Water Bucket|Water Bucket]]: emptying it by clicking a glowstone block of the frame, so that the water would go into one of the two bottom cells of the opening, fills the opening with portal blocks instead of water. If the frame is incomplete, the water is placed as usual. In the Nether, water from the bucket still evaporates, so no portal can be lit there. A [[Skyroot Bucket]] of water does not light the portal.
+
+The game replaces the vanilla Water Bucket and Lava Bucket items with its own versions for this; they otherwise work as in vanilla, except that lava emptied in the Aether becomes [[Aerogel]] (see [[Aether dimension#Banned blocks|Aether dimension]]).
+
+A portal block disappears when the frame around its column is no longer complete. It cannot be broken directly and drops nothing.
+
+== Travel ==
+
+A player touching a portal block fills a counter by 0.0125 each tick, so the trip happens after 80 ticks (4 seconds) in the portal. A player riding a mount is dismounted first. The counter falls by 0.05 per tick (to zero within 20 ticks) once the player leaves the portal. Nausea with more than 60 ticks left also raises the counter (by 1/150 per tick), which only draws the portal overlay; it does not start a trip. After a trip, the player cannot travel again until they have been out of a portal for 10 ticks.
+
+From the Overworld the portal leads to the Aether; from the Aether, or any other dimension, it leads to the Overworld. Coordinates are kept 1:1: X and Z are the same on both sides.
+
+Only players use the portal. Other entities touching it are not moved.
+
+== Portal placement ==
+
+On arrival, the game looks for an existing Aether Portal within 128 blocks horizontally (a square of 257 by 257 blocks) at any height, and places the player in the nearest one. Only chunks that have already been generated are searched.
+
+If there is none, it builds a new portal near the arrival point:
+* It looks within 16 blocks horizontally for the nearest spot with a 4 by 3 area of solid ground (any solid block except [[Cold Aercloud]]) under 4 blocks of air, the portal standing along its long side.
+* Failing that, it looks for a 4 by 1 strip of such ground under 4 blocks of air.
+* If neither exists, the portal is placed at the arrival point with its height clamped to Y 70–118, on a 3 by 2 [[mcw:Glowstone|glowstone]] platform with the space above it cleared.
+
+The new frame is a full 4 by 5 glowstone ring, corners included, around 2 by 3 portal blocks.
+
+== Notes ==
+
+* In the multiplayer port the server checks every tick whether the player's bounding box overlaps a portal block. A server only checks block collisions when a movement packet arrives, so without this check a player standing still in the portal kept losing the counter and did not travel.
+* The search for an existing portal reads only chunks that exist or are saved, and skips empty 16-block sections. The original examined every block of the 257 × 257 × 128 area and generated the missing chunks, which held the server up on each trip.
+* The first time a player enters the Aether, they get the achievement "Hostile Paradise" and a [[Golden Parachute]].
+
+[[Category:The Aether]] [[Category:Blocks]]

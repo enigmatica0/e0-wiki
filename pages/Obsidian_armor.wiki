@@ -1,0 +1,30 @@
+{{Infobox
+| title      = Obsidian armor
+| image      = Obsidian Chestplate.png
+| type       = Armor
+}}
+
+'''Obsidian armor''' is a set of four armor pieces with the stats of vanilla diamond armor. It is made only by water breaking [[Phoenix armor]], and has no set effect.
+
+{| class="wikitable"
+! Piece !! ID !! Armor !! Durability
+|-
+| {{Item|Obsidian Helmet|icon=Obsidian Helmet.png}} || 17331 || 3 || 363
+|-
+| {{Item|Obsidian Chestplate|icon=Obsidian Chestplate.png}} || 17330 || 8 || 528
+|-
+| {{Item|Obsidian Leggings|icon=Obsidian Leggings.png}} || 17332 || 6 || 495
+|-
+| {{Item|Obsidian Boots|icon=Obsidian Boots.png}} || 17333 || 3 || 429
+|}
+
+Armor values are in half-icons of the armor bar (a full set of 3/8/6/3 is 20, the whole bar). The values and durabilities are those of the vanilla diamond armor material.
+
+== Obtaining ==
+When a worn piece of [[Phoenix armor]] breaks from water damage, the same piece of Obsidian armor takes its place (see [[Phoenix armor#Water]]); broken [[Phoenix Gloves]] become [[Obsidian Gloves]]. There is no recipe and no loot entry.
+
+== Notes ==
+* The original Aether's code has an unused dungeon loot function that returns an Obsidian Chestplate; nothing calls it.
+* Obsidian armor cannot be repaired in the [[Altar]].
+
+[[Category:Armor]] [[Category:Items]] [[Category:The Aether]]

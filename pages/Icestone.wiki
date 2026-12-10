@@ -1,0 +1,44 @@
+{{Infobox
+| image      = Icestone.png
+| type       = Block
+| id         = 388
+| tool       = Pickaxe (Holystone or better)
+| hardness   = 3.0
+| stack      = 64
+}}
+
+'''Icestone''' is a stone that freezes water and lava around it when placed. It is the fuel of the [[Freezer]].
+
+== Obtaining ==
+Icestone drops itself when mined with a [[Holystone Pickaxe]] or a better Aether pickaxe.
+
+=== Natural generation ===
+10 veins of up to 32 blocks per chunk, at any height, replacing plain [[Holystone]]. See [[Aether world generation]].
+
+== Usage ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Holystone|icon=Holystone.png}}
+|B1={{Slot|Holystone|icon=Holystone.png}}
+|C1={{Slot|Holystone|icon=Holystone.png}}
+|A2={{Slot|Holystone|icon=Holystone.png}}
+|B2={{Slot|Icestone|icon=Icestone.png}}
+|C2={{Slot|Holystone|icon=Holystone.png}}
+|A3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|C3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|Output={{Slot|Freezer|icon=Freezer.png}}
+}}
+
+Icestone also makes [[Icestone Stairs]] and [[Icestone Fence]]s (see [[Aether stairs and fences]]).
+
+=== Freezer fuel ===
+One Icestone powers the [[Freezer]] for 500 ticks (25 seconds).
+
+== Mechanics ==
+When a player places Icestone, every still water block within a small sphere around it turns into ice and every still lava block into obsidian. The sphere covers the blocks whose squared distance from the Icestone is less than 8 (up to 2 blocks away along an axis, 1 block up or down). Flowing water and lava are not affected, and generated Icestone does nothing.
+
+== Notes ==
+* EMC value 4 (Enigmatica Zero).
+
+[[Category:Blocks]] [[Category:Ores]] [[Category:The Aether]]

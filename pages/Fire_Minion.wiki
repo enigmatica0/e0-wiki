@@ -1,0 +1,17 @@
+{{Infobox
+| type       = Mob
+| health     = 40
+| damage     = 5
+| spawn      = Summoned by the [[Sun Spirit]]
+| drops      = None
+}}
+
+The '''Fire Minion''' is a hostile mob summoned by the [[Sun Spirit]] each time the Sun Spirit is hurt by an ice ball. It looks like a small Sun Spirit.
+
+== Behavior ==
+It attacks players in melee like a vanilla hostile mob, for 5 damage. It is immune to fire and is not hurt by the Sun Spirit's fire balls.
+
+== Drops ==
+None.
+
+[[Category:The Aether]] [[Category:Mobs]]

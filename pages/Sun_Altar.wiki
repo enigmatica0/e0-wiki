@@ -1,0 +1,19 @@
+{{Infobox
+| image      = Sun Altar.png
+| type       = Block
+| id         = 436:0
+| hardness   = 2.0
+}}
+
+The '''Sun Altar''' is a block that sets the time of day in the Aether. The [[Sun Spirit]] drops it.
+
+== Obtaining ==
+Dropped by the [[Sun Spirit]] when it dies. It cannot be crafted.
+
+== Usage ==
+Right-clicking it in the Aether, once a Sun Spirit has been beaten, opens a window with a time slider; moving it sets the world time to that point of the day (always forwards). Outside the Aether it replies "The sun spirit has no power over this realm."; before any Sun Spirit has been beaten it replies "First you must defeat a Sun Spirit! As long as he reigns, the sun will never set."
+
+== Notes ==
+* Enigmatica Zero: the window opens on the player's client, which sends the new time to the server; the server applies it only if the player is in the Aether, a Sun Spirit has been beaten (the shared world flag, see [[Sun Spirit#Day and night|Sun Spirit]]) and a Sun Altar is within 4 blocks of the player.
+
+[[Category:The Aether]] [[Category:Blocks]]

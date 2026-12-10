@@ -1,0 +1,19 @@
+{{Infobox
+| image      = Phoenix Bow.png
+| type       = Weapon
+| id         = 17295
+| durability = Unbreakable
+| stack      = 1
+}}
+
+The '''Phoenix Bow''' is a bow from the [[Gold Dungeon]] that fires flaming arrows.
+
+== Obtaining ==
+Treasure chest of the [[Gold Dungeon]] (weight 10 of 84 per item drawn; see [[Aether dungeon loot]]).
+
+== Usage ==
+Each right-click uses one vanilla [[mcw:Arrow|Arrow]] from the inventory and fires a flaming arrow at once, at 1.5 blocks per tick; the bow is not drawn and has no charge. Without arrows nothing happens. The bow has no durability.
+
+A flaming arrow that hits an entity deals 4 damage (2 hearts), sets it on fire for 100 seconds and places [[mcw:Fire|fire]] in the block at the entity's feet. If the entity takes no damage, the arrow bounces back. An arrow that hits a block places fire at its position and stays stuck for up to 1200 ticks (60 seconds). Flaming arrows cannot be picked up.
+
+[[Category:Weapons]] [[Category:Items]] [[Category:The Aether]]

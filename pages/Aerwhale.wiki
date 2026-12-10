@@ -1,0 +1,26 @@
+{{Infobox
+| type       = Mob
+| health     = 20
+| spawn      = Air of the Aether
+| drops      = None
+}}
+
+The '''Aerwhale''' is a large flying mob of [[The Aether]]. It swims through the air and does not attack.
+
+== Spawning ==
+Aerwhales are in the monster spawn list of the Aether biome with weight 8 (of 16) in groups of 3 (config <code>rarityAerwhale</code>, <code>groupSizeAerwhale</code>); as monsters, they do not spawn on Peaceful. Each spawn attempt succeeds only 1 time in 65, in a free space without liquid, and not on top of [[Holystone]] or [[Dungeon blocks|dungeon stone]] (Carved, Angelic, Hellfire, light and locked variants). At most 1 spawns per chunk. Its hitbox is 4 × 4 blocks.
+
+== Behavior ==
+An aerwhale flies on its own course. Every tick it looks 50 blocks ahead and in four directions 45° to the sides (left, right, up, down) and turns towards whichever has the most open space. With nothing in the way it keeps between height 20 and 100: above 100 it turns downward, below 20 upward. It bounces off blocks it runs into and turns away from them.
+
+It is immune to fire and puts itself out every tick. It ignores players and other mobs.
+
+An aerwhale that has moved less than 3 blocks in two consecutive checks 3 seconds apart (real time) is removed.
+
+== Drops ==
+None.
+
+== Notes ==
+* Its call is played at 3 times the normal volume.
+
+[[Category:Mobs]] [[Category:The Aether]]

@@ -1,0 +1,22 @@
+{{Infobox
+| image      = Vampire Blade.png
+| type       = Weapon
+| id         = 17287
+| damage     = 10
+| durability = 1561
+| stack      = 1
+}}
+
+The '''Vampire Blade''' is a sword from the [[Gold Dungeon]] that heals its holder on every hit.
+
+== Obtaining ==
+Treasure chest of the [[Gold Dungeon]] (weight 8 of 84 per item drawn; see [[Aether dungeon loot]]).
+
+== Usage ==
+* Damage 10 (5 hearts) per hit; durability 1561. Each hit costs 1 durability, each block broken with it 2. It mines every block at speed 1.5.
+* Each hit heals the holder by 1 health (half a heart), if the holder's health is below their maximum. The maximum includes hearts added by [[Life Shard]]s.
+
+== Notes ==
+* The Vampire Blade is not built on the vanilla sword: it cannot block and cannot be enchanted in an enchantment table.
+
+[[Category:Weapons]] [[Category:Items]] [[Category:The Aether]]

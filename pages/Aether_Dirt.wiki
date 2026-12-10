@@ -1,0 +1,30 @@
+{{Infobox
+| image      = Aether Dirt.png
+| type       = Block
+| id         = 127
+| tool       = Shovel
+| hardness   = 0.2
+| stack      = 64
+}}
+
+'''Aether Dirt''' is the soil of the [[Aether dimension|Aether]]. It lies under [[Aether Grass]] on the islands and also generates in veins inside [[Holystone]].
+
+== Obtaining ==
+Aether Dirt drops itself when broken. Breaking [[Aether Grass]] also drops Aether Dirt.
+
+=== Natural generation ===
+The terrain generator puts Aether Dirt below the grass layer of every island. In addition, 20 veins of up to 32 blocks per chunk replace plain Holystone at any height (see [[Aether world generation]]).
+
+== Usage ==
+* [[Aether Grass]] spreads onto Aether Dirt.
+* [[Skyroot Sapling]]s, [[Golden Oak Sapling]]s, [[White Flower]]s, [[Purple Flower]]s, [[Berry Bush]]es and [[Bush Stem]]s can be planted on it.
+* Using a [[Swetty Ball]] on Aether Dirt consumes the ball and turns Aether Dirt around the clicked block into Aether Grass: 64 tries, each a short random walk through connected dirt; each reached dirt block becomes grass with a chance of 3 in (10 + 2 × the number already converted).
+
+== Mechanics ==
+Aether Dirt placed by a player gets metadata 1; generated dirt has metadata 0. A [[Skyroot Shovel]] doubles the drop (two blocks) of generated dirt only, so placed dirt cannot be multiplied.
+
+== Notes ==
+* Block ID 127 in Enigmatica Zero (the original used another ID; the port moved Aether Dirt, [[Aether Grass]] and [[Holystone]] to 127–129).
+* EMC value 1 (Enigmatica Zero).
+
+[[Category:Blocks]] [[Category:The Aether]]

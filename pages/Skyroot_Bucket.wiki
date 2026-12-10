@@ -1,0 +1,55 @@
+{{Infobox
+| image      = Skyroot Bucket.png
+| type       = Item
+| id         = 17268
+| stack      = 1
+| made       = Crafting table
+}}
+
+The '''Skyroot Bucket''' is a wooden bucket from the [[The Aether|Aether]]. It carries water and milk like the vanilla bucket, and also poison from an [[Aechor Plant]], which an [[Altar]] turns into a remedy. It cannot carry lava.
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|C1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|B2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|Output={{Slot|Skyroot Bucket|icon=Skyroot Bucket.png}}}}
+
+=== Loot ===
+Empty Skyroot Buckets and Poison Buckets are among the items in the ordinary chests of the [[Bronze Dungeon|Bronze]] and [[Silver Dungeon|Silver]] dungeons (see [[Aether dungeon loot]]).
+
+== Variants ==
+The contents are stored as the item's damage value.
+{| class="wikitable"
+! Name !! Damage !! Filled by !! Use
+|-
+| {{Item|Skyroot Bucket|icon=Skyroot Bucket.png}} || 0 || – || Right-click a water source block, a [[mcw:Cow|Cow]], a [[Flying Cow]] or an Aechor Plant
+|-
+| {{Item|Skyroot Bucket|Water Bucket|icon=Skyroot Water Bucket.png}} || 8 || A water source block || Places a water source; the [[Freezer]] turns it into 5 [[mcw:Ice|Ice]]
+|-
+| {{Item|Skyroot Bucket|Milk Bucket|icon=Skyroot Milk Bucket.png}} || 1 || A Cow or a Flying Cow || None
+|-
+| {{Item|Poison Bucket|icon=Poison Bucket.png}} || 2 || An Aechor Plant || Drinking poisons the player; ingredient of [[Poison Dart]]s
+|-
+| {{Item|Remedy Bucket|icon=Remedy Bucket.png}} || 3 || The Altar, from a Poison Bucket || Drinking cures [[Aether poison|poison]]
+|}
+
+== Usage ==
+=== Water ===
+An empty bucket right-clicked at a water source block (metadata 0) picks it up. A Water Bucket places a water source in front of the block it is used on, if that space is air or a non-solid block; in the Nether the water evaporates instead, with a fizz and smoke, and the bucket is emptied. Picking up and placing respect block protection (canMineBlock).
+
+=== Milk ===
+An empty bucket used on a Cow or a Flying Cow becomes a Milk Bucket. The Milk Bucket has no use in the code: it cannot be drunk and does not clear potion effects.
+
+=== Poison ===
+{{Anchor|Poison Bucket}}
+Used on an Aechor Plant, any Skyroot Bucket becomes a Poison Bucket; each Aechor Plant gives poison twice. Right-clicking with a Poison Bucket while not looking at an Aechor Plant drinks it: the player is [[Aether poison|poisoned]] for 500 ticks (25 seconds) and the bucket is emptied. This fails, and the bucket stays full, while the player is immune after a cure.
+
+A Poison Bucket in the middle of eight [[Golden Dart]]s makes eight [[Poison Dart]]s.
+
+=== Remedy ===
+{{Anchor|Remedy Bucket}}
+The [[Altar]] turns a Poison Bucket into a Remedy Bucket in 1000 ticks (50 seconds). Drinking it cures Aether poison and makes the player immune to it for 1500 ticks (75 seconds); the bucket is emptied.
+
+== Notes ==
+* Poison is tracked per player in multiplayer (see [[Aether poison]]).
+* Which entity the player is looking at (for milking and the Aechor Plant check) is worked out on the server with a 5-block ray (AetherRay); the original read the client's crosshair target.
+
+[[Category:The Aether]] [[Category:Items]]

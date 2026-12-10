@@ -1,0 +1,42 @@
+{{Infobox
+| type       = Mob
+| health     = 20
+| spawn      = [[Aether Grass]], light above 8
+| drops      = 1 [[mcw:Feather|Feather]] or 1 [[mcw:Raw Porkchop|Raw Porkchop]]
+}}
+
+The '''Phyg''' is a passive winged pig of [[The Aether]]. With a saddle it can be ridden and flown with one jump in the air.
+
+== Spawning ==
+Phygs are in the creature spawn list of the Aether biome with weight 12 (of 79), the highest of the Aether's creatures, in groups of 4 (config <code>rarityPhyg</code>, <code>groupSizePhyg</code>). They spawn only on [[Aether Grass]] with a light level above 8, in a free space without liquid.
+
+== Behavior ==
+Phygs wander like vanilla animals and breed with [[mcw:Wheat|Wheat]]. They never fall faster than 0.2 blocks per tick and take no fall damage. They step up full blocks.
+
+=== Riding ===
+Right-clicking an adult phyg with a [[mcw:Saddle|Saddle]] uses up the saddle and saddles the phyg; a saddled phyg does not despawn. Right-clicking a saddled phyg mounts it and gives the achievement "When phygs fly!". The rider steers with the movement keys (top horizontal speed 0.375 blocks per tick) and jumps:
+{| class="wikitable"
+! Jump !! Upward speed
+|-
+| From the ground || 1.4
+|-
+| In water || 0.5
+|-
+| In the air (1 jump, restored on landing) || 1.2
+|}
+The rider takes no fall damage, and a player cannot hurt the phyg while a player rides it.
+
+The Aether adds a crafting recipe for the saddle:
+{{Crafting
+|A1={{Slot|Leather|icon=MC Leather.png|link=mcw:Leather}}|B1={{Slot|Leather|icon=MC Leather.png|link=mcw:Leather}}|C1={{Slot|Leather|icon=MC Leather.png|link=mcw:Leather}}
+|A2={{Slot|Leather|icon=MC Leather.png|link=mcw:Leather}}|B2={{Slot|String|icon=MC String.png|link=mcw:String}}|C2={{Slot|Leather|icon=MC Leather.png|link=mcw:Leather}}
+|Output={{Slot|Saddle|icon=MC Saddle.png|link=mcw:Saddle}}
+}}
+
+== Drops ==
+1 [[mcw:Feather|Feather]] or 1 [[mcw:Raw Porkchop|Raw Porkchop]], each with a 50% chance. The saddle is not dropped.
+
+== Notes ==
+* Multiplayer: the rider's movement keys are sent to the server, which steers the mount (a 1.2.5 server does not otherwise receive a rider's movement input).
+
+[[Category:Mobs]] [[Category:The Aether]]

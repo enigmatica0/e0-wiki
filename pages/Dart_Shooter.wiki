@@ -1,0 +1,71 @@
+{{Infobox
+| image      = Dart Shooter.png
+| type       = Weapon
+| id         = 17265 (shooters), 17264 (darts)
+| stack      = 1 (shooters), 64 (darts)
+}}
+
+The '''Dart Shooter''' fires darts. There are three shooters and three darts, each shooter firing its own kind: the '''Dart Shooter''' fires [[Golden Dart]]s, the '''Poison Shooter''' [[Poison Dart]]s and the '''Enchanted Shooter''' [[Enchanted Dart]]s.
+
+{| class="wikitable"
+! Item !! ID:meta !! Damage !! Effect
+|-
+| {{Item|Dart Shooter|icon=Dart Shooter.png}} || 17265:0 || – || fires Golden Darts
+|-
+| {{Item|Poison Shooter|icon=Poison Shooter.png}} || 17265:1 || – || fires Poison Darts
+|-
+| {{Item|Enchanted Shooter|icon=Enchanted Shooter.png}} || 17265:2 || – || fires Enchanted Darts
+|-
+| {{Item|Golden Dart|icon=Golden Dart.png}} || 17264:0 || 4 || –
+|-
+| {{Item|Poison Dart|icon=Poison Dart.png}} || 17264:1 || 2 || poison
+|-
+| {{Item|Enchanted Dart|icon=Enchanted Dart.png}} || 17264:2 || 6 || –
+|}
+
+== Obtaining ==
+
+=== Crafting ===
+Dart Shooter:
+
+{{Crafting|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|A2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|A3={{Slot|Golden Amber|icon=Golden Amber.png}}|Output={{Slot|Dart Shooter|icon=Dart Shooter.png}}}}
+
+Poison Shooter (shapeless):
+
+{{Crafting|A1={{Slot|Dart Shooter|icon=Dart Shooter.png}}|B1={{Slot|Aechor Petal|icon=Aechor Petal.png}}|Output={{Slot|Poison Shooter|icon=Poison Shooter.png}}|shapeless=1}}
+
+Golden Dart:
+
+{{Crafting|A1={{Slot|Golden Amber|icon=Golden Amber.png}}|A2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|A3={{Slot|Feather|icon=MC Feather.png|link=mcw:Feather}}|Output={{Slot|Golden Dart|icon=Golden Dart.png}}}}
+
+Poison Dart: eight Golden Darts around a [[Poison Bucket]]:
+
+{{Crafting|A1={{Slot|Golden Dart|icon=Golden Dart.png}}|B1={{Slot|Golden Dart|icon=Golden Dart.png}}|C1={{Slot|Golden Dart|icon=Golden Dart.png}}|A2={{Slot|Golden Dart|icon=Golden Dart.png}}|B2={{Slot|Poison Bucket|icon=Poison Bucket.png}}|C2={{Slot|Golden Dart|icon=Golden Dart.png}}|A3={{Slot|Golden Dart|icon=Golden Dart.png}}|B3={{Slot|Golden Dart|icon=Golden Dart.png}}|C3={{Slot|Golden Dart|icon=Golden Dart.png}}|Output={{Slot|Poison Dart|icon=Poison Dart.png|n=8}}}}
+
+=== Altar ===
+{| class="wikitable"
+! Input !! Output !! Time
+|-
+| any dart || {{Item|Enchanted Dart|icon=Enchanted Dart.png}} || 250 ticks (12.5 s) per dart
+|-
+| any dart shooter || {{Item|Enchanted Shooter|icon=Enchanted Shooter.png}} || 2000 ticks (100 s)
+|}
+The [[Altar]] matches the input by item only, so Poison Darts and Poison Shooters are turned into the enchanted kind as well. Fuel: [[Ambrosium Shard]]s, 500 ticks per shard.
+
+=== Loot ===
+The table of ordinary dungeon chests has the Dart Shooter and stacks of Golden (1–5), Poison (1–3) and Enchanted Darts (1–3); see [[Aether dungeon loot]].
+
+== Usage ==
+Right-clicking with a shooter uses one dart of the shooter's kind from the inventory (the first matching stack) and fires it at 1.5 blocks per tick. Without a matching dart nothing happens. Shooters have no durability.
+
+Darts fly in a straight line, without gravity. A dart stuck in the ground stays for 1200 ticks (60 seconds) and can be picked up by any player if it was fired by a player.
+
+=== Poison Dart ===
+* A player hit by a Poison Dart is poisoned (unless in creative mode or still immune after a cure): 500 ticks (25 seconds) of Aether poison, 1 damage every 50 ticks. See [[White Apple]] and the [[Remedy Bucket]] for cures.
+* A mob hit by a Poison Dart takes 2 damage; the dart sticks to it for 500 ticks, dealing 1 damage every 50 ticks (10 in total) and jolting its movement. A second Poison Dart on the same mob renews the first one's 500 ticks instead of sticking.
+* These cannot be poisoned and take only the dart's 2 damage: [[Slider]], [[Sentry]], [[Sun Spirit]], [[Aechor Plant]], [[Cockatrice]], the mini clouds of the [[Cloud Staff]], and the projectiles of the [[Valkyrie]] and the Sun Spirit.
+
+== Notes ==
+* Poison is tracked per player in the multiplayer port (the original had one counter for the local player).
+
+[[Category:Weapons]] [[Category:Items]] [[Category:The Aether]]

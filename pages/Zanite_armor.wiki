@@ -1,0 +1,54 @@
+{{Infobox
+| title      = Zanite armor
+| image      = Zanite Chestplate.png
+| type       = Armor
+| made       = Crafting table
+}}
+
+'''Zanite armor''' is a set of four armor pieces made from [[Zanite Gemstone]]s, with the stats of vanilla iron armor. It has no set effect.
+
+{| class="wikitable"
+! Piece !! ID !! Armor !! Durability !! Altar repair
+|-
+| {{Item|Zanite Helmet|icon=Zanite Helmet.png}} || 17315 || 2 || 165 || 6000 ticks (300 s)
+|-
+| {{Item|Zanite Chestplate|icon=Zanite Chestplate.png}} || 17316 || 6 || 240 || 10000 ticks (500 s)
+|-
+| {{Item|Zanite Leggings|icon=Zanite Leggings.png}} || 17317 || 5 || 225 || 8000 ticks (400 s)
+|-
+| {{Item|Zanite Boots|icon=Zanite Boots.png}} || 17318 || 2 || 195 || 5000 ticks (250 s)
+|}
+
+Armor values are in half-icons of the armor bar (a full set of 3/8/6/3 is 20, the whole bar). The values and durabilities are those of the vanilla iron armor material.
+
+== Obtaining ==
+
+=== Crafting ===
+Zanite Helmet:
+
+{{Crafting|A1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|B1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|C1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|A2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|C2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|Output={{Slot|Zanite Helmet|icon=Zanite Helmet.png}}}}
+
+Zanite Chestplate:
+
+{{Crafting|A1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|C1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|A2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|B2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|C2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|A3={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|B3={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|C3={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|Output={{Slot|Zanite Chestplate|icon=Zanite Chestplate.png}}}}
+
+Zanite Leggings:
+
+{{Crafting|A1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|B1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|C1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|A2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|C2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|A3={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|C3={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|Output={{Slot|Zanite Leggings|icon=Zanite Leggings.png}}}}
+
+Zanite Boots:
+
+{{Crafting|A1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|C1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|A2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|C2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|Output={{Slot|Zanite Boots|icon=Zanite Boots.png}}}}
+
+=== Loot ===
+Each piece is in the table of ordinary dungeon chests (see [[Aether dungeon loot]]).
+
+== Usage ==
+The pieces are worn in the normal armor slots. The [[Altar]] repairs them fully (times in the table), using [[Ambrosium Shard]]s as fuel (500 ticks per shard); enchantments are kept.
+
+The matching [[Zanite Gloves]] are an accessory (see [[Accessories]]).
+
+== See also ==
+* [[Zanite tools]] · [[Gravitite armor]]
+
+[[Category:Armor]] [[Category:Items]] [[Category:The Aether]]

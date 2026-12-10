@@ -1,0 +1,23 @@
+{{Infobox
+| type       = Mob
+| health     = 5
+| spawn      = Air of the Aether, not on Peaceful
+| drops      = 0–2 [[Cold Aercloud]]
+}}
+
+The '''Zephyr''' is a hostile flying cloud of [[The Aether]]. It shoots snowballs that push players away without hurting them.
+
+== Spawning ==
+Zephyrs are in the monster spawn list of the Aether biome with weight 5 (of 16), one at a time (config <code>rarityZephyr</code>, <code>groupSizeZephyr</code>). Each spawn attempt succeeds only 1 time in 85, in a free space without liquid, not on top of [[Holystone]] or [[Dungeon blocks|dungeon stone]], and only when the difficulty is not Peaceful. At most 1 spawns per chunk. Its hitbox is 4 × 4 blocks.
+
+== Behavior ==
+A zephyr flies between random waypoints up to 16 blocks away, like a ghast. Every 20 ticks it picks the nearest player within 100 blocks as its target. When that player is within 64 blocks and visible, it turns to face them and charges a shot: its counter calls at 10 and shoots at 20, then restarts at −40, so a zephyr that keeps its target in sight shoots every 60 ticks (3 seconds). If it loses sight of the player, the charge winds back down.
+
+Its snowball flies straight, accelerating towards where the target was. It deals no damage: an entity it hits is pushed along the snowball's direction and 0.2 upward. A player wearing [[Sentry Boots]] or in creative mode is not pushed. A snowball stuck in a block is removed after 1200 ticks (60 seconds).
+
+A zephyr is removed on Peaceful, and when it has moved less than 3 blocks in two consecutive checks 3 seconds apart (real time).
+
+== Drops ==
+0 to 2 [[Cold Aercloud]], plus up to 1 more per level of Looting.
+
+[[Category:Mobs]] [[Category:The Aether]]

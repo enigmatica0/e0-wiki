@@ -1,0 +1,236 @@
+'''Accessories''' are the items worn in the extra equipment slots the [[The Aether|Aether]] adds to the player's inventory: pendants, capes, a shield, rings, gloves and miscellaneous charms. In Enigmatica Zero there is also a ninth slot for goggles.
+
+== Accessory slots ==
+
+The Aether replaces the player's inventory screen (ContainerAether). Next to the four armor slots are two columns of four accessory slots; each slot accepts one item of a given accessory type, one item per slot.
+
+{| class="wikitable"
+! Slot !! Position !! Accepts
+|-
+| 0 || left column, 1st || pendant
+|-
+| 1 || left column, 2nd || cape (also the [[#Invisibility Cloak|Invisibility Cloak]])
+|-
+| 2 || left column, 3rd || shield ([[Shield of Repulsion]])
+|-
+| 3 || left column, 4th || miscellaneous ([[#Iron Bubble|Iron Bubble]], [[#Regeneration Stone|Regeneration Stone]])
+|-
+| 4 || right column, 1st || ring
+|-
+| 5 || right column, 2nd || ring
+|-
+| 6 || right column, 3rd || gloves
+|-
+| 7 || right column, 4th || miscellaneous
+|-
+| 8 || right of the crafting output || goggles (Enigmatica Zero, see [[#Glasses slot|below]])
+|}
+
+The two ring slots both take rings, and the two miscellaneous slots both take miscellaneous items. Effects that check a ring look at both ring slots, and effects of the Iron Bubble and the Regeneration Stone check both miscellaneous slots, so two of the same ring work twice where the effect is applied per slot (the [[#Zanite Ring|Zanite Ring]]).
+
+When the player dies, all accessories, including the glasses slot, are dropped like the rest of the inventory.
+
+=== Glasses slot ===
+
+Enigmatica Zero adds a ninth slot (slot 8, right of the 2×2 crafting output) for goggles. It accepts an item whose class name ends in "Goggles" or "Glasses", such as Thaumcraft's [[Goggles of Revealing]], and any item ID listed in <code>glassesItems</code> in config/Aether.cfg (comma-separated; empty by default). The item keeps its own function: Thaumcraft checks this slot as well as the helmet slot, so the goggles work there and the helmet slot stays free. Goggles in this slot are drawn on the player with their armor texture, slightly larger when a helmet is worn, and other players see them too.
+
+== Mechanics ==
+
+=== Durability ===
+Every accessory has a durability of 30 × 2<sup>level</sup>, where the level is the accessory's material tier (0 for most; gloves 0 to 4); capes other than the Invisibility Cloak and the Iron Bubble have no durability, and the [[Shield of Repulsion]] has 512. Durability is used only by the effects below that wear their item: the [[#Zanite Ring|Zanite]] and [[#Ice Ring|Ice]] rings and pendants lose 1 every 400 ticks (20 seconds) while worn, the Shield of Repulsion loses 1 per deflected projectile, and [[#Phoenix Gloves|Phoenix Gloves]] wear in water. Taking damage does not wear accessories.
+
+=== Armor ===
+Each accessory type has an armor value in the code (gloves 2, capes 1, the rest 0), and InventoryAether has a method that totals them, but nothing in the released port calls it: accessories add no protection.
+
+=== Where effects run ===
+The effects of accessories and armor sets are applied once per tick for each player by the server (mod_Aether.tickPlayer → AetherItems.tick). The port's survey of the original code notes that player movement is controlled by the client in Minecraft 1.2.5, so effects that change the player's motion or step height were meant for the owning client; the released port applies them on the server only. This concerns the [[#Valkyrie Cape|Valkyrie Cape]] (slow fall), the [[#Agility Cape|Agility Cape]] (step height) and the jump of the [[Gravitite armor]] set.
+
+The tick counter that times the [[#Regeneration Stone|Regeneration Stone]] and the flag that limits the gravitite jump to once per jump are single values shared by all players: the counter advances once per player per tick.
+
+== Rings ==
+{{Anchor|Iron Ring}}{{Anchor|Gold Ring}}{{Anchor|Zanite Ring}}{{Anchor|Ice Ring}}
+{| class="wikitable"
+! Item !! ID !! Durability !! Effect !! Obtained
+|-
+| {{Item|Iron Ring|icon=Iron Ring.png}} || 17302 || 30 || none || Crafting
+|-
+| {{Item|Gold Ring|icon=Gold Ring.png}} || 17303 || 30 || none || Crafting
+|-
+| {{Item|Zanite Ring|icon=Zanite Ring.png}} || 17304 || 30 || Faster mining, growing with wear; wears 1 every 20 s || Crafting; chests in the [[Bronze Dungeon|Bronze]] and [[Silver Dungeon|Silver]] dungeons
+|-
+| {{Item|Ice Ring|icon=Ice Ring.png}} || 17350 || 30 || Freezes water and lava around the player; wears 1 every 20 s || [[Freezer]]
+|}
+
+=== Zanite Ring ===
+A worn Zanite Ring multiplies the player's mining speed by 1 + damage ÷ (3 × max durability): ×1 when new, up to ×1.33 when worn out. The [[#Zanite Pendant|Zanite Pendant]] has the same effect. Each worn item applies its own factor, so a pendant and two rings that are nearly worn out mine about 2.37 times as fast. The ring loses 1 durability every 400 ticks (20 seconds) while worn, so it lasts about 10 minutes and then breaks. The [[Altar]] repairs it (2000 ticks, 100 seconds), which also resets the bonus.
+
+In the original Aether the bonus never applied: the multiplier was an integer that started at −1. The multiplayer port fixed it.
+
+=== Ice Ring ===
+While an Ice Ring is worn in either ring slot (or an [[#Ice Pendant|Ice Pendant]] in the pendant slot), every tick the water and lava blocks in the 3×3×3 cube around the block at the player's feet turn into [[mcw:Ice|Ice]] and [[mcw:Obsidian|Obsidian]] (still and flowing alike). It loses 1 durability every 400 ticks (20 seconds) while worn, about 10 minutes in total.
+
+=== Crafting ===
+{{Crafting|B1={{Slot|Iron Ingot|icon=MC Iron Ingot.png|link=mcw:Iron Ingot}}|A2={{Slot|Iron Ingot|icon=MC Iron Ingot.png|link=mcw:Iron Ingot}}|C2={{Slot|Iron Ingot|icon=MC Iron Ingot.png|link=mcw:Iron Ingot}}|B3={{Slot|Iron Ingot|icon=MC Iron Ingot.png|link=mcw:Iron Ingot}}|Output={{Slot|Iron Ring|icon=Iron Ring.png}}}}
+
+The same shape with [[mcw:Gold Ingot|Gold Ingots]] makes a Gold Ring, with [[Zanite Gemstone]]s a Zanite Ring.
+
+=== Freezer ===
+{| class="wikitable"
+! Input !! Output !! Time
+|-
+| {{Item|Iron Ring|icon=Iron Ring.png}} || {{Item|Ice Ring|icon=Ice Ring.png}} || 1500 ticks (75 s)
+|-
+| {{Item|Gold Ring|icon=Gold Ring.png}} || {{Item|Ice Ring|icon=Ice Ring.png}} || 1500 ticks (75 s)
+|}
+
+== Pendants ==
+{{Anchor|Iron Pendant}}{{Anchor|Gold Pendant}}{{Anchor|Zanite Pendant}}{{Anchor|Ice Pendant}}
+{| class="wikitable"
+! Item !! ID !! Durability !! Effect !! Obtained
+|-
+| {{Item|Iron Pendant|icon=Iron Pendant.png}} || 17305 || 30 || none || Crafting; dungeon chests
+|-
+| {{Item|Gold Pendant|icon=Gold Pendant.png}} || 17306 || 30 || none || Crafting; dungeon chests
+|-
+| {{Item|Zanite Pendant|icon=Zanite Pendant.png}} || 17307 || 30 || Faster mining, as the [[#Zanite Ring|Zanite Ring]]; wears 1 every 20 s || Crafting
+|-
+| {{Item|Ice Pendant|icon=Ice Pendant.png}} || 17351 || 30 || Freezes water and lava, as the [[#Ice Ring|Ice Ring]]; wears 1 every 20 s || [[Freezer]]
+|}
+
+"Dungeon chests" are the ordinary chests in the [[Bronze Dungeon|Bronze]] and [[Silver Dungeon|Silver]] dungeons (see [[Aether dungeon loot]]). The Altar repairs a Zanite Pendant in 2000 ticks (100 seconds).
+
+=== Crafting ===
+{{Crafting|A1={{Slot|String|icon=MC String.png|link=mcw:String}}|B1={{Slot|String|icon=MC String.png|link=mcw:String}}|C1={{Slot|String|icon=MC String.png|link=mcw:String}}|A2={{Slot|String|icon=MC String.png|link=mcw:String}}|C2={{Slot|String|icon=MC String.png|link=mcw:String}}|B3={{Slot|Iron Ingot|icon=MC Iron Ingot.png|link=mcw:Iron Ingot}}|Output={{Slot|Iron Pendant|icon=Iron Pendant.png}}}}
+
+With a Gold Ingot in the bottom middle the recipe makes a Gold Pendant, with a [[Zanite Gemstone]] a Zanite Pendant.
+
+=== Freezer ===
+{| class="wikitable"
+! Input !! Output !! Time
+|-
+| {{Item|Iron Pendant|icon=Iron Pendant.png}} || {{Item|Ice Pendant|icon=Ice Pendant.png}} || 2500 ticks (125 s)
+|-
+| {{Item|Gold Pendant|icon=Gold Pendant.png}} || {{Item|Ice Pendant|icon=Ice Pendant.png}} || 2500 ticks (125 s)
+|}
+
+== Gloves ==
+{{Anchor|Leather Gloves}}{{Anchor|Iron Gloves}}{{Anchor|Gold Gloves}}{{Anchor|Diamond Gloves}}{{Anchor|Zanite Gloves}}{{Anchor|Gravitite Gloves}}{{Anchor|Phoenix Gloves}}{{Anchor|Obsidian Gloves}}{{Anchor|Neptune Gloves}}{{Anchor|Valkyrie Gloves}}
+Gloves go in slot 6. Apart from the set bonuses, they have no effect of their own.
+
+{| class="wikitable"
+! Item !! ID !! Durability !! Effect !! Obtained
+|-
+| {{Item|Leather Gloves|icon=Leather Gloves.png}} || 17310 || 30 || none || Crafting
+|-
+| {{Item|Gold Gloves|icon=Gold Gloves.png}} || 17312 || 60 || none || Crafting
+|-
+| {{Item|Iron Gloves|icon=Iron Gloves.png}} || 17311 || 120 || none || Crafting
+|-
+| {{Item|Zanite Gloves|icon=Zanite Gloves.png}} || 17314 || 120 || none || Crafting
+|-
+| {{Item|Diamond Gloves|icon=Diamond Gloves.png}} || 17313 || 240 || none || Crafting
+|-
+| {{Item|Gravitite Gloves|icon=Gravitite Gloves.png}} || 17319 || 240 || Completes the [[Gravitite armor]] set bonus || Crafting
+|-
+| {{Item|Neptune Gloves|icon=Neptune Gloves.png}} || 17334 || 240 || Completes the [[Neptune armor]] set bonus || [[Slider]]'s treasure chest ([[Bronze Dungeon]])
+|-
+| {{Item|Valkyrie Gloves|icon=Valkyrie Gloves.png}} || 17364 || 240 || none || [[Valkyrie Queen]]'s treasure chest ([[Silver Dungeon]])
+|-
+| {{Item|Phoenix Gloves|icon=Phoenix Gloves.png}} || 17324 || 240 || Completes the [[Phoenix armor]] set bonus; wears in water || [[Sun Spirit]]'s treasure chest ([[Gold Dungeon]])
+|-
+| {{Item|Obsidian Gloves|icon=Obsidian Gloves.png}} || 17329 || 480 || none || Phoenix Gloves worn out in water
+|}
+
+=== Phoenix Gloves ===
+While the player is wet, worn Phoenix Gloves lose 1 durability per tick; if the player is in a still water block, they lose 4 more and that water block is removed. When they break they turn into Obsidian Gloves in the same slot. The pieces of [[Phoenix armor]] behave the same way and turn into [[Obsidian armor]].
+
+=== Crafting ===
+{{Crafting|A1={{Slot|Leather|icon=MC Leather.png|link=mcw:Leather}}|C1={{Slot|Leather|icon=MC Leather.png|link=mcw:Leather}}|Output={{Slot|Leather Gloves|icon=Leather Gloves.png}}}}
+
+The same shape (two items with a gap between them) with [[mcw:Iron Ingot|Iron Ingots]] makes Iron Gloves, [[mcw:Gold Ingot|Gold Ingots]] Gold Gloves, [[mcw:Diamond|Diamonds]] Diamond Gloves, [[Zanite Gemstone]]s Zanite Gloves and [[Enchanted Gravitite]] Gravitite Gloves.
+
+=== Altar ===
+The [[Altar]] repairs gloves (the output is the same gloves, undamaged):
+{| class="wikitable"
+! Gloves !! Time
+|-
+| Leather Gloves || 300 ticks (15 s)
+|-
+| Gold Gloves || 800 ticks (40 s)
+|-
+| Iron Gloves || 1200 ticks (60 s)
+|-
+| Diamond Gloves || 4000 ticks (200 s)
+|-
+| Zanite Gloves || 4000 ticks (200 s)
+|-
+| Gravitite Gloves || 10000 ticks (500 s)
+|}
+
+== Capes ==
+{{Anchor|White Cape}}{{Anchor|Red Cape}}{{Anchor|Yellow Cape}}{{Anchor|Blue Cape}}{{Anchor|Swet Cape}}{{Anchor|Agility Cape}}{{Anchor|Valkyrie Cape}}{{Anchor|Invisibility Cloak}}
+Capes go in slot 1 and are drawn on the player's back; other players see them.
+
+{| class="wikitable"
+! Item !! ID !! Durability !! Effect !! Obtained
+|-
+| {{Item|White Cape|icon=White Cape.png}} || 17342 || none || none || Crafting
+|-
+| {{Item|Red Cape|icon=Red Cape.png}} || 17343 || none || none || Crafting
+|-
+| {{Item|Yellow Cape|icon=Yellow Cape.png}} || 17344 || none || none || Crafting
+|-
+| {{Item|Blue Cape|icon=Blue Cape.png}} || 17345 || none || none || Crafting
+|-
+| {{Item|Swet Cape|icon=Swet Cape.png}} || 17309 || none || none || Dungeon chests ([[Bronze Dungeon|Bronze]], [[Silver Dungeon|Silver]])
+|-
+| {{Item|Agility Cape|icon=Agility Cape.png}} || 17341 || none || Step height 1 block || [[Slider]]'s treasure chest ([[Bronze Dungeon]])
+|-
+| {{Item|Valkyrie Cape|icon=Valkyrie Cape.png}} || 17300 || none || Slow fall, no fall damage || none (no source in the code)
+|-
+| {{Item|Invisibility Cloak|icon=Invisibility Cloak.png}} || 17340 || 30 || Invisible to mobs and players || [[Valkyrie Queen]]'s treasure chest ([[Silver Dungeon]])
+|}
+
+=== Agility Cape ===
+The wearer's step height is 1 block (normally 0.5), so the player walks up full blocks without jumping. Without the cape the step height is set back to 0.5 every tick.
+
+=== Valkyrie Cape ===
+While the wearer falls (not on the ground, not in water, moving down), their downward speed is multiplied by 0.6 every tick, and their fall distance is reset, so they take no fall damage. No dungeon chest, mob or recipe in the released code gives a Valkyrie Cape.
+
+=== Invisibility Cloak ===
+While the wearer is not swinging their arm, the cloak makes the player invisible:
+* The player's distance, as other entities measure it, is reported as 10<sup>40</sup>, so mobs that look for the nearest player within some range do not find the wearer.
+* The player model is not drawn. In multiplayer the server sends every player's accessory slots to the other players in the dimension (when they change, and every 200 ticks), so other players' clients hide the wearer too.
+
+Attacking or using an item swings the arm and makes the player visible for the duration of the swing.
+
+=== Crafting ===
+{{Crafting|A1={{Slot|Wool|icon=MC Wool.png|link=mcw:Wool}}|B1={{Slot|Wool|icon=MC Wool.png|link=mcw:Wool}}|A2={{Slot|Wool|icon=MC Wool.png|link=mcw:Wool}}|B2={{Slot|Wool|icon=MC Wool.png|link=mcw:Wool}}|A3={{Slot|Wool|icon=MC Wool.png|link=mcw:Wool}}|B3={{Slot|Wool|icon=MC Wool.png|link=mcw:Wool}}|Output={{Slot|White Cape|icon=White Cape.png}}}}
+
+Six white wool make a White Cape. The same shape with red wool makes a Red Cape, with yellow wool a Yellow Cape, and with blue, light blue or cyan wool a Blue Cape.
+
+== Shield ==
+The [[Shield of Repulsion]] (slot 2) deflects projectiles while the player stands still.
+
+== Miscellaneous ==
+{{Anchor|Iron Bubble}}{{Anchor|Regeneration Stone}}
+{| class="wikitable"
+! Item !! ID !! Durability !! Effect !! Obtained
+|-
+| {{Item|Iron Bubble|icon=Iron Bubble.png}} || 17285 || none || The player does not drown || [[Sun Spirit]]'s treasure chest ([[Gold Dungeon]])
+|-
+| {{Item|Regeneration Stone|icon=Regeneration Stone.png}} || 17339 || 30 || Heals 1 health (half a heart) every 200 ticks || [[Slider]]'s treasure chest ([[Bronze Dungeon]])
+|}
+
+=== Iron Bubble ===
+Worn in either miscellaneous slot, the Iron Bubble sets the player's air supply to 20 every tick (a full supply is 300), so the air bar stays almost empty under water but never runs out and the player does not drown.
+
+=== Regeneration Stone ===
+Worn in either miscellaneous slot, the Regeneration Stone heals 1 health (half a heart) whenever the accessory tick counter reaches a multiple of 200, if the player's health is below their maximum (including extra hearts from [[Life Shard]]s). With one player online that is every 200 ticks (10 seconds). The counter is shared by all players and advances once per player per tick, so with several players online the interval for each player differs from 10 seconds.
+
+== Notes ==
+* The original Aether drew accessories only on the local player. The multiplayer port sends each player's accessory slots to the other players in the dimension, so capes, the Invisibility Cloak, the shield glow, and (since Enigmatica Zero 0.12.16) pendants and gloves are drawn on every player.
+* The original drew the Shield of Repulsion's glow when the gloves slot (6) held the shield instead of the shield slot (2); the port fixed this.
+* Enigmatica Zero gives the craftable accessories Equivalent Exchange EMC values (the sum of their ingredients; Ice Rings and Ice Pendants priced as the iron ones). Accessories that come only from dungeons have none.
+
+[[Category:The Aether]] [[Category:Items]] [[Category:Accessories]]

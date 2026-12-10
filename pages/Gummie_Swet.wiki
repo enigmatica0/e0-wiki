@@ -1,0 +1,19 @@
+{{Infobox
+| image      = Blue Gummie Swet.png
+| type       = Item (food)
+| id         = 17293:0 (Blue), 17293:1 (Gold)
+| stack      = 64
+}}
+
+The '''Gummie Swet''' is an [[The Aether|Aether]] food that fills the whole hunger bar. It comes in two colours, the '''Blue Gummie Swet''' (damage 0) and the '''Gold Gummie Swet''' (damage 1), which have the same effect.
+
+== Obtaining ==
+Gummie Swets are found in the ordinary chests of the [[Bronze Dungeon|Bronze]] and [[Silver Dungeon|Silver]] dungeons, as a stack of 1 to 7 of one colour (see [[Aether dungeon loot]]). They cannot be crafted.
+
+== Usage ==
+Eating a Gummie Swet restores 20 hunger (10 shanks, the full bar) with a saturation modifier of 0.6. Like vanilla food, it can be eaten only when the player is hungry.
+
+== Notes ==
+* The loot table's stack size and colour for Gummie Swets are chosen once, when the loot table is first loaded, so every dungeon chest generated until the server restarts gets the same count and colour.
+
+[[Category:The Aether]] [[Category:Items]]

@@ -1,0 +1,37 @@
+{{Infobox
+| type       = Mob
+| health     = 12 to 18 (10 + 2 × size); maximum 20
+| spawn      = [[Aether Grass]], light above 8
+| drops      = 2 [[Aechor Petal]]s
+}}
+
+The '''Aechor Plant''' is a stationary plant mob of [[The Aether]] that shoots poison needles at nearby creatures and players.
+
+== Spawning ==
+Aechor Plants are in the creature spawn list of the Aether biome with weight 8 (of 79) in groups of 3 (config <code>rarityAechorPlant</code>, <code>groupSizeAechorPlant</code>). A plant can spawn only on [[Aether Grass]] with a block light value above 8, in a free space without liquid. At most 3 spawn per chunk.
+
+Each plant gets a random size from 1 to 4 when it is created. The size sets its starting health (10 + 2 × size), its hitbox (0.75 + 0.125 × size wide, 0.5 + 0.075 × size high) and its shooting range.
+
+== Behavior ==
+Once it has touched the ground, the plant does not move. If the block under it is no longer Aether Grass (checked every 8 ticks, every 3 ticks while it has a target), it disappears.
+
+The plant picks the first living entity within 10 blocks that is not another Aechor Plant or a creeper, players included, and keeps it as its target until the target dies or is more than 12 blocks away. When the target is visible and closer than 5.5 + size / 2 blocks, the plant fires a poison needle, then waits 30 ticks (1.5 seconds) before the next shot. It does not shoot on Peaceful.
+
+A poison needle does no damage itself:
+* A player it hits is poisoned for 500 ticks (25 seconds), taking 1 damage every 50 ticks (2.5 seconds), 10 damage in total; the view drifts while poisoned. A player who was cured recently (a cure gives immunity for a time) is not poisoned. Players in creative mode are not affected.
+* A mob it hits gets the needle stuck in it for 500 ticks; while it sticks, the mob's movement and view are pushed in random directions. A second needle on the same mob only resets that time.
+* [[Slider]]s, Sentries, the [[Sun Spirit]] and its fire balls, the Valkyries' homing shots, the clouds of the [[Cloud Staff]], Aechor Plants and [[Cockatrice]]s cannot be poisoned.
+
+Hitting the plant does not knock it back.
+
+=== Poison Bucket ===
+Using a [[Skyroot Bucket]] on an Aechor Plant replaces the held item with a Poison Bucket. Each plant gives 2 Poison Buckets; after that the bucket does nothing.
+
+== Drops ==
+2 [[Aechor Petal]]s.
+
+== Notes ==
+* Multiplayer: a plant's size and whether it has a target are sent to clients when it appears and when they change, so all players see the same size and animation (the original rolled the size on each side).
+* Poison is kept per player on the server (the original had one poison timer for the local player).
+
+[[Category:Mobs]] [[Category:The Aether]]

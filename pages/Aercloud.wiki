@@ -1,0 +1,65 @@
+{{Infobox
+| image      = Cold Aercloud.png
+| type       = Block
+| id         = 389:0 (Cold), 389:1 (Blue), 389:2 (Gold)
+| tool       = Shovel
+| hardness   = 0.2
+| stack      = 64
+}}
+
+'''Aerclouds''' are cloud blocks that float in the sky of the [[Aether dimension|Aether]]. Entities sink into them instead of standing on top, and they cancel fall damage. There are three kinds: '''Cold Aercloud''' (white), '''Blue Aercloud''' (bounces entities upwards) and '''Gold Aercloud''' (yellow).
+
+== Obtaining ==
+An Aercloud drops itself, keeping its kind. A [[Zephyr]] drops Cold Aerclouds.
+
+=== Freezer ===
+A Cold Aercloud is frozen into a Blue Aercloud in the [[Freezer]] in 50 ticks (2.5 seconds).
+
+=== Natural generation ===
+Per chunk (see [[Aether world generation]]):
+{| class="wikitable"
+! Kind !! Chance per chunk !! Height !! Cloud size
+|-
+| Cold || 1 in 7 || 32–95 || 16
+|-
+| Cold (large, flat) || 1 in 50 || 0–31 || 64
+|-
+| Blue || 1 in 13 || 32–95 || 8
+|-
+| Gold || 1 in 50 || 96–127 || 4
+|}
+
+== Usage ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Cold Aercloud|icon=Cold Aercloud.png}}
+|B1={{Slot|Cold Aercloud|icon=Cold Aercloud.png}}
+|A2={{Slot|Cold Aercloud|icon=Cold Aercloud.png}}
+|B2={{Slot|Cold Aercloud|icon=Cold Aercloud.png}}
+|Output={{Slot|Cloud Parachute|icon=Cloud Parachute.png}}
+}}
+
+{{Crafting
+|A1={{Slot|Gold Aercloud|icon=Gold Aercloud.png}}
+|B1={{Slot|Gold Aercloud|icon=Gold Aercloud.png}}
+|A2={{Slot|Gold Aercloud|icon=Gold Aercloud.png}}
+|B2={{Slot|Gold Aercloud|icon=Gold Aercloud.png}}
+|Output={{Slot|Golden Parachute|icon=Golden Parachute.png}}
+}}
+
+== Mechanics ==
+=== Cold and Gold Aercloud ===
+The collision box is a flat plane at the bottom of the block, so entities sink into the cloud. While an entity is inside, its fall distance is reset to 0 and its downward speed is multiplied by 0.005 every tick, so it settles slowly to the bottom. Gold Aercloud behaves exactly like Cold Aercloud; only the colour differs.
+
+=== Blue Aercloud ===
+A Blue Aercloud has no collision box. An entity touching it gets an upward speed of 2.0 and a fall distance of −20, so it is thrown high up and the first 20 blocks of the following fall do not count towards fall damage. A player bounced this way gets the achievement "To infinity and beyond!".
+
+=== Fall damage ===
+In addition, a player standing above any Aercloud (the block below the feet) has the fall distance reset every tick.
+
+Aerclouds reduce light passing through them (light opacity 3).
+
+== Notes ==
+* EMC values (Enigmatica Zero): Cold 1, Blue 16, Gold 48.
+
+[[Category:Blocks]] [[Category:The Aether]]

@@ -1,0 +1,30 @@
+{{Infobox
+| image      = Quicksoil.png
+| type       = Block
+| id         = 387
+| tool       = Shovel
+| hardness   = 0.5
+| stack      = 64
+}}
+
+'''Quicksoil''' is a sand-like block that generates along the underside edges of Aether islands. Entities slide on it faster than on ice.
+
+== Obtaining ==
+Quicksoil drops itself.
+
+=== Natural generation ===
+In 1 of 5 chunks, the generator looks in each column for an air block (below height 48) directly under [[Aether Grass]] with air two blocks above; there it places a disc of Quicksoil (radius just under 3.5 blocks) into the air around that spot. This gives flat Quicksoil rims hanging at the bottom edges of islands. See [[Aether world generation]].
+
+== Usage ==
+=== Altar ===
+Quicksoil is enchanted into [[Quicksoil Glass]] at the [[Altar]] in 250 ticks (12.5 seconds).
+
+== Mechanics ==
+Quicksoil has a slipperiness of 1.1 (vanilla ice: 0.98), so entities walking on it keep accelerating instead of slowing down.
+
+Quicksoil placed by a player gets metadata 1; generated Quicksoil has metadata 0. A [[Skyroot Shovel]] doubles the drop of generated Quicksoil only.
+
+== Notes ==
+* EMC value 1 (Enigmatica Zero).
+
+[[Category:Blocks]] [[Category:The Aether]]

@@ -1,0 +1,37 @@
+{{Infobox
+| title      = Phoenix armor
+| image      = Phoenix Chestplate.png
+| type       = Armor
+}}
+
+'''Phoenix armor''' is a set of four armor pieces from the [[Gold Dungeon]], with the stats of vanilla diamond armor. Worn as a full set with [[Phoenix Gloves]], it makes the player immune to fire. Water and rain wear it down, and a piece that breaks turns into the matching piece of [[Obsidian armor]].
+
+{| class="wikitable"
+! Piece !! ID !! Armor !! Durability !! Loot weight (Gold)
+|-
+| {{Item|Phoenix Helmet|icon=Phoenix Helmet.png}} || 17325 || 3 || 363 || 8 of 84
+|-
+| {{Item|Phoenix Chestplate|icon=Phoenix Chestplate.png}} || 17326 || 8 || 528 || 6 of 84
+|-
+| {{Item|Phoenix Leggings|icon=Phoenix Leggings.png}} || 17327 || 6 || 495 || 8 of 84
+|-
+| {{Item|Phoenix Boots|icon=Phoenix Boots.png}} || 17328 || 3 || 429 || 8 of 84
+|}
+
+Armor values are in half-icons of the armor bar (a full set of 3/8/6/3 is 20, the whole bar). The values and durabilities are those of the vanilla diamond armor material.
+
+== Obtaining ==
+Each piece, and the [[Phoenix Gloves]] (weight 8 of 84), is in the treasure chest table of the [[Gold Dungeon]] (see [[Aether dungeon loot]]). Phoenix armor cannot be crafted or repaired in the [[Altar]].
+
+== Usage ==
+
+=== Set effect ===
+With all four pieces worn and [[Phoenix Gloves]] in the gloves slot (see [[Accessories]]), the player is immune to fire and is extinguished every tick. Without the full set the immunity is removed.
+
+=== Water ===
+Every tick that the player is wet (in water, or in rain), each worn Phoenix piece and the Phoenix Gloves lose 1 durability. If the player stands in a still water block, each piece loses 4 more and the water block at the player's position is removed. A piece that breaks this way is replaced in its slot by the same piece of [[Obsidian armor]] (the gloves by [[Obsidian Gloves]]).
+
+== See also ==
+* [[Obsidian armor]] · [[Phoenix Bow]]
+
+[[Category:Armor]] [[Category:Items]] [[Category:The Aether]]

@@ -1,0 +1,31 @@
+{{Infobox
+| title      = Elemental swords
+| image      = Flaming Sword.png
+| type       = Weapon
+| damage     = 4
+| durability = 502
+| stack      = 1
+}}
+
+The '''elemental swords''' are three dungeon swords, the [[Flaming Sword]], the [[Lightning Sword]] and the [[Holy Sword]]. Each deals 4 damage (2 hearts) and has an extra effect.
+
+{| class="wikitable"
+! Sword !! ID !! Effect !! Found in (weight)
+|-
+| {{Item|Flaming Sword|icon=Flaming Sword.png}} || 17289 || sets the target on fire for 30 seconds || [[Gold Dungeon]] (8 of 84)
+|-
+| {{Item|Lightning Sword|icon=Lightning Sword.png}} || 17291 || strikes the target's position with lightning || [[Bronze Dungeon]] (8 of 86)
+|-
+| {{Item|Holy Sword|icon=Holy Sword.png}} || 17290 || 20 damage (10 hearts) against zombies, skeletons and zombie pigmen || [[Silver Dungeon]] (10 of 94)
+|}
+
+== Obtaining ==
+Each sword is in the treasure chest table of one dungeon (table above; see [[Aether dungeon loot]]). They cannot be crafted or repaired in the [[Altar]].
+
+== Usage ==
+* Damage 4 per hit; durability 502. A hit costs 1 durability, a block broken with the sword 2. They mine every block at speed 1.5.
+* Flaming Sword: every hit sets the target on fire for 30 seconds.
+* Lightning Sword: every hit calls a lightning bolt (the Aether's lightning entity) down on the block position of the target.
+* Holy Sword: against [[mcw:Zombie|Zombies]], [[mcw:Skeleton|Skeletons]] and [[mcw:Zombie Pigman|Zombie Pigmen]] it deals 20 damage instead of 4. The check is on the exact entity class, so mobs that extend these classes (other mods' zombies, for example) take the normal 4.
+
+[[Category:Weapons]] [[Category:Items]] [[Category:The Aether]]

@@ -1,0 +1,29 @@
+{{Infobox
+| title      = Valkyrie armor
+| image      = Valkyrie Chestplate.png
+| type       = Armor
+}}
+
+'''Valkyrie armor''' is a set of four armor pieces from the [[Silver Dungeon]], with the stats of vanilla diamond armor. It has no set effect; the [[Valkyrie Gloves]] and [[Valkyrie Cape]] that go with it are accessories.
+
+{| class="wikitable"
+! Piece !! ID !! Armor !! Durability !! Loot weight (Silver)
+|-
+| {{Item|Valkyrie Helmet|icon=Valkyrie Helmet.png}} || 17360 || 3 || 363 || 8 of 94
+|-
+| {{Item|Valkyrie Chestplate|icon=Valkyrie Chestplate.png}} || 17361 || 8 || 528 || 6 of 94
+|-
+| {{Item|Valkyrie Leggings|icon=Valkyrie Leggings.png}} || 17362 || 6 || 495 || 8 of 94
+|-
+| {{Item|Valkyrie Boots|icon=Valkyrie Boots.png}} || 17363 || 3 || 429 || 8 of 94
+|}
+
+Armor values are in half-icons of the armor bar (a full set of 3/8/6/3 is 20, the whole bar). The values and durabilities are those of the vanilla diamond armor material.
+
+== Obtaining ==
+Each piece, and the [[Valkyrie Gloves]] (weight 8 of 94), is in the treasure chest table of the [[Silver Dungeon]] (see [[Aether dungeon loot]]). Valkyrie armor cannot be crafted or repaired in the [[Altar]].
+
+== See also ==
+* [[Valkyrie tools]] · [[Valkyrie Lance]] · [[Accessories]]
+
+[[Category:Armor]] [[Category:Items]] [[Category:The Aether]]

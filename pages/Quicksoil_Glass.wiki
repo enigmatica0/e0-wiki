@@ -1,0 +1,25 @@
+{{Infobox
+| image      = Quicksoil Glass.png
+| type       = Block
+| id         = 413
+| tool       = Pickaxe
+| hardness   = 0.2
+| light      = 11
+| stack      = 64
+| made       = [[Altar]]
+}}
+
+'''Quicksoil Glass''' is a light-emitting glass made from [[Quicksoil]] at the [[Altar]].
+
+== Obtaining ==
+=== Altar ===
+One [[Quicksoil]] is enchanted into one Quicksoil Glass in 250 ticks (12.5 seconds), using [[Ambrosium Shard]]s as fuel.
+
+== Usage ==
+Quicksoil Glass is a transparent block that gives off light level 11 and lets light through. Like Quicksoil it is slippery (slipperiness 1.05).
+
+== Notes ==
+* Quicksoil Glass drops nothing when broken.
+* EMC value 1 (Enigmatica Zero).
+
+[[Category:Blocks]] [[Category:The Aether]]

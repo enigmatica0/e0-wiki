@@ -1,0 +1,25 @@
+{{Infobox
+| image      = Valkyrie Lance.png
+| type       = Weapon
+| id         = 17301
+| damage     = 10 (strike)
+| durability = 1561
+| stack      = 1
+}}
+
+The '''Valkyrie Lance''' is a long-reach weapon from the [[Silver Dungeon]]. It does not hit like a sword; it strikes an entity up to 8 blocks away.
+
+== Obtaining ==
+Treasure chest of the [[Silver Dungeon]] (weight 6 of 94 per item drawn; see [[Aether dungeon loot]]).
+
+== Usage ==
+While the attack button is held, the Lance strikes at the start of each arm swing. Its target is the nearest entity that can be hit, is in sight, lies within 8 blocks and is close to the view direction (within a cone that narrows with distance: the cosine of the angle must be at least 1 − 0.125 / distance). The strike deals 10 damage (5 hearts) and costs 1 durability.
+
+* The Lance's own melee damage is 0, and a melee hit costs no durability; breaking a block with it costs 2.
+* While the Lance is held, the client targets blocks up to 10 blocks away, like the [[Valkyrie tools]].
+* The Lance has no blocking action.
+
+== Notes ==
+* Multiplayer: the holder's client picks the target and sends it to the server, which strikes only if the target is less than 9 blocks away and in sight.
+
+[[Category:Weapons]] [[Category:Items]] [[Category:The Aether]]

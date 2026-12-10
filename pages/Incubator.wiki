@@ -1,0 +1,37 @@
+{{Infobox
+| image      = Incubator.png
+| type       = Block, Machine
+| id         = 392:0
+| hardness   = 2.0
+| made       = Crafting table
+}}
+
+The '''Incubator''' is an Aether machine that hatches a [[Moa Egg]] into a baby [[Moa]], using [[Ambrosium Torch]]es as fuel.
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Holystone|icon=Holystone.png}}|B1={{Slot|Holystone|icon=Holystone.png}}|C1={{Slot|Holystone|icon=Holystone.png}}
+|A2={{Slot|Holystone|icon=Holystone.png}}|B2={{Slot|Ambrosium Torch|icon=Ambrosium Torch.png}}|C2={{Slot|Holystone|icon=Holystone.png}}
+|A3={{Slot|Holystone|icon=Holystone.png}}|B3={{Slot|Holystone|icon=Holystone.png}}|C3={{Slot|Holystone|icon=Holystone.png}}
+|Output={{Slot|Incubator|icon=Incubator.png}}
+}}
+
+== Usage ==
+The Incubator has two slots: the egg (top, holds one item) and the fuel (bottom). Only [[Ambrosium Torch]]es are accepted as fuel. Each torch adds 1000 ticks (50 seconds) of power; a new torch is taken only when the power has run out and a Moa Egg is in the egg slot. Once lit, the power runs down every tick.
+
+While there is power and an item is in the egg slot, the progress rises by 1 per tick. Taking the egg out (or putting in anything other than a Moa Egg) resets the progress to 0. At 6000 ticks (5 minutes, 6 torches) the egg is used up and a baby Moa of the egg's colour appears 1 block above the Incubator.
+
+Hatching gives the achievement "Now you're family" (Incubate a moa) to the player nearest to the Incubator, within 16 blocks.
+
+The egg colours are those of the [[Moa]]: Blue, White and Black. The dungeon chest loot table holds only [[Blue Moa Egg]]s (see [[Aether dungeon loot]]).
+
+== Notes ==
+* Enigmatica Zero: the machine runs on the server and the hatching progress is sent to the client for the GUI. The achievement goes to the nearest player (the original gave it to the local player).
+* Breaking the Incubator drops the items in it.
+
+== See also ==
+* [[Altar]]
+* [[Freezer]]
+
+[[Category:The Aether]] [[Category:Blocks]] [[Category:Machines]]

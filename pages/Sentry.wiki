@@ -1,0 +1,22 @@
+{{Infobox
+| type       = Mob
+| health     = 10
+| damage     = 2 (explosion on contact)
+| spawn      = [[Carved Trap]]s in [[Bronze Dungeon]]s
+| drops      = 0–2 [[Carved Stone]] or [[Sentry Stone]]
+}}
+
+The '''Sentry''' is a small hopping stone cube of the [[Bronze Dungeon]] that explodes when it touches its target.
+
+== Spawning ==
+A Sentry appears when a player walks on a [[Carved Trap]]; the trap then turns into [[Locked Carved Stone]].
+
+== Behavior ==
+About every 9 ticks an inactive Sentry looks for a player within 8 blocks that it can see, and becomes active with that player as target (its face lights up). Being hurt also activates it. An active Sentry hops towards its target every 10 to 29 ticks (twice as often with a target); leaving the ground it triples its horizontal speed. If it loses sight of the target, or the target is 16 or more blocks away, for 4 checks in a row (about 36 ticks) it shuts down.
+
+When it touches its target it makes a small explosion (strength 0.1), deals 2 damage, knocks the target back hard and dies.
+
+== Drops ==
+Killed by damage it drops 0 to 2 blocks, each [[Sentry Stone]] with a 1 in 5 chance and [[Carved Stone]] otherwise. A Sentry that explodes drops nothing.
+
+[[Category:The Aether]] [[Category:Mobs]]

@@ -1,0 +1,49 @@
+{{Infobox
+| type       = Mob
+| health     = 20
+| spawn      = [[Aether Grass]], light above 8
+| drops      = 1–2 [[mcw:Wool|Wool]] (if not sheared)
+}}
+
+The '''Sheepuff''' is a passive sheep of [[The Aether]]. After eating enough grass its fleece puffs up and it floats.
+
+== Spawning ==
+Sheepuffs are in the creature spawn list of the Aether biome with weight 10 (of 79) in groups of 4 (config <code>raritySheepuff</code>, <code>groupSizeSheepuff</code>). They spawn only on [[Aether Grass]] with a light level above 8, in a free space without liquid.
+
+A new sheepuff gets a fleece colour at random:
+{| class="wikitable"
+! Colour !! Chance
+|-
+| Light blue || 5%
+|-
+| Cyan || 5%
+|-
+| Lime || 5%
+|-
+| Pink || 3%
+|-
+| White || 82% × 499/500
+|-
+| Purple || 82% × 1/500
+|}
+
+== Behavior ==
+Sheepuffs wander like vanilla animals and breed with [[mcw:Wheat|Wheat]].
+
+=== Eating grass and puffing up ===
+Each tick a sheepuff standing on [[Aether Grass]] has a 1 in 100 chance to eat it, turning it into [[Aether Dirt]].
+* After 5 grass blocks, an unsheared sheepuff becomes puffed. A puffed sheepuff jumps with an upward speed of 1.8 plus a random sideways push, falls no faster than 0.05 blocks per tick and takes no fall damage.
+* After 10 grass blocks, a sheared sheepuff grows its fleece back, always white.
+
+=== Shearing ===
+Using [[mcw:Shears|Shears]] on a sheepuff that is not sheared drops 2 to 4 wool of its colour and costs the shears 1 durability:
+* a puffed sheepuff loses its puff but keeps its fleece;
+* a sheepuff that is not puffed becomes sheared.
+
+=== Dyeing ===
+Using a [[mcw:Dye|dye]] on an unsheared sheepuff changes its fleece to that colour. It uses 1 dye, or 2 dyes on a puffed sheepuff (with fewer than 2 in the stack, nothing happens).
+
+== Drops ==
+1 or 2 [[mcw:Wool|Wool]] of its colour, unless it is sheared.
+
+[[Category:Mobs]] [[Category:The Aether]]

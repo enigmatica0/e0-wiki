@@ -1,0 +1,24 @@
+{{Infobox
+| type       = Mob
+| health     = 20
+| spawn      = Surface of the Aether, not on Peaceful
+| drops      = 3 [[mcw:Feather|Feathers]]
+}}
+
+The '''Cockatrice''' is a hostile bird of [[The Aether]], similar in shape to the [[Moa]]. It shoots poison needles at players.
+
+== Spawning ==
+Cockatrices are in the monster spawn list of the Aether biome with weight 3 (of 16) in groups of 4 (config <code>rarityCockatrice</code>, <code>groupSizeCockatrice</code>). Each spawn attempt succeeds only 1 time in 25, in a free space without liquid, not on top of [[Holystone]] or [[Dungeon blocks|dungeon stone]], and only when the difficulty is not Peaceful. There is no light requirement. A cockatrice that finds itself on Peaceful is removed.
+
+== Behavior ==
+A cockatrice hunts players like other hostile mobs. When its target is closer than 10 blocks, it fires a poison needle at it every 30 ticks (1.5 seconds). A needle does no damage; a player it hits is poisoned for 500 ticks (25 seconds), taking 1 damage every 50 ticks (2.5 seconds), 10 damage in total (see [[Aechor Plant#Behavior]]).
+
+Cockatrices cannot be poisoned. They fall slowly (downward speed reduced to 60% every tick while in the air), take no fall damage and step up full blocks. Right-clicking one does nothing.
+
+== Drops ==
+3 [[mcw:Feather|Feathers]].
+
+== Notes ==
+* The code keeps the Moa's riding controls and egg timer, but nothing makes a cockatrice rideable and it lays no eggs.
+
+[[Category:Mobs]] [[Category:The Aether]]

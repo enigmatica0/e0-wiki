@@ -1,0 +1,20 @@
+{{Infobox
+| image      = Treasure Chest.png
+| type       = Block
+| id         = 406:0
+| hardness   = Unbreakable
+| drops      = None
+}}
+
+The '''Treasure Chest''' is the locked chest behind the boss of each Aether dungeon. It is opened with a [[Dungeon Key]].
+
+== Obtaining ==
+One generates in each [[Bronze Dungeon]], [[Silver Dungeon]] and [[Gold Dungeon]]. It cannot be broken, cannot be placed, and drops nothing.
+
+== Usage ==
+A locked Treasure Chest is empty and opens only when right-clicked with a [[Dungeon Key]] in hand. The key is used up, the chest is unlocked for good, and it is filled with 3 rolls of the loot table of the key used (see [[Aether dungeon loot]]): any key works on any Treasure Chest, and the loot follows the key, not the dungeon. After that it works like a normal chest of 27 slots; its window title follows the key's kind.
+
+== Notes ==
+* Enigmatica Zero: the Gold Key gives gold loot; in the original a chest opened with it stayed empty.
+
+[[Category:The Aether]] [[Category:Blocks]] [[Category:Dungeons]]

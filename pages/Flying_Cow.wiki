@@ -1,0 +1,35 @@
+{{Infobox
+| type       = Mob
+| health     = 20
+| spawn      = [[Aether Grass]], light above 8
+| drops      = 2 [[mcw:Leather|Leather]]
+}}
+
+The '''Flying Cow''' is a passive winged cow of [[The Aether]]. With a saddle it can be ridden and flown with one jump in the air.
+
+== Spawning ==
+Flying Cows are in the creature spawn list of the Aether biome with weight 10 (of 79) in groups of 4 (config <code>rarityFlyingCow</code>, <code>groupSizeFlyingCow</code>). They spawn only on [[Aether Grass]] with a light level above 8, in a free space without liquid.
+
+== Behavior ==
+Flying cows wander like vanilla animals and breed with [[mcw:Wheat|Wheat]]. They never fall faster than 0.2 blocks per tick and take no fall damage. They step up full blocks. They cannot be milked.
+
+=== Riding ===
+Right-clicking an adult flying cow with a [[mcw:Saddle|Saddle]] uses up the saddle and saddles the cow; a saddled cow does not despawn. Right-clicking a saddled cow mounts it. The rider steers with the movement keys (top horizontal speed 0.375 blocks per tick) and jumps:
+{| class="wikitable"
+! Jump !! Upward speed
+|-
+| From the ground || 1.4
+|-
+| In water || 0.5
+|-
+| In the air (1 jump, restored on landing) || 1.2
+|}
+The rider takes no fall damage, and a player cannot hurt the cow while a player rides it. A saddle can be crafted in the Aether; see [[Phyg#Riding]].
+
+== Drops ==
+2 [[mcw:Leather|Leather]]. The saddle is not dropped.
+
+== Notes ==
+* Multiplayer: the rider's movement keys are sent to the server, which steers the mount (a 1.2.5 server does not otherwise receive a rider's movement input).
+
+[[Category:Mobs]] [[Category:The Aether]]

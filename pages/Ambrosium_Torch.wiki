@@ -1,0 +1,29 @@
+{{Infobox
+| image      = Ambrosium Torch.png
+| type       = Block
+| id         = 400
+| hardness   = 0.0
+| light      = 14
+| stack      = 64
+}}
+
+The '''Ambrosium Torch''' is the torch of the Aether. Vanilla torches cannot be placed in the Aether (see [[Aether dimension]]).
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting
+|B1={{Slot|Ambrosium Shard|icon=Ambrosium Shard.png}}
+|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}
+|Output={{Slot|Ambrosium Torch|icon=Ambrosium Torch.png|n=2}}
+}}
+
+== Usage ==
+The torch gives off light level 14. It is placed like a vanilla torch: on the top or side of an opaque block, and drops when that block is removed.
+
+=== Incubator fuel ===
+One Ambrosium Torch keeps the [[Incubator]] running for 1000 ticks (50 seconds).
+
+== Notes ==
+* EMC value 34 (Enigmatica Zero).
+
+[[Category:Blocks]] [[Category:The Aether]]

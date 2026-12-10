@@ -1,0 +1,70 @@
+{{Infobox
+| title      = Gravitite tools
+| image      = Gravitite Pickaxe.png
+| type       = Tools and weapon
+| durability = 1561
+| stack      = 1
+| made       = Crafting table
+}}
+
+The '''Gravitite tools''' are the [[Gravitite Pickaxe]], [[Gravitite Shovel]], [[Gravitite Axe]] and [[Gravitite Sword]], made from [[Enchanted Gravitite]] and [[Skyroot Stick]]s. They have the stats of vanilla diamond tools. The pickaxe, shovel and axe can lift blocks into the air; the sword knocks mobs upward.
+
+{| class="wikitable"
+! Tool !! ID !! Durability !! Damage !! Mining speed !! Altar repair
+|-
+| {{Item|Gravitite Pickaxe|icon=Gravitite Pickaxe.png}} || 17272 || 1561 || 5 || 8.0 || 6000 ticks (300 s)
+|-
+| {{Item|Gravitite Shovel|icon=Gravitite Shovel.png}} || 17276 || 1561 || 4 || 8.0 || 5000 ticks (250 s)
+|-
+| {{Item|Gravitite Axe|icon=Gravitite Axe.png}} || 17280 || 1561 || 6 || 8.0 || 5000 ticks (250 s)
+|-
+| {{Item|Gravitite Sword|icon=Gravitite Sword.png}} || 17284 || 1561 || 7 || 1.5 (15 on cobweb) || 6000 ticks (300 s)
+|}
+
+== Obtaining ==
+
+=== Gravitite Pickaxe ===
+{{Crafting|A1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|B1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|C1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|B3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Gravitite Pickaxe|icon=Gravitite Pickaxe.png}}}}
+
+=== Gravitite Shovel ===
+{{Crafting|A1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|A2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|A3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Gravitite Shovel|icon=Gravitite Shovel.png}}}}
+
+=== Gravitite Axe ===
+{{Crafting|A1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|B1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|A2={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|B3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Gravitite Axe|icon=Gravitite Axe.png}}}}
+
+=== Gravitite Sword ===
+{{Crafting|A1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|A2={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|A3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Gravitite Sword|icon=Gravitite Sword.png}}}}
+
+Crafting any of the four gives the achievement ''Pink is the new blue'' ("Craft a gravitite tool").
+
+== Usage ==
+
+=== Lifting blocks ===
+Right-clicking with the pickaxe, shovel or axe traces up to 5 blocks along the player's view. If the first block hit is on the tool's harvest list (below), it turns into a floating block entity; any block hit costs the tool 4 durability, whether it lifts or not. The Gravitite Shovel lifts [[Aether Grass]] as [[Aether Dirt]].
+
+A floating block removes the block it came from and rises, its upward speed growing by 0.04 blocks per tick (with 2% drag per tick). If it hits a ceiling, it is placed back as a block just below it, where the space allows. After 100 ticks (5 seconds) in flight it disappears, and the block is lost.
+
+=== Sword ===
+A hit with the Gravitite Sword that damages the target adds 1 to the target's upward speed, throwing it into the air, and costs 1 durability.
+
+=== Golden amber ===
+Cutting a [[Golden Oak Log]] with a Gravitite Axe has a 1 in 2 chance to drop 2 or 3 [[Golden Amber]] (also with the [[Zanite tools|Zanite Axe]]).
+
+=== Harvestable blocks ===
+The Aether pickaxes, shovels and axes only harvest the blocks on their own lists; any other block that needs a tool (vanilla stone and ores included) breaks without dropping anything. The lists grow with each material:
+* Pickaxes, all materials: [[Holystone]], [[Mossy Holystone]], [[Holystone Bricks]], [[Holystone Stairs]], [[Holystone Fence]], [[Mossy Holystone Stairs]], [[Mossy Holystone Fence]], [[Ambrosium Ore]], [[Freezer]], [[Incubator]], [[Quicksoil Glass]].
+* Holystone pickaxe and better, in addition: [[Icestone]], [[Icestone Stairs]], [[Icestone Fence]], [[Zanite Ore]], [[Zanite Block]], [[Altar]], [[Pillar]], [[Carved Stone]], [[Angelic Stone]], [[Hellfire Stone]], [[Sentry Stone]], [[Light Angelic Stone]], [[Light Hellfire Stone]], and the carved, angelic and hellfire stairs and fences.
+* Zanite pickaxe and better, in addition: [[Gravitite Ore]], [[Enchanted Gravitite]].
+* Gravitite and Valkyrie pickaxes, in addition: [[Aerogel]].
+* Shovels: [[Quicksoil]], [[Aether Dirt]], [[Aether Grass]], [[Aercloud|Aerclouds]], [[mcw:Snow|Snow]].
+* Axes: [[Skyroot Plank]], [[Skyroot Log]], [[Golden Oak Log]], [[Skyroot Fence]], [[Skyroot Stairs]].
+The mining speed in the table applies to the blocks on the tool's list.
+
+== Notes ==
+* The [[Altar]] repairs a Gravitite tool fully (times in the table), using [[Ambrosium Shard]]s as fuel (500 ticks per shard); enchantments are kept.
+* In the multiplayer port the server lifts the block and sends the floating block to clients with its block id and metadata (the original did not register the entity, so it could not be saved or seen in multiplayer). Its block id is saved as a short, since the pack's Aether blocks have ids above 255.
+
+== See also ==
+* [[Skyroot tools]] · [[Holystone tools]] · [[Zanite tools]] · [[Valkyrie tools]] · [[Gravitite armor]]
+
+[[Category:Tools]] [[Category:Weapons]] [[Category:Items]] [[Category:The Aether]]

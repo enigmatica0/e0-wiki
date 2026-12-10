@@ -1,0 +1,71 @@
+{{Infobox
+| title      = Zanite tools
+| image      = Zanite Pickaxe.png
+| type       = Tools and weapon
+| durability = 250
+| stack      = 1
+| made       = Crafting table
+}}
+
+The '''Zanite tools''' are the [[Zanite Pickaxe]], [[Zanite Shovel]], [[Zanite Axe]] and [[Zanite Sword]], made from [[Zanite Gemstone]]s and [[Skyroot Stick]]s. They have the durability and damage of vanilla iron tools; the pickaxe and axe get faster the more worn they are.
+
+{| class="wikitable"
+! Tool !! ID !! Durability !! Damage !! Mining speed !! Altar repair
+|-
+| {{Item|Zanite Pickaxe|icon=Zanite Pickaxe.png}} || 17271 || 250 || 4 || 3.0 new, up to 15.0 worn || 2500 ticks (125 s)
+|-
+| {{Item|Zanite Shovel|icon=Zanite Shovel.png}} || 17275 || 250 || 3 || 3.0 || 2000 ticks (100 s)
+|-
+| {{Item|Zanite Axe|icon=Zanite Axe.png}} || 17279 || 250 || 5 || 3.0 new, up to 15.0 worn || 2000 ticks (100 s)
+|-
+| {{Item|Zanite Sword|icon=Zanite Sword.png}} || 17283 || 250 || 6 || 1.5 (15 on cobweb) || 2500 ticks (125 s)
+|}
+
+== Obtaining ==
+
+=== Zanite Pickaxe ===
+{{Crafting|A1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|B1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|C1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|B3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Zanite Pickaxe|icon=Zanite Pickaxe.png}}}}
+
+=== Zanite Shovel ===
+{{Crafting|A1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|A2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|A3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Zanite Shovel|icon=Zanite Shovel.png}}}}
+
+=== Zanite Axe ===
+{{Crafting|A1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|B1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|A2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|B3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Zanite Axe|icon=Zanite Axe.png}}}}
+
+=== Zanite Sword ===
+{{Crafting|A1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|A2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}|A3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Zanite Sword|icon=Zanite Sword.png}}}}
+
+=== Loot ===
+The Zanite Pickaxe is in the table of ordinary dungeon chests (see [[Aether dungeon loot]]).
+
+== Usage ==
+
+=== Speed and wear ===
+The pickaxe and axe multiply their base mining speed (6.0, the iron value) by
+
+<syntaxhighlight lang="java">2 * damage / maxDamage + 0.5</syntaxhighlight>
+
+where ''damage'' is the durability used up. A new tool mines at 0.5 × 6.0 = 3.0, a half-worn one at 9.0, and one about to break at almost 15.0. The sword uses the same factor for the blocks a sword is fast on (cobweb).
+
+The shovel's formula divides two integers before converting, so the quotient is 0 until the shovel breaks: the Zanite Shovel always mines at 0.5 × 6.0 = 3.0.
+
+=== Golden amber ===
+Cutting a [[Golden Oak Log]] with a Zanite Axe has a 1 in 2 chance to drop 2 or 3 [[Golden Amber]] in addition to the log (the same as with a [[Gravitite tools|Gravitite Axe]]; other axes give none).
+
+=== Harvestable blocks ===
+The Aether pickaxes, shovels and axes only harvest the blocks on their own lists; any other block that needs a tool (vanilla stone and ores included) breaks without dropping anything. The lists grow with each material:
+* Pickaxes, all materials: [[Holystone]], [[Mossy Holystone]], [[Holystone Bricks]], [[Holystone Stairs]], [[Holystone Fence]], [[Mossy Holystone Stairs]], [[Mossy Holystone Fence]], [[Ambrosium Ore]], [[Freezer]], [[Incubator]], [[Quicksoil Glass]].
+* Holystone pickaxe and better, in addition: [[Icestone]], [[Icestone Stairs]], [[Icestone Fence]], [[Zanite Ore]], [[Zanite Block]], [[Altar]], [[Pillar]], [[Carved Stone]], [[Angelic Stone]], [[Hellfire Stone]], [[Sentry Stone]], [[Light Angelic Stone]], [[Light Hellfire Stone]], and the carved, angelic and hellfire stairs and fences.
+* Zanite pickaxe and better, in addition: [[Gravitite Ore]], [[Enchanted Gravitite]].
+* Gravitite and Valkyrie pickaxes, in addition: [[Aerogel]].
+* Shovels: [[Quicksoil]], [[Aether Dirt]], [[Aether Grass]], [[Aercloud|Aerclouds]], [[mcw:Snow|Snow]].
+* Axes: [[Skyroot Plank]], [[Skyroot Log]], [[Golden Oak Log]], [[Skyroot Fence]], [[Skyroot Stairs]].
+The mining speed in the table applies to the blocks on the tool's list.
+
+== Notes ==
+* The [[Altar]] repairs a Zanite tool fully (times in the table), using [[Ambrosium Shard]]s as fuel (500 ticks per shard); enchantments are kept. A repaired tool is new again, so its pickaxe and axe speed drops back to 3.0.
+
+== See also ==
+* [[Skyroot tools]] · [[Holystone tools]] · [[Gravitite tools]] · [[Valkyrie tools]] · [[Zanite armor]]
+
+[[Category:Tools]] [[Category:Weapons]] [[Category:Items]] [[Category:The Aether]]

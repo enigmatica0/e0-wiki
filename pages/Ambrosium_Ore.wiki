@@ -1,0 +1,23 @@
+{{Infobox
+| image      = Ambrosium Ore.png
+| type       = Block
+| id         = 399
+| tool       = Pickaxe (Skyroot or better)
+| hardness   = 3.0
+| resistance = 5.0
+| stack      = 64
+| drops      = [[Ambrosium Shard]]
+}}
+
+'''Ambrosium Ore''' is the most common ore of the Aether. It drops [[Ambrosium Shard]]s.
+
+== Obtaining ==
+Mined with an Aether pickaxe ([[Skyroot Pickaxe]] or better), it drops one [[Ambrosium Shard]]. A Skyroot Pickaxe doubles the drop.
+
+=== Natural generation ===
+20 veins of up to 16 blocks per chunk, at any height, replacing plain [[Holystone]]. See [[Aether world generation]].
+
+== Notes ==
+* Unlike the Aether's dirt, holystone, quicksoil and logs, the Skyroot Pickaxe bonus on Ambrosium Ore also applies to ore placed by a player.
+
+[[Category:Blocks]] [[Category:Ores]] [[Category:The Aether]]

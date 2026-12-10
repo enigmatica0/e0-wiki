@@ -1,0 +1,28 @@
+{{Infobox
+| type       = Mob
+| health     = 50
+| damage     = 7
+| spawn      = [[Angelic Trap]]s in [[Silver Dungeon]]s
+| drops      = [[Victory Medal]]
+}}
+
+The '''Valkyrie''' is a hostile mob of the [[Silver Dungeon]]. It drops a [[Victory Medal]]; 10 medals are needed to challenge the [[Valkyrie Queen]].
+
+== Spawning ==
+A Valkyrie appears when a player walks on an [[Angelic Trap]]; the trap then turns into [[Locked Angelic Stone]]. Valkyries are not in any natural spawn list.
+
+== Behavior ==
+A Valkyrie does not attack on its own: it fights a player who hit it, and only on difficulties above Peaceful. Right-clicking it makes it comment on the Victory Medals in the player's hand (fewer than 5, 5 to 9, 10).
+
+Only damage from players hurts it. Any other damage makes it teleport up to 8 blocks away and puts out fire.
+
+When hit it targets the attacker. It attacks in melee for 7 damage (once per 20 ticks, within 2.75 blocks), moves at speed 1.0 with a target and 0.5 without, glides when falling (vertical speed held at no less than −0.275), and steers towards its target in the air when within 16 blocks. Every 450 ticks of its timer it teleports: next to its target (within about 7 blocks) when it has one, otherwise 12 to 23 blocks from where it stands. Each hit on it takes 10 from the timer.
+
+== Drops ==
+One [[Victory Medal]].
+
+== Notes ==
+* Its chat lines go to the players within 32 blocks.
+* A Valkyrie can despawn; the Valkyrie Queen does not.
+
+[[Category:The Aether]] [[Category:Mobs]]

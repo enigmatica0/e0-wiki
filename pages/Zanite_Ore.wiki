@@ -1,0 +1,19 @@
+{{Infobox
+| image      = Zanite Ore.png
+| type       = Block
+| id         = 401
+| tool       = Pickaxe (Holystone or better)
+| hardness   = 3.0
+| stack      = 64
+| drops      = [[Zanite Gemstone]]
+}}
+
+'''Zanite Ore''' is an Aether ore that drops [[Zanite Gemstone]]s.
+
+== Obtaining ==
+Mined with a [[Holystone Pickaxe]] or a better Aether pickaxe, it drops one [[Zanite Gemstone]].
+
+=== Natural generation ===
+15 veins of up to 8 blocks per chunk, at heights 0 to 63, replacing plain [[Holystone]]. See [[Aether world generation]].
+
+[[Category:Blocks]] [[Category:Ores]] [[Category:The Aether]]

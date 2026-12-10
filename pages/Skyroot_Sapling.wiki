@@ -1,0 +1,27 @@
+{{Infobox
+| image      = Skyroot Sapling.png
+| type       = Block
+| id         = 397 (Skyroot Sapling), 398 (Golden Oak Sapling)
+| hardness   = 0.0
+| stack      = 64
+}}
+
+'''Skyroot Saplings''' and '''Golden Oak Saplings''' grow into skyroot trees and golden oaks.
+
+== Obtaining ==
+* Skyroot Sapling: 1 in 5 from broken [[Skyroot Leaves]].
+* Golden Oak Sapling: 9 in 100 from broken [[Golden Oak Leaves]].
+
+== Usage ==
+Saplings can be planted on [[Aether Grass]] and [[Aether Dirt]] only.
+
+=== Growth ===
+On each random tick, if the light level above the sapling is 9 or more, it tries to grow with a chance of 1 in 30. Using [[mcw:Bone Meal|Bone Meal]] on it tries at once (the bone meal is used up even if the tree does not fit). If the tree does not fit, the sapling stays.
+
+* Skyroot tree: a trunk of 4 to 6 [[Skyroot Log]]s with a vanilla-oak-shaped crown of [[Skyroot Leaves]]. It needs free space (air or skyroot leaves) around the trunk and turns the grass below into [[Aether Dirt]].
+* Golden oak: a trunk of 6 to 10 [[Golden Oak Log]]s with short branches, and a round crown of [[Golden Oak Leaves]] (about 7 blocks across, centred 8 blocks above the base) placed into air only.
+
+== Notes ==
+* EMC value 32 for both (Enigmatica Zero).
+
+[[Category:Blocks]] [[Category:Plants]] [[Category:The Aether]]

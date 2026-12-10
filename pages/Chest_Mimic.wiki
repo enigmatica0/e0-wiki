@@ -1,0 +1,17 @@
+{{Infobox
+| image      = Chest Mimic.png
+| type       = Block
+| id         = 405:0
+| hardness   = 2.0
+| drops      = None
+}}
+
+The '''Chest Mimic''' is a block that looks like a chest and turns into a [[Mimic]] when opened or broken.
+
+== Obtaining ==
+Chest Mimics generate in [[Bronze Dungeon]] and [[Silver Dungeon]] rooms in place of loot chests. They cannot be crafted and drop nothing.
+
+== Usage ==
+Right-clicking or breaking it removes the block and spawns a [[Mimic]]. It uses the same texture as a vanilla chest, as a single or double chest.
+
+[[Category:The Aether]] [[Category:Blocks]] [[Category:Dungeons]]

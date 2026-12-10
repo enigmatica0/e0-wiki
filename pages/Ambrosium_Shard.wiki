@@ -1,0 +1,33 @@
+{{Infobox
+| image      = Ambrosium Shard.png
+| type       = Item
+| id         = 17266
+| stack      = 64
+}}
+
+The '''Ambrosium Shard''' is a material of the Aether: the fuel of the [[Altar]] and the source of [[Ambrosium Torch]]es.
+
+== Obtaining ==
+* Mining [[Ambrosium Ore]] (two with a [[Skyroot Pickaxe]]).
+* A [[Holystone Pickaxe]], [[Holystone Shovel]] or [[Holystone Axe]] drops one with a chance of 1 in 50 for each block it breaks.
+* A [[Holystone Sword]] makes the struck mob drop one with a chance of 1 in 25 per hit (see [[Holystone tools]]).
+
+== Usage ==
+=== Crafting ===
+{{Crafting
+|B1={{Slot|Ambrosium Shard|icon=Ambrosium Shard.png}}
+|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}
+|Output={{Slot|Ambrosium Torch|icon=Ambrosium Torch.png|n=2}}
+}}
+
+=== Altar fuel ===
+One shard powers the [[Altar]] for 500 ticks (25 seconds).
+
+=== Enchanted Aether Grass ===
+Using a shard on [[Aether Grass]] consumes it and turns the block into [[Enchanted Aether Grass]].
+
+== Notes ==
+* The shard cannot be eaten or used for healing in this version: it is a plain item.
+* EMC value 64 (Enigmatica Zero).
+
+[[Category:Items]] [[Category:The Aether]]

@@ -1,0 +1,36 @@
+{{Infobox
+| type       = Mob
+| health     = 6 at spawn (maximum 20)
+| spawn      = [[Aether Grass]], light above 8
+| drops      = 1 [[mcw:String|String]]
+}}
+
+The '''Aerbunny''' is a small passive mob of [[The Aether]]. A player can pick it up and carry it on the head, where it slows the player's fall.
+
+== Spawning ==
+Aerbunnies are in the creature spawn list of the Aether biome with weight 11 (of 79) in groups of 3 (config <code>rarityAerbunny</code>, <code>groupSizeAerbunny</code>). Like the other Aether animals, they spawn only on [[Aether Grass]] with a light level above 8, in a free space without liquid.
+
+== Behavior ==
+Aerbunnies hop around: they jump whenever they move on the ground. When moving off a ledge with free space above, they push themselves up (0.2 upward speed), and they never fall faster than 0.1 blocks per tick. They take no fall damage. They jump out of water.
+
+When a player hits an aerbunny, it becomes fearful: from then on it runs away from the nearest player within 12 blocks that it can see, to a point about 8 blocks away, and gives up when that player is more than 16 blocks away or dead.
+
+Aerbunnies breed with [[mcw:Wheat|Wheat]] like vanilla animals.
+
+=== Carrying ===
+Right-clicking an aerbunny with anything but wheat puts it on the player's head. While the player is in the air (not on the ground and not in water), the aerbunny:
+* resets the player's fall distance every tick, so the player takes no fall damage;
+* adds 0.05 to the player's upward speed every tick;
+* when the player falls faster than 0.225 blocks per tick and holds jump, sets the player's upward speed to 0.125 (a small puff).
+
+A player cannot hurt an aerbunny that sits on a player. Right-clicking again throws it off in the direction the player is moving (5 times the player's horizontal speed). When a thrown aerbunny lands, every hostile mob within 12 blocks targets it.
+
+A carried aerbunny is saved with its rider: after a reload it climbs back onto the nearest player within 2 blocks who has nothing riding on them.
+
+== Drops ==
+1 [[mcw:String|String]].
+
+== Notes ==
+* Aerbunnies are registered as Forge entities with a fixed ID, so they and their movement reach multiplayer clients.
+
+[[Category:Mobs]] [[Category:The Aether]]

@@ -1,0 +1,20 @@
+{{Infobox
+| image      = Swetty Ball.png
+| type       = Item
+| id         = 17357
+| stack      = 64
+| drops      = [[Swet]]
+}}
+
+The '''Swetty Ball''' is an [[The Aether|Aether]] item dropped by [[Swet]]s. It turns [[Aether Dirt]] into [[Aether Grass]].
+
+== Obtaining ==
+A Swet drops 6 Swetty Balls when killed (damage value 1 from a blue swet, 0 from a golden one; both have the same name and use).
+
+== Usage ==
+Right-clicking an Aether Dirt block with a Swetty Ball uses up one ball and makes up to 16 tries, each with a 3 in 10 chance, to turn the block into Aether Grass; the block changes in about 99.7% of uses. The spreading search in the code is meant to reach nearby dirt too, but it can only move through blocks that are Aether Dirt and not full blocks, so in practice only the clicked block changes.
+
+== Notes ==
+* Enigmatica Zero gives it an EMC value of 24, like a [[mcw:Slimeball|Slimeball]].
+
+[[Category:The Aether]] [[Category:Items]]

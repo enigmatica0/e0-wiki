@@ -1,0 +1,19 @@
+{{Infobox
+| image      = Aerogel.png
+| type       = Block
+| id         = 390
+| tool       = Pickaxe (Gravitite)
+| hardness   = 1.0
+| resistance = 2000.0
+| stack      = 64
+}}
+
+'''Aerogel''' is a translucent, blast-proof block made by pouring lava in the [[Aether dimension|Aether]].
+
+== Obtaining ==
+Emptying a [[mcw:Lava Bucket|Lava Bucket]] in the Aether places Aerogel instead of lava. Aerogel drops itself; among the Aether pickaxes only the [[Gravitite Pickaxe]] can harvest it.
+
+== Usage ==
+Aerogel has a resistance of 2000, which makes it immune to explosions. It is translucent and reduces light passing through it (light opacity 3).
+
+[[Category:Blocks]] [[Category:The Aether]]

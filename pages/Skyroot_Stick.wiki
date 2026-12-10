@@ -1,0 +1,28 @@
+{{Infobox
+| image      = Skyroot Stick.png
+| type       = Item
+| id         = 17263
+| stack      = 64
+| made       = Crafting table
+}}
+
+The '''Skyroot Stick''' is the [[The Aether|Aether]]'s stick, made from [[Skyroot Plank]]s. It is the handle of the Aether's tools and replaces the vanilla [[mcw:Stick|Stick]] in a few vanilla recipes.
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|A2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|Output={{Slot|Skyroot Stick|icon=Skyroot Stick.png|n=4}}}}
+
+== Usage ==
+Recipes that use Skyroot Sticks:
+* the [[Skyroot tools|Skyroot]], [[Holystone tools|Holystone]], [[Zanite tools|Zanite]] and [[Gravitite tools|Gravitite]] pickaxes, axes, shovels and swords (two sticks each, one for the sword);
+* [[Ambrosium Torch]]es (one stick and one [[Ambrosium Shard]] make two torches);
+* the [[Golden Dart]] (a [[Golden Amber]] over a stick over a [[mcw:Feather|Feather]]);
+* vanilla [[mcw:Fence|Fences]] (six sticks in two rows make two fences) and [[mcw:Ladder|Ladders]] (seven sticks make four ladders).
+
+{{Crafting|A1={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|B1={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|C1={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|A2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|C2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Fence|link=mcw:Fence|n=2}}}}
+{{Crafting|A1={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|C1={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|A2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|C2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|A3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|C3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Ladder|link=mcw:Ladder|n=4}}}}
+
+== Notes ==
+* Skyroot Sticks are not interchangeable with vanilla sticks: vanilla recipes other than the fence and ladder above do not accept them.
+
+[[Category:The Aether]] [[Category:Items]]

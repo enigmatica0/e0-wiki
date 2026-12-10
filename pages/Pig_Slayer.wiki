@@ -1,0 +1,23 @@
+{{Infobox
+| image      = Pig Slayer.png
+| type       = Weapon
+| id         = 17286
+| damage     = 6
+| durability = Unbreakable
+| stack      = 1
+}}
+
+The '''Pig Slayer''' is a sword from the [[Gold Dungeon]] that kills any pig-like mob with one hit.
+
+== Obtaining ==
+Treasure chest of the [[Gold Dungeon]] (weight 6 of 84 per item drawn; see [[Aether dungeon loot]]).
+
+== Usage ==
+Against most mobs it is a sword with 6 damage (3 hearts), the value of an iron sword. When it hits a mob whose entity name contains "pig" (vanilla [[mcw:Pig|Pigs]] and [[mcw:Zombie Pigman|Zombie Pigmen]], and the Aether's [[Phyg]]), the mob's health is set to 1 and it takes 9999 damage, and the sword then calls the mob's drop routine once more and marks it dead: the mob drops its items twice (Looting counts for the second drop). Flame particles appear around it.
+
+The Pig Slayer never loses durability, from hits or from breaking blocks.
+
+== Notes ==
+* The match is on the registered entity name, so mobs of other mods whose name contains "pig" are affected too.
+
+[[Category:Weapons]] [[Category:Items]] [[Category:The Aether]]

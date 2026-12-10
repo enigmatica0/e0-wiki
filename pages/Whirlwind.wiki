@@ -1,0 +1,60 @@
+{{Infobox
+| type       = Mob
+| health     = 20
+| spawn      = Open sky, 19 free blocks above
+| drops      = None (drops items while alive)
+}}
+
+The '''Whirlwind''' is a small whirlwind of [[The Aether]] that wanders for a limited time, lifts and spins entities near it and now and then drops an item. One in ten is evil: it chases players and spawns creepers.
+
+== Spawning ==
+Whirlwinds are in the creature spawn list of the Aether biome with weight 8 (of 79) in groups of 2 (config <code>rarityWhirlwind</code>, <code>groupSizeWhirlwind</code>). A spawn position below height 64 is moved 64 blocks up. The whirlwind needs a free space without liquid, and each of the 19 blocks above it (up to height 125) must be air with a light level above 12. At most 1 spawns per chunk. Unlike the other Aether creatures, it does not need grass.
+
+A new whirlwind lives for 512 to 1023 ticks (25.6 to 51.2 seconds). With a 1 in 10 chance it is evil, and its lifetime is halved.
+
+== Behavior ==
+A normal whirlwind drifts in a slow curve (speed 0.025 to 0.05 blocks per tick). It is removed when its lifetime runs out or when it touches water.
+
+Entities within 2.5 blocks are caught: they are lifted (upward speed 0.125 to 0.15, more for entities above it), spun around it, and their fall distance is reset, so they take no fall damage while caught. Entities a little farther away are pulled towards it. While anything is near it:
+* if the block above it is not air, its remaining lifetime drops by 50 ticks per nearby entity per tick;
+* it removes [[mcw:Leaves|vanilla leaves]] at random near it;
+* a whirlwind that catches another whirlwind absorbs it and turns evil, halving its remaining lifetime.
+
+=== Items and creepers ===
+Every tick a visible player is within 16 blocks counts towards 128. At 128 a normal whirlwind drops one item and starts counting again:
+{| class="wikitable"
+! Item !! Chance
+|-
+| [[mcw:Sand|Sand]] || 20%
+|-
+| [[mcw:Wood|Wood]] (log) || 17%
+|-
+| [[mcw:Flint|Flint]] || 14%
+|-
+| [[mcw:Stick|Stick]] || 12%
+|-
+| [[mcw:Clay|Clay]] (block) || 11%
+|-
+| [[mcw:Coal|Coal]] || 9%
+|-
+| [[mcw:Gravel|Gravel]] || 7%
+|-
+| [[mcw:Gold Ingot|Gold Ingot]] || 5%
+|-
+| [[mcw:Iron Ingot|Iron Ingot]] || 4%
+|-
+| [[mcw:Diamond|Diamond]] || 1%
+|}
+
+=== Evil whirlwinds ===
+An evil whirlwind chases the nearest visible player within 16 blocks while that player stands on the ground. While it chases a player it gives off smoke instead of white puffs. When its count reaches 128 while it has a target, it spawns a [[mcw:Creeper|Creeper]] instead of an item. A player lifted more than 1.5 blocks above it is dropped as a target.
+
+No evil whirlwinds appear (neither at spawn nor by absorbing another) in a world whose save folder contains a file named <code>stopevil.txt</code>.
+
+== Drops ==
+None on death.
+
+== Notes ==
+* Multiplayer: whether a whirlwind is evil is sent to clients when it appears and when it changes (the original rolled it in the constructor, so each client could roll its own). Its particles are made only on clients.
+
+[[Category:Mobs]] [[Category:The Aether]]

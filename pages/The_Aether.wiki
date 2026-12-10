@@ -1,0 +1,70 @@
+'''The Aether''' is a mod for Minecraft 1.2.5 that adds a sky dimension of floating islands, reached through a glowstone portal, with its own blocks, tools, armor, [[Accessories|accessories]], mobs and three dungeons with bosses. Enigmatica Zero runs version 1.9 Pre-release 3 through a multiplayer port of the mod (the original is singleplayer only); the pages here describe that port as it runs on the server. Values are taken from the port's source code.
+
+== Overview ==
+
+The [[Aether Portal]] is a frame of [[mcw:Glowstone|Glowstone]] lit with a [[mcw:Water Bucket|Water Bucket]]. It leads from the Overworld to the [[Aether dimension]], dimension 3: islands of [[Holystone]] covered with [[Aether Grass]] and [[Aether Dirt]], floating over an empty void. Falling off the islands drops the player into the Overworld. Until a player has defeated the [[Sun Spirit]], it is always noon in the Aether.
+
+Tools progress from [[Skyroot tools|Skyroot]] and [[Holystone tools|Holystone]] to [[Zanite tools|Zanite]] and [[Gravitite tools|Gravitite]]. [[Gravitite Ore]] is turned into [[Enchanted Gravitite]] in the [[Altar]], which runs on [[Ambrosium Shard]]s; the [[Freezer]] runs on [[Icestone]]. [[Moa Egg]]s hatch in the [[Incubator]].
+
+The dungeons are the [[Bronze Dungeon]] (boss: [[Slider]]), the [[Silver Dungeon]] ([[Valkyrie Queen]]) and the [[Gold Dungeon]] ([[Sun Spirit]]). Their chests hold the [[Aether dungeon loot|dungeon loot]]: most of the accessories, special weapons and armor.
+
+== Dimension ==
+* [[Aether Portal]] – building and lighting the portal, travel, portal placement
+* [[Aether dimension]] – sky, falling out, day and night, weather, banned blocks, mob spawning
+* [[Aether world generation]] – islands, clouds, ores, trees, flowers
+
+== Blocks ==
+; Natural
+: [[Aether Grass]] · [[Aether Dirt]] · [[Holystone]] · [[Mossy Holystone]] · [[Quicksoil]] · [[Icestone]] · [[Cold Aercloud]] · [[Blue Aercloud]] · [[Gold Aercloud]] · [[Aerogel]]
+; Trees and plants
+: [[Skyroot Log]] · [[Skyroot Leaves]] · [[Skyroot Sapling]] · [[Golden Oak Log]] · [[Golden Oak Leaves]] · [[Golden Oak Sapling]] · [[Crystal Leaves]] · [[White Flower]] · [[Purple Flower]] · [[Berry Bush]]
+; Ores
+: [[Ambrosium Ore]] · [[Zanite Ore]] · [[Gravitite Ore]]
+; Building
+: [[Skyroot Plank]] · [[Holystone Bricks]] · [[Quicksoil Glass]] · [[Zanite Block]] · [[Enchanted Gravitite]] · [[Ambrosium Torch]] · [[Holystone Stairs]] · [[Holystone Fence]] · [[Skyroot Stairs]] · [[Skyroot Fence]] · [[Icestone Stairs]] · [[Icestone Fence]]
+; Machines
+: [[Altar]] · [[Freezer]] · [[Incubator]] · [[Sun Altar]]
+; Dungeons
+: [[Dungeon blocks]] · [[Treasure Chest]] · [[Chest Mimic]]
+
+== Items ==
+; Materials
+: [[Ambrosium Shard]] · [[Zanite Gemstone]] · [[Golden Amber]] · [[Aechor Petal]] · [[Swetty Ball]] · [[Skyroot Stick]] · [[Victory Medal]] · [[Bronze Key]] · [[Silver Key]] · [[Gold Key]]
+; Tools
+: [[Skyroot tools]] · [[Holystone tools]] · [[Zanite tools]] · [[Gravitite tools]] · [[Valkyrie tools]] · [[Skyroot Bucket]] · [[Cloud Staff]]
+; Weapons
+: [[Pig Slayer]] · [[Vampire Blade]] · [[Flaming Sword]] · [[Holy Sword]] · [[Lightning Sword]] · [[Lightning Knife]] · [[Hammer of Notch]] · [[Valkyrie Lance]] · [[Phoenix Bow]] · [[Dart Shooter]] · [[Golden Dart]]
+; Armor
+: [[Zanite armor]] · [[Gravitite armor]] · [[Neptune armor]] · [[Phoenix armor]] · [[Obsidian armor]] · [[Valkyrie armor]] · [[Sentry Boots]]
+; Accessories
+: [[Accessories]] – rings, pendants, gloves, capes, shields and stones in the eight accessory slots and the glasses slot
+; Other
+: [[Cloud Parachute]] · [[Golden Parachute]] · [[Life Shard]] · [[Healing Stone]] · [[Gummie Swet]] · [[Blue Berry]] · [[White Apple]] · [[Moa Egg]] · [[Blue Music Disk]] · [[Valkyrie Music Disk]]
+
+== Mobs ==
+; Passive
+: [[Phyg]] · [[Flying Cow]] · [[Sheepuff]] · [[Moa]] · [[Aerbunny]] · [[Aerwhale]]
+; Hostile
+: [[Swets]] · [[Aechor Plant]] · [[Cockatrice]] · [[Zephyr]] · [[Whirlwind]] · [[Sentry]] · [[Chest Mimic]] · [[Valkyrie]] · [[Fire Minion]]
+; Bosses
+: [[Slider]] · [[Valkyrie Queen]] · [[Sun Spirit]]
+
+== Enigmatica Zero ==
+
+The original Aether 1.9 Pre-release 3 is a singleplayer client mod. The pack runs a port of it to multiplayer, required on both the server and the client. Differences from the original:
+
+* Block IDs are moved out of the original's range, which other mods in the pack use: [[Aether Dirt]], [[Aether Grass]] and [[Holystone]] are 127, 128 and 129, the other blocks 386 to 437. Item IDs are 17256 to 17364 in game (17000 to 17108 in the config). The dimension is number 3, saved in the world folder under <code>AETHER</code>.
+* Day and night are shared: once any player has defeated the [[Sun Spirit]], the Aether has a day/night cycle for everyone. The flag is saved for the world (the original asked whether the local player had defeated it).
+* Each boss reports its health bar to every player within 48 blocks; when it dies, every player within 48 blocks gets the defeat achievement.
+* Poison is tracked per player.
+* The [[Aether Portal]] checks every tick whether a player overlaps a portal block, so standing still in the portal on a server completes the trip.
+* Bugs of the original fixed: [[Gold Dungeon]] chests opened with the [[Gold Key]] are no longer empty (the key and chest kinds did not match); the [[Shield of Repulsion]] overlay looked at the wrong accessory slot; the [[Valkyrie Queen]] duel starts for any 10 or more [[Victory Medal]]s held (the original: only a stack of exactly 10); the mining bonus of the [[Zanite Pendant]] and [[Zanite Ring]] now applies (it never did).
+* A ninth accessory slot, the glasses slot, holds goggles such as Thaumcraft's [[Goggles of Revealing]] (see [[Accessories]]). Goggles, pendants and gloves are drawn on other players too, and the [[Invisibility Cloak]] hides its wearer from other players.
+* Aether items have Equivalent Exchange EMC values (raw materials like their vanilla counterparts, crafted items the sum of their ingredients, dungeon loot none).
+* NEI shows the [[Altar]] and [[Freezer]] recipes.
+* The Aether's title screen is not included.
+
+== See also ==
+* [[Thaumcraft 2]]
+
+[[Category:The Aether]]

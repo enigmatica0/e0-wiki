@@ -1,0 +1,33 @@
+{{Infobox
+| image      = Zanite Block.png
+| type       = Block
+| id         = 412
+| tool       = Pickaxe (Holystone or better)
+| hardness   = 3.0
+| stack      = 64
+}}
+
+The '''Zanite Block''' is a storage block of [[Zanite Gemstone]]s. It uses the iron block texture tinted blue-violet.
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}
+|B1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}
+|A2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}
+|B2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}
+|Output={{Slot|Zanite Block|icon=Zanite Block.png}}
+}}
+
+== Usage ==
+{{Crafting
+|A1={{Slot|Zanite Block|icon=Zanite Block.png}}
+|Output={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png|n=4}}
+|shapeless=1
+}}
+
+== Notes ==
+* The block takes 4 gemstones and gives back 4.
+* EMC value 1024 (Enigmatica Zero).
+
+[[Category:Blocks]] [[Category:The Aether]]

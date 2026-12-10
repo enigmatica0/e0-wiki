@@ -1,0 +1,29 @@
+{{Infobox
+| image      = Berry Bush.png
+| type       = Block
+| id         = 419 (Berry Bush), 420 (Bush Stem)
+| hardness   = 0.2
+| stack      = 64
+| drops      = [[Blue Berry|Blue Berries]]
+}}
+
+The '''Berry Bush''' is an Aether plant that gives [[Blue Berry|Blue Berries]]. Picking it leaves a '''Bush Stem''', which grows back into a bush.
+
+== Obtaining ==
+=== Natural generation ===
+2 patches per chunk, each 64 attempts around a random point that place a bush on free [[Aether Grass]] or [[Aether Dirt]]. See [[Aether world generation]].
+
+== Usage ==
+Breaking a Berry Bush drops 0 to 2 Blue Berries, or 1 to 3 if it stands on [[Enchanted Aether Grass]], and leaves a Bush Stem in its place; the bush itself also drops as an item. If the block under a bush is removed, the bush breaks: it drops a Bush Stem item, and berries as above.
+
+A Berry Bush is a full block that entities collide with.
+
+=== Bush Stem ===
+A Bush Stem can be planted on Aether Grass and Aether Dirt. On each random tick, if the light level above it is 9 or more, it turns into a Berry Bush with a chance of 1 in 30. [[mcw:Bone Meal|Bone Meal]] used on a stem turns it into a Berry Bush at once.
+
+== Notes ==
+* Enigmatica Zero: the berries are dropped by the server (the original ran this for the local player).
+* Each random tick of a Bush Stem prints "tick" to the server log (a leftover debug line of the original).
+* EMC values (Enigmatica Zero): Berry Bush 32, Bush Stem 16.
+
+[[Category:Blocks]] [[Category:Plants]] [[Category:The Aether]]

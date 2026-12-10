@@ -1,0 +1,60 @@
+{{Infobox
+| title      = Holystone tools
+| image      = Holystone Pickaxe.png
+| type       = Tools and weapon
+| durability = 131
+| stack      = 1
+| made       = Crafting table
+}}
+
+The '''Holystone tools''' are the [[Holystone Pickaxe]], [[Holystone Shovel]], [[Holystone Axe]] and [[Holystone Sword]], made from [[Holystone]] and [[Skyroot Stick]]s. They have the stats of vanilla stone tools and sometimes drop an [[Ambrosium Shard]].
+
+{| class="wikitable"
+! Tool !! ID !! Durability !! Damage !! Mining speed !! Altar repair
+|-
+| {{Item|Holystone Pickaxe|icon=Holystone Pickaxe.png}} || 17270 || 131 || 3 || 4.0 || 600 ticks (30 s)
+|-
+| {{Item|Holystone Shovel|icon=Holystone Shovel.png}} || 17274 || 131 || 2 || 4.0 || 500 ticks (25 s)
+|-
+| {{Item|Holystone Axe|icon=Holystone Axe.png}} || 17278 || 131 || 4 || 4.0 || 500 ticks (25 s)
+|-
+| {{Item|Holystone Sword|icon=Holystone Sword.png}} || 17282 || 131 || 5 || 1.5 (15 on cobweb) || 600 ticks (30 s)
+|}
+
+== Obtaining ==
+
+=== Holystone Pickaxe ===
+{{Crafting|A1={{Slot|Holystone|icon=Holystone.png}}|B1={{Slot|Holystone|icon=Holystone.png}}|C1={{Slot|Holystone|icon=Holystone.png}}|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|B3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Holystone Pickaxe|icon=Holystone Pickaxe.png}}}}
+
+=== Holystone Shovel ===
+{{Crafting|A1={{Slot|Holystone|icon=Holystone.png}}|A2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|A3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Holystone Shovel|icon=Holystone Shovel.png}}}}
+
+=== Holystone Axe ===
+{{Crafting|A1={{Slot|Holystone|icon=Holystone.png}}|B1={{Slot|Holystone|icon=Holystone.png}}|A2={{Slot|Holystone|icon=Holystone.png}}|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|B3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Holystone Axe|icon=Holystone Axe.png}}}}
+
+=== Holystone Sword ===
+{{Crafting|A1={{Slot|Holystone|icon=Holystone.png}}|A2={{Slot|Holystone|icon=Holystone.png}}|A3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Holystone Sword|icon=Holystone Sword.png}}}}
+
+== Usage ==
+
+=== Ambrosium shards ===
+* Pickaxe, shovel and axe: every block broken with the tool has a 1 in 50 chance to drop one [[Ambrosium Shard]], whatever the block.
+* Sword: each hit on a mob that takes damage (or is dying) has a 1 in 25 chance to drop one [[Ambrosium Shard]] from the mob; such a hit costs one extra point of durability.
+
+=== Harvestable blocks ===
+The Aether pickaxes, shovels and axes only harvest the blocks on their own lists; any other block that needs a tool (vanilla stone and ores included) breaks without dropping anything. The lists grow with each material:
+* Pickaxes, all materials: [[Holystone]], [[Mossy Holystone]], [[Holystone Bricks]], [[Holystone Stairs]], [[Holystone Fence]], [[Mossy Holystone Stairs]], [[Mossy Holystone Fence]], [[Ambrosium Ore]], [[Freezer]], [[Incubator]], [[Quicksoil Glass]].
+* Holystone pickaxe and better, in addition: [[Icestone]], [[Icestone Stairs]], [[Icestone Fence]], [[Zanite Ore]], [[Zanite Block]], [[Altar]], [[Pillar]], [[Carved Stone]], [[Angelic Stone]], [[Hellfire Stone]], [[Sentry Stone]], [[Light Angelic Stone]], [[Light Hellfire Stone]], and the carved, angelic and hellfire stairs and fences.
+* Zanite pickaxe and better, in addition: [[Gravitite Ore]], [[Enchanted Gravitite]].
+* Gravitite and Valkyrie pickaxes, in addition: [[Aerogel]].
+* Shovels: [[Quicksoil]], [[Aether Dirt]], [[Aether Grass]], [[Aercloud|Aerclouds]], [[mcw:Snow|Snow]].
+* Axes: [[Skyroot Plank]], [[Skyroot Log]], [[Golden Oak Log]], [[Skyroot Fence]], [[Skyroot Stairs]].
+The mining speed in the table applies to the blocks on the tool's list.
+
+== Notes ==
+* The [[Altar]] repairs a Holystone tool fully (times in the table), using [[Ambrosium Shard]]s as fuel (500 ticks per shard); enchantments are kept.
+
+== See also ==
+* [[Skyroot tools]] · [[Zanite tools]] · [[Gravitite tools]] · [[Valkyrie tools]]
+
+[[Category:Tools]] [[Category:Weapons]] [[Category:Items]] [[Category:The Aether]]

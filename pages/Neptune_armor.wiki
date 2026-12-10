@@ -1,0 +1,33 @@
+{{Infobox
+| title      = Neptune armor
+| image      = Neptune Chestplate.png
+| type       = Armor
+}}
+
+'''Neptune armor''' is a set of four armor pieces from the [[Bronze Dungeon]], with the stats of vanilla diamond armor. Worn as a full set with [[Neptune Gloves]], it lets the player move through water as on land.
+
+{| class="wikitable"
+! Piece !! ID !! Armor !! Durability !! Loot weight (Bronze)
+|-
+| {{Item|Neptune Helmet|icon=Neptune Helmet.png}} || 17335 || 3 || 363 || 8 of 86
+|-
+| {{Item|Neptune Chestplate|icon=Neptune Chestplate.png}} || 17336 || 8 || 528 || 6 of 86
+|-
+| {{Item|Neptune Leggings|icon=Neptune Leggings.png}} || 17337 || 6 || 495 || 8 of 86
+|-
+| {{Item|Neptune Boots|icon=Neptune Boots.png}} || 17338 || 3 || 429 || 8 of 86
+|}
+
+Armor values are in half-icons of the armor bar (a full set of 3/8/6/3 is 20, the whole bar). The values and durabilities are those of the vanilla diamond armor material.
+
+== Obtaining ==
+Each piece, and the [[Neptune Gloves]] (weight 8 of 86), is in the treasure chest table of the [[Bronze Dungeon]] (see [[Aether dungeon loot]]). Neptune armor cannot be crafted or repaired in the [[Altar]].
+
+== Usage ==
+
+=== Set effect ===
+With all four pieces worn and [[Neptune Gloves]] in the gloves slot (see [[Accessories]]), the player's "in water" check returns false except while the jump key is held. The player then moves under water as on land, with land speed and gravity; holding jump gives normal swimming.
+
+Breathing uses a different check, so the air supply still runs out under water.
+
+[[Category:Armor]] [[Category:Items]] [[Category:The Aether]]

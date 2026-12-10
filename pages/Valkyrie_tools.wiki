@@ -1,0 +1,35 @@
+{{Infobox
+| title      = Valkyrie tools
+| image      = Valkyrie Pickaxe.png
+| type       = Tools
+| durability = 1561
+| stack      = 1
+}}
+
+The '''Valkyrie tools''' are the [[Valkyrie Pickaxe]], [[Valkyrie Shovel]] and [[Valkyrie Axe]]: dungeon loot with the stats of vanilla diamond tools and a longer reach. There is no Valkyrie sword; the [[Valkyrie Lance]] is the weapon of the set.
+
+{| class="wikitable"
+! Tool !! ID !! Durability !! Damage !! Mining speed !! Loot weight (Silver)
+|-
+| {{Item|Valkyrie Pickaxe|icon=Valkyrie Pickaxe.png}} || 17346 || 1561 || 5 || 8.0 || 8 of 94
+|-
+| {{Item|Valkyrie Shovel|icon=Valkyrie Shovel.png}} || 17348 || 1561 || 4 || 8.0 || 8 of 94
+|-
+| {{Item|Valkyrie Axe|icon=Valkyrie Axe.png}} || 17347 || 1561 || 6 || 8.0 || 8 of 94
+|}
+
+== Obtaining ==
+The Valkyrie tools cannot be crafted. Each is in the treasure chest table of the [[Silver Dungeon]] (weight 8 of 94 per item drawn; see [[Aether dungeon loot]]).
+
+== Usage ==
+* Reach: while one of these tools (or the [[Valkyrie Lance]]) is held, the client targets blocks up to 10 blocks away instead of the normal reach.
+* The pickaxe harvests the same blocks as the [[Gravitite tools|Gravitite Pickaxe]], the shovel and axe the same as the other Aether shovels and axes (lists on [[Gravitite tools#Harvestable blocks]]).
+* The Valkyrie tools cannot be repaired in the [[Altar]] (it has no recipe for them).
+
+== Notes ==
+* The multiplayer port extends the reach on the client only: PlayerAPI's server side has no hook for the player's reach.
+
+== See also ==
+* [[Gravitite tools]] · [[Valkyrie armor]] · [[Valkyrie Lance]]
+
+[[Category:Tools]] [[Category:Items]] [[Category:The Aether]]

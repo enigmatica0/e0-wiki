@@ -1,0 +1,174 @@
+'''Aether dungeon loot''' is the content of the chests in the [[Bronze Dungeon|Bronze]], [[Silver Dungeon|Silver]] and [[Gold Dungeon]]s and the items the bosses drop. The tables are in the code's <code>AetherLoot</code>.
+
+== Rolls ==
+* '''Normal chests''' (vanilla chests in the rooms of Bronze and Silver Dungeons) get 3 to 5 rolls on the normal table when the dungeon generates.
+* A '''[[Treasure Chest]]''' (behind each dungeon's boss) is empty and locked until a [[Dungeon Key]] is used on it. It then gets 3 rolls on the table of the key used: the bronze table for a Bronze Key, silver for a Silver Key, gold for a Gold Key.
+* Each roll picks one entry by weight and puts it in a random slot of the 27-slot chest, so a later roll can replace an earlier one.
+
+Amounts given as ranges are chosen once, when the loot table is first loaded after a server start, and are then the same for every chest until the next restart. The same holds for the Gummie Swet's colour and the music disc in the normal table.
+
+== Normal chests ==
+{| class="wikitable sortable"
+! Item !! Amount !! Weight !! Chance per roll
+|-
+| {{Item|Zanite Pickaxe|icon=Zanite Pickaxe.png|size=24px}} || 1 || 10 || 5.1%
+|-
+| {{Item|Blue Gummie Swet|icon=Blue Gummie Swet.png|size=24px}} or {{Item|Gold Gummie Swet|icon=Gold Gummie Swet.png|size=24px}} || 1–7 || 10 || 5.1%
+|-
+| {{Item|Poison Bucket|icon=Poison Bucket.png|size=24px}} || 1 || 8 || 4.1%
+|-
+| {{Item|Dart Shooter|icon=Dart Shooter.png|size=24px}} || 1 || 10 || 5.1%
+|-
+| {{Item|Blue Moa Egg|icon=Blue Moa Egg.png|size=24px}} || 1 || 7 || 3.6%
+|-
+| {{Item|Ambrosium Shard|icon=Ambrosium Shard.png|size=24px}} || 1–10 || 12 || 6.1%
+|-
+| {{Item|Golden Dart|icon=Golden Dart.png|size=24px}} || 1–5 || 10 || 5.1%
+|-
+| {{Item|Poison Dart|icon=Poison Dart.png|size=24px}} || 1–3 || 10 || 5.1%
+|-
+| {{Item|Enchanted Dart|icon=Enchanted Dart.png|size=24px}} || 1–3 || 10 || 5.1%
+|-
+| {{Item|Blue Music Disk|icon=Blue Music Disk.png|size=24px}} || 1 || 5 || 2.6%
+|-
+| {{Item|Skyroot Bucket|icon=Skyroot Bucket.png|size=24px}} (two entries of 12) || 1 || 24 || 12.2%
+|-
+| [[mcw:Music Disc|Music Disc]] (13 or cat) || 1 || 5 || 2.6%
+|-
+| {{Item|Zanite Boots|icon=Zanite Boots.png|size=24px}} || 1 || 8 || 4.1%
+|-
+| {{Item|Zanite Helmet|icon=Zanite Helmet.png|size=24px}} || 1 || 8 || 4.1%
+|-
+| {{Item|Zanite Leggings|icon=Zanite Leggings.png|size=24px}} || 1 || 8 || 4.1%
+|-
+| {{Item|Zanite Chestplate|icon=Zanite Chestplate.png|size=24px}} || 1 || 8 || 4.1%
+|-
+| {{Item|Iron Pendant|icon=Iron Pendant.png|size=24px}} || 1 || 10 || 5.1%
+|-
+| {{Item|Gold Pendant|icon=Gold Pendant.png|size=24px}} || 1 || 9 || 4.6%
+|-
+| {{Item|Zanite Ring|icon=Zanite Ring.png|size=24px}} || 1 || 8 || 4.1%
+|-
+| {{Item|Ambrosium Torch|icon=Ambrosium Torch.png|size=24px}} || 1–4 || 10 || 5.1%
+|-
+| {{Item|Swet Cape|icon=Swet Cape.png|size=24px}} || 1 || 6 || 3.1%
+|-
+! Total !! !! 196 !! 100%
+|}
+
+== Bronze table ==
+{| class="wikitable sortable"
+! Item !! Amount !! Weight !! Chance per roll
+|-
+| {{Item|Hammer of Notch|icon=Hammer of Notch.png|size=24px}} || 1 || 6 || 7.0%
+|-
+| {{Item|Lightning Knife|icon=Lightning Knife.png|size=24px}} || 1–15 || 8 || 9.3%
+|-
+| {{Item|Lightning Sword|icon=Lightning Sword.png|size=24px}} || 1 || 8 || 9.3%
+|-
+| {{Item|Agility Cape|icon=Agility Cape.png|size=24px}} || 1 || 6 || 7.0%
+|-
+| {{Item|Sentry Boots|icon=Sentry Boots.png|size=24px}} || 1 || 6 || 7.0%
+|-
+| {{Item|Regeneration Stone|icon=Regeneration Stone.png|size=24px}} || 1 || 8 || 9.3%
+|-
+| {{Item|Shield of Repulsion|icon=Shield of Repulsion.png|size=24px}} || 1 || 6 || 7.0%
+|-
+| {{Item|Neptune Gloves|icon=Neptune Gloves.png|size=24px}} || 1 || 8 || 9.3%
+|-
+| {{Item|Neptune Helmet|icon=Neptune Helmet.png|size=24px}} || 1 || 8 || 9.3%
+|-
+| {{Item|Neptune Chestplate|icon=Neptune Chestplate.png|size=24px}} || 1 || 6 || 7.0%
+|-
+| {{Item|Neptune Leggings|icon=Neptune Leggings.png|size=24px}} || 1 || 8 || 9.3%
+|-
+| {{Item|Neptune Boots|icon=Neptune Boots.png|size=24px}} || 1 || 8 || 9.3%
+|-
+! Total !! !! 86 !! 100%
+|}
+
+== Silver table ==
+{| class="wikitable sortable"
+! Item !! Amount !! Weight !! Chance per roll
+|-
+| {{Item|Valkyrie Axe|icon=Valkyrie Axe.png|size=24px}} || 1 || 8 || 8.5%
+|-
+| {{Item|Valkyrie Shovel|icon=Valkyrie Shovel.png|size=24px}} || 1 || 8 || 8.5%
+|-
+| {{Item|Valkyrie Pickaxe|icon=Valkyrie Pickaxe.png|size=24px}} || 1 || 8 || 8.5%
+|-
+| {{Item|Valkyrie Lance|icon=Valkyrie Lance.png|size=24px}} || 1 || 6 || 6.4%
+|-
+| {{Item|Holy Sword|icon=Holy Sword.png|size=24px}} || 1 || 10 || 10.6%
+|-
+| {{Item|Valkyrie Gloves|icon=Valkyrie Gloves.png|size=24px}} || 1 || 8 || 8.5%
+|-
+| {{Item|Valkyrie Helmet|icon=Valkyrie Helmet.png|size=24px}} || 1 || 8 || 8.5%
+|-
+| {{Item|Valkyrie Chestplate|icon=Valkyrie Chestplate.png|size=24px}} || 1 || 6 || 6.4%
+|-
+| {{Item|Valkyrie Leggings|icon=Valkyrie Leggings.png|size=24px}} || 1 || 8 || 8.5%
+|-
+| {{Item|Valkyrie Boots|icon=Valkyrie Boots.png|size=24px}} || 1 || 8 || 8.5%
+|-
+| {{Item|Valkyrie Music Disk|icon=Valkyrie Music Disk.png|size=24px}} || 1 || 6 || 6.4%
+|-
+| {{Item|Invisibility Cloak|icon=Invisibility Cloak.png|size=24px}} || 1 || 4 || 4.3%
+|-
+| {{Item|Cloud Staff|icon=Cloud Staff.png|size=24px}} || 1 || 6 || 6.4%
+|-
+! Total !! !! 94 !! 100%
+|}
+
+== Gold table ==
+{| class="wikitable sortable"
+! Item !! Amount !! Weight !! Chance per roll
+|-
+| {{Item|Vampire Blade|icon=Vampire Blade.png|size=24px}} || 1 || 8 || 9.5%
+|-
+| {{Item|Life Shard|icon=Life Shard.png|size=24px}} || 1 || 8 || 9.5%
+|-
+| {{Item|Flaming Sword|icon=Flaming Sword.png|size=24px}} || 1 || 8 || 9.5%
+|-
+| {{Item|Pig Slayer|icon=Pig Slayer.png|size=24px}} || 1 || 6 || 7.1%
+|-
+| {{Item|Iron Bubble|icon=Iron Bubble.png|size=24px}} || 1 || 6 || 7.1%
+|-
+| {{Item|Phoenix Bow|icon=Phoenix Bow.png|size=24px}} || 1 || 10 || 11.9%
+|-
+| {{Item|Phoenix Gloves|icon=Phoenix Gloves.png|size=24px}} || 1 || 8 || 9.5%
+|-
+| {{Item|Phoenix Helmet|icon=Phoenix Helmet.png|size=24px}} || 1 || 8 || 9.5%
+|-
+| {{Item|Phoenix Chestplate|icon=Phoenix Chestplate.png|size=24px}} || 1 || 6 || 7.1%
+|-
+| {{Item|Phoenix Leggings|icon=Phoenix Leggings.png|size=24px}} || 1 || 8 || 9.5%
+|-
+| {{Item|Phoenix Boots|icon=Phoenix Boots.png|size=24px}} || 1 || 8 || 9.5%
+|-
+! Total !! !! 84 !! 100%
+|}
+
+== Boss and mob drops ==
+{| class="wikitable"
+! Mob !! Drops
+|-
+| [[Slider]] || [[Bronze Key]], 7 to 9 [[Carved Stone]]
+|-
+| [[Valkyrie Queen]] || [[Silver Key]], one [[mcw:Golden Sword|Golden Sword]]
+|-
+| [[Sun Spirit]] || [[Gold Key]], [[Sun Altar]]
+|-
+| [[Valkyrie]] || one [[Victory Medal]]
+|-
+| [[Sentry]] || 0 to 2 [[Carved Stone]] (1 in 5: [[Sentry Stone]]), only when killed; a Sentry that explodes drops nothing
+|-
+| [[Mimic]] || 0 to 2 [[mcw:Chest|Chest]]s
+|}
+
+== Notes ==
+* The Silver Dungeon's normal chests use the normal table, like the Bronze Dungeon's.
+* Enigmatica Zero: the Gold Key now opens a Treasure Chest with the gold table. In the original the key's metadata (2) did not match the chest kind checked by the code (3), so a chest opened with a Gold Key stayed empty.
+* Enigmatica Zero: Aether dungeon loot has no [[mcw:Equivalent Exchange|EMC]] value (changelog 0.12.21).
+
+[[Category:The Aether]] [[Category:Dungeons]] [[Category:Lists]]

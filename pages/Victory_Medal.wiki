@@ -1,0 +1,19 @@
+{{Infobox
+| image      = Victory Medal.png
+| type       = Item
+| id         = 17256
+| stack      = 10
+}}
+
+The '''Victory Medal''' is dropped by every [[Valkyrie]]. Ten of them are the price of a duel with the [[Valkyrie Queen]].
+
+== Obtaining ==
+Each [[Valkyrie]] drops one when killed. Valkyries come from [[Angelic Trap]]s in [[Silver Dungeon]]s.
+
+== Usage ==
+Right-clicking the [[Valkyrie Queen]] while holding at least 10 medals takes 10 of them and starts the duel. Medals stack to 10, so a full stack is needed.
+
+== Notes ==
+* Enigmatica Zero: any 10 medals in hand start the duel (the original required them to be the whole stack).
+
+[[Category:The Aether]] [[Category:Items]] [[Category:Dungeons]]

@@ -1,0 +1,28 @@
+The '''Bronze Dungeon''' is a dungeon built into the stone of Aether islands, made of [[Carved Stone]]. Its boss is the [[Slider]], and its [[Treasure Chest]] is opened with the [[Bronze Key]] the Slider drops.
+
+== Generation ==
+Each chunk makes 2 attempts, at a random spot in the chunk at a height of 32 to 95. An attempt succeeds only if the 16×12×16 box for the boss room and the 12×12×12 box for the first room (20 blocks east of it) contain no air, so Bronze Dungeons sit entirely inside solid ground.
+
+== Layout ==
+; Boss room
+: 16×12×16, walls of [[Locked Carved Stone]] with 1 in 20 [[Locked Sentry Stone]]. In the middle of the floor is a raised 4×4 block of the same stone; the [[Slider]] sits on it, and below it is a small chamber with the [[Treasure Chest]].
+; First room
+: 12×12×12, walls of [[Carved Stone]] with 1 in 20 [[Sentry Stone]], joined to the boss room by a 6×6 corridor of [[Holystone]] (1 in 5 [[Mossy Holystone]]). Its floor holds 9 [[Carved Trap]]s in a 3×3 grid.
+; Further rooms
+: From the first room, rooms of 12×8×12 are added 16 blocks away in random directions, each joined by a corridor, as long as the space is solid, up to 16 rooms in all. Each wall block of such a room is a [[Carved Trap]] with a 1 in 100 chance, and its floor has 4 more traps. In the middle stands a 4×4 platform with either a [[Chest Mimic]] (1 in 2) or a chest with 3 to 5 rolls of the [[Aether dungeon loot#Normal chests|normal loot table]].
+; Entrance
+: A corridor is dug from the last room in a random direction until it reaches open air (at most 100 blocks).
+
+== Fighting the Slider ==
+The [[Slider]] wakes when hit with a pickaxe (or an Aether tool). The boss room's doorway is then walled up with [[Locked Carved Stone]] until the Slider dies or loses its target. When it dies, the locked blocks of the boss room become breakable and four trapdoors open in the floor block over the [[Treasure Chest]].
+
+== Mobs ==
+* [[Sentry]] – from [[Carved Trap]]s
+* [[Mimic]] – from [[Chest Mimic]]s
+* [[Slider]] – the boss
+
+== Loot ==
+* Room chests: the [[Aether dungeon loot#Normal chests|normal table]].
+* [[Treasure Chest]]: 3 rolls of the [[Aether dungeon loot#Bronze table|bronze table]] when opened with a [[Bronze Key]].
+
+[[Category:The Aether]] [[Category:Dungeons]] [[Category:Structures]] [[Category:World generation]]

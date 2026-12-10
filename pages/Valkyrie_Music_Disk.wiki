@@ -1,0 +1,19 @@
+{{Infobox
+| image      = Valkyrie Music Disk.png
+| type       = Item (music disc)
+| id         = 17359
+| stack      = 1
+}}
+
+The '''Valkyrie Music Disk''' is an [[The Aether|Aether]] music disc. In a [[mcw:Jukebox|Jukebox]] it plays "Ascending Dawn" by Emile van Krieken; the tooltip shows "Emile van Krieken - Ascending Dawn".
+
+== Obtaining ==
+It is one of the items in the [[Valkyrie Queen]]'s treasure chest in the [[Silver Dungeon]] (see [[Aether dungeon loot]]).
+
+== Usage ==
+It is played like the [[Blue Music Disk]]: used on an empty Jukebox, it is inserted and plays for every player nearby.
+
+== Notes ==
+* It has no EMC value in Enigmatica Zero (dungeon loot).
+
+[[Category:The Aether]] [[Category:Items]]

@@ -1,0 +1,43 @@
+{{Infobox
+| type       = Mob (boss)
+| health     = 50
+| damage     = 10 and 15 seconds of fire (aura), 5 (fire balls)
+| spawn      = One in each [[Gold Dungeon]]
+| drops      = [[Gold Key]], [[Sun Altar]]
+}}
+
+The '''Sun Spirit''' (the Fire Monster in the code) is the boss of the [[Gold Dungeon]]. It can only be hurt by its own ice balls, hit back at it. As long as no Sun Spirit has been beaten, the Aether has no night.
+
+== Spawning ==
+One Sun Spirit is placed in the middle of every Gold Dungeon's chamber when the dungeon generates. It does not despawn.
+
+== Behavior ==
+The Sun Spirit does not fight until a player has talked to it: each right-click shows the next of its chat lines, at most one every 100 ticks (5 seconds). On the tenth it says "As you wish, your death will be slow and agonizing.", takes that player as target, closes the chamber's entrance with [[Locked Hellfire Stone]] (3×3) and the boss bar appears. Talking to it again after it has killed its target starts the fight again after one more line.
+
+While it has a target it floats at a fixed height, flying in straight lines across the chamber (up to 9 blocks from the centre) and bouncing off the edges, turning by up to 60° now and then. It passes through blocks.
+* Every 3 ticks it deals 10 damage and sets on fire for 15 seconds every living entity inside its body's area stretched 4 blocks up and down (except those immune to fire), and removes water within 10 blocks around it, from 2 below to 5 above its height.
+* At 40 ticks of its fire counter it sets fire on the floor below it with a 1 in 2 chance.
+* When the counter reaches 55 + half its health, it shoots a fire ball and the counter starts again. Every 3rd to 5th ball is an ice ball.
+
+A fire ball (Firo Ball) flies in a straight line, bounces off blocks and lasts 300 ticks (15 seconds); touching it deals 5 damage. An ice ball moves slower and only horizontally. Hitting either kind sends it in the direction the hitter is looking. An ice ball that has been hit hurts the Sun Spirit (5 damage) and breaks when it hits a block.
+
+Only damage from ice balls hurts it. Each damaging hit summons a [[Fire Minion]] and briefly changes its texture. If its target dies, it says "Such is the fate of a being who opposes the might of the sun.", returns to the centre and opens the entrance; its health stays as it was.
+
+== Defeat ==
+At 0 health it says "Such bitter cold... is this the feeling... of pain?", and:
+* the entrance opens, and so does the passage on the opposite side to the room with the [[Treasure Chest]],
+* every locked dungeon block within 20 blocks around it (from 3 below to 5 above) turns into its breakable form,
+* the Aether gets a day/night cycle (see below),
+* every player within 48 blocks gets the achievement "Extinguished" (Defeat the gold boss).
+
+=== Day and night ===
+Until a Sun Spirit is beaten, the sun in the Aether stays at noon. In Enigmatica Zero this is one flag for the whole world: once any player's group beats any Sun Spirit, the Aether has a normal day/night cycle for everyone. The flag is saved in <code>aether-world.dat</code> in the world folder and sent to every client. The [[Sun Altar]] can then change the time of day. (In the original the day/night cycle depended on whether the local player had beaten one.)
+
+== Drops ==
+A [[Gold Key]] and a [[Sun Altar]].
+
+== Notes ==
+Each boss has a name made up when it spawns; the boss bar shows that title. While a boss is engaged it reports its title and health every 10 ticks to every player within 48 blocks, who see its boss bar; a client hides the bar about 2 seconds after the last report. Boss chat lines go to the players within 32 blocks. When a boss dies, every player within 48 blocks gets the achievement for it.
+* The fire ball code sets the fire ball itself on fire when it hits, not the entity it hits.
+
+[[Category:The Aether]] [[Category:Mobs]] [[Category:Bosses]]

@@ -1,0 +1,19 @@
+{{Infobox
+| image      = Skyroot Leaves.png
+| type       = Block
+| id         = 395 (Skyroot Leaves), 396 (Golden Oak Leaves)
+| hardness   = 0.2
+| stack      = 64
+}}
+
+'''Skyroot Leaves''' and '''Golden Oak Leaves''' are the leaves of the Aether's skyroot and golden oak trees. Golden Oak Leaves give off golden particles.
+
+== Obtaining ==
+Leaves drop themselves only when broken with [[mcw:Shears|Shears]]. Otherwise:
+* Skyroot Leaves drop a [[Skyroot Sapling]] with a chance of 1 in 5.
+* Golden Oak Leaves drop something with a chance of 1 in 10: a [[mcw:Golden Apple|Golden Apple]] with a chance of 1 in 10, otherwise a [[Golden Oak Sapling]] (1 in 100 per block for the apple, 9 in 100 for the sapling).
+
+== Mechanics ==
+On each random tick a leaf block searches through connected leaves of its own kind, up to 4 blocks away (counting steps along the axes). If it reaches no Aether log of either kind, it disappears. Leaves that disappear this way drop nothing.
+
+[[Category:Blocks]] [[Category:Plants]] [[Category:The Aether]]

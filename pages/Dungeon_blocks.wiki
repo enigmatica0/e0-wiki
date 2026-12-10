@@ -1,0 +1,91 @@
+{{Infobox
+| image      = Carved Stone.png
+| type       = Block
+| id         = 404, 407–411, 426–428, 433–435
+}}
+
+'''Dungeon blocks''' are the stone blocks the Aether's dungeons are built of, in three styles: '''Carved''' ([[Bronze Dungeon]]), '''Angelic''' ([[Silver Dungeon]]) and '''Hellfire''' ([[Gold Dungeon]]). The metadata picks the style: 0 Carved, 1 Angelic, 2 Hellfire.
+
+== Dungeon stone ==
+Each style has a plain stone, a light-giving one, and locked versions of both. Locked blocks cannot be broken (blast resistance 1000000); they make up the parts of a dungeon that are closed until its boss is beaten, when they turn into the normal block of the same style.
+
+{| class="wikitable sortable"
+! Block !! ID !! Hardness !! Light !! Found in
+|-
+| {{Item|Carved Stone|icon=Carved Stone.png|size=24px}} || 407:0 || 0.5 || – || Bronze Dungeon rooms; [[Slider]] and [[Sentry]] drops
+|-
+| {{Item|Angelic Stone|icon=Angelic Stone.png|size=24px}} || 407:1 || 0.5 || – || Silver Dungeon columns; unlocked Silver Dungeon
+|-
+| {{Item|Hellfire Stone|icon=Hellfire Stone.png|size=24px}} || 407:2 || 0.5 || – || Unlocked Gold Dungeon
+|-
+| {{Item|Sentry Stone|icon=Sentry Stone.png|size=24px}} || 408:0 || 0.5 || 11 || Bronze Dungeon rooms; [[Sentry]] drops
+|-
+| {{Item|Light Angelic Stone|icon=Light Angelic Stone.png|size=24px}} || 408:1 || 0.5 || 11 || Silver Dungeon
+|-
+| {{Item|Light Hellfire Stone|icon=Light Hellfire Stone.png|size=24px}} || 408:2 || 0.5 || 11 || Unlocked Gold Dungeon
+|-
+| {{Item|Locked Carved Stone|icon=Locked Carved Stone.png|size=24px}} || 409:0 || Unbreakable || – || Bronze Dungeon boss room
+|-
+| {{Item|Locked Angelic Stone|icon=Locked Angelic Stone.png|size=24px}} || 409:1 || Unbreakable || – || Silver Dungeon building
+|-
+| {{Item|Locked Hellfire Stone|icon=Locked Hellfire Stone.png|size=24px}} || 409:2 || Unbreakable || – || Gold Dungeon chamber
+|-
+| {{Item|Locked Sentry Stone|icon=Locked Sentry Stone.png|size=24px}} || 410:0 || Unbreakable || 7 || Bronze Dungeon boss room
+|-
+| {{Item|Locked Light Angelic Stone|icon=Locked Light Angelic Stone.png|size=24px}} || 410:1 || Unbreakable || 7 || Silver Dungeon building
+|-
+| {{Item|Locked Light Hellfire Stone|icon=Locked Light Hellfire Stone.png|size=24px}} || 410:2 || Unbreakable || 7 || Gold Dungeon chamber
+|}
+
+Plain and light dungeon stone drops itself (with its metadata). Unlocked blocks are mined with a pickaxe.
+
+== Traps ==
+A trap looks like Carved, Angelic or Hellfire Stone. When a player walks on it, it plays a sound, spawns a mob 1 block above it and turns into the [[Locked Carved Stone|locked stone]] of its style. Traps cannot be broken (blast resistance 1000000). When the [[Valkyrie Queen]] dies, the Angelic Traps of her dungeon turn into [[Angelic Stone]].
+
+{| class="wikitable"
+! Block !! ID !! Spawns !! Found in
+|-
+| {{Item|Carved Trap|icon=Carved Trap.png|size=24px}} || 404:0 || [[Sentry]] || Bronze Dungeon rooms
+|-
+| {{Item|Angelic Trap|icon=Angelic Trap.png|size=24px}} || 404:1 || [[Valkyrie]] || Silver Dungeon rooms and floors
+|-
+| {{Item|Hellfire Trap|icon=Hellfire Trap.png|size=24px}} || 404:2 || nothing || Does not generate
+|}
+
+== Pillar ==
+{| class="wikitable"
+! Block !! ID !! Notes
+|-
+| {{Item|Pillar|icon=Pillar.png|size=24px}} || 411:0 || Column shaft
+|-
+| {{Item|Pillar Top|icon=Pillar Top.png|size=24px}} || 411:1 || Column top
+|-
+| {{Item|Pillar Bottom|icon=Pillar Bottom.png|size=24px}} || 411:2 || Does not generate
+|}
+Pillars have a hardness of 0.5 and drop themselves. They generate in the columns of [[Silver Dungeon]]s (shaft and top) and cannot be crafted.
+
+== Stairs and fences ==
+Stairs and fences are crafted from the plain dungeon stone of each style. The stairs take the hardness of dungeon stone (0.5); the fences have a hardness of 0.5.
+
+{| class="wikitable"
+! Block !! ID !! Made from !! Per craft
+|-
+| {{Item|Carved Stairs|icon=Carved Stairs.png|size=24px}} || 426 || [[Carved Stone]] || 6
+|-
+| {{Item|Angelic Stairs|icon=Angelic Stairs.png|size=24px}} || 427 || [[Angelic Stone]] || 6
+|-
+| {{Item|Hellfire Stairs|icon=Hellfire Stairs.png|size=24px}} || 428 || [[Hellfire Stone]] || 6
+|-
+| {{Item|Carved Fence|icon=Carved Fence.png|size=24px}} || 433 || [[Carved Stone]] || 6
+|-
+| {{Item|Angelic Fence|icon=Angelic Fence.png|size=24px}} || 434 || [[Angelic Stone]] || 6
+|-
+| {{Item|Hellfire Fence|icon=Hellfire Fence.png|size=24px}} || 435 || [[Hellfire Stone]] || 6
+|}
+
+=== Crafting ===
+{{Crafting|C1={{Slot|Carved Stone|icon=Carved Stone.png}}|B2={{Slot|Carved Stone|icon=Carved Stone.png}}|C2={{Slot|Carved Stone|icon=Carved Stone.png}}|A3={{Slot|Carved Stone|icon=Carved Stone.png}}|B3={{Slot|Carved Stone|icon=Carved Stone.png}}|C3={{Slot|Carved Stone|icon=Carved Stone.png}}|Output={{Slot|Carved Stairs|icon=Carved Stairs.png|n=6}}}} {{Crafting|A1={{Slot|Carved Stone|icon=Carved Stone.png}}|B1={{Slot|Carved Stone|icon=Carved Stone.png}}|C1={{Slot|Carved Stone|icon=Carved Stone.png}}|A2={{Slot|Carved Stone|icon=Carved Stone.png}}|B2={{Slot|Carved Stone|icon=Carved Stone.png}}|C2={{Slot|Carved Stone|icon=Carved Stone.png}}|Output={{Slot|Carved Fence|icon=Carved Fence.png|n=6}}}}
+
+The Angelic and Hellfire versions use [[Angelic Stone]] and [[Hellfire Stone]] in the same shapes.
+
+[[Category:The Aether]] [[Category:Blocks]] [[Category:Dungeons]]

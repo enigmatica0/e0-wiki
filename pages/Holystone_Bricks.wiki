@@ -1,0 +1,30 @@
+{{Infobox
+| image      = Holystone Bricks.png
+| type       = Block
+| id         = 437
+| tool       = Pickaxe (Skyroot or better)
+| hardness   = 2.0
+| resistance = 10.0
+| stack      = 64
+}}
+
+'''Holystone Bricks''' are a building block made from [[Holystone]].
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Holystone|icon=Holystone.png}}
+|B1={{Slot|Holystone|icon=Holystone.png}}
+|A2={{Slot|Holystone|icon=Holystone.png}}
+|B2={{Slot|Holystone|icon=Holystone.png}}
+|Output={{Slot|Holystone Bricks|icon=Holystone Bricks.png|n=2}}
+}}
+
+== Usage ==
+Holystone Bricks are a decorative block with no other use.
+
+== Notes ==
+* Block ID 437 in Enigmatica Zero.
+* EMC value 2 (Enigmatica Zero).
+
+[[Category:Blocks]] [[Category:The Aether]]

@@ -1,0 +1,55 @@
+{{Infobox
+| image      = Freezer.png
+| type       = Block, Machine
+| id         = 414:0
+| hardness   = 2.5
+| made       = Crafting table
+}}
+
+The '''Freezer''' is an Aether machine that freezes items, using [[Icestone]] as fuel. It turns water into ice, lava into obsidian, [[Cold Aercloud]] into [[Blue Aercloud]], and iron or gold rings and pendants into their ice versions.
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Holystone|icon=Holystone.png}}|B1={{Slot|Holystone|icon=Holystone.png}}|C1={{Slot|Holystone|icon=Holystone.png}}
+|A2={{Slot|Holystone|icon=Holystone.png}}|B2={{Slot|Icestone|icon=Icestone.png}}|C2={{Slot|Holystone|icon=Holystone.png}}
+|A3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|B3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|C3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|Output={{Slot|Freezer|icon=Freezer.png}}
+}}
+
+== Usage ==
+The Freezer works like the [[Altar]]: an input slot (top left), a fuel slot (bottom left) and an output slot (right). Only [[Icestone]] is accepted as fuel. Each Icestone adds 500 ticks (25 seconds) of power. A new one is taken only when the power has run out and a recipe is in progress; once lit, the power runs down every tick. The progress rises by 1 per tick while there is power, and when it reaches the recipe's time the input is used up and the result is added to the output slot. A recipe starts only if the output slot is empty or holds the same item with room for one more.
+
+Recipes are matched by item ID and metadata. A bucket used as input is replaced by an empty bucket of the same kind.
+
+=== Recipes ===
+{| class="wikitable sortable"
+! Input !! Output !! Amount in recipe !! Ticks !! Seconds !! Notes
+|-
+| [[File:MC Water Bucket.png|24px|link=mcw:Water Bucket]] [[mcw:Water Bucket|Water Bucket]] || [[File:MC Ice.png|24px|link=mcw:Ice]] [[mcw:Ice|Ice]] || 5 (gives 1) || 500 || 25 || Returns an empty [[mcw:Bucket|Bucket]]
+|-
+| {{Item|Skyroot Bucket|icon=Skyroot Bucket.png|size=24px|Skyroot Bucket (water)}} || [[File:MC Ice.png|24px|link=mcw:Ice]] [[mcw:Ice|Ice]] || 5 (gives 1) || 500 || 25 || Returns an empty [[Skyroot Bucket]]
+|-
+| [[File:MC Lava Bucket.png|24px|link=mcw:Lava Bucket]] [[mcw:Lava Bucket|Lava Bucket]] || [[File:MC Obsidian.png|24px|link=mcw:Obsidian]] [[mcw:Obsidian|Obsidian]] || 2 (gives 1) || 500 || 25 || Returns an empty [[mcw:Bucket|Bucket]]
+|-
+| {{Item|Cold Aercloud|icon=Cold Aercloud.png|size=24px}} || {{Item|Blue Aercloud|icon=Blue Aercloud.png|size=24px}} || 1 || 50 || 2.5 || 
+|-
+| {{Item|Iron Ring|icon=Iron Ring.png|size=24px}} || {{Item|Ice Ring|icon=Ice Ring.png|size=24px}} || 1 || 1500 || 75 || 
+|-
+| {{Item|Gold Ring|icon=Gold Ring.png|size=24px}} || {{Item|Ice Ring|icon=Ice Ring.png|size=24px}} || 1 || 1500 || 75 || 
+|-
+| {{Item|Iron Pendant|icon=Iron Pendant.png|size=24px}} || {{Item|Ice Pendant|icon=Ice Pendant.png|size=24px}} || 1 || 2500 || 125 || 
+|-
+| {{Item|Gold Pendant|icon=Gold Pendant.png|size=24px}} || {{Item|Ice Pendant|icon=Ice Pendant.png|size=24px}} || 1 || 2500 || 125 || 
+|}
+
+== Notes ==
+* Each finished recipe adds exactly one item to the output slot: the recipes list 5 [[mcw:Ice|Ice]] per water bucket and 2 [[mcw:Obsidian|Obsidian]] per lava bucket, but the code adds 1 to the output stack (or puts a single item in an empty slot). The [[mcw:Not Enough Items|NEI]] page shows the recipes' amounts.
+* Enigmatica Zero: the machine runs on the server, and NEI has a recipe page for it.
+* Breaking the Freezer drops the items in it.
+
+== See also ==
+* [[Altar]]
+* [[Incubator]]
+
+[[Category:The Aether]] [[Category:Blocks]] [[Category:Machines]]

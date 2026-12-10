@@ -1,0 +1,40 @@
+{{Infobox
+| image      = Enchanted Gravitite.png
+| type       = Block
+| id         = 403
+| tool       = Pickaxe (Zanite or better)
+| hardness   = 5.0
+| stack      = 64
+| made       = [[Altar]]
+}}
+
+'''Enchanted Gravitite''' is the top-tier material of the Aether, made from [[Gravitite Ore]] at the [[Altar]]. It is a block; it uses the iron block texture tinted pink.
+
+== Obtaining ==
+=== Altar ===
+One [[Gravitite Ore]] is enchanted into one Enchanted Gravitite in 1000 ticks (50 seconds).
+
+== Usage ==
+Enchanted Gravitite is the material of the [[Gravitite tools]], the [[Gravitite armor]] and [[Gravitite Gloves]].
+
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|C1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|A2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B2={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}
+|C2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|A3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|C3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|Output={{Slot|Jukebox|link=mcw:Jukebox}}
+}}
+
+== Mechanics ==
+Enchanted Gravitite rises like [[Gravitite Ore]] (see there), but only while it is powered by redstone; otherwise it stays in place.
+
+== Notes ==
+* EMC value 2176 (Enigmatica Zero: the value of gold ore plus two Ambrosium Shards of Altar fuel).
+
+[[Category:Blocks]] [[Category:The Aether]]

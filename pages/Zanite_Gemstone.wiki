@@ -1,0 +1,47 @@
+{{Infobox
+| image      = Zanite Gemstone.png
+| type       = Item
+| id         = 17267
+| stack      = 64
+}}
+
+The '''Zanite Gemstone''' is the mid-tier material of the Aether, used for the [[Zanite tools]], [[Zanite armor]] and several [[Accessories|accessories]].
+
+== Obtaining ==
+* Mining [[Zanite Ore]].
+* Crafting a [[Zanite Block]] back:
+{{Crafting
+|A1={{Slot|Zanite Block|icon=Zanite Block.png}}
+|Output={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png|n=4}}
+|shapeless=1
+}}
+
+== Usage ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Holystone|icon=Holystone.png}}
+|B1={{Slot|Holystone|icon=Holystone.png}}
+|C1={{Slot|Holystone|icon=Holystone.png}}
+|A2={{Slot|Holystone|icon=Holystone.png}}
+|B2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}
+|C2={{Slot|Holystone|icon=Holystone.png}}
+|A3={{Slot|Holystone|icon=Holystone.png}}
+|B3={{Slot|Holystone|icon=Holystone.png}}
+|C3={{Slot|Holystone|icon=Holystone.png}}
+|Output={{Slot|Altar|icon=Altar.png}}
+}}
+
+{{Crafting
+|A1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}
+|B1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}
+|A2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}
+|B2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}
+|Output={{Slot|Zanite Block|icon=Zanite Block.png}}
+}}
+
+Zanite Gemstones are also used for the [[Zanite tools]], the [[Zanite armor]], [[Zanite Gloves]], the [[Zanite Ring]] and the [[Zanite Pendant]].
+
+== Notes ==
+* EMC value 256, like an iron ingot (Enigmatica Zero).
+
+[[Category:Items]] [[Category:The Aether]]

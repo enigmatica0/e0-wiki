@@ -1,0 +1,30 @@
+{{Infobox
+| image      = Shield of Repulsion.png
+| type       = Accessory (shield slot)
+| id         = 17308
+| stack      = 1
+| durability = 512
+}}
+
+The '''Shield of Repulsion''' is an [[Accessories|accessory]] worn in the shield slot. While the wearer stands still, it turns nearby projectiles around and sends them back towards whoever shot them.
+
+== Obtaining ==
+The shield is one of the items in the [[Slider]]'s treasure chest in the [[Bronze Dungeon]] (see [[Aether dungeon loot]]). It cannot be crafted.
+
+== Usage ==
+The shield works only while the player is on the ground (or riding a mount that is on the ground) and not walking or strafing. Every tick it then checks the projectiles within 3 blocks of the player: arrows, thrown items (snowballs, eggs and other EntityThrowable entities), the Aether's projectiles (darts and other EntityProjectileBase entities), fireballs and [[Zephyr]] snowballs. Projectiles stuck in the ground and the player's own are ignored.
+
+A deflected projectile:
+* becomes the player's projectile (its shooter is set to the wearer);
+* is sent back along the line from its shooter (or, if it has none, away from the player) at a speed of 0.75 blocks per tick, with a small random spread; fireballs and Zephyr snowballs get the same direction as their acceleration;
+* plays a snare drum sound and gives off 12 flame particles.
+
+Each deflection costs 1 durability. The shield is removed from the slot when its damage reaches 512, so it deflects 512 projectiles.
+
+While the shield is worn, the player is drawn with a glow over the model; it is bright while the shield is active (standing still on the ground) and dim otherwise.
+
+== Notes ==
+* The original Aether drew the glow when the gloves slot held a Shield of Repulsion, not the shield slot; the multiplayer port checks the shield slot.
+* In multiplayer the glow is drawn on every player wearing the shield (the accessory slots are sent to the other players in the dimension).
+
+[[Category:The Aether]] [[Category:Items]] [[Category:Accessories]]

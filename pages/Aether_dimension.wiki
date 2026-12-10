@@ -1,0 +1,84 @@
+The '''Aether dimension''' is dimension 3, the world of [[The Aether]]: floating islands of [[Holystone]] over an empty void, reached through the [[Aether Portal]]. It has one biome, named "Aether" (biome ID 237). On the server it is saved in the world folder under <code>AETHER</code>.
+
+== Terrain ==
+
+The ground is made of islands at heights up to Y 127, with nothing below them. See [[Aether world generation]] for the terrain, clouds, ores, trees and dungeons.
+
+== Falling out ==
+
+A player who falls below Y −2 in the Aether is moved to the Overworld at the same X and Z and at Y 127, keeping their downward speed and their mount (the mount is recreated in the Overworld with its data). Then, in this order:
+* if a [[Cloud Parachute]] or [[Golden Parachute]] cloud is already carrying the player, it is opened again;
+* otherwise, if the inventory holds a [[Cloud Parachute]], one is used up and opens;
+* otherwise, the first [[Golden Parachute]] in the inventory opens and loses 1 durability.
+A parachute only opens if there is room for the cloud. On Peaceful difficulty the player's fall distance is set to −64, so the first 64 blocks of the fall do not count towards fall damage.
+
+== Day and night ==
+
+Until a player has defeated the [[Sun Spirit]], the sun stands still at noon in the Aether. Once anyone has defeated it, the Aether has the normal day/night cycle for all players. The flag is stored for the world (in <code>aether-world.dat</code> in the save folder) and sent to every client. After that, a player within 4 blocks of a [[Sun Altar]] in the Aether can set the time.
+
+== Sky and weather ==
+
+The base sky colour is a light blue-violet (#C0C0FF). The vanilla cloud layer is drawn at Y 8, below most islands. The fog is grey-blue and darkens at night.
+
+Rain and snow are disabled in the Aether biome, so no rain or snow falls there.
+
+== Spawning and respawning ==
+
+Players cannot respawn in the Aether: a player who dies there respawns in the Overworld. A spawn point in the Aether must be on top of a solid block.
+
+The first time a player enters the Aether, they get the achievement "Hostile Paradise" ("Ascend to the Aether") and a [[Golden Parachute]].
+
+== Banned blocks ==
+
+These items cannot be placed in the Aether (using them on a block does nothing):
+* [[mcw:Torch|Torch]]
+* [[mcw:Fire|Fire]]
+* [[mcw:Netherrack|Netherrack]]
+* [[mcw:Soul Sand|Soul Sand]]
+* [[mcw:Lava|Lava]] (the block as an item)
+* [[mcw:Nether Portal|Nether Portal]] (the block as an item)
+
+A [[mcw:Lava Bucket|Lava Bucket]] emptied in the Aether places [[Aerogel]] instead of lava. The Aether's light source is the [[Ambrosium Torch]].
+
+== Mobs ==
+
+Mobs spawn from the Aether biome's lists, with the weights and group sizes below (each mob's page has its own conditions). Creatures spawn on any difficulty; monsters only above Peaceful.
+
+{| class="wikitable sortable"
+! Mob !! Type !! Weight !! Group size
+|-
+| [[Phyg]] || Creature || 12 || 4
+|-
+| [[Aerbunny]] || Creature || 11 || 3
+|-
+| [[Swets]] || Creature || 10 || 4
+|-
+| [[Sheepuff]] || Creature || 10 || 4
+|-
+| [[Moa]] || Creature || 10 || 3
+|-
+| [[Flying Cow]] || Creature || 10 || 4
+|-
+| [[Aechor Plant]] || Creature || 8 || 3
+|-
+| [[Whirlwind]] || Creature || 8 || 2
+|-
+| [[Aerwhale]] || Monster || 8 || 3
+|-
+| [[Zephyr]] || Monster || 5 || 1
+|-
+| [[Cockatrice]] || Monster || 3 || 4
+|}
+
+Creatures are also placed when a chunk is generated. Vanilla mobs do not spawn in the Aether. The dungeon mobs ([[Sentry]], [[Chest Mimic]], [[Valkyrie]], [[Fire Minion]]) and the bosses come from the [[Aether world generation#Dungeons|dungeons]] (placed with the dungeon, released by a [[Carved Trap]] or a [[Chest Mimic]], or summoned by a boss), not from the spawn lists.
+
+== Music ==
+
+While a player is in the Aether, the client plays the Aether's own music instead of the vanilla tracks (from the Aether sound pack installed with the client).
+
+== Notes ==
+
+* The dimension's ID is 3 (the original used dimension 2 for some lookups, which broke block updates on a server).
+* The Overworld and the Aether use the same scale: a portal at X 100 leads to X 100.
+
+[[Category:The Aether]] [[Category:Mechanics]]

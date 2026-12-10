@@ -1,0 +1,25 @@
+{{Infobox
+| image      = Blue Music Disk.png
+| type       = Item (music disc)
+| id         = 17260
+| stack      = 1
+| made       = [[Altar]]
+}}
+
+The '''Blue Music Disk''' is an [[The Aether|Aether]] music disc. In a [[mcw:Jukebox|Jukebox]] it plays "Aether Tune" by Noisestorm; the tooltip shows "Noisestorm - Aether Tune".
+
+== Obtaining ==
+=== Altar ===
+The [[Altar]] turns any vanilla music disc into a Blue Music Disk in 2500 ticks (125 seconds).
+
+=== Loot ===
+It is one of the items in the ordinary chests of the [[Bronze Dungeon|Bronze]] and [[Silver Dungeon|Silver]] dungeons (see [[Aether dungeon loot]]).
+
+== Usage ==
+Used on an empty Jukebox, the disc is inserted and starts playing. The music comes from the Aether's sound files, which Enigmatica Zero installs with the pack.
+
+== Notes ==
+* Multiplayer port: inserting the disc plays it, with the "Now playing" message, for every player near the jukebox; the original showed the message only to the player who inserted it.
+* Enigmatica Zero gives it an EMC value of 2048, like an enchanted vanilla disc.
+
+[[Category:The Aether]] [[Category:Items]]

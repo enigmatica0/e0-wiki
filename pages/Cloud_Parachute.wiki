@@ -1,0 +1,36 @@
+{{Infobox
+| image      = Cloud Parachute.png
+| type       = Item
+| id         = 17296 (Cloud Parachute), 17297 (Golden Parachute)
+| stack      = 1
+| durability = Golden Parachute: 20
+| made       = Crafting table
+}}
+
+The '''Cloud Parachute''' and the '''Golden Parachute''' are [[The Aether|Aether]] items that create a small cloud under the player which slows their fall. The Cloud Parachute is used up when opened; the Golden Parachute has 20 durability and loses 1 per use.
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting|A1={{Slot|Cold Aercloud|icon=Cold Aercloud.png}}|B1={{Slot|Cold Aercloud|icon=Cold Aercloud.png}}|A2={{Slot|Cold Aercloud|icon=Cold Aercloud.png}}|B2={{Slot|Cold Aercloud|icon=Cold Aercloud.png}}|Output={{Slot|Cloud Parachute|icon=Cloud Parachute.png}}}}
+{{Crafting|A1={{Slot|Gold Aercloud|icon=Gold Aercloud.png}}|B1={{Slot|Gold Aercloud|icon=Gold Aercloud.png}}|A2={{Slot|Gold Aercloud|icon=Gold Aercloud.png}}|B2={{Slot|Gold Aercloud|icon=Gold Aercloud.png}}|Output={{Slot|Golden Parachute|icon=Golden Parachute.png}}}}
+
+=== First visit ===
+The first time a player is in the Aether, they get a Golden Parachute and an achievement. In multiplayer this is recorded per player (EnteredAether, saved with the player). In release 0.12.39 a death resets this flag along with the rest of the Aether player data (see [[Life Shard#Notes|Life Shard]]), so the player gets another Golden Parachute on their next visit.
+
+== Usage ==
+Right-clicking opens the parachute if the 1×1×1 space under the player's feet is free of blocks and water. It plays a cloud sound, and the Cloud Parachute is consumed or the Golden Parachute loses 1 durability.
+
+While the parachute is open:
+* the player's downward speed is capped at 0.25 blocks per tick (5 blocks per second);
+* the player's fall distance is reset every tick, so landing does no fall damage;
+* the cloud follows the player and gives off cloud particles.
+The cloud disappears, with a puff and a sound, when it touches a block or water (on landing, or against a wall).
+
+=== Falling out of the Aether ===
+A player who falls below y −2 in the Aether arrives in the [[mcw:Overworld|Overworld]] at y 127 (see [[Aether dimension]]). A parachute opens automatically on arrival: the one already open, if any; otherwise a Cloud Parachute from the inventory is consumed; otherwise the first Golden Parachute in the inventory is used and loses 1 durability. A parachute opens only if the space under the player is free.
+
+== Notes ==
+* The Golden Parachute is tinted gold; both use the same icon.
+* Enigmatica Zero gives the Cloud Parachute an EMC value of 4 and the Golden Parachute 192.
+
+[[Category:The Aether]] [[Category:Items]]

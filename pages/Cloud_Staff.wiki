@@ -1,0 +1,28 @@
+{{Infobox
+| image      = Cloud Staff.png
+| type       = Item
+| id         = 17298
+| stack      = 1
+| durability = 60
+}}
+
+The '''Cloud Staff''' is an [[The Aether|Aether]] item that summons two small clouds at the player's shoulders. The clouds shoot ice balls when the player swings their arm.
+
+== Obtaining ==
+The Cloud Staff is one of the items in the [[Valkyrie Queen]]'s treasure chest in the [[Silver Dungeon]] (see [[Aether dungeon loot]]).
+
+== Usage ==
+Right-clicking spawns two mini clouds, one at each side of the player, and costs 1 durability. Nothing happens if any mini cloud already exists within 128 blocks of the player.
+
+A mini cloud:
+* has 5 health and lives for 3600 ticks (180 seconds), then disappears in a puff;
+* flies to its place 1.05 blocks to the left or right of the player and follows the player; it disappears if the player dies or is gone;
+* when the player swings their arm (attacks or uses an item) and the cloud is at its place, shoots an ice ball in the direction the player looks, at most once every 40 ticks (2 seconds) per cloud;
+
+An ice ball does 5 damage to a living entity it touches, then bursts. It does not hurt [[Fire Minion]]s, and ice balls from a cloud do not hurt the [[Sun Spirit]]. It lasts up to 300 ticks (15 seconds).
+
+== Notes ==
+* The 128-block check counts any player's mini clouds, so in multiplayer a player cannot summon clouds while another player's clouds are within 128 blocks.
+* The clouds are saved with the world, but the link to their player is not: after a reload a cloud looks for the nearest player it can see within 16 blocks.
+
+[[Category:The Aether]] [[Category:Items]] [[Category:Weapons]]

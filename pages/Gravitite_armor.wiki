@@ -1,0 +1,59 @@
+{{Infobox
+| title      = Gravitite armor
+| image      = Gravitite Chestplate.png
+| type       = Armor
+| made       = Crafting table
+}}
+
+'''Gravitite armor''' is a set of four armor pieces made from [[Enchanted Gravitite]], with the stats of vanilla diamond armor. Worn as a full set with [[Gravitite Gloves]], it boosts jumps and prevents fall damage.
+
+{| class="wikitable"
+! Piece !! ID !! Armor !! Durability !! Altar repair
+|-
+| {{Item|Gravitite Helmet|icon=Gravitite Helmet.png}} || 17320 || 3 || 363 || 12000 ticks (600 s)
+|-
+| {{Item|Gravitite Chestplate|icon=Gravitite Chestplate.png}} || 17321 || 8 || 528 || 20000 ticks (1000 s)
+|-
+| {{Item|Gravitite Leggings|icon=Gravitite Leggings.png}} || 17322 || 6 || 495 || 15000 ticks (750 s)
+|-
+| {{Item|Gravitite Boots|icon=Gravitite Boots.png}} || 17323 || 3 || 429 || 12000 ticks (600 s)
+|}
+
+Armor values are in half-icons of the armor bar (a full set of 3/8/6/3 is 20, the whole bar). The values and durabilities are those of the vanilla diamond armor material.
+
+== Obtaining ==
+
+=== Crafting ===
+Gravitite Helmet:
+
+{{Crafting|A1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|B1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|C1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|A2={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|C2={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|Output={{Slot|Gravitite Helmet|icon=Gravitite Helmet.png}}}}
+
+Gravitite Chestplate:
+
+{{Crafting|A1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|C1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|A2={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|B2={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|C2={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|A3={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|B3={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|C3={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|Output={{Slot|Gravitite Chestplate|icon=Gravitite Chestplate.png}}}}
+
+Gravitite Leggings:
+
+{{Crafting|A1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|B1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|C1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|A2={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|C2={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|A3={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|C3={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|Output={{Slot|Gravitite Leggings|icon=Gravitite Leggings.png}}}}
+
+Gravitite Boots:
+
+{{Crafting|A1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|C1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|A2={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|C2={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}|Output={{Slot|Gravitite Boots|icon=Gravitite Boots.png}}}}
+
+== Usage ==
+
+=== Set effect ===
+With all four pieces worn and [[Gravitite Gloves]] in the gloves slot (see [[Accessories]]):
+* A jump sets the player's upward speed to 1.0, once per jump (it resets when the player is back on the ground and not jumping).
+* The player's fall distance is set to −1 every tick, so the player takes no fall damage.
+The effect is checked once per tick for every player, on the server.
+
+The [[Altar]] repairs the pieces and the [[Gravitite Gloves]] fully (times in the table; gloves 10000 ticks), using [[Ambrosium Shard]]s as fuel (500 ticks per shard).
+
+== Notes ==
+* The original Aether's code has a dungeon loot function with Gravitite armor in it, but nothing calls it: Gravitite armor is only crafted.
+
+== See also ==
+* [[Gravitite tools]] · [[Zanite armor]]
+
+[[Category:Armor]] [[Category:Items]] [[Category:The Aether]]

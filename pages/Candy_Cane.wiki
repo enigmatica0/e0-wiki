@@ -1,0 +1,16 @@
+{{Infobox
+| image      = Candy Cane.png
+| type       = Item (food)
+| id         = 17354
+| stack      = 64
+}}
+
+The '''Candy Cane''' is a Christmas food from the [[The Aether|Aether]].
+
+== Obtaining ==
+Each hit with a [[Candy Sword]] on a mob that is hurt or dying has a 1 in 25 chance to make it drop a Candy Cane; this costs the sword 1 extra durability. The Candy Sword comes only from [[Present]]s. Christmas content (Christmas trees with presents, generated in 1 of 64 chunks) is switched off by default (<code>christmasContent=false</code> in config/Aether.cfg), and Enigmatica Zero does not switch it on.
+
+== Usage ==
+Eating a Candy Cane restores 2 hunger (one shank).
+
+[[Category:The Aether]] [[Category:Items]]

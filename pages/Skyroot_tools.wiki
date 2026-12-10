@@ -1,0 +1,76 @@
+{{Infobox
+| title      = Skyroot tools
+| image      = Skyroot Pickaxe.png
+| type       = Tools and weapon
+| durability = 59
+| stack      = 1
+| made       = Crafting table
+}}
+
+The '''Skyroot tools''' are the [[Skyroot Pickaxe]], [[Skyroot Shovel]], [[Skyroot Axe]] and [[Skyroot Sword]]: the first tier of Aether tools, made from [[Skyroot Plank]]s and [[Skyroot Stick]]s. They have the stats of vanilla wooden tools; used on natural Aether blocks, the pickaxe, shovel and axe drop twice as many items.
+
+{| class="wikitable"
+! Tool !! ID !! Durability !! Damage !! Mining speed !! Altar repair
+|-
+| {{Item|Skyroot Pickaxe|icon=Skyroot Pickaxe.png}} || 17269 || 59 || 2 || 2.0 || 250 ticks (12.5 s)
+|-
+| {{Item|Skyroot Shovel|icon=Skyroot Shovel.png}} || 17273 || 59 || 1 || 2.0 || 200 ticks (10 s)
+|-
+| {{Item|Skyroot Axe|icon=Skyroot Axe.png}} || 17277 || 59 || 3 || 2.0 || 200 ticks (10 s)
+|-
+| {{Item|Skyroot Sword|icon=Skyroot Sword.png}} || 17281 || 59 || 4 || 1.5 (15 on cobweb) || 250 ticks (12.5 s)
+|}
+
+Damage is in half-hearts (1 = half a heart), as for vanilla tools.
+
+== Obtaining ==
+
+=== Skyroot Pickaxe ===
+{{Crafting|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|B1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|C1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|B3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Skyroot Pickaxe|icon=Skyroot Pickaxe.png}}}}
+
+=== Skyroot Shovel ===
+{{Crafting|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|A2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|A3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Skyroot Shovel|icon=Skyroot Shovel.png}}}}
+
+=== Skyroot Axe ===
+{{Crafting|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|B1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|A2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|B3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Skyroot Axe|icon=Skyroot Axe.png}}}}
+
+=== Skyroot Sword ===
+{{Crafting|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|A2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}|A3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}|Output={{Slot|Skyroot Sword|icon=Skyroot Sword.png}}}}
+
+== Usage ==
+
+=== Double drops ===
+A block broken with the matching Skyroot tool drops twice its normal items (and counts twice in the block-mined statistic):
+{| class="wikitable"
+! Tool !! Block !! Condition
+|-
+| Skyroot Pickaxe || [[Holystone]], [[Mossy Holystone]] || only blocks generated with the world (metadata 0 or 2); placed holystone drops one
+|-
+| Skyroot Pickaxe || [[Ambrosium Ore]] || always
+|-
+| Skyroot Shovel || [[Aether Dirt]], [[Quicksoil]] || only blocks generated with the world (metadata 0); placed blocks drop one
+|-
+| Skyroot Shovel || [[Aether Grass]] || always (it drops [[Aether Dirt]])
+|-
+| Skyroot Axe || [[Skyroot Log]], [[Golden Oak Log]] || every log except player-placed skyroot logs (metadata 1)
+|}
+
+=== Harvestable blocks ===
+The Aether pickaxes, shovels and axes only harvest the blocks on their own lists; any other block that needs a tool (vanilla stone and ores included) breaks without dropping anything. The lists grow with each material:
+* Pickaxes, all materials: [[Holystone]], [[Mossy Holystone]], [[Holystone Bricks]], [[Holystone Stairs]], [[Holystone Fence]], [[Mossy Holystone Stairs]], [[Mossy Holystone Fence]], [[Ambrosium Ore]], [[Freezer]], [[Incubator]], [[Quicksoil Glass]].
+* Holystone pickaxe and better, in addition: [[Icestone]], [[Icestone Stairs]], [[Icestone Fence]], [[Zanite Ore]], [[Zanite Block]], [[Altar]], [[Pillar]], [[Carved Stone]], [[Angelic Stone]], [[Hellfire Stone]], [[Sentry Stone]], [[Light Angelic Stone]], [[Light Hellfire Stone]], and the carved, angelic and hellfire stairs and fences.
+* Zanite pickaxe and better, in addition: [[Gravitite Ore]], [[Enchanted Gravitite]].
+* Gravitite and Valkyrie pickaxes, in addition: [[Aerogel]].
+* Shovels: [[Quicksoil]], [[Aether Dirt]], [[Aether Grass]], [[Aercloud|Aerclouds]], [[mcw:Snow|Snow]].
+* Axes: [[Skyroot Plank]], [[Skyroot Log]], [[Golden Oak Log]], [[Skyroot Fence]], [[Skyroot Stairs]].
+The mining speed in the table applies to the blocks on the tool's list.
+
+The Skyroot Pickaxe is built on the vanilla pickaxe class, so it also mines vanilla stone-type blocks at its speed of 2.0, but does not harvest them.
+
+== Notes ==
+* The [[Altar]] repairs a Skyroot tool fully, using [[Ambrosium Shard]]s as fuel (500 ticks per shard); enchantments are kept.
+
+== See also ==
+* [[Holystone tools]] · [[Zanite tools]] · [[Gravitite tools]] · [[Valkyrie tools]]
+
+[[Category:Tools]] [[Category:Weapons]] [[Category:Items]] [[Category:The Aether]]

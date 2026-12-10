@@ -1,0 +1,26 @@
+{{Infobox
+| image      = Present.png
+| type       = Block
+| id         = 418
+| hardness   = 0.1
+| stack      = 64
+}}
+
+A '''Present''' is a gift box that generates around Christmas trees. Christmas trees only generate when the Aether's ''christmasContent'' setting is on (off by default, not changed by Enigmatica Zero), so Presents do not appear on the server.
+
+== Obtaining ==
+Presents generate on the ground around Christmas trees (see [[Christmas Leaves]]).
+
+== Usage ==
+Breaking a Present opens it; the Present itself is not dropped. The content is chosen at random:
+{| class="wikitable"
+! Chance !! Content
+|-
+| 1 in 4 || 6 to 9 experience orbs worth 1 each
+|-
+| 1 in 4 || a [[Candy Sword]] with a chance of 1 in 9, otherwise 6 to 9 [[Ginger Bread Man|Ginger Bread Men]]
+|-
+| 1 in 2 || a lit explosive present: it explodes after 80 ticks (4 seconds) with an explosion of power 0.5
+|}
+
+[[Category:Blocks]] [[Category:The Aether]]

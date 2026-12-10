@@ -1,0 +1,23 @@
+{{Infobox
+| image      = Crystal Leaves.png
+| type       = Block
+| id         = 421:0 (Crystal Leaves), 421:1 (Crystal Fruit Leaves)
+| hardness   = 0.2
+| stack      = 64
+}}
+
+'''Crystal Leaves''' are the blue leaves of the floating crystal trees. '''Crystal Fruit Leaves''' are the variant that bears [[White Apple]]s.
+
+== Obtaining ==
+Breaking Crystal Fruit Leaves drops one [[White Apple]]. Breaking Crystal Leaves drops nothing, with any tool.
+
+=== Natural generation ===
+A floating crystal tree generates in 1 of 32 chunks, at height 32 to 95, where a box of about 18 × 23 × 18 blocks around the spot is entirely air. It is a small islet of [[Holystone]] topped with [[Aether Grass]], with a [[Skyroot Log]] trunk 7 blocks high, short log branches near the top and leaves around them. Each leaf block is Crystal Leaves or Crystal Fruit Leaves with equal chance. See [[Aether world generation]].
+
+== Mechanics ==
+Crystal Leaves decay like [[Skyroot Leaves]]: with no Aether log reachable through connected crystal leaves within 4 blocks, a leaf disappears on a random tick, without drops.
+
+== Notes ==
+* EMC value 1 (Enigmatica Zero; metadata 0 only).
+
+[[Category:Blocks]] [[Category:Plants]] [[Category:The Aether]]

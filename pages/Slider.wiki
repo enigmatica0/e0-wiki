@@ -1,0 +1,43 @@
+{{Infobox
+| type       = Mob (boss)
+| health     = 500
+| damage     = 6 (on contact while moving)
+| spawn      = One in each [[Bronze Dungeon]]
+| drops      = [[Bronze Key]], 7–9 [[Carved Stone]]
+}}
+
+The '''Slider''' is the boss of the [[Bronze Dungeon]]: a 2×2×2 block of carved stone that slides in straight lines at the player and crushes blocks in its path.
+
+== Spawning ==
+One Slider is placed in the middle of the boss room of every Bronze Dungeon when the dungeon generates. It never despawns. It starts asleep and does nothing until it is hit.
+
+== Behavior ==
+Only hits from a player holding a pickaxe, or a tool from a mod that uses its own texture sheet (all Aether pickaxes, axes and shovels), do damage. Any other hit does nothing, and the Slider says in chat "Hmm. Perhaps I need to attack it with a Pickaxe?" (at most once every 60 ticks).
+
+The first damaging hit wakes it. The player who hit it becomes its target, the doorway of the boss room is walled up with [[Locked Carved Stone]], and the boss bar appears.
+
+While awake it repeats a cycle:
+* It picks one direction along an axis towards the target: along X or Z, whichever distance is larger, or up or down if the height difference is the largest (or, with a 1 in 5 chance, whenever the height difference is over 0.25 blocks).
+* It slides in that direction, speeding up by 0.035 blocks per tick each tick (0.07 at 125 health or less), up to 2 blocks per tick, and stops when it has passed the target.
+* When it hits a block, it breaks the blocks across its front face (5×5 points, 0.75 blocks apart) and drops them as items, except [[Locked Carved Stone|locked dungeon blocks]] (only while the Slider is between y 4 and y 124). It then stops.
+* After stopping it waits 12 ticks, or 8 ticks after overshooting the target (4 at 125 health or less, where the wait also counts down faster).
+
+Touching it while it moves deals 6 damage, throws the entity up (+0.35 vertical speed) and doubles its horizontal speed, and stops the Slider. A damaging hit while it moves cuts its speed to 75%. It takes no knockback. At 125 health or less its texture turns red.
+
+If its target dies or is gone, it goes back to sleep and opens the doorway; its health stays as it was.
+
+== Defeat ==
+When it dies:
+* the doorway opens (a 4×4 opening),
+* every [[Locked Carved Stone]] and [[Locked Sentry Stone]] connected to the boss room's corner turns into its normal, breakable form,
+* the middle of the raised block in the centre of the floor turns into four trapdoors over the chamber with the [[Treasure Chest]],
+* every player within 48 blocks gets the achievement "Like a Bossaru!" (Defeat the bronze boss).
+
+== Drops ==
+A [[Bronze Key]] and 7 to 9 [[Carved Stone]].
+
+== Notes ==
+Each boss has a name made up when it spawns; the boss bar shows that title. While a boss is engaged it reports its title and health every 10 ticks to every player within 48 blocks, who see its boss bar; a client hides the bar about 2 seconds after the last report. Boss chat lines go to the players within 32 blocks. When a boss dies, every player within 48 blocks gets the achievement for it.
+* Enigmatica Zero: the boss state is per boss (the original had one current boss for the whole game), and the boss bar and defeat credit go to all nearby players. The awake state and texture are sent to clients.
+
+[[Category:The Aether]] [[Category:Mobs]] [[Category:Bosses]]

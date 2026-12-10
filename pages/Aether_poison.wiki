@@ -1,0 +1,22 @@
+'''Aether poison''' is a status the [[The Aether|Aether]] gives players, separate from vanilla's Poison potion effect. A poisoned player takes damage at intervals and their view drifts; a cure ends the poison and makes the player immune for a while.
+
+== Causes ==
+A player is poisoned by:
+* a needle shot by an [[Aechor Plant]] or a [[Cockatrice]] (EntityPoisonNeedle);
+* a [[Poison Dart]];
+* drinking a [[Skyroot Bucket#Poison Bucket|Poison Bucket]].
+Players in Creative mode are not poisoned by needles or darts. A player who is currently immune (after a cure) cannot be poisoned.
+
+== Effect ==
+Poisoning sets the player's poison time to 500 ticks (25 seconds), even if they were already poisoned. While it runs down, the player takes 1 damage (half a heart) whenever the time is a multiple of 50, which is 10 hits, 10 damage in total, every 50 ticks (2.5 seconds). The damage is generic damage, so armor does not reduce it.
+
+On the poisoned player's own client the screen has a purple vignette that pulses with the damage interval, and their view and movement drift randomly every tick.
+
+== Cure ==
+A [[Skyroot Bucket#Remedy Bucket|Remedy Bucket]] or a [[White Apple]] cures poison. A cure sets the poison time to −1500: the player is immune to poison for 1500 ticks (75 seconds), shown by a green vignette that fades out. A cure fails only when the poison time is exactly −500; the White Apple is then not eaten and the Remedy Bucket not emptied.
+
+== Notes ==
+* Multiplayer port: each player has their own poison time, saved with the player and counted down by the server, which deals the damage. The original kept one poison time for the local player and ran it from the client's render loop. The server sends the time to the poisoned player when poison starts, ends or is cured, and every 100 ticks (5 seconds) while it runs; their client counts its copy down in between to draw the effects.
+* The drifting view is computed on the client, since player movement is client-controlled in Minecraft 1.2.5.
+
+[[Category:The Aether]] [[Category:Mechanics]]

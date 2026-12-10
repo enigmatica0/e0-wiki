@@ -1,0 +1,119 @@
+'''Aether stairs and fences''' are made from [[Holystone]], [[Mossy Holystone]], [[Icestone]] and [[Skyroot Plank]]s. They behave like vanilla stairs and fences. The stairs and fences of the dungeon stones (Carved, Angelic, Hellfire) are described on [[Dungeon blocks]].
+
+== Blocks ==
+{| class="wikitable"
+! Block !! ID !! Material !! Hardness !! Tool
+|-
+| {{Item|Holystone Stairs|icon=Holystone Stairs.png}} || 422 || {{Slot|Holystone|icon=Holystone.png}} || 0.5 || Pickaxe (Skyroot or better)
+|-
+| {{Item|Mossy Holystone Stairs|icon=Mossy Holystone Stairs.png}} || 423 || {{Slot|Mossy Holystone|icon=Mossy Holystone.png}} || 0.5 || Pickaxe (Skyroot or better)
+|-
+| {{Item|Icestone Stairs|icon=Icestone Stairs.png}} || 424 || {{Slot|Icestone|icon=Icestone.png}} || 3.0 || Pickaxe (Holystone or better)
+|-
+| {{Item|Skyroot Stairs|icon=Skyroot Stairs.png}} || 425 || {{Slot|Skyroot Plank|icon=Skyroot Plank.png}} || 2.0 || Axe
+|-
+| {{Item|Holystone Fence|icon=Holystone Fence.png}} || 429 || {{Slot|Holystone|icon=Holystone.png}} || 0.5 || Pickaxe (Skyroot or better)
+|-
+| {{Item|Mossy Holystone Fence|icon=Mossy Holystone Fence.png}} || 430 || {{Slot|Mossy Holystone|icon=Mossy Holystone.png}} || 0.5 || Pickaxe (Skyroot or better)
+|-
+| {{Item|Icestone Fence|icon=Icestone Fence.png}} || 431 || {{Slot|Icestone|icon=Icestone.png}} || 3.0 || Pickaxe (Holystone or better)
+|-
+| {{Item|Skyroot Fence|icon=Skyroot Fence.png}} || 432 || {{Slot|Skyroot Plank|icon=Skyroot Plank.png}} || 2.0 || Axe
+|}
+
+Stairs take the hardness of their material block. The Skyroot Fence has a resistance of 5.0.
+
+== Obtaining ==
+=== Holystone Stairs ===
+{{Crafting
+|C1={{Slot|Holystone|icon=Holystone.png}}
+|B2={{Slot|Holystone|icon=Holystone.png}}
+|C2={{Slot|Holystone|icon=Holystone.png}}
+|A3={{Slot|Holystone|icon=Holystone.png}}
+|B3={{Slot|Holystone|icon=Holystone.png}}
+|C3={{Slot|Holystone|icon=Holystone.png}}
+|Output={{Slot|Holystone Stairs|icon=Holystone Stairs.png|n=4}}
+}}
+
+=== Mossy Holystone Stairs ===
+{{Crafting
+|C1={{Slot|Mossy Holystone|icon=Mossy Holystone.png}}
+|B2={{Slot|Mossy Holystone|icon=Mossy Holystone.png}}
+|C2={{Slot|Mossy Holystone|icon=Mossy Holystone.png}}
+|A3={{Slot|Mossy Holystone|icon=Mossy Holystone.png}}
+|B3={{Slot|Mossy Holystone|icon=Mossy Holystone.png}}
+|C3={{Slot|Mossy Holystone|icon=Mossy Holystone.png}}
+|Output={{Slot|Mossy Holystone Stairs|icon=Mossy Holystone Stairs.png|n=6}}
+}}
+
+=== Icestone Stairs ===
+{{Crafting
+|C1={{Slot|Icestone|icon=Icestone.png}}
+|B2={{Slot|Icestone|icon=Icestone.png}}
+|C2={{Slot|Icestone|icon=Icestone.png}}
+|A3={{Slot|Icestone|icon=Icestone.png}}
+|B3={{Slot|Icestone|icon=Icestone.png}}
+|C3={{Slot|Icestone|icon=Icestone.png}}
+|Output={{Slot|Icestone Stairs|icon=Icestone Stairs.png|n=4}}
+}}
+
+=== Skyroot Stairs ===
+{{Crafting
+|C1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|C2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|A3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|C3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|Output={{Slot|Skyroot Stairs|icon=Skyroot Stairs.png|n=4}}
+}}
+
+=== Holystone Fence ===
+{{Crafting
+|A1={{Slot|Holystone|icon=Holystone.png}}
+|B1={{Slot|Holystone|icon=Holystone.png}}
+|C1={{Slot|Holystone|icon=Holystone.png}}
+|A2={{Slot|Holystone|icon=Holystone.png}}
+|B2={{Slot|Holystone|icon=Holystone.png}}
+|C2={{Slot|Holystone|icon=Holystone.png}}
+|Output={{Slot|Holystone Fence|icon=Holystone Fence.png|n=6}}
+}}
+
+=== Mossy Holystone Fence ===
+{{Crafting
+|A1={{Slot|Mossy Holystone|icon=Mossy Holystone.png}}
+|B1={{Slot|Mossy Holystone|icon=Mossy Holystone.png}}
+|C1={{Slot|Mossy Holystone|icon=Mossy Holystone.png}}
+|A2={{Slot|Mossy Holystone|icon=Mossy Holystone.png}}
+|B2={{Slot|Mossy Holystone|icon=Mossy Holystone.png}}
+|C2={{Slot|Mossy Holystone|icon=Mossy Holystone.png}}
+|Output={{Slot|Mossy Holystone Fence|icon=Mossy Holystone Fence.png|n=6}}
+}}
+
+=== Icestone Fence ===
+{{Crafting
+|A1={{Slot|Icestone|icon=Icestone.png}}
+|B1={{Slot|Icestone|icon=Icestone.png}}
+|C1={{Slot|Icestone|icon=Icestone.png}}
+|A2={{Slot|Icestone|icon=Icestone.png}}
+|B2={{Slot|Icestone|icon=Icestone.png}}
+|C2={{Slot|Icestone|icon=Icestone.png}}
+|Output={{Slot|Icestone Fence|icon=Icestone Fence.png|n=6}}
+}}
+
+=== Skyroot Fence ===
+{{Crafting
+|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|C1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|A2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|C2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|Output={{Slot|Skyroot Fence|icon=Skyroot Fence.png|n=6}}
+}}
+
+== Notes ==
+* The holystone and mossy holystone stairs and fences need an Aether pickaxe from [[Skyroot Pickaxe|Skyroot]] up, the icestone ones a [[Holystone Pickaxe]] or better; the Skyroot stairs and fence are mined faster with Aether axes.
+* EMC values (Enigmatica Zero): Holystone and Mossy Holystone stairs and fences 1, Icestone Stairs 6, Icestone Fence 4, Skyroot Stairs 12, Skyroot Fence 8.
+
+[[Category:Blocks]] [[Category:The Aether]]

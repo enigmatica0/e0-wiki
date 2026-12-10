@@ -1,0 +1,36 @@
+{{Infobox
+| image      = Skyroot Log.png
+| type       = Block
+| id         = 393:0 (Skyroot Log), 393:2 (Golden Oak Log)
+| tool       = Axe
+| hardness   = 2.0
+| stack      = 64
+}}
+
+'''Skyroot Log''' is the wood of the Aether's trees. '''Golden Oak Log''' is the wood of the rare golden oak, from which [[Golden Amber]] is cut.
+
+== Obtaining ==
+Breaking either kind of log drops one Skyroot Log: a Golden Oak Log does not drop itself.
+
+* A [[Skyroot Axe]] doubles the drop, except for Skyroot Logs placed by a player.
+* A Golden Oak Log broken with a [[Zanite Axe]] or [[Gravitite Axe]] also drops 2 to 3 [[Golden Amber]] with a chance of 1 in 2. Other tools give no amber.
+
+=== Natural generation ===
+Each chunk gets 3 tree attempts on the islands; each is a golden oak with a chance of 1 in 100, otherwise a skyroot tree. Skyroot Logs are also the trunks of the floating crystal trees (see [[Crystal Leaves]]). See [[Aether world generation]] and [[Skyroot Sapling]].
+
+== Usage ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Skyroot Log|icon=Skyroot Log.png}}
+|Output={{Slot|Skyroot Plank|icon=Skyroot Plank.png|n=4}}
+}}
+
+Either kind of log can be used.
+
+== Mechanics ==
+Generated Skyroot Logs have metadata 0 and Golden Oak Logs 2; a log placed by a player gets metadata 1 (Skyroot) or 3 (Golden Oak). The Skyroot Axe bonus skips metadata 1 only. Leaves stay alive only within reach of any Aether log (see [[Skyroot Leaves]]).
+
+== Notes ==
+* EMC value 32 for both kinds (Enigmatica Zero).
+
+[[Category:Blocks]] [[Category:Plants]] [[Category:The Aether]]

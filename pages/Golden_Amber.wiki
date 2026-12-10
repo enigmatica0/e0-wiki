@@ -1,0 +1,32 @@
+{{Infobox
+| image      = Golden Amber.png
+| type       = Item
+| id         = 17261
+| stack      = 64
+}}
+
+'''Golden Amber''' is a material cut from [[Golden Oak Log]]s, used for darts and the dart shooter.
+
+== Obtaining ==
+A Golden Oak Log broken with a [[Zanite Axe]] or [[Gravitite Axe]] drops 2 to 3 Golden Amber with a chance of 1 in 2. Other tools never give amber.
+
+== Usage ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Golden Amber|icon=Golden Amber.png}}
+|A2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}
+|A3={{Slot|Feather|link=mcw:Feather|icon=MC Feather.png}}
+|Output={{Slot|Golden Dart|icon=Golden Dart.png}}
+}}
+
+{{Crafting
+|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|A2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|A3={{Slot|Golden Amber|icon=Golden Amber.png}}
+|Output={{Slot|Dart Shooter|icon=Dart Shooter.png}}
+}}
+
+== Notes ==
+* EMC value 32 (Enigmatica Zero).
+
+[[Category:Items]] [[Category:The Aether]]

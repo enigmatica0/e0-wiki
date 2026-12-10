@@ -1,0 +1,67 @@
+{{Infobox
+| type       = Mob
+| health     = 40 at spawn (maximum 20)
+| spawn      = [[Aether Grass]], light above 8
+| drops      = 3 [[mcw:Feather|Feathers]]
+}}
+
+The '''Moa''' is a large bird of [[The Aether]]. Wild moas lay [[#Moa Egg|Moa Eggs]]; a moa hatched from an egg in an [[Incubator]] can be raised, saddled and ridden, with several jumps in the air depending on its colour.
+
+== Spawning ==
+Moas are in the creature spawn list of the Aether biome with weight 10 (of 79) in groups of 3 (config <code>rarityMoa</code>, <code>groupSizeMoa</code>). They spawn only on [[Aether Grass]] with a light level above 8, in a free space without liquid. Wild moas are adults and despawn like other animals.
+
+=== Colours ===
+A wild moa's colour is picked at random; the colour sets the number of jumps in the air when ridden and the number of [[Aechor Petal]]s a chick needs to grow up.
+{| class="wikitable"
+! Colour !! Chance (wild) !! Jumps in the air !! Petals to grow up
+|-
+| Blue || 80% (100 of 125) || 3 || 4
+|-
+| White || 16% (20 of 125) || 4 || 5
+|-
+| Black || 4% (5 of 125) || 8 || 9
+|}
+
+== Behavior ==
+Moas wander like animals. They fall slowly (downward speed reduced to 60% every tick in the air, 63.75% with a rider), take no fall damage and step up full blocks.
+
+Every moa except a chick lays an egg of its own colour every 6000 to 11999 ticks (5 to 10 minutes).
+
+=== Raising ===
+An [[Incubator]] hatches a Moa Egg into a chick of the egg's colour. Chicks and the moas raised from them do not despawn; chicks lay no eggs.
+* Right-clicking a chick with an [[Aechor Petal]] feeds it one petal. After eating, it is well fed and refuses petals until it gets hungry again (a 1 in 2000 chance each tick, about 100 seconds on average). It grows up once it has eaten one petal more than its colour's number of jumps (see the table).
+* Right-clicking a well-fed chick, or a grown moa with anything but a saddle, toggles whether it follows that player. Right-clicking a hungry chick without a petal does nothing, and so does right-clicking a wild moa.
+
+=== Riding ===
+Right-clicking a grown moa with a [[mcw:Saddle|Saddle]] uses up the saddle and saddles the moa. A saddled moa does not move on its own; right-clicking it mounts it. The rider steers with the movement keys (top horizontal speed 0.375 blocks per tick) and jumps:
+{| class="wikitable"
+! Jump !! Upward speed
+|-
+| From the ground || 0.875
+|-
+| In water || 0.5
+|-
+| In the air (as many as the colour allows, restored on landing) || 0.75
+|}
+The rider takes no fall damage, and a player cannot hurt the moa while a player rides it. A saddle can be crafted in the Aether; see [[Phyg#Riding]].
+
+== Drops ==
+3 [[mcw:Feather|Feathers]]. The saddle is not dropped.
+
+== Moa Egg ==
+{{Infobox
+| title      = Moa Egg
+| image      = Blue Moa Egg.png
+| type       = Item
+| id         = 17259 (damage value = colour: 0 Blue, 1 Black, 2 White)
+| stack      = 64
+}}
+The '''Moa Egg''' ("Blue Moa Egg", "Black Moa Egg", "White Moa Egg") is the item a moa lays, tinted in the moa's colour. Placed in an [[Incubator]], it hatches into a moa chick of that colour.
+
+Moas lay them (see above). Blue Moa Eggs are also found in Aether dungeon chests (see [[Aether dungeon loot]]).
+
+== Notes ==
+* Multiplayer: a moa's colour, saddle, age (chick, grown) and remaining air jumps are sent to clients when it appears and when they change, so every player sees the right colour and the rider's display shows the jumps left. The rider's movement keys are sent to the server, which steers the moa.
+* The code has a handler that makes a moa hit by a mob throw its rider (1 in 3 chance), but it uses an older method signature and does not run in 1.2.5.
+
+[[Category:Mobs]] [[Category:Items]] [[Category:The Aether]]

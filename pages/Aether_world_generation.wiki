@@ -1,0 +1,80 @@
+'''Aether world generation''' is how the terrain of the [[Aether dimension]] is made: islands of [[Holystone]] floating over a void, clouds of [[Aercloud]], ores, trees, plants and the three dungeons.
+
+== Terrain ==
+
+The islands come from three-dimensional noise: a block is [[Holystone]] where the noise density is positive and air elsewhere. The generator pulls the density towards a negative value below Y 32 and, increasingly, towards the top of the world, so the terrain forms separate islands with open sky above and empty space below. There is no bedrock, water level or lava.
+
+The top of every run of holystone in a column becomes [[Aether Grass]], with a few blocks of [[Aether Dirt]] under it; the depth (about 3 blocks) varies with a second noise. Where that depth works out to 0 or less, the holystone stays bare.
+
+== Ores and veins ==
+
+Veins replace only plain [[Holystone]] (not [[Mossy Holystone]]). Per chunk:
+
+{| class="wikitable"
+! Block !! Veins per chunk !! Vein size (blocks) !! Height (Y)
+|-
+| [[Aether Dirt]] || 20 || 32 || 0–127
+|-
+| [[Icestone]] || 10 || 32 || 0–127
+|-
+| [[Ambrosium Ore]] || 20 || 16 || 0–127
+|-
+| [[Zanite Ore]] || 15 || 8 || 0–63
+|-
+| [[Gravitite Ore]] || 8 || 7 || 0–31
+|}
+
+The vein size is the vanilla ore generator's size parameter; the vein's start height is 2 to 4 blocks above the chosen Y.
+
+== Clouds ==
+
+Clouds are drifting strings of [[Aercloud]] blocks, placed only in air:
+
+{| class="wikitable"
+! Cloud !! Chance per chunk !! Height (Y) !! Length (steps)
+|-
+| [[Cold Aercloud]] || 1 in 7 || 32–95 || 16
+|-
+| [[Blue Aercloud]] || 1 in 13 || 32–95 || 8
+|-
+| [[Gold Aercloud]] || 1 in 50 || 96–127 || 4
+|-
+| [[Cold Aercloud]], flat layer || 1 in 50 || 0–31 || 64
+|}
+
+Each step moves the cloud by up to 1 block plus a fixed drift chosen for the whole cloud and adds a small blob of cloud blocks. The flat clouds below Y 32 move up or down only on 1 step in 10 and have blobs three times as wide.
+
+== Trees and plants ==
+
+* Trees: 3 attempts per chunk, on the surface. Each is a [[Golden Oak Log|Golden Oak]] with a chance of 1 in 100, otherwise a [[Skyroot Log|Skyroot]] tree. Skyroot trees are 4 to 6 blocks tall and need [[Aether Grass]] or [[Aether Dirt]] below; golden oaks are 6 to 10 blocks tall.
+* [[White Flower]]: 2 patches per chunk. [[Purple Flower]]: 2 attempts per chunk, each with a chance of 1 in 2. [[Berry Bush]]: 2 patches per chunk. Each patch makes 64 tries within 7 blocks horizontally and 3 vertically of a random point and places the plant where it can stay.
+* Floating trees: in 1 chunk in 32, at Y 32–95, if a 17 × 23 × 17 space around the point is empty: a small holystone and grass platform with a Skyroot trunk and [[Crystal Leaves]].
+* Christmas trees are generated only with the config option <code>christmasContent</code>, which is off by default; the pack does not turn it on.
+
+== Quicksoil ==
+
+In 1 chunk in 5, every column is checked below Y 48 for an [[Aether Grass]] block with air directly above and below it. In the first such place, a flat disc of [[Quicksoil]] (radius about 3) fills the air under the grass. Quicksoil therefore hangs under the edges and undersides of islands.
+
+== Water ==
+
+50 attempts per chunk place a water source in a holystone wall: a spot with holystone above and below, closed on three sides and open on one. The height is random with a bias towards low values. The water then flows out of the wall.
+
+== Large islands ==
+
+Once 800 chunks have been generated since the server started, each new chunk has a chance of 1 in 32 to place a large round island of radius 24 at Y 32–95 (its top is kept below Y 116). It is placed only where the space is almost empty (at most 12 blocks other than air and [[Aercloud]]). After one is placed, the count of 800 chunks starts again.
+
+The island is holystone with grass and dirt on top; in the upper half, 2 in 48 surface blocks grow a [[Golden Oak Log|golden oak]], and some grow a water lake or [[mcw:Dandelion|dandelions]] or [[mcw:Rose|roses]]. 8 to 12 smaller islands (radius 8) surround it, and tunnels are carved through it. A [[Gold Dungeon]] is built in its centre.
+
+== Dungeons ==
+
+* [[Bronze Dungeon]]: 2 attempts per chunk at Y 32–95. It is built only inside solid ground: a 16 × 12 × 16 boss room and a 12 × 12 × 12 room next to it must fit into solid terrain.
+* [[Silver Dungeon]]: 1 chunk in 500, at Y 64–95, only where a 55 × 20 × 30 space is empty. It stands on its own base, with [[Cold Aercloud]]s below if its corners are not over ground.
+* [[Gold Dungeon]]: in the centre of each large island (above).
+
+== Notes ==
+
+* The 800-chunk count is kept in memory only, so it starts again at every server start.
+* In the multiplayer port, the generators place blocks without block updates and relight the chunk once at the end, like vanilla generation; the original relit after every block, which caused lag spikes on the server in new land (fixed in Enigmatica Zero 0.12.39).
+* After a chunk is decorated, creatures from the Aether's spawn list are placed in it, as in vanilla.
+
+[[Category:The Aether]] [[Category:World generation]]

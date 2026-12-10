@@ -1,0 +1,20 @@
+{{Infobox
+| image      = Sentry Boots.png
+| type       = Armor
+| id         = 17358
+| armor      = 2
+| durability = 195
+| stack      = 1
+}}
+
+'''Sentry Boots''' are boots from the [[Bronze Dungeon]] with the stats of vanilla iron boots. They protect against the knockback of [[Zephyr]] snowballs.
+
+== Obtaining ==
+Treasure chest of the [[Bronze Dungeon]] (weight 6 of 86 per item drawn; see [[Aether dungeon loot]]).
+
+== Usage ==
+A [[Zephyr]] snowball that hits a player wearing Sentry Boots disappears without pushing the player. Without them it adds its own motion and 0.2 upward to the player's movement.
+
+Armor 2, durability 195 (vanilla iron boots). They cannot be repaired in the [[Altar]].
+
+[[Category:Armor]] [[Category:Items]] [[Category:The Aether]]

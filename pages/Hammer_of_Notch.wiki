@@ -1,0 +1,28 @@
+{{Infobox
+| image      = Hammer of Notch.png
+| type       = Weapon
+| id         = 17294
+| damage     = 6
+| durability = 250
+| stack      = 1
+}}
+
+The '''Hammer of Notch''' is a hammer from the [[Bronze Dungeon]]. It is a sword in melee and fires a shock wave on right-click.
+
+== Obtaining ==
+Treasure chest of the [[Bronze Dungeon]] (weight 6 of 86 per item drawn; see [[Aether dungeon loot]]).
+
+== Usage ==
+* Melee: 6 damage (3 hearts) and 250 durability, the values of an iron sword.
+* Right-click: if the player's Aether cooldown is free, it is set to 300 ticks (15 seconds, shown as the cooldown bar), the hammer loses 1 durability and a wave flies off in the view direction at 1.5 blocks per tick. The wave disappears when it hits a block or an entity, or after 100 ticks (5 seconds).
+
+=== Wave ===
+The wave only harms these mobs:
+* [[Phyg]]s, [[Flying Cow]]s and [[Moa]]s that have no saddle;
+* [[Aerbunny|Aerbunnies]] carried by a player.
+Each such mob within 4 blocks of the wave's path takes 5 damage while in range, and the one the wave hits is pushed along the wave's direction and 0.6 upward. Any other entity stops the wave without being hurt.
+
+== Notes ==
+* The wave's target list is the original Aether's code, unchanged in the port.
+
+[[Category:Weapons]] [[Category:Items]] [[Category:The Aether]]

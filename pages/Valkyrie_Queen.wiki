@@ -1,0 +1,42 @@
+{{Infobox
+| type       = Mob (boss)
+| health     = 500
+| damage     = 7
+| spawn      = One in each [[Silver Dungeon]]
+| drops      = [[Silver Key]], [[mcw:Golden Sword|Golden Sword]]
+}}
+
+The '''Valkyrie Queen''' is the boss of the [[Silver Dungeon]]. In the code it is a [[Valkyrie]] with the boss flag set; its boss bar title is "<name>, the Valkyrie Queen". It fights only after a player has shown it 10 [[Victory Medal]]s.
+
+== Spawning ==
+One Valkyrie Queen is placed in front of the throne of every Silver Dungeon's hall when the dungeon generates. It does not despawn.
+
+== Behavior ==
+Right-clicking the queen:
+* while not dueling, with at least 10 Victory Medals in hand: takes 10 medals, says "Very well, attack me when you wish to begin." and starts the duel;
+* while not dueling, otherwise: says "Show me 10 victory medals, and I will fight you.";
+* while dueling: says "If you wish to challenge me, strike at any time."
+
+Before the duel, a hit by a player does nothing: the queen says "Try defeating some weaker valkyries first." On Peaceful it cannot be fought, and damage that does not come from a player only makes it teleport (up to 8 blocks) and puts out fire.
+
+The first hit after the duel has started engages it: it says "This will be your final battle!", the boss bar appears, and the doorway from the dungeon's rooms into the hall is closed with [[Locked Angelic Stone]] (2×2). It attacks in melee for 7 damage (once per 20 ticks, within 2.75 blocks) and moves at speed 1.0 while it has a target.
+
+Its timer counts up every tick; at 450 it either (on the ground, 1 in 2) fires a homing shot at its target and the timer is set to −100, or teleports to a spot within about 7 blocks of the target. Teleports of the queen stay inside the hall. Each hit on it adds 60 to the timer. A homing shot follows its target for up to 200 ticks (10 seconds) and deals 1 damage on contact; hitting it pushes it back.
+
+If its target dies, the queen says "As expected of a human.", the doorway opens and the fight ends; its health stays as it was.
+
+== Defeat ==
+At 0 health it says "You are truly... a mighty warrior...", and:
+* the doorway opens,
+* in the whole dungeon every [[Locked Angelic Stone]] and [[Angelic Trap]] turns into [[Angelic Stone]] and every [[Locked Light Angelic Stone]] into [[Light Angelic Stone]],
+* four trapdoors appear in the floor over the chamber with the [[Treasure Chest]],
+* every player within 48 blocks gets the achievement "Dethroned" (Defeat the silver boss).
+
+== Drops ==
+A [[Silver Key]] and a [[mcw:Golden Sword|Golden Sword]].
+
+== Notes ==
+Each boss has a name made up when it spawns; the boss bar shows that title. While a boss is engaged it reports its title and health every 10 ticks to every player within 48 blocks, who see its boss bar; a client hides the bar about 2 seconds after the last report. Boss chat lines go to the players within 32 blocks. When a boss dies, every player within 48 blocks gets the achievement for it.
+* Enigmatica Zero: the duel starts for any 10 medals held; the original started it only when the 10 medals were the whole stack. The boss and duel state and the texture are sent to clients.
+
+[[Category:The Aether]] [[Category:Mobs]] [[Category:Bosses]]

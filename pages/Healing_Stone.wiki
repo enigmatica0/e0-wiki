@@ -1,0 +1,28 @@
+{{Infobox
+| image      = Healing Stone.png
+| type       = Item (food)
+| id         = 17349
+| stack      = 64
+| made       = [[Altar]]
+}}
+
+The '''Healing Stone''' is an [[The Aether|Aether]] item made by enchanting [[Holystone]] at an [[Altar]]. Eating it gives Regeneration.
+
+== Obtaining ==
+=== Altar ===
+{| class="wikitable"
+! Input !! Output !! Time
+|-
+| {{Item|Holystone|icon=Holystone.png}} || {{Item|Healing Stone|icon=Healing Stone.png}} || 750 ticks (37.5 s)
+|}
+
+== Usage ==
+The Healing Stone is eaten like food and can be eaten at any time, also with a full hunger bar. It restores no hunger and gives Regeneration (level I) for 30 seconds every time.
+
+Regeneration from the stone also heals the extra hearts from [[Life Shard]]s, which vanilla regeneration does not.
+
+== Notes ==
+* It is a subclass of the vanilla [[mcw:Golden Apple|Golden Apple]] item, so it shows the enchantment glint.
+* Enigmatica Zero gives it an EMC value of 16.
+
+[[Category:The Aether]] [[Category:Items]]

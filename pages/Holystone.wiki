@@ -1,0 +1,42 @@
+{{Infobox
+| image      = Holystone.png
+| type       = Block
+| id         = 129:0 (Holystone), 129:2 (Mossy Holystone)
+| tool       = Pickaxe (Skyroot or better)
+| hardness   = 0.5
+| stack      = 64
+}}
+
+'''Holystone''' is the stone of the [[Aether dimension|Aether]]: the islands are made of it. '''Mossy Holystone''' is a variant found in dungeon walls.
+
+== Obtaining ==
+Holystone drops itself when mined with a pickaxe that can harvest it (any Aether pickaxe: [[Skyroot Pickaxe]] or better). Mossy Holystone drops Mossy Holystone.
+
+=== Natural generation ===
+Everything below the [[Aether Dirt]] layer of an island is Holystone. Mossy Holystone generates mixed with plain Holystone in the walls around the [[Bronze Dungeon]] and [[Silver Dungeon]]. The ore veins of the Aether ([[Ambrosium Ore]], [[Zanite Ore]], [[Gravitite Ore]], [[Icestone]], [[Aether Dirt]]) replace generated plain Holystone (see [[Aether world generation]]).
+
+== Usage ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Holystone|icon=Holystone.png}}
+|B1={{Slot|Holystone|icon=Holystone.png}}
+|A2={{Slot|Holystone|icon=Holystone.png}}
+|B2={{Slot|Holystone|icon=Holystone.png}}
+|Output={{Slot|Holystone Bricks|icon=Holystone Bricks.png|n=2}}
+}}
+
+Recipes that call for Holystone (bricks, tools, the Altar, Freezer and Incubator) accept Mossy Holystone too; only the stairs and fences distinguish the two.
+
+Holystone is also the material of the [[Holystone tools]], the [[Altar]], the [[Freezer]] and the [[Incubator]], and makes [[Holystone Stairs]] and [[Holystone Fence]]s; Mossy Holystone makes [[Mossy Holystone Stairs]] and [[Mossy Holystone Fence]]s (see [[Aether stairs and fences]]).
+
+=== Altar ===
+Holystone (either kind: the [[Altar]] compares only the item, not its metadata) is enchanted into a [[Healing Stone]] in 750 ticks (37.5 seconds).
+
+== Mechanics ==
+Holystone placed by a player gets metadata 1 (Mossy: 3); generated Holystone has metadata 0 (Mossy: 2). A [[Skyroot Pickaxe]] doubles the drop of generated Holystone only.
+
+== Notes ==
+* Block ID 129 in Enigmatica Zero.
+* EMC value 1 for both kinds (Enigmatica Zero).
+
+[[Category:Blocks]] [[Category:The Aether]]

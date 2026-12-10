@@ -1,0 +1,29 @@
+{{Infobox
+| image      = Life Shard.png
+| type       = Item
+| id         = 17299
+| stack      = 1
+}}
+
+The '''Life Shard''' is an [[The Aether|Aether]] item that raises the player's maximum health by one heart when used.
+
+== Obtaining ==
+Life Shards are among the items in the [[Sun Spirit]]'s treasure chest in the [[Gold Dungeon]] (see [[Aether dungeon loot]]).
+
+== Usage ==
+Right-clicking uses up the Life Shard and adds 2 to the player's maximum health (one heart), and heals the player by 2. The maximum health is capped at 40 (20 hearts): at 40 the shard does nothing, but it is still used up.
+
+The extra hearts are drawn in a second row above the health bar. Health above 20 is restored by:
+* natural regeneration while the food level is at least 18: 1 health every 80 ticks (4 seconds);
+* the Regeneration potion effect (including the [[Healing Stone]]);
+* on Peaceful difficulty, 1 health every 20 ticks (1 second);
+* the [[Accessories#Regeneration Stone|Regeneration Stone]].
+Vanilla healing alone stops at 20; these Aether checks fill the rest up to the player's maximum.
+
+The maximum health is saved with the player (MaxHealth, at least 20).
+
+== Notes ==
+* Multiplayer port: the maximum health is kept per player on the server and sent to the player's client, which draws the extra hearts.
+* In release 0.12.39 a death resets the maximum health to 20: Minecraft 1.2.5 respawns a player as a new entity, and the port does not carry the Aether player data (extra hearts, Sun Spirit defeat, first visit) over to it.
+
+[[Category:The Aether]] [[Category:Items]]

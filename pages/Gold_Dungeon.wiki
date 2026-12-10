@@ -1,0 +1,28 @@
+The '''Gold Dungeon''' is a chamber of [[Hellfire Stone]] inside a large floating island. Its boss is the [[Sun Spirit]], and its [[Treasure Chest]] is opened with the [[Gold Key]] the Sun Spirit drops.
+
+== Generation ==
+Gold Dungeons are made together with a large island (radius 24) of [[Aether Grass]] and [[Aether Dirt]] over [[Holystone]], with [[Golden Oak Log|Golden Oak]] trees, small lakes and vanilla flowers on top and caves inside. The generator counts populated Aether chunks: after 800 chunks since the last such island (or since the server started; the count is not saved), each further chunk has a 1 in 32 chance of an attempt at a random spot at a height of 32 to 95. The attempt fails if more than 12 non-air, non-cloud blocks are in the island's space; on success the count starts again.
+
+== Layout ==
+; Chamber
+: In the island's centre, 23×23 blocks and 9 high, walls of [[Locked Hellfire Stone]] with 1 in 10 [[Locked Light Hellfire Stone]]. In the four corners of the floor [[mcw:Netherrack|netherrack]] burns. There are no torches. The [[Sun Spirit]] floats in the middle.
+; Entrance
+: A tunnel of [[Holystone]] (with Mossy Holystone) runs from the chamber in a random direction until it reaches open air (at most 32 blocks), with a 3-wide doorway into the chamber.
+; Treasure room
+: On the opposite side, a small sealed room of Locked Hellfire Stone holds the [[Treasure Chest]]. Its 3×3 opening into the chamber is closed until the Sun Spirit dies.
+
+== Fighting the Sun Spirit ==
+The [[Sun Spirit]] fights after a player has right-clicked it ten times; the entrance is then closed with Locked Hellfire Stone. It can only be hurt by its own ice balls hit back at it. When it dies, the entrance and the treasure room open, the locked blocks around it become breakable, and the Aether gets its day/night cycle.
+
+== Mobs ==
+* [[Sun Spirit]] – the boss
+* [[Fire Minion]] – summoned by the Sun Spirit
+
+== Loot ==
+* [[Treasure Chest]]: 3 rolls of the [[Aether dungeon loot#Gold table|gold table]] when opened with a [[Gold Key]].
+* The Sun Spirit drops the [[Sun Altar]].
+
+== Notes ==
+* Enigmatica Zero: the Gold Key fills the chest with the gold table; in the original, chests opened with it stayed empty.
+
+[[Category:The Aether]] [[Category:Dungeons]] [[Category:Structures]] [[Category:World generation]]

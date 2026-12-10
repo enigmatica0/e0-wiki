@@ -1,0 +1,36 @@
+{{Infobox
+| image      = Aether Grass.png
+| type       = Block
+| id         = 128:0 (Aether Grass), 128:1 (Enchanted Aether Grass)
+| tool       = Shovel
+| hardness   = 0.2
+| stack      = 64
+| drops      = [[Aether Dirt]]
+}}
+
+'''Aether Grass''' is the grass block that covers the islands of the [[Aether dimension|Aether]]. Its enchanted form, '''Enchanted Aether Grass''', is made by using an [[Ambrosium Shard]] on it.
+
+== Obtaining ==
+Breaking Aether Grass drops one [[Aether Dirt]]. With a [[Skyroot Shovel]] it drops two, from any grass block (generated or not). Aether Grass itself is not obtainable by breaking it.
+
+=== Natural generation ===
+The top layer of every island is Aether Grass (see [[Aether world generation]]).
+
+== Usage ==
+* Saplings, flowers and berry bushes grow on Aether Grass and [[Aether Dirt]].
+* Most passive Aether animals spawn on Aether Grass (see [[Aether dimension]]).
+* Using '''Bone Meal''' on Aether Grass consumes it and places flowers on the grass around it: 64 tries, each a short random walk across grass; an empty spot gets a [[White Flower]] with a chance of 1 in (20 + 10 × flowers placed so far), otherwise a [[Purple Flower]] with a chance of 3 in (10 + 2 × flowers placed so far).
+
+=== Enchanted Aether Grass ===
+Using an Ambrosium Shard on plain Aether Grass consumes the shard and turns the block into Enchanted Aether Grass (metadata 1), which has a golden top and gives off golden particles. A [[Berry Bush]] on Enchanted Aether Grass drops 1 to 3 [[Blue Berry|Blue Berries]] instead of 0 to 2.
+
+== Mechanics ==
+On each random tick:
+* If the light level above is below 4 and the block above is opaque, the grass turns into Aether Dirt with a chance of 1 in 4. Enchanted grass loses its enchantment this way.
+* If the light level above is 9 or more, it picks one random block within 1 block horizontally and from 3 below to 1 above. If that block is Aether Dirt with light level 4 or more above it and nothing opaque on top, it becomes Aether Grass (never enchanted).
+
+== Notes ==
+* Block ID 128 in Enigmatica Zero.
+* EMC value 1 (Enigmatica Zero; plain grass only).
+
+[[Category:Blocks]] [[Category:The Aether]]

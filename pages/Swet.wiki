@@ -1,0 +1,35 @@
+{{Infobox
+| title      = Swet
+| type       = Mob
+| health     = 25 at spawn (maximum 20)
+| spawn      = [[Aether Grass]], light above 8
+| drops      = 6 [[Swetty Ball]]s
+}}
+
+The '''Swet''' (in game: "Swets") is a slime-like mob of [[The Aether]], blue or golden. It swallows creatures and players, carries them in three hops and then bursts. A tamed swet can be ridden.
+
+== Spawning ==
+Swets are in the creature spawn list of the Aether biome with weight 10 (of 79) in groups of 4 (config <code>raritySwet</code>, <code>groupSizeSwet</code>). They spawn only on [[Aether Grass]] with a light level above 8, in a free space without liquid. Each swet is blue or golden with equal chance; golden swets move twice as fast (move speed 3.0 against 1.5). Swets can despawn when no player is near, tamed ones included.
+
+== Behavior ==
+Every 5 ticks a swet without a target looks for prey within 6 blocks: the first living entity that is not a swet and not a hostile mob. Players and animals are both prey. It hops towards a visible target closer than 9 blocks and loses it beyond that.
+
+When a swet that is on its first hop touches its target, it swallows it: the target becomes its rider, held inside it. Anything riding the target is thrown off first. Carrying its prey, the swet makes three hops, each higher (upward speed 0.35, 0.45, then 1.25), and when it lands after the third one it bursts, letting the prey out.
+
+A swet also bursts as soon as it touches water, and an untamed swet bursts when it lands after its third hop. A burst swet leaves no drops.
+
+=== Taming and riding ===
+Right-clicking a swet makes it friendly: it stops attacking and from then on it hunts living entities that are not players or swets, hostile mobs included. Right-clicking a friendly swet again swallows the player, who then rides it:
+* Moving makes it hop forward (upward speed 0.35); jumping makes it hop higher each time, with 0.85, 1.05 and then 1.25 upward speed.
+* Holding jump while falling slows the fall a little, 5 times per hop.
+* Top horizontal speed is 0.275 blocks per tick; a golden swet accelerates 2.6 times as fast along the east–west axis only (0.325 against 0.125 per tick; the north–south factor was left at 0.125).
+* A friendly swet takes no fall damage, and its rider takes no fall damage either.
+
+== Drops ==
+6 [[Swetty Ball]]s when killed (damage value 1 from a blue swet, 0 from a golden one). Bursting drops nothing.
+
+== Notes ==
+* Multiplayer: a swet's colour and whether it is friendly are sent to clients when it appears and when they change (the original rolled the colour on each side, so players could see different colours).
+* The code has an attack handler that passes damage on to the swallowed rider, but it never runs in 1.2.5 (it uses an older method signature), so hitting a swet does not hurt its rider.
+
+[[Category:Mobs]] [[Category:The Aether]]

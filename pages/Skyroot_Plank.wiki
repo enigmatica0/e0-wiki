@@ -1,0 +1,78 @@
+{{Infobox
+| image      = Skyroot Plank.png
+| type       = Block
+| id         = 394
+| tool       = Axe
+| hardness   = 2.0
+| resistance = 5.0
+| stack      = 64
+}}
+
+'''Skyroot Planks''' are the Aether's wooden planks, made from [[Skyroot Log]]s. They replace vanilla planks in several vanilla recipes.
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Skyroot Log|icon=Skyroot Log.png}}
+|Output={{Slot|Skyroot Plank|icon=Skyroot Plank.png|n=4}}
+}}
+
+== Usage ==
+=== Crafting ===
+Aether items:
+{{Crafting
+|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|A2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|Output={{Slot|Skyroot Stick|icon=Skyroot Stick.png|n=4}}
+}}
+
+Skyroot Planks are also used for the [[Skyroot tools]], the [[Skyroot Bucket]], the [[Dart Shooter]], the [[Freezer]], [[Skyroot Stairs]] and [[Skyroot Fence]]s.
+
+Vanilla items made from Skyroot Planks:
+{{Crafting
+|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|A2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|Output={{Slot|Crafting Table|link=mcw:Crafting Table}}
+}}
+
+{{Crafting
+|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|C1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|A2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|C2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|A3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|C3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|Output={{Slot|Chest|link=mcw:Chest}}
+}}
+
+{{Crafting
+|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|A2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|A3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|Output={{Slot|Wooden Door|link=mcw:Wooden Door}}
+}}
+
+{{Crafting
+|A1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|C1={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|A2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B2={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}
+|C2={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|A3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|B3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|C3={{Slot|Skyroot Plank|icon=Skyroot Plank.png}}
+|Output={{Slot|Jukebox|link=mcw:Jukebox}}
+}}
+
+== Notes ==
+* EMC value 8 (Enigmatica Zero).
+
+[[Category:Blocks]] [[Category:The Aether]]
