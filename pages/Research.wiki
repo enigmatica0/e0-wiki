@@ -1,0 +1,39 @@
+'''Research''' is how most [[Thaumcraft 2]] recipes are unlocked. Items are studied in the [[Quaesitum]] to produce [[Knowledge Fragment|knowledge fragments]] and [[Theory|theories]]; a theory is worked on until it becomes a [[Discovery]], and using the discovery unlocks its recipe. In Enigmatica Zero research is shared: a discovery used by any player unlocks its recipe for everyone on the server. Some entries unlock no recipe but the right to build something, such as the [[Advanced Vis Purifier]].
+
+== Categories ==
+Every research entry, research item and knowledge fragment belongs to one of four categories:
+
+{| class="wikitable"
+! # !! Category !! Knowledge fragment !! Artifacts
+|-
+| 0 || Lost || [[Knowledge Fragment|Fragment of Lost Knowledge]] || [[Lost Artifact]]s
+|-
+| 1 || Forbidden || [[Knowledge Fragment|Fragment of Forbidden Knowledge]] || [[Forbidden Artifact]]s
+|-
+| 2 || Tainted || [[Knowledge Fragment|Fragment of Tainted Knowledge]] || [[Tainted Artifact]]s
+|-
+| 3 || Eldritch || [[Knowledge Fragment|Fragment of Eldritch Knowledge]] || [[Eldritch Artifact]]s
+|}
+
+Items without a fixed category (most ordinary items) are assigned one at random each time they are researched: Lost 94%, Forbidden 3%, Tainted 2%, Eldritch 1%. Fixed values are listed under [[List of research#Research items|research items]].
+
+== Process ==
+# '''Researching items.''' Any item can be put in the Quaesitum's main slot. Its research value (the square root of its [[Item vis values|vis value]], at least 1, or a fixed value for artifacts and other research items) decides how many knowledge fragments it yields per cycle. Some items, mainly artifacts, can also produce a theory for specific research directly.
+# '''Researching fragments.''' A knowledge fragment in the main slot has a chance each cycle to produce a theory for a random research entry of its category that is not yet known, not restricted, and whose prerequisites are known.
+# '''Researching theories.''' A theory has a difficulty (Trivial to Tortuous) and a progress of 0–5. Each successful cycle adds one progress; a failure removes one progress, or at progress 0 has a 1 in 20 chance to raise the difficulty (a Tortuous theory is destroyed instead). At progress 5 it becomes a discovery.
+# '''Using the discovery.''' Right-clicking a [[Discovery]] adds the research to the list of known research and unlocks its recipe; the chat shows "You can now make a ''name''!" ("You now know how to build the ''name''!" for knowledge entries). The discovery is not used up and opens a page showing the recipe. Four discoveries (or eight knowledge fragments) around a [[mcw:Book|book]] craft a [[Thaumonomicon]].
+
+Every step uses one sheet of [[mcw:Paper|paper]] per result. Success chances, timings, boosters and item loss are described on the [[Quaesitum]] page.
+
+== Restrictions and prerequisites ==
+* Some research entries require other research to be known first (see the ''Prerequisites'' column of the [[List of research]]). Theories for them are not produced until the prerequisites are met.
+* ''Restricted'' entries are never produced from knowledge fragments. They can only be reached through specific research items, which have a 12 in 33 chance per attempt for restricted entries instead of 1 in 33.
+* Research that is already known is not offered again.
+* Known research is stored per world.
+
+== See also ==
+* [[List of research]] – every entry with its category, difficulty, prerequisites and unlock
+* [[Crafting recipes]] · [[Infusion recipes]]
+
+[[Category:Mechanics]]
+[[Category:Research]] [[Category:Thaumcraft 2]]

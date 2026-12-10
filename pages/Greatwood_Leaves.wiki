@@ -1,0 +1,29 @@
+{{Infobox
+| image      = Greatwood Leaves.png
+| type = Block
+| id = 211:0
+| hardness = 0.2
+| stack = 64
+}}
+
+The '''Greatwood Leaves''' are the leaves of [[Greatwood Log|greatwood]] trees.
+
+== Obtaining ==
+
+=== Natural generation ===
+
+Greatwood Leaves generate as part of greatwood trees, which also grow from a [[Greatwood Sapling]].
+
+=== Breaking ===
+
+Broken without shears, the leaves drop a [[Greatwood Sapling]] with a 1 in 50 chance and nothing otherwise. Shears drop the leaves block itself (and no sapling).
+
+== Mechanics ==
+
+On every random tick, the leaves look for a Thaumcraft log or planks block (greatwood, silverwood or tainted) connected to them through other Thaumcraft leaves within 4 blocks. If there is none, they decay and drop as if broken. Unlike vanilla leaves, there is no exception for leaves placed by a player: placed Greatwood Leaves decay too unless such a block is in reach. Vanilla logs do not keep them alive.
+
+The leaves are flammable (flammability 100, fire spread speed 3).
+
+Spreading [[taint]] turns Greatwood Leaves that have a Thaumcraft log or planks block within 2 blocks into [[Tainted Leaves]].
+
+[[Category:Blocks]] [[Category:World generation]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,52 @@
+{{Infobox
+| image      = Mask of Cruelty.png
+| type       = Armor
+| durability = 275
+| made       = Crafting
+}}
+
+The '''Mask of Cruelty''' is a helmet that hexes the creature its wearer looks at.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Mask of Cruelty|Mask of Cruelty]].
+{{Scroll
+|title=Mask of Cruelty
+|type=craft
+|A1={{Slot|Totem of Dusk|icon=Totem of Dusk.png|size=24px}}
+|B1={{Slot|Totem of Dusk|icon=Totem of Dusk.png|size=24px}}
+|C1={{Slot|Totem of Dusk|icon=Totem of Dusk.png|size=24px}}
+|A2={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|B2={{Slot|Totem of Dusk|icon=Totem of Dusk.png|size=24px}}
+|C2={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|A3={{Slot|Totem of Dusk|icon=Totem of Dusk.png|size=24px}}
+|B3={{Slot|Totem of Dusk|icon=Totem of Dusk.png|size=24px}}
+|C3={{Slot|Totem of Dusk|icon=Totem of Dusk.png|size=24px}}
+|out={{Slot|Mask of Cruelty|icon=Mask of Cruelty.png|size=24px}}
+|text=This sinister mask hexes any living creature you look at directly. The exact effects vary, but it can cause pain, debilitating weakness or even death if you focus you gaze long enough.
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Once per second while the mask is worn in the helmet slot, if the wearer is looking directly at a living entity within 24 blocks, the entity gets one of these at random (1 in 4 each):
+* [[mcw:Slowness|Slowness]] VII for 100 ticks (5 seconds)
+* [[mcw:Poison|Poison]] I for 100 ticks (5 seconds)
+* [[mcw:Weakness|Weakness]] VII for 100 ticks (5 seconds)
+* 1 damage, dealt by the wearer
+
+Each hex costs the mask 1 durability. It breaks when its durability runs out.
+
+== Properties ==
+
+* Armor slot: helmet, 1 armor point
+* Durability: 275
+* The [[Thaumic Restorer]] repairs it for 0.75 vis per point of durability.
+
+== See also ==
+
+* [[Goggles of Revealing]]
+* [[Thaumium Helm]]
+
+[[Category:Armor]] [[Category:Items]] [[Category:Thaumcraft 2]]

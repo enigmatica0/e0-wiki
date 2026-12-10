@@ -1,0 +1,34 @@
+{{Infobox
+| image      = Collected Wisdom.png
+| type       = Item
+| id         = 2401:6
+| stack      = 16
+}}
+
+The '''Collected Wisdom''' is a [[Machine Upgrades|machine upgrade]] for the [[Occultic Enchanter]]. Its tooltip reads "Increases mystical capacity or knowledge".
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Collected Wisdom|Collected Wisdom]].
+{{Scroll
+|title=Collected Wisdom
+|type=infusion
+|vis=100 Vis
+|i1={{Slot|Stone Slab|link=mcw:Stone Slab|icon=MC Stone Slab.png|size=24px}}
+|i2={{Slot|Zombie Brain|icon=Zombie Brain.png|size=24px}}
+|i3={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|out={{Slot|Collected Wisdom|icon=Collected Wisdom.png|size=24px}}
+|text=This upgrade allows thaumic devices like enchanters to impart more knowledge or magical effects.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}, {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, using 100 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+An [[Occultic Enchanter]] with Collected Wisdom can put four enchantments on an item instead of three. No other machine accepts it.
+
+== Installation ==
+Right-clicking a machine with the upgrade puts it into a free upgrade slot, if the machine accepts that upgrade and does not already have one of the same kind. A [[Wand of Reversal]] removes the last installed upgrade and drops it.
+
+[[Category:Items]] [[Category:Thaumcraft 2]]

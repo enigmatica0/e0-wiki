@@ -1,0 +1,57 @@
+{{Infobox
+| image      = Vis Filter.png
+| type       = Block / Machine
+| id         = 198:1
+| vis        = 4 pure, 4 tainted
+| stack      = 64
+}}
+
+The '''Vis Filter''' is a [[Vis Conduit|vis conduit]] block that pulls [[Taint|tainted vis]] out of a conduit network and releases it into the chunk's [[aura]] as taint.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A2={{Slot|Vis Conduit|icon=Vis Conduit.png}}
+|B2={{Slot|Alumentum|icon=Alumentum.png}}
+|C2={{Slot|Vis Conduit|icon=Vis Conduit.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Vis Filter|icon=Vis Filter.png}}
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+The filter works like a vis conduit: it holds up to 4 pure vis and 4 tainted vis and passes both on. Its suction for tainted vis is at least 15, so it draws tainted vis towards itself.
+
+It connects on the bottom and the four sides, not the top. A filter placed directly on top of another filter connects on no side. Filters stacked above the bottom filter change how it releases taint (see below).
+
+=== Releasing taint ===
+Each tick, while it holds at least 0.025 tainted vis, the filter destroys 0.025 tainted vis and adds 1 to an internal counter. When the counter reaches 40 + 4 × ''n'', where ''n'' is the number of filters stacked directly above it, the counter resets and the chunk's aura taint rises by 1.
+
+{| class="wikitable"
+! Filters above !! Ticks per point of aura taint !! Tainted vis destroyed per point
+|-
+| 0 || 40 (2 seconds) || 1.0
+|-
+| 1 || 44 || 1.1
+|-
+| ''n'' || 40 + 4''n'' || 1 + 0.1''n''
+|}
+Every 16 counts, a wisp rises from the top of the stack.
+
+Breaking a filter adds the tainted vis it holds to the chunk's taint.
+
+== See also ==
+
+* [[Vis Conduit]]
+* [[Vis Purifier]]
+* [[Aura]]
+
+[[Category:Blocks]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

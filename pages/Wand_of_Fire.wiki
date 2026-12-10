@@ -1,0 +1,40 @@
+{{Infobox
+| image      = Wand of Fire.png
+| type       = Weapon/Tool
+| durability = 1000
+| made       = Infuser
+}}
+
+The '''Wand of Fire''' is a wand that sprays a stream of fire while the use button is held.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Wand of Fire
+|type=infusion
+|vis=75 Vis
+|i1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|i2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Wand of Fire|icon=Wand of Fire.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, using 75 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+While the use button is held, the wand costs 1 durability per tick and sends out three fire particles per tick in the direction the player looks. With 1000 durability, a full wand lasts 1000 ticks (50 seconds) of use; the wand is destroyed when it runs out.
+
+A particle that touches a living entity other than a player sets it on fire for 2 seconds and deals 3 damage, plus 1 per level of [[Potency]], counted as damage from the player. The particles slow down over their lifetime of up to 100 ticks and die out quickly inside solid blocks.
+
+The wand accepts the [[Self Repair]], [[mcw:Unbreaking|Unbreaking]] and [[Potency]] enchantments (enchantability 5). It cannot be repaired in a crafting grid, but a [[Thaumic Restorer]] repairs it at 0.15 vis per point of durability.
+
+== See also ==
+
+* [[Wand of Lightning]]
+* [[Wand of Reversal]]
+* [[Wand of Bone]]
+* [[Wand of Equal Trade]]
+* [[Wand of Water]]
+
+[[Category:Weapons]] [[Category:Tools]] [[Category:Items]] [[Category:Wands]] [[Category:Thaumcraft 2]]

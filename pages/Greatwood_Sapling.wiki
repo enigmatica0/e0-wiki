@@ -1,0 +1,31 @@
+{{Infobox
+| image      = Greatwood Sapling.png
+| type       = Block / Item
+| id         = Block 212 (metadata 3), Item 2405 (metadata 3)
+| hardness   = 0
+| light      = 0
+| drops      = [[Greatwood Sapling|Greatwood Sapling (item)]]
+}}
+
+The '''Greatwood Sapling''' is a plant that grows into a greatwood tree, the source of [[Greatwood Log|Greatwood Logs]].
+
+== Obtaining ==
+
+[[Greatwood Leaves]] drop a sapling with a 1 in 50 chance when they decay or are broken. A placed sapling drops itself when broken.
+
+== Usage ==
+
+=== Planting ===
+
+The sapling is placed by using it on the top face of a block with air above. It needs grass, dirt, sand or [[taint]] below to stay.
+
+=== Growing ===
+
+On each random tick, the sapling has a 1 in 25 chance to try to grow if:
+* the light level in the block above it is 9 or higher, and
+* the vis of its [[aura]] chunk is above 50% of the maximum.
+
+The tree has a 2×2 trunk, with the sapling at one corner. All four trunk positions need grass or dirt below them; otherwise the sapling stays and tries again later. The tree is 10–19 blocks tall, shorter if something blocks the space above; with less than 6 blocks of space it does not grow.
+
+[[Category:Blocks]]
+[[Category:Plants]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,50 @@
+{{Infobox
+| image      = Aqueous Crystal.png
+| type       = Item
+| stack      = Yes
+| made       = Thaumic Crystalizer
+}}
+
+The '''Aqueous Crystal''' is the water-aligned [[Crystals|crystal]], a crafting material that holds [[Vis]].
+
+== Obtaining ==
+
+=== Natural generation ===
+Mining [[Aqueous Vis Ore]] drops one Aqueous Crystal for each crystal grown on the ore block.
+
+=== Thaumic Crystalizer ===
+The [[Thaumic Crystalizer]] turns a crystal into one of a random type. Vis, Vaporous, Aqueous, Earthen and Fiery each have a weight of 1; in Ocean, Frozen Ocean, River, Ice Plains, Swampland and Ice Mountains biomes the Aqueous weight is 2.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Aqueous Vis Ore|icon=Aqueous Vis Ore.png|size=24px}} (crafting)
+* {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}} (infusion, research Arcane Focus: Water)
+* {{Item|Axe of the Stream|icon=Axe of the Stream.png|size=24px}} (crafting, research Axe of the Stream)
+* {{Item|Crystalline Glass|icon=Crystalline Glass.png|size=24px}} (infusion, research Crystalline Glass)
+* {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}} (infusion)
+* {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} (infusion)
+* {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} (infusion)
+* {{Item|Everfull Urn|icon=Everfull Urn.png|size=24px}} (infusion, research Everfull Urn)
+* {{Item|Extract of Coolest Water|icon=Extract of Coolest Water.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Water|icon=Runic Essence- Water.png|size=24px}} (infusion)
+* {{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}} (crafting, research Thaumic Crystalizer)
+* {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}} (infusion)
+* {{Item|Thaumometer|icon=Thaumometer.png|size=24px}} (infusion)
+* {{Item|Vis Pump|icon=Vis Pump.png|size=24px}} (crafting)
+* {{Item|Wand of Water|icon=Wand of Water.png|size=24px}} (infusion)
+<!-- generated:uses end -->
+
+Aqueous Crystals are consumed in the [[Crucible]] for 25 vis each.
+
+== See also ==
+
+* [[Vis Crystal]]
+* [[Vaporous Crystal]]
+* [[Earthen Crystal]]
+* [[Fiery Crystal]]
+* [[Tainted Crystal]]
+* [[Depleted Crystal]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

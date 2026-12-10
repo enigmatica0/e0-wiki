@@ -1,0 +1,34 @@
+{{Infobox
+| image      = Shimmerleaf.png
+| type       = Block / Item
+| id         = Block 212 (metadata 0), Item 2405 (metadata 0)
+| hardness   = 0.0
+| light      = 7
+| drops      = [[Shimmerleaf]]
+}}
+
+The '''Shimmerleaf''' is a glowing plant that generates around [[Silverwood Log|Silverwood]] trees. It is an ingredient of the elemental extracts.
+
+== Obtaining ==
+
+=== Natural generation ===
+
+Shimmerleaf generates in the Overworld only next to a [[Silverwood Log|Silverwood]] tree generated with the world. When a chunk does not get a [[Monolith]], a random column is chosen; if it is in a Forest, Forest Hills, Taiga, Taiga Hills or Jungle Hills biome (or one of several Extrabiomes XL forest biomes) and the chunk's [[aura]] holds more than 58.5% of the aura maximum in [[vis]], a Silverwood tree is attempted there. If the tree generates, 18 attempts are made to place Shimmerleaf in an air block on grass or sand within 7 blocks horizontally and 3 blocks vertically.
+
+=== Breaking ===
+
+Breaking a Shimmerleaf drops it as an item; [[mcw:Shears|shears]] give the same item. The item can be planted again by right-clicking the top of a block.
+
+== Usage ==
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Extract of Coolest Water|icon=Extract of Coolest Water.png|size=24px}} (infusion)
+* {{Item|Extract of Deepest Earth|icon=Extract of Deepest Earth.png|size=24px}} (infusion)
+* {{Item|Extract of Foulest Taint|icon=Extract of Foulest Taint.png|size=24px}} (infusion)
+* {{Item|Extract of Lightest Air|icon=Extract of Lightest Air.png|size=24px}} (infusion)
+* {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}} (infusion)
+* {{Item|Extract of Warmest Fire|icon=Extract of Warmest Fire.png|size=24px}} (infusion)
+<!-- generated:uses end -->
+
+[[Category:Blocks]]
+[[Category:Plants]] [[Category:Thaumcraft 2]]

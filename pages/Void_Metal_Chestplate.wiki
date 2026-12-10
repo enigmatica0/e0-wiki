@@ -1,0 +1,45 @@
+{{Infobox
+| image      = Void Metal Chestplate.png
+| type = Armor
+| id = 2459
+| armor = 8
+| stack = 1
+| durability = 720
+| made = Crafting table
+| research =
+}}
+
+The '''Void Metal Chestplate''' is a chestplate made from eight [[Void Ingot|Void Ingots]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Void Ingot|Void Ingot]].
+{{Scroll
+|title=Void Ingot
+|type=craft
+|A1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|C3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Void Metal Chestplate|icon=Void Metal Chestplate.png|size=24px}}
+|text=This strange, dark metal seems to suck in the light around it. You can also create simple armor from these ingots that has similar properties to diamond armor, but is more durable and easier to enchant. You can't craft tools... yet.
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Void Metal Chestplate gives 8 armor points (4 armor icons), the same as a [[mcw:Diamond Chestplate|diamond chestplate]]. It has 720 durability (diamond: 528) and enchantability 17 (diamond: 10).
+
+== Notes ==
+
+The other pieces of void metal armor are the [[Void Metal Helm]] (3 armor, 495 durability), [[Void Metal Leggings]] (6 armor, 675 durability) and [[Void Metal Boots]] (3 armor, 585 durability). Wearing the full set gives no extra effect.
+
+[[Category:Void|Void]] armor set, which includes helmet, chestplate, leggings, and boots. All pieces are made from the same void metal ingots and have equivalent protection and durability ratings.
+
+[[Category:Items]] [[Category:Armor]] [[Category:Void]] [[Category:Thaumcraft 2]]

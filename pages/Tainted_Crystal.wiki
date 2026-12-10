@@ -1,0 +1,47 @@
+{{Infobox
+| image      = Tainted Crystal.png
+| type       = Item
+| stack      = Yes
+| made       = Tainted Vis Ore, Vis Crystalizer
+}}
+
+The '''Tainted Crystal''' is a crystal dropped by [[Tainted Vis Ore]] and grown in a [[Vis Crystalizer]] fitted with [[Concentrated Evil]].
+
+== Obtaining ==
+
+=== Mining ===
+[[Tainted Vis Ore]] drops Tainted Crystals. When vis ore generates, each ore is tainted with a weight of 1 against 1 for each other crystal type (each doubled in its own biomes); the tainted weight is 2 in mushroom island, mushroom island shore and swamp biomes (and the wasteland biome when Extra Biomes XL is installed).
+
+=== Vis Crystalizer ===
+A [[Vis Crystalizer]] only grows Tainted Crystals with a [[Concentrated Evil]] upgrade, which gives them a weight of 3 (4 in the biomes above) against 1 or 2 for each other crystal type.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Advanced Vis Valve|icon=Advanced Vis Valve.png|size=24px}} (crafting, research Advanced Vis Valve)
+* {{Item|Bow of Bone|icon=Bow of Bone.png|size=24px}} (crafting, research Bow of Bone)
+* {{Item|Concentrated Evil|icon=Concentrated Evil.png|size=24px}} (dark infusion, research Concentrated Evil)
+* {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} (crafting, research Dark Infuser)
+* {{Item|Extract of Foulest Taint|icon=Extract of Foulest Taint.png|size=24px}} (infusion)
+* {{Item|Mask of Cruelty|icon=Mask of Cruelty.png|size=24px}} (crafting, research Mask of Cruelty)
+* {{Item|Runic Essence: Dark|icon=Runic Essence- Dark.png|size=24px}} (infusion)
+* {{Item|Taint Detector|icon=Taint Detector.png|size=24px}} (infusion)
+* {{Item|Tainted Vis Ore|icon=Tainted Vis Ore.png|size=24px}} (crafting)
+* {{Item|Totem of Dusk|icon=Totem of Dusk.png|size=24px}} (dark infusion, research Totem of Dusk)
+* {{Item|Wand of Bone|icon=Wand of Bone.png|size=24px}} (dark infusion, research Wand of Bone)
+<!-- generated:uses end -->
+
+Tainted Crystals melt in the [[Crucible]] for 9 vis each.
+
+== See also ==
+
+* [[Vis Crystal]]
+* [[Vaporous Crystal]]
+* [[Aqueous Crystal]]
+* [[Earthen Crystal]]
+* [[Fiery Crystal]]
+* [[Depleted Crystal]]
+* [[Taint]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

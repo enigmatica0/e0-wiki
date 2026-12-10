@@ -1,0 +1,58 @@
+{{Infobox
+| image      = Occultic Enchanter.png
+| type       = Machine
+| id         = 199:7
+| made       = Infuser
+}}
+
+The '''Occultic Enchanter''' is an enchanting machine that lets the player pick the enchantments to apply, paid for with [[Vis]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Occultic Enchanter|Occultic Enchanter]].
+{{Scroll
+|title=Occultic Enchanter
+|type=infusion
+|vis=200 Vis
+|i1={{Slot|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}}
+|i2={{Slot|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}
+|i3={{Slot|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}
+|out={{Slot|Occultic Enchanter|icon=Occultic Enchanter.png|size=24px}}
+|text=Enchanting with Vis is fine and well, but how can you trust this rare resource to the fickle whims of fate? Far better to intrust it to a sinister, disembodied brain floating in foul liquid. Besides, it whispers such wonderful secrets...
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}}, {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}, using 200 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+=== Inventory ===
+
+The enchanter has one slot that holds one enchantable item.
+
+=== Choosing enchantments ===
+
+The GUI lists every enchantment (and level) that can go on the item and whose minimum enchantability is at most ''boost'' + the item's enchantability. The player picks up to 3 of them (4 with [[Collected Wisdom]]). An enchantment cannot be picked twice or together with one it conflicts with, and the sum of the minimum enchantability of all picked enchantments may not exceed the capacity:
+
+capacity = (''boost'' + item enchantability) × 2 (× 2.5 with [[Contained Emptiness]])
+
+''boost'' = (bookshelves + 4 × [[Brain-in-a-Jar|brains in jars]]) × 0.666, counted in the same positions as bookshelves around a vanilla enchantment table (two blocks away, with air in between).
+
+=== Cost ===
+
+With ''L'' the summed minimum enchantability of the picked enchantments, the cost is ''L'' × √''L'' × 3 vis, at least 25 (× 0.85 with a [[Stabilized Singularity]], before the minimum is applied). After starting, the enchanter draws up to 10 pure vis per tick from adjacent conduits (all sides except the top). When the cost is reached, all picked enchantments are applied and each adds its minimum enchantability ÷ 3 [[flux]] to the aura chunk. Changing the item resets the selection and progress.
+
+=== Upgrades ===
+
+One upgrade slot, accepting:
+* [[Collected Wisdom]]: a fourth enchantment.
+* [[Contained Emptiness]]: capacity × 2.5 instead of × 2.
+* [[Stabilized Singularity]]: cost × 0.85.
+
+=== Display ===
+
+The brain turns to face the nearest player within 5 blocks, and turns slowly when no player is near.
+
+[[Category:Machines]] [[Category:Thaumcraft 2]]

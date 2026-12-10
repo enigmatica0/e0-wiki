@@ -1,0 +1,5 @@
+{"Traveling Trunk": {"boxes": [
+  {"from": [1, 0, 1], "to": [15, 10, 15], "texture": "trunk.png", "texsize": [64, 64], "uv": [0, 19]},
+  {"from": [1, 9, 1], "to": [15, 14, 15], "texture": "trunk.png", "texsize": [64, 64], "uv": [0, 0]},
+  {"from": [7, 7, 15], "to": [9, 11, 16], "texture": "trunk.png", "texsize": [64, 64], "uv": [0, 0]}
+]}}

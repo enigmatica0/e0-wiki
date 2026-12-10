@@ -1,0 +1,47 @@
+{{Infobox
+| image      = Discovery (Lost).png
+| type       = Item
+| id         = 2437
+| stack      = 64
+| rarity     = Epic
+}}
+
+A '''Discovery''' is an item that unlocks one [[research]] project when right-clicked. Each Discovery belongs to one project and is named "Discovery: " followed by the project's name.
+
+<!-- generated:variants begin -->
+== Variants ==
+{| class="wikitable"
+! Icon !! Name
+|-
+| [[File:Discovery (Eldritch).png|32px|link=|Discovery (Eldritch)]] || [[File:Discovery (Eldritch).png|32px|link=|Discovery (Eldritch)]] Discovery (Eldritch)
+|-
+| [[File:Discovery (Forbidden).png|32px|link=|Discovery (Forbidden)]] || [[File:Discovery (Forbidden).png|32px|link=|Discovery (Forbidden)]] Discovery (Forbidden)
+|-
+| [[File:Discovery (Lost).png|32px|link=|Discovery (Lost)]] || [[File:Discovery (Lost).png|32px|link=|Discovery (Lost)]] Discovery (Lost)
+|-
+| [[File:Discovery (Tainted).png|32px|link=|Discovery (Tainted)]] || [[File:Discovery (Tainted).png|32px|link=|Discovery (Tainted)]] Discovery (Tainted)
+|}
+<!-- generated:variants end -->
+
+== Obtaining ==
+
+Discoveries are made in the [[Quaesitum]]. Each successful research step adds 1 to a [[Theory]]'s progress; when the progress reaches 5, the Theory is used up and the Discovery for its project is placed in an output slot. This is the only source of Discoveries.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Thaumonomicon|icon=Thaumonomicon.png|size=24px}} (crafting)
+<!-- generated:uses end -->
+
+Right-clicking a Discovery unlocks its project's recipe if it is not known yet, with a chat message ("You can now make a ''name''!") and a sound. It then opens a screen showing the recipe. The Discovery is not consumed and can be right-clicked again later to view the recipe.
+
+In a [[Crucible]], a Discovery dissolves into 50 vis.
+
+== Notes ==
+
+* The icon depends on the project's category (Lost, Forbidden, Tainted, Eldritch).
+* In multiplayer, research is shared by the whole server: a project unlocked by one player is unlocked for all players.
+
+[[Category:Items]]
+[[Category:Research]] [[Category:Thaumcraft 2]]

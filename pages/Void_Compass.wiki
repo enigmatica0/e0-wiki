@@ -1,0 +1,22 @@
+{{Infobox
+| image      = Void Compass.png
+| type = Item
+| id = 2483
+| stack = 1
+| made =
+| research =
+}}
+
+The '''Void Compass''' is a compass that points to the nearest [[Monolith]].
+
+== Obtaining ==
+
+The Void Compass is found only as loot. When a [[Void Lock]] is opened, it builds an underground vault; each possible chest position in it gets a [[Void Chest]] with a 1 in 3 chance, and each of those chests holds a Void Compass with a 1 in 4 chance.
+
+== Usage ==
+
+While a Void Compass is anywhere in the player's inventory, its needle points towards the centre of the nearest Monolith in the same dimension whose chunk is loaded. The target is updated every 60 ticks (3 s), and a sound plays when it changes. A Monolith stops being a target once it has been activated. With no target, or in a dimension without a normal sky, the needle spins.
+
+A Void Compass melted in a [[Crucible]] gives 250 vis.
+
+[[Category:Items]] [[Category:Void]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,48 @@
+{{Infobox
+| image      = Goggles of Revealing.png
+| type       = Armor
+| durability = 350
+| made       = Crafting table
+}}
+
+The '''Goggles of Revealing''' are a helmet that shows the [[aura]] information of a [[Thaumometer]] while worn, plus extra readings.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Goggles of Revealing|Goggles of Revealing]].
+{{Scroll
+|title=Goggles of Revealing
+|type=craft
+|A1={{Slot|Thaumometer|icon=Thaumometer.png|size=24px}}
+|B1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|C1={{Slot|Thaumometer|icon=Thaumometer.png|size=24px}}
+|A2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png|size=24px}}
+|B2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png|size=24px}}
+|C2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png|size=24px}}
+|out={{Slot|Goggles of Revealing|icon=Goggles of Revealing.png|size=24px}}
+|text=This marvellous eyewear duplicates all the functionality of the Thaumometer and also allows you to see things that are usually not visible to the naked eye.
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The goggles work only in the helmet slot. While they are worn:
+* The aura display is the same as with a [[Thaumometer]] in the inventory (vis and taint bars, with arrows when taint is rising or falling).
+* The chunk's vis and taint are also shown as numbers, together with its goodVibes and badVibes ([[flux]]) values.
+* Looking at a block that holds vis (conduits, tanks, crucibles and similar) shows its pure and tainted vis, how full it is, and its vis and taint suction.
+* Four runes are shown above the centre stone of a [[Monolith]].
+
+== Properties ==
+
+* Armor: 2 (the same as a gold helmet)
+* Durability: 350
+* Rarity: Rare
+* Stack size: 1
+
+== See also ==
+
+* [[Mask of Cruelty]]
+* [[Vis Detector]]
+
+[[Category:Armor]] [[Category:Items]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,77 @@
+/* 3D views of blocks and structures. The viewer itself is MediaWiki:TC2Viewer.js, a copy of tools/tc2/widget/tc2-viewer.js in
+ * the wiki's repository: standalone (no MediaWiki), usable on any page with three.js. This file only finds the
+ * places to put views and tells the viewer where the wiki keeps models, textures and icons.
+ *
+ * Data: MediaWiki:BlockModels.json (tools/tc2/render_blocks.py), MediaWiki:Structures.json (tools/tc2/gen_structures.py).
+ * Textures: File:TC2 <sheet> (e.g. File:TC2 blocks.png); icons: File:<Block name>.png.
+ * Hooks:
+ *  - an infobox image cell with data-block="Name" gets a "View in 3D" toggle if a model exists;
+ *  - <div class="tc2-block3d" data-block="Name"></div> renders a block directly;
+ *  - <div class="tc2-structure" data-structure="id"></div> (Template:Structure) renders a structure.
+ */
+( function () {
+	var THREE_URL = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+	var cache = {};
+	function once( key, load ) {
+		if ( !cache[ key ] ) { cache[ key ] = load(); }
+		return cache[ key ];
+	}
+	function json( page ) {
+		return once( page, function () {
+			return $.getJSON( mw.util.getUrl( page, { action: 'raw', ctype: 'application/json' } ) ).then( function ( d ) { return d; } );
+		} );
+	}
+	function viewer() {
+		return once( 'viewer', function () {
+			return $.ajax( { url: THREE_URL, dataType: 'script', cache: true } ).then( function () {
+				return $.ajax( { url: mw.util.getUrl( 'MediaWiki:TC2Viewer.js', { action: 'raw', ctype: 'text/javascript' } ), dataType: 'script', cache: true } );
+			} );
+		} );
+	}
+	var options = {
+		textureUrl: function ( file ) { return mw.util.getUrl( 'Special:FilePath/TC2 ' + file ); },
+		iconUrl: function ( name ) { return mw.util.getUrl( 'Special:FilePath/' + name + '.png' ); }
+	};
+
+	function init( $content ) {
+		var $cells = $content.find( '.tc2-infobox-image[data-block]' );
+		var $direct = $content.find( '.tc2-block3d[data-block]' );
+		var $structures = $content.find( '.tc2-structure[data-structure]' );
+		if ( $cells.length || $direct.length ) {
+			json( 'MediaWiki:BlockModels.json' ).then( function ( models ) {
+				$direct.each( function () {
+					var el = this, model = models[ el.getAttribute( 'data-block' ) ];
+					if ( model ) { viewer().then( function () { TC2Viewer.block( el, model, options ); } ); }
+				} );
+				$cells.each( function () {
+					var cell = this, model = models[ cell.getAttribute( 'data-block' ) ];
+					if ( !model ) { return; }
+					var $img = $( cell ).find( 'img' ).first().closest( 'a, span' );
+					var $box = $( '<div class="tc2-viewer"></div>' ).hide();
+					var $btn = $( '<button type="button" class="tc2-3d-toggle">View in 3D</button>' );
+					$btn.on( 'click', function () {
+						if ( $box.is( ':visible' ) ) {
+							$box.hide().empty(); $img.show(); $btn.text( 'View in 3D' );
+						} else {
+							$img.hide(); $box.show(); $btn.text( 'Show icon' );
+							viewer().then( function () { TC2Viewer.block( $box[ 0 ], model, options ); } );
+						}
+					} );
+					$( cell ).append( $box, $btn );
+				} );
+			} );
+		}
+		if ( $structures.length ) {
+			$.when( json( 'MediaWiki:Structures.json' ), json( 'MediaWiki:BlockModels.json' ), viewer() ).then( function ( defs, models ) {
+				$structures.each( function () {
+					var def = defs[ this.getAttribute( 'data-structure' ) ];
+					if ( def && !this.getAttribute( 'data-mounted' ) ) {
+						this.setAttribute( 'data-mounted', '1' );
+						TC2Viewer.structure( this, def, models, options );
+					}
+				} );
+			} );
+		}
+	}
+	mw.hook( 'wikipage.content' ).add( init );
+}() );

@@ -1,0 +1,67 @@
+{
+  "Arcane Seal": {
+    "boxes": [
+      {"from": [5, 0, 5], "to": [11, 1, 11], "faces": {"up": 46, "down": 46}}
+    ]
+  },
+  "Thaumic Infuser": {
+    "boxes": [
+      {"from": [0, 0, 0], "to": [16, 15, 16], "faces": {"down": 53, "up": 57, "north": 55, "south": 55, "west": 55, "east": 55}},
+      {"from": [0, 15, 0], "to": [3, 16, 3], "faces": {"down": 53, "up": 57, "north": 55, "south": 55, "west": 55, "east": 55}},
+      {"from": [0, 15, 13], "to": [3, 16, 16], "faces": {"down": 53, "up": 57, "north": 55, "south": 55, "west": 55, "east": 55}},
+      {"from": [13, 15, 0], "to": [16, 16, 3], "faces": {"down": 53, "up": 57, "north": 55, "south": 55, "west": 55, "east": 55}},
+      {"from": [13, 15, 13], "to": [16, 16, 16], "faces": {"down": 53, "up": 57, "north": 55, "south": 55, "west": 55, "east": 55}}
+    ]
+  },
+  "Dark Infuser": {
+    "boxes": [
+      {"from": [0, 0, 0], "to": [16, 15, 16], "faces": {"down": 59, "up": 63, "north": 61, "south": 61, "west": 61, "east": 61}},
+      {"from": [0, 15, 0], "to": [3, 16, 3], "faces": {"down": 59, "up": 63, "north": 61, "south": 61, "west": 61, "east": 61}},
+      {"from": [0, 15, 13], "to": [3, 16, 16], "faces": {"down": 59, "up": 63, "north": 61, "south": 61, "west": 61, "east": 61}},
+      {"from": [13, 15, 0], "to": [16, 16, 3], "faces": {"down": 59, "up": 63, "north": 61, "south": 61, "west": 61, "east": 61}},
+      {"from": [13, 15, 13], "to": [16, 16, 16], "faces": {"down": 59, "up": 63, "north": 61, "south": 61, "west": 61, "east": 61}}
+    ]
+  },
+  "Thaumic Enchanter": {
+    "boxes": [
+      {"from": [0, 0, 0], "to": [16, 11, 16], "faces": {"down": 161, "up": 162, "north": 160, "south": 160, "west": 160, "east": 160}}
+    ]
+  },
+  "Quaesitum": {
+    "boxes": [
+      {"from": [0, 6, 0], "to": [16, 10, 16], "faces": {"down": 93, "up": 93, "north": 92, "south": 92, "west": 92, "east": 92}},
+      {"from": [2, 0, 2], "to": [14, 3, 14], "faces": {"down": 91, "up": 93, "north": 92, "south": 92, "west": 92, "east": 92}},
+      {"from": [6, 3, 6], "to": [10, 6, 10], "faces": {"down": 92, "up": 92, "north": 92, "south": 92, "west": 92, "east": 92}},
+      {"from": [1, 10, 1], "to": [4, 12, 4], "faces": {"down": 95, "up": 95, "north": 95, "south": 95, "west": 95, "east": 95}}
+    ]
+  },
+  "Eldritch Stone": {
+    "boxes": [
+      {"from": [0, 0, 0], "to": [16, 16, 16], "shade": false, "faces": {"down": 104, "up": 104, "north": 104, "south": 104, "west": 104, "east": 104}}
+    ]
+  },
+  "Darkness Generator": {
+    "boxes": [
+      {"from": [0, 0, 0], "to": [16, 7, 16], "faces": {"down": 105, "up": 104, "north": 108, "south": 108, "west": 108, "east": 108}},
+      {"from": [6, 6, 6], "to": [10, 8, 10], "faces": {"down": 108, "up": 108, "north": 108, "south": 108, "west": 108, "east": 108}},
+      {"from": [4, 8, 4], "to": [12, 16, 12], "faces": {"down": 109, "up": 109, "north": 108, "south": 108, "west": 108, "east": 108}}
+    ]
+  },
+  "Occultic Enchanter": {
+    "boxes": [
+      {"from": [0, 0, 0], "to": [16, 8, 16], "faces": {"down": 164, "up": 164, "north": 163, "south": 163, "west": 163, "east": 163}},
+      {"from": [0, 8, 5], "to": [2, 11, 11], "faces": {"down": 164, "up": 164, "north": 163, "south": 163, "west": 163, "east": 163}},
+      {"from": [14, 8, 5], "to": [16, 11, 11], "faces": {"down": 164, "up": 164, "north": 163, "south": 163, "west": 163, "east": 163}},
+      {"from": [5, 8, 0], "to": [11, 11, 2], "faces": {"down": 164, "up": 164, "north": 163, "south": 163, "west": 163, "east": 163}},
+      {"from": [5, 8, 14], "to": [11, 11, 16], "faces": {"down": 164, "up": 164, "north": 163, "south": 163, "west": 163, "east": 163}},
+      {"from": [2, 8, 2], "to": [14, 16, 14], "faces": {"down": 165, "up": 165, "north": 165, "south": 165, "west": 165, "east": 165}}
+    ]
+  },
+  "Everfull Urn": {
+    "boxes": [
+      {"from": [2, 0, 2], "to": [14, 9, 14], "faces": {"down": 159, "up": 158, "north": 157, "south": 157, "west": 157, "east": 157}},
+      {"from": [5, 9, 5], "to": [11, 13, 11], "faces": {"down": 159, "up": 158, "north": 157, "south": 157, "west": 157, "east": 157}},
+      {"from": [4, 13, 4], "to": [12, 16, 12], "faces": {"down": 159, "up": 158, "north": 157, "south": 157, "west": 157, "east": 157}}
+    ]
+  }
+}

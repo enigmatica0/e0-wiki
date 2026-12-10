@@ -1,0 +1,28 @@
+{{Infobox
+| type       = Mob
+| health     = 20 (10 hearts)
+| armor      = 0
+| experience = 5
+| spawn      = Villager converted on [[Tainted Ground]]
+| drops      = [[Taint Spores]], [[Tainted Organ]], [[Writhing Taint Tendrils]]
+}}
+
+The '''Tainted Villager''' is a hostile mob: a [[mcw:Villager|villager]] corrupted by [[taint]].
+
+== Spawning ==
+Tainted Villagers do not spawn naturally. A villager that walks on [[Tainted Ground]] is replaced by one with a chance of (1 + ''taint'' ÷ 500, rounded down)% per step, where ''taint'' is the taint in that chunk's [[aura]] (with the default aura maximum of 15,000). They do not despawn.
+
+== Behavior ==
+
+Tainted Villagers attack the nearest player within 16 blocks, and anything that hurts them, in melee. They can open doors and avoid water. Like a vanilla villager, every 70–119 ticks one registers its position with the village system and, if a [[mcw:Village|village]] is within 32 blocks, stays within that village's radius.
+
+When it makes its idle sound, a Tainted Villager adds 0–3 to the chunk's badVibes (see [[Aura]]) and spreads taint to one block next to it, as [[Tainted Leaves]] do.
+
+== Drops ==
+
+Only one of these, checked in order:
+* 1 in 3: [[Taint Spores]]
+* otherwise 1 in 3 (2 in 9 overall): [[Tainted Organ]]
+* otherwise 1 in 50 (about 1 in 112 overall): [[Writhing Taint Tendrils]]
+
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

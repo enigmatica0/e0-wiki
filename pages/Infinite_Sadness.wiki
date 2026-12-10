@@ -1,0 +1,16 @@
+{{Infobox
+| image      = Infinite Sadness.png
+| type       = Item
+| id         = 2401:4
+| stack      = 16
+}}
+
+The '''Infinite Sadness''' is an unused [[Machine Upgrades|machine upgrade]]. Its tooltip reads "Upgrades ?".
+
+== Obtaining ==
+It has no recipe and is not in the creative inventory.
+
+== Usage ==
+No machine accepts it, and neither does the [[Traveling Trunk]], so it has no effect.
+
+[[Category:Items]]  [[Category:Thaumcraft 2]]

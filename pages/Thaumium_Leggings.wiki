@@ -1,0 +1,49 @@
+{{Infobox
+| image      = Thaumium Leggings.png
+| type       = Armor
+| armor      = 5
+| durability = 375
+| made       = Crafting table
+}}
+
+The '''Thaumium Leggings''' are leg armor made from [[Thaumium Ingot]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|Output={{Slot|Thaumium Leggings|icon=Thaumium Leggings.png}}
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Thaumium Leggings are worn as leg armor and give 5 armor points (2.5 armor icons). They have 375 durability.
+
+== Material properties ==
+
+The Thaumium armor material has the following properties:
+* Durability multiplier: 25 (helmet 275, chestplate 400, leggings 375, boots 325)
+* Armor points: helmet 2, chestplate 6, leggings 5, boots 2
+* Enchantability: 25
+
+== See also ==
+
+* [[Thaumium Helm]]
+* [[Thaumium Chestplate]]
+* [[Thaumium Boots]]
+* [[Thaumium Sword]]
+* [[Thaumium Pickaxe]]
+* [[Thaumium Axe]]
+* [[Thaumium Shovel]]
+* [[Thaumium Hoe]]
+
+[[Category:Armor]] [[Category:Items]] [[Category:Thaumcraft 2]]

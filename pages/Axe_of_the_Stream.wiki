@@ -1,0 +1,60 @@
+{{Infobox
+| image      = Axe of the Stream.png
+| type       = Tool
+| durability = 400
+| made       = Crafting
+}}
+
+The '''Axe of the Stream''' is a [[Thaumium Axe]] upgraded with [[Aqueous Crystal|aqueous crystals]]. It breaks connected wooden blocks and pulls dropped items toward the player.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Axe of the Stream|Axe of the Stream]].
+{{Scroll
+|title=Axe of the Stream
+|type=craft
+|A1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|B1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|A2={{Slot|Thaumium Axe|icon=Thaumium Axe.png|size=24px}}
+|B2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Axe of the Stream|icon=Axe of the Stream.png|size=24px}}
+|text=This enchanted Thaumium axe makes short work of anything crafted from wood. Holding shift supresses this power. While right-click is held loose items will flow towards you.
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Elemental Cutter|icon=Elemental Cutter.png|size=24px}} (infusion, research Elemental Cutter)
+<!-- generated:uses end -->
+
+The axe uses the Thaumium tool material: 400 durability, harvest level 3, mining speed 7.
+
+=== Felling ===
+
+When the axe breaks a block made of wood material (logs, planks and other wooden blocks), it keeps breaking blocks of the same ID and metadata that touch it, including diagonally, spreading from each broken block. A new block is broken every few ticks. Each extra block costs 1 durability, and its drops go straight into the player's inventory (or drop at the player's feet if it is full). The chain stops when the axe breaks.
+
+Sneaking while breaking the block disables felling. With the config option <code>tools.shift.enables=true</code> this is reversed: felling only happens while sneaking.
+
+=== Item pull ===
+
+Using the axe (right-click) pulls all dropped items within 8 blocks toward the player. The pull speed of each item is capped at 0.35 blocks per tick on each axis. Each use has a 1 in 3 chance to cost 1 durability.
+
+=== Repair ===
+
+The [[Thaumic Restorer]] repairs the axe for 0.7 vis per point of durability (1.5 times that if the axe is enchanted).
+
+== See also ==
+
+* [[Sword of the Zephyr]]
+* [[Pickaxe of the Core]]
+* [[Shovel of Renewal]]
+* [[Hoe of the Mystic]]
+* [[Bow of Bone]]
+* [[Elemental Crusher]]
+* [[Elemental Cutter]]
+
+[[Category:Tools]] [[Category:Items]] [[Category:Elemental tools]] [[Category:Thaumcraft 2]]

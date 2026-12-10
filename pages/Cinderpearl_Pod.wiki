@@ -1,0 +1,27 @@
+{{Infobox
+| image      = Cinderpearl Pod.png
+| type       = Item
+| stack      = 64
+}}
+
+The '''Cinderpearl Pod''' is an item dropped by the [[Cinderpearl]] plant. It is used to make [[mcw:Blaze Powder|Blaze Powder]] and the [[Charm of Cleansing]].
+
+== Obtaining ==
+
+Breaking a cinderpearl plant without shears drops one pod. Shearing the plant gives the [[Cinderpearl]] plant item instead, and no pod.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|mcw:Blaze Powder|Blaze Powder|icon=MC Blaze Powder.png|size=24px}} (crafting)
+* {{Item|Charm of Cleansing|icon=Charm of Cleansing.png|size=24px}} (infusion, research Charm of Cleansing)
+<!-- generated:uses end -->
+
+A pod dissolved in a [[Crucible]] gives 9 vis.
+
+== See also ==
+
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

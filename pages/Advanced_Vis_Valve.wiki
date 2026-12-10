@@ -1,0 +1,65 @@
+{{Infobox
+| image      = Advanced Vis Valve.png
+| type       = Block / Machine
+| id         = 198:8
+| vis        = 16 pure + 16 taint
+| stack      = Yes (64)
+}}
+
+The '''Advanced Vis Valve''' is an upgraded [[Vis]] transport block with three redstone-controllable modes: allow all vis, allow only pure vis, or allow only tainted vis. This allows precise filtering of vis flow in complex networks.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Advanced Vis Valve|Advanced Vis Valve]].
+{{Scroll
+|title=Advanced Vis Valve
+|type=craft
+|B1={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|A2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|B2={{Slot|Vis Valve|icon=Vis Valve.png|size=24px}}
+|C2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|B3={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|out={{Slot|Advanced Vis Valve|icon=Advanced Vis Valve.png|size=24px}}
+|text=Unlike the normal valve conduit, this valve has three possible settings: Closed (dark), only let vis pass (light blue), and only let taint pass (dark purple).
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+A conduit that can be set to pass only one kind of vis. It connects on all six sides like a [[Vis Conduit]]. Like the [[Vis Valve]] it holds 16 pure vis and 16 taint and draws up to 16 per neighbour per tick, four times a Vis Conduit (its 8 pixel body has four times a conduit's cross section).
+
+=== Settings ===
+
+Right-click (not sneaking) cycles the setting:
+
+{| class="wikitable"
+! Setting !! Passes
+|-
+| 0 (placed like this) || nothing
+|-
+| 1 || pure vis only
+|-
+| 2 || taint only
+|}
+
+A blocked kind gets suction 0 in the valve, so the valve stops pulling it. What is already inside can still be drained by a conduit on the far side.
+
+=== Redstone ===
+
+A redstone signal on the valve or on the block above it closes it (setting 0). When the signal goes, it returns to the setting it had. A right-click while it is powered chooses the setting it will return to.
+
+== Notes ==
+
+* In Thaumcraft 2 the valve forgot that redstone had closed it when its chunk unloaded or the server stopped, and then stayed closed for good. Enigmatica Zero saves it, and valves stuck that way reopen once unpowered.
+
+== See also ==
+
+* [[Vis Valve]]
+* [[Vis Conduit]]
+* [[Thaumium Conduit]]
+* [[Vis Filter]]
+
+[[Category:Blocks]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

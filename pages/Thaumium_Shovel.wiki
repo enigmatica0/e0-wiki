@@ -1,0 +1,52 @@
+{{Infobox
+| image      = Thaumium Shovel.png
+| type       = Tool
+| durability = 400
+| damage     = 3
+| made       = Crafting table
+}}
+
+The '''Thaumium Shovel''' is a shovel made from [[Thaumium Ingot|Thaumium Ingots]]. It is faster than an iron shovel but has less durability than a diamond one.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|A3={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|Output={{Slot|Thaumium Shovel|icon=Thaumium Shovel.png}}
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Shovel of Renewal|icon=Shovel of Renewal.png|size=24px}} (crafting, research Shovel of Renewal)
+<!-- generated:uses end -->
+
+The shovel works on the same blocks as a vanilla shovel.
+
+== Properties ==
+
+The shovel uses the Thaumium tool material:
+* Durability: 400
+* Mining speed: 7 (iron 6, diamond 8)
+* Harvest level: 3 (as diamond)
+* Enchantability: 22
+* Attack damage: 3
+
+== See also ==
+
+* [[Thaumium Pickaxe]]
+* [[Thaumium Axe]]
+* [[Thaumium Hoe]]
+* [[Thaumium Sword]]
+* [[Thaumium Helm]]
+* [[Thaumium Chestplate]]
+* [[Thaumium Leggings]]
+* [[Thaumium Boots]]
+
+[[Category:Tools]] [[Category:Items]] [[Category:Thaumcraft 2]]

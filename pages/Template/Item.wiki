@@ -1,0 +1,3 @@
+<includeonly><span class="tc2-item">{{#if:{{{icon|}}}|[[File:{{{icon}}}|{{{size|32px}}}|link={{{1}}}|{{{2|{{{1}}}}}}]] }}[[{{{1}}}|{{{2|{{{1}}}}}}]]</span></includeonly><noinclude>
+An item name with its icon. <code><nowiki>{{Item|Thaumium Ingot|icon=Thaumium Ingot.png}}</nowiki></code>. The <code>icon</code> parameter is filled in by the page generator when an icon exists.
+</noinclude>

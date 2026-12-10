@@ -1,0 +1,37 @@
+{{Infobox
+| image      = Greatwood Planks.png
+| type       = Block
+| id         = 206:2
+| hardness   = 2.5
+| tool       = Axe
+| stack      = Yes (64)
+}}
+
+'''Greatwood Planks''' are planks cut from [[Greatwood Log|greatwood logs]]. They are an Enigmatica Zero addition; Thaumcraft 2 had no planks of its own (greatwood logs made jungle planks).
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
+|Output={{Slot|Greatwood Planks|icon=Greatwood Planks.png|n=4}}
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|mcw:Stick|Stick|icon=MC Stick.png|size=24px}} (crafting)
+<!-- generated:uses end -->
+
+Greatwood Planks are registered as <code>plankWood</code> in the Forge ore dictionary, so recipes from other mods that accept any wooden planks accept them. Two of them make 4 [[mcw:Stick|sticks]]. Vanilla recipes that ask for oak planks specifically do not.
+
+They are metadata 2 of Thaumcraft's wood block (ID 206 in the pack's config).
+
+== See also ==
+
+* [[Silverwood Planks]]
+
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

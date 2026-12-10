@@ -1,0 +1,62 @@
+{{Infobox
+| image      = Thaumic Duplicator.png
+| type       = Machine
+| id         = 196:1
+| made       = Crafting table
+}}
+
+The '''Thaumic Duplicator''' is a machine that uses [[vis]] from [[Vis Conduit|vis conduits]] to make copies of common items.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Thaumic Duplicator|Thaumic Duplicator]].
+{{Scroll
+|title=Thaumic Duplicator
+|type=craft
+|A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|B1={{Slot|Animated Piston|icon=Animated Piston.png|size=24px}}
+|C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|B3={{Slot|Animated Piston|icon=Animated Piston.png|size=24px}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|out={{Slot|Thaumic Duplicator|icon=Thaumic Duplicator.png|size=24px}}
+|text=This device allows you to use vis to duplicate items. Only simple items or raw resources can be duplicated.
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The duplicator has a template slot and 9 output slots. It works while the template slot holds an item with common rarity (white name) that has a [[Crucible]] vis value, and an output slot has room for the copies.
+
+=== Cost ===
+One copy cycle costs the template item's crucible vis value × 5, rounded (× 4 with a [[Stabilized Singularity]]). [[mcw:Cobblestone|Cobblestone]] always costs 2. Items that are not common rarity, or have no crucible value, cannot be copied.
+
+=== Repeat mode ===
+The GUI has a repeat toggle:
+* Off (default): each cycle adds 2 copies to the output and uses up 1 template item, so the template stack runs down.
+* On: each cycle adds 1 copy and keeps the template.
+
+Either way, each cycle gains one item.
+
+=== Vis ===
+The duplicator draws pure vis from conduits, tanks or other vis sources on its four horizontal sides, up to 0.5 + 0.05 × boost vis per tick (+0.5 with a [[Quicksilver Core]]). Progress is kept when the vis supply stops. Changing the template to an item with a different cost resets progress with a fizz sound.
+
+When a cycle finishes, it adds max(1, cost ÷ 20) to the chunk's [[flux]].
+
+=== Boost ===
+Every 10 ticks, if the chunk's [[aura]] has boost, the duplicator moves 1 point of it into itself, up to 10. It loses 1 point every 20 ticks.
+
+=== Upgrades ===
+One upgrade slot, accepting a [[Quicksilver Core]] (faster vis draw) or a [[Stabilized Singularity]] (cost × 4 instead of × 5).
+
+=== Redstone ===
+The duplicator stops drawing vis while it is powered by redstone.
+
+=== Automation ===
+Items inserted from the top or bottom go to the template slot; from the sides, the output slots.
+
+[[Category:Machines]] [[Category:Thaumcraft 2]]

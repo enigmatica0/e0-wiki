@@ -1,0 +1,108 @@
+{{Infobox
+| image      = Concentrated Taint.png
+| type       = Item
+| stack      = 16
+| made       = Infuser
+}}
+
+'''Custom Potions''' are throwable splash potions that affect [[Vis]], [[Taint]], and the environment when they impact.
+
+<!-- generated:variants begin -->
+== Variants ==
+{| class="wikitable"
+! Icon !! Name !! Metadata
+|-
+| [[File:Concentrated Vis.png|32px|link=Concentrated Vis|Concentrated Vis]] || [[File:Concentrated Vis.png|32px|link=Concentrated Vis|Concentrated Vis]] [[Concentrated Vis]] || 0
+|-
+| [[File:Concentrated Taint.png|32px|link=Concentrated Taint|Concentrated Taint]] || [[File:Concentrated Taint.png|32px|link=Concentrated Taint|Concentrated Taint]] [[Concentrated Taint]] || 1
+|-
+| [[File:Potion of Purity.png|32px|link=Potion of Purity|Potion of Purity]] || [[File:Potion of Purity.png|32px|link=Potion of Purity|Potion of Purity]] [[Potion of Purity]] || 2
+|}
+<!-- generated:variants end -->
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Concentrated Taint ===
+==== Infusion ====
+Requires the research [[List of research#Concentrated Taint|Concentrated Taint]].
+Made in the [[Dark Infuser]] from [[mcw:Glass Bottle|Glass Bottle]], [[Congealed Taint]], costing 10 [[vis]].
+<!-- generated:recipes Concentrated Taint end -->
+
+<!-- generated:recipes Concentrated Vis begin -->
+=== Concentrated Vis ===
+==== Infusion ====
+Requires the research [[List of research#Concentrated Vis|Concentrated Vis]].
+{{Scroll
+|title=Concentrated Vis
+|type=infusion
+|vis=140 Vis
+|i1={{Slot|Glass Bottle|link=mcw:Glass Bottle|icon=MC Glass Bottle.png|size=24px}}
+|i2={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|out={{Slot|Concentrated Vis|icon=Concentrated Vis.png|size=24px}}
+|text=This unstable liquid is a highly concentrated form of Vis. It will evaporate rapidly on exposure to open air, but fortunately almost all of it will seep into the aura.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, using 140 [[vis]].
+<!-- generated:recipes Concentrated Vis end -->
+
+<!-- generated:recipes Potion of Purity begin -->
+=== Potion of Purity ===
+==== Infusion ====
+Requires the research [[List of research#Potion of Purity|Potion of Purity]].
+{{Scroll
+|title=Potion of Purity
+|type=infusion
+|vis=25 Vis
+|i1={{Slot|Glass Bottle|link=mcw:Glass Bottle|icon=MC Glass Bottle.png|size=24px}}
+|i2={{Slot|Silverwood Leaves|icon=Silverwood Leaves.png|size=24px}}
+|out={{Slot|Potion of Purity|icon=Potion of Purity.png|size=24px}}
+|text=This glowing liquid burns away Taint on contact and returns it to its natural state. Unfortunately it has only a limited positive effect on the local aura so the Taint may return.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Silverwood Leaves|icon=Silverwood Leaves.png|size=24px}}, using 25 [[vis]].
+<!-- generated:recipes Potion of Purity end -->
+
+<!-- generated:recipes Concentrated Taint begin -->
+=== Concentrated Taint ===
+==== Infusion ====
+Requires the research [[List of research#Concentrated Taint|Concentrated Taint]].
+{{Scroll
+|title=Concentrated Taint
+|type=dark
+|vis=6 Vis / 3 Taint
+|i1={{Slot|Glass Bottle|link=mcw:Glass Bottle|icon=MC Glass Bottle.png|size=24px}}
+|i2={{Slot|Congealed Taint|icon=Congealed Taint.png|size=24px}}
+|out={{Slot|Concentrated Taint|icon=Concentrated Taint.png|size=24px}}
+|text=This foul liquid must be handled with great care. Dropping it will cause Taint to spread in the area. Fortunately it does no lasting harm to the local aura unless you soak the area in it. Why would you do that?
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|mcw:Glass Bottle|Glass Bottle|icon=MC Glass Bottle.png|size=24px}}, {{Item|Congealed Taint|icon=Congealed Taint.png|size=24px}}, using 6 [[vis]] and 3 [[taint|tainted vis]].
+<!-- generated:recipes Concentrated Taint end -->
+
+== Usage ==
+
+Right-clicking throws the potion like a vanilla splash potion. When it hits a block or entity, it breaks with a splash effect and acts on the [[aura]] of the chunk where it landed.
+
+=== Effects ===
+
+; Concentrated Vis (damage 0)
+: Adds 150 [[vis]] to the chunk's aura.
+
+; Concentrated Taint (damage 1)
+: Adds 25 flux (bad vibes) to the chunk's aura and runs the [[Taint|taint-spreading]] routine at every block within 3 blocks of the impact.
+
+; Potion of Purity (damage 2)
+: Adds 25 good vibes to the chunk's aura and runs the taint-removal routine at every block within 4 blocks of the impact, turning tainted blocks and plants back.
+
+== Properties ==
+
+* Stack size: 16
+* All three have the enchantment glint.
+
+== See also ==
+
+* [[Vis]]
+* [[Taint]]
+* [[Aura]]
+
+[[Category:Items]] [[Category:Potions]] [[Category:Thaumcraft 2]]

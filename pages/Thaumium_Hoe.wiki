@@ -1,0 +1,47 @@
+{{Infobox
+| image      = Thaumium Hoe.png
+| type       = Tool
+| durability = 400
+| made       = Crafting table
+}}
+
+The '''Thaumium Hoe''' is a hoe made from [[Thaumium Ingot|Thaumium Ingots]]. It tills dirt and grass into farmland like a vanilla hoe.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|A3={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|Output={{Slot|Thaumium Hoe|icon=Thaumium Hoe.png}}
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Hoe of the Mystic|icon=Hoe of the Mystic.png|size=24px}} (crafting, research Hoe of the Mystic)
+<!-- generated:uses end -->
+
+== Properties ==
+
+* Durability: 400 (1 per block tilled)
+* Enchantability: 5
+* Rarity: Uncommon
+
+== See also ==
+
+* [[Thaumium Shovel]]
+* [[Thaumium Pickaxe]]
+* [[Thaumium Axe]]
+* [[Thaumium Sword]]
+* [[Thaumium Helm]]
+* [[Thaumium Chestplate]]
+* [[Thaumium Leggings]]
+* [[Thaumium Boots]]
+
+[[Category:Tools]] [[Category:Items]] [[Category:Thaumcraft 2]]

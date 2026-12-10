@@ -1,0 +1,43 @@
+{{Infobox
+| image      = Extract of Warmest Fire.png
+| type       = Item
+| stack      = 64
+| rarity     = Rare
+}}
+
+The '''Extract of Warmest Fire''' is a crafting component made in the [[Thaumic Infuser]]. It has the enchantment glint.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Extract of Warmest Fire
+|type=infusion
+|vis=250 Vis
+|i1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|i2={{Slot|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}
+|i3={{Slot|Water Bottle|link=mcw:Water Bottle|icon=MC Water Bottle.png|size=24px}}
+|out={{Slot|Extract of Warmest Fire|icon=Extract of Warmest Fire.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}}, using 250 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Brazier of Souls|icon=Brazier of Souls.png|size=24px}} (crafting, research Brazier of Souls)
+* {{Item|Elemental Crusher|icon=Elemental Crusher.png|size=24px}} (infusion, research Elemental Crusher)
+<!-- generated:uses end -->
+
+== See also ==
+
+* [[Extract of Purest Magic]]
+* [[Extract of Lightest Air]]
+* [[Extract of Coolest Water]]
+* [[Extract of Deepest Earth]]
+* [[Extract of Foulest Taint]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

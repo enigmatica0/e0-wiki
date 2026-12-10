@@ -1,0 +1,36 @@
+{{Infobox
+| image      = Thaumium Reinforced Tank.png
+| type = Block
+| id = 197:10
+| hardness = 3.0
+| resistance = 17.0
+}}
+
+The '''Thaumium Reinforced Tank''' is an upgraded [[Vis Storage Tank]] that stores up to 1000 pure and tainted [[vis]] combined and never explodes from taint.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Thaumium Reinforced Tank|Thaumium Reinforced Tank]].
+{{Scroll
+|title=Thaumium Reinforced Tank
+|type=infusion
+|vis=75 Vis
+|i1={{Slot|Vis Storage Tank|icon=Vis Storage Tank.png|size=24px}}
+|i2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}
+|out={{Slot|Thaumium Reinforced Tank|icon=Thaumium Reinforced Tank.png|size=24px}}
+|text=The Thaumium Reinforced Tank can hold twice as much vis and taint as the normal tank and is also much more resistant to the negative effects of storing large amounts of taint.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Storage Tank|icon=Vis Storage Tank.png|size=24px}}, {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}, using 75 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+It works like the [[Vis Storage Tank]] in every way except capacity and overfill: it connects on all six sides, has a suction of 10 (+10 per [[Arcane Bellows]] blowing into it from a horizontal side, 0 while its stack is full), pulls up to 1 vis per tick from each non-tank neighbour with lower suction, and stacks with other tanks of either kind, with the contents settling at the bottom of the stack. It is also a ComputerCraft peripheral of type <code>vis_tank</code>; see [[Vis Storage Tank#ComputerCraft|Vis Storage Tank]].
+
+=== Overfill ===
+Every 10 ticks, if the tainted vis in the tank is more than 90% of its capacity (900), it creaks with a 1 in 416 chance. Unlike the Vis Storage Tank, it never explodes.
+
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

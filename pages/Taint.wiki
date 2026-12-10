@@ -1,0 +1,90 @@
+'''Taint''' is a value stored in each chunk's [[Aura|aura]], from 0 to the aura maximum (15,000 by default). High taint turns blocks into [[Tainted Ground|taint blocks]], grows tainted plants and corrupts mobs.
+
+== Aura taint ==
+=== Generation ===
+A new chunk's taint is one third of its starting vis. In the Nether and in Swampland it is multiplied by 1.5. With the default taint spawn setting, 1 in 2200 new chunks starts a tainted area: its taint is set to 50–70% of the maximum, nearby chunks are raised to about the same level, and taint is spread over the ground around it 500 times. With the setting at 2, the chance is 1 in 300 and the taint 80–100%. See [[Aura#Tainted areas]].
+
+=== Bad vibes ===
+Many machines and processes add bad vibes to the chunk (see [[Aura#Vibes]]). On each [[Aura#Update rate|aura update]]:
+* if the chunk has both good and bad vibes, each loses 1;
+* with a chance equal to its bad vibes (in percent), taint rises by 1 and bad vibes drop by max(1, taint ÷ (aura maximum ÷ 10)), that is taint ÷ 1500 by default.
+
+When a conduit, filter, tank, valve, purifier or crucible holding tainted vis is broken, its tainted vis is added to the chunk's taint.
+
+=== Spread between chunks ===
+On each aura update, a chunk takes taint from each of its four neighbours whose taint is higher than its own by more than 0.75 × margin (margin = aura maximum ÷ 7.5, so 1500 by default). The amount moved is max(1, difference ÷ aura maximum × 10).
+
+== Tainting the world ==
+Taint spreads into the world through a spread attempt at a block. An attempt checks the 3×3×3 blocks around it and changes the first one that qualifies:
+* a block from the table below that touches air or a non-solid block becomes a taint block;
+* [[Crystal Ore|crystal ore]] becomes tainted crystal ore;
+* a vanilla log or a [[Greatwood Log]] becomes a [[Tainted Log]];
+* leaves within 2 blocks of any Thaumcraft wood block become [[Tainted Leaves]];
+* if the chunk's taint is above 66% of the maximum, with a chance of 1 in 50, a taint block with air above and no spore pod within 10 blocks grows a [[Intact Taintspore Pod|taintspore pod]] on top;
+* a taint block with air above and no taintweed within 3 blocks grows [[Glowing Taintweed]] (1 in 4) or [[Taintweed]].
+Nothing happens if a [[Silverwood Log]] or a [[Totem of Dawn]] is within 3 blocks of the attempt.
+
+Tainted logs and leaves remember the block they replaced.
+
+{| class="wikitable"
+! Original block !! Taint block metadata
+|-
+| Dirt, grass, farmland || 0
+|-
+| Sand, sandstone || 1
+|-
+| Stone || 2
+|-
+| Gravel || 3
+|-
+| Mycelium || 4
+|-
+| Coal ore || 5
+|-
+| Diamond ore || 6
+|-
+| Gold ore || 7
+|-
+| Iron ore || 8
+|-
+| Redstone ore || 9
+|-
+| Lapis lazuli ore || 11
+|-
+| Thaumcraft ore || 12
+|-
+| Netherrack, soul sand, glowstone, clay, pumpkin, melon, cactus, sponge, wool || 15
+|}
+
+=== When spread attempts happen ===
+* Each aura update, a chunk with taint above 50% of the maximum makes one attempt at a random block in the chunk.
+* Taint blocks (random ticks), tainted logs and tainted leaves react to their chunk's taint:
+{| class="wikitable"
+! Chunk taint !! Effect
+|-
+| 50% or more || A spread attempt every time
+|-
+| 37.5–50% || A spread attempt with a chance of 1 in 3
+|-
+| 25–37.5% || A spread attempt with a chance of 1 in 6
+|-
+| Below 25% || Nothing, unless vis is high enough to revert the block (below)
+|}
+* [[Tainted Tree|Tainted trees]] react the same way. [[Tainted Villager|Tainted villagers]], exploding [[Tainted Creeper|tainted creepers]], the [[Totem of Dusk]] and a splash potion also cause spread attempts.
+
+== Reverting ==
+When a taint block, tainted log or tainted leaves gets a random tick in a chunk with taint below 25%, it reverts if the chunk's vis is above 30% of the maximum; above 20% it reverts with a chance of 1 in 5, and above 10% with a chance of 1 in 10. A taint block turns back into the block in the table above (metadata 0 into dirt; metadata 15 into air, so those blocks are lost). Tainted logs and leaves turn back into the block they replaced.
+
+A [[Totem of Dawn]] reverts tainted blocks and removes tainted plants within 2 blocks of itself, one per tick of the totem.
+
+== Mobs ==
+A living mob that walks on a taint block (other than a spore pod) is converted with a chance of (1 + taint ÷ (aura maximum ÷ 30))% per step, that is (1 + taint ÷ 500)% by default. The original mob is removed and the tainted one spawns in its place:
+* [[mcw:Pig|Pig]] → [[Tainted Pig]]
+* [[mcw:Cow|Cow]] → [[Tainted Cow]]
+* [[mcw:Sheep|Sheep]] → [[Tainted Sheep]]
+* [[mcw:Chicken|Chicken]] → [[Tainted Chicken]]
+* [[mcw:Creeper|Creeper]] → [[Tainted Creeper]]
+* [[mcw:Villager|Villager]] → [[Tainted Villager]]
+A [[Wisp|wisp]] is not replaced but changes into the tainted wisp type.
+
+[[Category:Mechanics]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,42 @@
+{{Infobox
+| image      = Extract of Foulest Taint.png
+| type       = Item
+| stack      = 64
+}}
+
+The '''Extract of Foulest Taint''' is a crafting component made in the [[Thaumic Infuser]] from a [[Tainted Crystal]], a [[Shimmerleaf]] and a water bottle.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Extract of Foulest Taint
+|type=infusion
+|vis=250 Vis
+|i1={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|i2={{Slot|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}
+|i3={{Slot|Water Bottle|link=mcw:Water Bottle|icon=MC Water Bottle.png|size=24px}}
+|out={{Slot|Extract of Foulest Taint|icon=Extract of Foulest Taint.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}}, using 250 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Charm of Souls|icon=Charm of Souls.png|size=24px}} (dark infusion, research Charm of Souls)
+<!-- generated:uses end -->
+
+== See also ==
+
+* [[Extract of Purest Magic]]
+* [[Extract of Lightest Air]]
+* [[Extract of Coolest Water]]
+* [[Extract of Deepest Earth]]
+* [[Extract of Warmest Fire]]
+* [[Taint]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

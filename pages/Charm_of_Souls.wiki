@@ -1,0 +1,43 @@
+{{Infobox
+| image      = Charm of Souls.png
+| type       = Charm
+| stack      = 1
+| made       = Dark Infuser
+}}
+
+The '''Charm of Souls''' is a charm that absorbs experience orbs and turns them into [[Soul Fragment|Soul Fragments]].
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Charm of Souls|Charm of Souls]].
+{{Scroll
+|title=Charm of Souls
+|type=dark
+|vis=100 Vis / 50 Taint
+|i1={{Slot|Extract of Foulest Taint|icon=Extract of Foulest Taint.png|size=24px}}
+|i2={{Slot|Soul Fragment|icon=Soul Fragment.png|size=24px}}
+|out={{Slot|Charm of Souls|icon=Charm of Souls.png|size=24px}}
+|text=This charm absorbs any experience orbs that foes drop and converts them into Soul Fragments.
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Extract of Foulest Taint|icon=Extract of Foulest Taint.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}}, using 100 [[vis]] and 50 [[taint|tainted vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+While the Charm of Souls is anywhere in a player's inventory, it absorbs experience orbs within 2 blocks of the player (a 4×4×4 box around the player). Absorbed orbs are destroyed and their experience goes to the charm instead of the player. Every 50 experience points absorbed produce one [[Soul Fragment]], which is added to the player's inventory. The charm keeps count in its damage value: a new charm starts at 50 and counts down.
+
+== Notes ==
+
+* At most one orb is absorbed per tick.
+* If the inventory is full, the Soul Fragment is lost.
+
+== See also ==
+
+* [[Charm of Life]]
+* [[Charm of Vigor]]
+* [[Charm of the Dead]]
+* [[Charm of Cleansing]]
+
+[[Category:Charms]] [[Category:Items]] [[Category:Thaumcraft 2]]

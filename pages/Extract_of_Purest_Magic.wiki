@@ -1,0 +1,43 @@
+{{Infobox
+| image      = Extract of Purest Magic.png
+| type       = Item
+| stack      = 64
+}}
+
+The '''Extract of Purest Magic''' is a crafting component made in the [[Thaumic Infuser]] from a [[Vis Crystal]], a [[Shimmerleaf]] and a water bottle.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Extract of Purest Magic
+|type=infusion
+|vis=250 Vis
+|i1={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|i2={{Slot|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}
+|i3={{Slot|Water Bottle|link=mcw:Water Bottle|icon=MC Water Bottle.png|size=24px}}
+|out={{Slot|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}}, using 250 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Eldritch Keystone: Tlhutlh|icon=Eldritch Keystone- Tlhutlh.png|size=24px}} (infusion, research Eldritch Keystone: Tlhutlh)
+* {{Item|Occultic Enchanter|icon=Occultic Enchanter.png|size=24px}} (infusion, research Occultic Enchanter)
+* {{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}} (infusion, research Thaumic Enchanter)
+<!-- generated:uses end -->
+
+== See also ==
+
+* [[Extract of Lightest Air]]
+* [[Extract of Coolest Water]]
+* [[Extract of Deepest Earth]]
+* [[Extract of Warmest Fire]]
+* [[Extract of Foulest Taint]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,42 @@
+{{Infobox
+| image      = Extract of Coolest Water.png
+| type       = Item
+| stack      = 64
+}}
+
+The '''Extract of Coolest Water''' is a crafting component made in the [[Thaumic Infuser]] and used to make the [[Elemental Cutter]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Extract of Coolest Water
+|type=infusion
+|vis=250 Vis
+|i1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|i2={{Slot|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}
+|i3={{Slot|Water Bottle|link=mcw:Water Bottle|icon=MC Water Bottle.png|size=24px}}
+|out={{Slot|Extract of Coolest Water|icon=Extract of Coolest Water.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Shimmerleaf|icon=Shimmerleaf.png|size=24px}}, {{Item|mcw:Water Bottle|Water Bottle|icon=MC Water Bottle.png|size=24px}}, using 250 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Elemental Cutter|icon=Elemental Cutter.png|size=24px}} (infusion, research Elemental Cutter)
+<!-- generated:uses end -->
+
+== See also ==
+
+* [[Extract of Purest Magic]]
+* [[Extract of Lightest Air]]
+* [[Extract of Deepest Earth]]
+* [[Extract of Warmest Fire]]
+* [[Extract of Foulest Taint]]
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

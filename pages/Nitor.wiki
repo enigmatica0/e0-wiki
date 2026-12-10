@@ -1,0 +1,49 @@
+{{Infobox
+| image      = Nitor.png
+| type       = Item
+| stack      = 64
+| made       = Thaumic Infuser
+}}
+
+The '''Nitor''' is a crafting component made in the [[Thaumic Infuser]] from glowstone dust and redstone. It can also be placed as a light source.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Nitor
+|type=infusion
+|vis=10 Vis
+|i1={{Slot|Glowstone Dust|link=mcw:Glowstone Dust|icon=MC Glowstone Dust.png|size=24px}}
+|i2={{Slot|Redstone|link=mcw:Redstone|icon=MC Redstone.png|size=24px}}
+|out={{Slot|Nitor|icon=Nitor.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Glowstone Dust|Glowstone Dust|icon=MC Glowstone Dust.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, using 10 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Arcane Singularity|icon=Arcane Singularity.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Air|icon=Runic Essence- Air.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Dark|icon=Runic Essence- Dark.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Earth|icon=Runic Essence- Earth.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Fire|icon=Runic Essence- Fire.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Magic|icon=Runic Essence- Magic.png|size=24px}} (infusion)
+* {{Item|Runic Essence: Water|icon=Runic Essence- Water.png|size=24px}} (infusion)
+* {{Item|Totem of Dawn|icon=Totem of Dawn.png|size=24px}} (infusion, research Totem of Dawn)
+<!-- generated:uses end -->
+
+Right-clicking a block with Nitor places a [[Glowing Nitor]] block (light level 14) on that side and uses up one Nitor.
+
+Nitor dissolved in a [[Crucible]] gives 30 vis.
+
+== See also ==
+
+* [[Alumentum]]
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

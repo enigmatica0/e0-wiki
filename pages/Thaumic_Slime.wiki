@@ -1,0 +1,47 @@
+The '''Thaumic Slime''' is a hostile slime that feeds on the [[flux]] and goodVibes of its [[aura]] chunk and grows as it does.
+
+{{Infobox
+| type       = Mob
+| health     = size² (4 at spawn)
+| experience = size (2 at spawn)
+| spawn      = Overworld, 1 chunk in 10
+| drops      = [[Vis Crystal]], [[Lost Artifact]]
+}}
+
+== Spawning ==
+
+Thaumic Slimes spawn as monsters (spawn weight 4, groups of up to 4) in the overworld biomes, on any difficulty except Peaceful. They spawn only in one chunk in ten, picked from the chunk's position, and each spawn attempt there succeeds only 1 time in 8. There is no light level requirement.
+
+Every Thaumic Slime spawns at size 2. They can despawn, and are removed in Peaceful difficulty.
+
+== Behavior ==
+
+A Thaumic Slime is 0.2 × size blocks wide and tall. It turns to face the nearest player within 16 blocks and hops every 10–29 ticks (0.5–1.45 s), three times as often when a player is within 16 blocks. Its forward speed when hopping grows with its size.
+
+=== Feeding and growth ===
+
+Each tick, the slime takes 1 goodVibes and 1 badVibes ([[flux]]) from its aura chunk, if the chunk has any, and stores them as vis and taint. When the larger of the two reaches 50 × size, it grows by one size and both stores are halved. It stops growing at size 15.
+
+=== Attack ===
+
+A slime of size 2 or more hurts a player it touches and can see, if the player is closer than 0.6 × size blocks. The damage is equal to its size, at most 10.
+
+A size 15 slime causes an explosion of power 1 each time it lands.
+
+=== Splitting ===
+
+When a slime larger than size 1 dies, it makes two tries to spawn a smaller slime, each with a 3 in 4 chance, so 0–2 slimes appear. Each has size (parent size ÷ 2, rounded down), at least 1, and starts with empty stores.
+
+== Drops ==
+
+Only slimes of size 3 or more drop items:
+* 50% chance: [[Vis Crystal]], 1 plus a random 0 to (Looting level) extra.
+* 1 in 9 chance: one random [[Lost Artifact]] (Ancient Pottery, Tarnished Chalice, Worn Statuette, Ancient Weapon or Ancient Seal).
+
+Experience equals the slime's size.
+
+== Notes ==
+
+Thaumic Slimes are not hurt by standing in a [[Crucible]], unlike other mobs.
+
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

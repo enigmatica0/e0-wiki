@@ -1,0 +1,33 @@
+{{Infobox
+| image      = Seed of Darkness.png
+| type       = Item
+| stack      = Yes
+| made       = Darkness Generator
+}}
+
+The '''Seed of Darkness''' is a crafting component made in the [[Darkness Generator]].
+
+== Obtaining ==
+
+=== Darkness Generator ===
+A [[Darkness Generator]] with a [[Monolith|monolith]] within 5 blocks turns one Seeds, Melon Seeds, Pumpkin Seeds or Nether Wart into one Seed of Darkness. See its page for the timing.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}} (crafting, research Darkness Generator)
+* {{Item|Eldritch Stone|icon=Eldritch Stone.png|size=24px}} (crafting, research Eldritch Stone)
+* {{Item|Void Glass|icon=Void Glass.png|size=24px}} (dark infusion, research Void Glass)
+* {{Item|Void Ingot|icon=Void Ingot.png|size=24px}} (dark infusion, research Void Ingot)
+<!-- generated:uses end -->
+
+Seeds of Darkness melt in the [[Crucible]] for 16 vis each.
+
+== See also ==
+
+* [[Darkness Generator]]
+* [[Crucible Recipes]]
+* [[Taint]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

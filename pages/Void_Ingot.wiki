@@ -1,0 +1,47 @@
+{{Infobox
+| image      = Void Ingot.png
+| type       = Item
+| stack      = 64
+| rarity     = Uncommon
+| made       = Dark Infuser
+}}
+
+The '''Void Ingot''' is a metal ingot made in the [[Dark Infuser]]. It is used for void metal armor and the void machines and tools.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Void Ingot|Void Ingot]].
+{{Scroll
+|title=Void Ingot
+|type=dark
+|vis=16 Vis / 8 Taint
+|i1={{Slot|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}
+|i2={{Slot|Quicksilver|icon=Quicksilver.png|size=24px}}
+|i3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|out={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|text=This strange, dark metal seems to suck in the light around it. You can also create simple armor from these ingots that has similar properties to diamond armor, but is more durable and easier to enchant. You can't craft tools... yet.
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}, {{Item|Quicksilver|icon=Quicksilver.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, using 16 [[vis]] and 8 [[taint|tainted vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Brazier of Souls|icon=Brazier of Souls.png|size=24px}} (crafting, research Brazier of Souls)
+* {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}} (crafting, research Darkness Generator)
+* {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}} (crafting, research Eldritch Mechanism)
+* {{Item|Void Chest|icon=Void Chest.png|size=24px}} (crafting, research Void Chest)
+* {{Item|Void Crusher|icon=Void Crusher.png|size=24px}} (crafting, research Void Crusher)
+* {{Item|Void Cutter|icon=Void Cutter.png|size=24px}} (crafting, research Void Cutter)
+* {{Item|Void Interface|icon=Void Interface.png|size=24px}} (crafting, research Void Interface)
+* {{Item|Void Metal Boots|icon=Void Metal Boots.png|size=24px}} (crafting, research Void Ingot)
+* {{Item|Void Metal Chestplate|icon=Void Metal Chestplate.png|size=24px}} (crafting, research Void Ingot)
+* {{Item|Void Metal Helm|icon=Void Metal Helm.png|size=24px}} (crafting, research Void Ingot)
+* {{Item|Void Metal Leggings|icon=Void Metal Leggings.png|size=24px}} (crafting, research Void Ingot)
+<!-- generated:uses end -->
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

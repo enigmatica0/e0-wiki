@@ -1,0 +1,52 @@
+{{Infobox
+| image      = Charm of Cleansing.png
+| type       = Charm
+| durability = 50
+| made       = Infuser
+}}
+
+The '''Charm of Cleansing''' is a charm that removes harmful potion effects from the player when carried.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Charm of Cleansing|Charm of Cleansing]].
+{{Scroll
+|title=Charm of Cleansing
+|type=infusion
+|vis=100 Vis
+|i1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|i2={{Slot|Cinderpearl Pod|icon=Cinderpearl Pod.png|size=24px}}
+|out={{Slot|Charm of Cleansing|icon=Charm of Cleansing.png|size=24px}}
+|text=This protective charm cures you of harmful effects like poison and douses you if you are on fire. It does not protect you from direct fire damage. Keep in mind that it can wear out and will be destroyed if overused.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, {{Item|Cinderpearl Pod|icon=Cinderpearl Pod.png|size=24px}}, using 100 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+While the charm is anywhere in a player's inventory, once per second (real time) it removes one of the following from the player, checking them in this order:
+# Burning (extinguishes the player)
+# [[mcw:Blindness|Blindness]]
+# [[mcw:Nausea|Nausea]]
+# [[mcw:Poison|Poison]]
+# [[mcw:Weakness|Weakness]]
+
+Each removal costs 1 durability. After 50 removals the charm breaks.
+
+== Properties ==
+
+* Durability: 50
+* Stack size: 1
+* The [[Thaumic Restorer]] repairs it for 1 vis per point of durability.
+* Can carry the [[Self Repair]] enchantment.
+
+== See also ==
+
+* [[Charm of Life]]
+* [[Charm of Vigor]]
+* [[Charm of the Dead]]
+* [[Charm of Souls]]
+
+[[Category:Charms]] [[Category:Items]] [[Category:Thaumcraft 2]]

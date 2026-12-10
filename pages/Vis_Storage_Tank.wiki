@@ -1,0 +1,76 @@
+{{Infobox
+| image      = Vis Storage Tank.png
+| type       = Block / Machine
+| id         = 198:3
+| vis        = 500 max
+| stack      = Yes (64)
+| hardness   = 1.0
+}}
+
+The '''Vis Storage Tank''' is a block that stores up to 500 pure and tainted [[vis]] combined. It connects to [[Vis Conduit|vis conduits]] and machines on all six sides, and tanks stacked on top of each other share their contents.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A2={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C2={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Vis Storage Tank|icon=Vis Storage Tank.png}}
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Thaumium Reinforced Tank|icon=Thaumium Reinforced Tank.png|size=24px}} (infusion, research Thaumium Reinforced Tank)
+<!-- generated:uses end -->
+
+=== Suction ===
+The tank has a suction of 10 for both pure and tainted vis, plus 10 for each [[Arcane Bellows]] on its four horizontal sides that is blowing into it. While the tank stack is full its suction is 0.
+
+Every tick, the tank pulls from each neighbour that is not a tank and has a lower suction: up to 1 vis per neighbour per tick, taken half pure and half tainted where possible (only the kind for which the tank's suction is higher is kept). Conduits and machines with a higher suction than the tank draw vis out of it.
+
+=== Stacking ===
+Tanks placed directly on top of each other form one stack, which may mix Vis Storage Tanks and [[Thaumium Reinforced Tank|Thaumium Reinforced Tanks]]. The contents settle at the bottom: tanks are filled from the bottom up, each with the same ratio of pure to tainted vis, and the tanks above the filled part are empty. Each tank in the stack still pulls from its own neighbours.
+
+=== Overfill ===
+Every 10 ticks, if the tainted vis in a tank is more than 90% of its capacity (450), the tank has a 1 in 999 chance to explode: a small explosion (power 1) that destroys the tank and spreads taint within 2 blocks. If it does not explode, it creaks with a 1 in 124 chance.
+
+=== ComputerCraft ===
+In Enigmatica Zero the tank is a ComputerCraft peripheral of type <code>vis_tank</code>, attachable on any side. Its methods take no arguments and return a number rounded to 0.1:
+
+{| class="wikitable"
+! Method !! Returns
+|-
+| getVis() || pure vis in this tank
+|-
+| getTaint() || tainted vis in this tank
+|-
+| getMax() || capacity of this tank (500)
+|-
+| getTowerVis() || pure vis in the whole stack
+|-
+| getTowerTaint() || tainted vis in the whole stack
+|-
+| getTowerMax() || capacity of the whole stack
+|}
+
+The stack totals are updated every 10 ticks.
+
+== See also ==
+
+* [[Thaumium Reinforced Tank]]
+* [[Vis Conduit]]
+* [[Vis Pump]]
+* [[Vis Filter]]
+
+[[Category:Blocks]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

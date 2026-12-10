@@ -1,0 +1,45 @@
+{{Infobox
+| image      = Thaumium Helm.png
+| type       = Armor
+| armor      = 2
+| durability = 275
+| made       = Crafting table
+}}
+
+The '''Thaumium Helm''' is a helmet made from [[Thaumium Ingot|Thaumium Ingots]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|Output={{Slot|Thaumium Helm|icon=Thaumium Helm.png}}
+}}
+<!-- generated:recipes end -->
+
+== Properties ==
+
+* Armor: 2 points
+* Durability: 275
+* Enchantability: 25
+* Rarity: Uncommon
+
+The full Thaumium armor set gives 15 armor points (helm 2, chestplate 6, leggings 5, boots 2).
+
+== See also ==
+
+* [[Thaumium Chestplate]]
+* [[Thaumium Leggings]]
+* [[Thaumium Boots]]
+* [[Thaumium Sword]]
+* [[Thaumium Pickaxe]]
+* [[Thaumium Axe]]
+* [[Thaumium Shovel]]
+* [[Thaumium Hoe]]
+
+[[Category:Armor]] [[Category:Items]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,39 @@
+{{Infobox
+| type       = Structure
+| hardness   = Unbreakable
+| light      = 10
+}}
+
+The '''Monolith''' is a generated structure: a floating column of unbreakable stone above a small platform, surrounded by stone ruins. Its platform holds the [[Void Cube]] lock that opens a vault underneath.
+
+== Generation ==
+
+Monoliths generate in the Overworld during chunk generation. For each chunk, the game checks the surface block at the chunk's centre:
+
+* The surface must be at Y 20 or higher (a top layer of tall grass or snow is ignored).
+* 1 in 50 chance.
+* No other monolith may be within 300 blocks.
+* All 49 blocks of the 7×7 area at surface level around the spot must be dirt, grass, stone or sand.
+
+If the monolith generates, the chunk skips [[Silverwood Log|Silverwood]], [[Greatwood Log|Greatwood]] and [[Cinderpearl]] generation.
+
+== Structure ==
+
+* '''Platform''': a 3×3 layer of unbreakable blocks one block below the surface, and a 3×3 ring at surface level. The four blocks in the middle of the ring's sides are [[Void Cube|Void Cubes]]; the centre is the lock block that reads them.
+* '''Column''': five monolith blocks stacked from 3 to 7 blocks above the platform, leaving a two-block gap.
+* '''Ruins''': 75 blocks placed at random at surface level within 3 blocks of the centre: sandstone in Desert, Desert Hills and Beach; mossy cobblestone in Swampland; stone bricks (plain, mossy or cracked) elsewhere. At the four diagonal corners 2 blocks out stand pillars up to 4 blocks tall, made of sandstone (deserts and beaches), mossy cobblestone with a chiseled stone brick fourth block (Swampland), or chiseled stone brick (elsewhere). In Swampland, Jungle, Jungle Hills and Forest, vines may grow on the pillars.
+
+All monolith, platform and Void Cube blocks are unbreakable (blast resistance 6,000,000) and give off light level 10.
+
+== Effects ==
+
+* When the monolith generates, its chunk's [[aura]] gains about 1,000 [[vis]] (6.66% of the aura maximum) and about 500 [[taint]] (3.33%).
+* Each random block tick on a monolith column block adds 1 [[flux]] to the chunk's aura.
+* The bottom block of the column plays a humming sound every 450 to 599 ticks (22.5 to 30 seconds), and harmless lightning arcs from the bottom and top of the column.
+
+== Vault ==
+
+Placing the right [[Crystals|crystal]] on each of the four Void Cubes opens a shaft from the platform down to Y 14 and builds a vault of [[Eldritch Stone]] at Y 6 to 13, with [[Void Chest|Void Chests]] holding [[Eldritch Artifact|eldritch artifacts]] and other loot, [[Void Interface|Void Interfaces]] and [[Void Lock|Void Locks]]. A wrong crystal causes a small explosion and clears that cube. See [[Void Cube]].
+
+[[Category:Structures]]
+[[Category:World generation]] [[Category:Thaumcraft 2]]

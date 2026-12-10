@@ -1,0 +1,28 @@
+{{Infobox
+| image      = Taintweed.png
+| type       = Block / Item
+| id         = Block 212 (metadata 4), Item 2405 (metadata 4)
+| hardness   = 0.0
+| light      = 0
+| drops      = [[Taint Spores]] (1 in 10)
+}}
+
+'''Taintweed''' is a plant that grows on [[Tainted Ground]] as [[taint]] spreads.
+
+== Obtaining ==
+
+=== Taint spread ===
+
+When taint spreads (from [[Tainted Leaves]], [[Tainted Villager|Tainted Villagers]] and other sources) and reaches tainted ground with air above it, a plant can grow on top if no Taintweed or [[Glowing Taintweed]] is within 3 blocks. It is Taintweed with a 3 in 4 chance and Glowing Taintweed otherwise.
+
+=== Breaking ===
+
+Taintweed breaks instantly. Broken without shears it drops [[Taint Spores]] with a 1 in 10 chance and nothing otherwise. Shears drop the Taintweed item instead, without the chance of spores.
+
+== Usage ==
+
+The item is placed on the top face of a block. As with vanilla flowers, the plant only stays on grass, dirt, sand or tainted ground; elsewhere it breaks when a neighbouring block changes.
+
+[[Category:Blocks]]
+[[Category:Plants]]
+[[Category:Taint]] [[Category:Thaumcraft 2]]

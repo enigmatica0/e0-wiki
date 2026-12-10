@@ -1,0 +1,56 @@
+{{Infobox
+| image      = Seven League Boots.png
+| type       = Armor
+| armor      = 1
+| durability = 325
+| made       = Infuser
+}}
+
+The '''Seven League Boots''' are boots that make the wearer move faster, step up full blocks and jump much higher. They are an upgrade of the [[Boots of Striding]].
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Seven League Boots|Seven League Boots]].
+{{Scroll
+|title=Seven League Boots
+|type=infusion
+|vis=75 Vis
+|i1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i2={{Slot|Boots of Striding|icon=Boots of Striding.png|size=24px}}
+|i3={{Slot|Feather|link=mcw:Feather|icon=MC Feather.png|size=24px}}
+|out={{Slot|Seven League Boots|icon=Seven League Boots.png|size=24px}}
+|text=These boots allows their wearer to make impressive leaps and bounds. Holding shift while jumping reduces the jump height.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Boots of Striding|icon=Boots of Striding.png|size=24px}}, {{Item|mcw:Feather|Feather|icon=MC Feather.png|size=24px}}, using 75 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}} (infusion, research Boots of the Meteor)
+<!-- generated:uses end -->
+
+While worn, and while the wearer is not riding a [[Flying Carpet]]:
+
+* Ground movement speed is 0.15 instead of the normal 0.1.
+* Air movement speed is 0.075 instead of the normal 0.02.
+* Step height is 1 block instead of 0.5, so the wearer walks up full blocks.
+* Jumping adds 0.75 to vertical motion (capped at 1.55). The boost is not applied while sneaking, so holding sneak gives a normal jump. Each boosted jump adds 0.15 exhaustion.
+* The fall distance used for fall damage is divided by 3.
+
+== Properties ==
+
+* Armor: 1 point
+* Durability: 325
+* Rarity: Rare
+
+== See also ==
+
+* [[Boots of Striding]]
+* [[Boots of the Meteor]]
+* [[Thaumium Boots]]
+
+[[Category:Armor]] [[Category:Items]] [[Category:Thaumcraft 2]]

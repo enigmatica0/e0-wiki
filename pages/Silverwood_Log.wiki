@@ -1,0 +1,43 @@
+{{Infobox
+| image      = Silverwood Log.png
+| type = Block
+| hardness = 2.5
+| tool = Axe
+| flammability = 75
+| fire spread = 2
+}}
+
+The '''Silverwood Log''' is the log of Silverwood trees. It slowly improves the [[aura]] of its chunk.
+
+== Obtaining ==
+
+=== Natural generation ===
+Silverwood trees generate in Forest, Forest Hills, Taiga, Taiga Hills and Jungle Hills biomes in chunks with more than 58.5% of the maximum aura vis (see [[World generation]]). There is no Silverwood sapling.
+
+=== Breaking ===
+A Silverwood Log drops itself.
+
+== Properties ==
+
+* Hardness: 2.5
+* Material: Wood
+* Flammability: 75
+* Fire spread speed: 2
+
+== Usage ==
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} (infusion)
+* {{Item|Silverwood Planks|icon=Silverwood Planks.png|size=24px}} (crafting)
+* {{Item|Totem of Dawn|icon=Totem of Dawn.png|size=24px}} (infusion, research Totem of Dawn)
+* {{Item|Vis Purifier|icon=Vis Purifier.png|size=24px}} (crafting, research Vis Purifier)
+<!-- generated:uses end -->
+
+One log crafts into 4 [[Silverwood Planks]] (a recipe added by Enigmatica Zero). It smelts into 2 [[mcw:Charcoal|charcoal]], burns for 600 ticks (30 seconds) as furnace fuel, and is worth 25 vis in the [[Crucible]].
+
+== Mechanics ==
+On each random block tick, a Silverwood Log improves the [[aura]] of its chunk: if the chunk has any [[Flux|flux]], it removes 1; otherwise it adds 1 good vibe, which helps the aura regenerate [[vis]].
+
+[[Taint]] does not spread to blocks within 3 blocks of a Silverwood Log.
+
+[[Category:Blocks]] [[Category:World generation]] [[Category:Thaumcraft 2]]

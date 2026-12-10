@@ -1,0 +1,111 @@
+The '''Quaesitum''' is the block in which [[research]] is done. It turns research items into [[Knowledge Fragment|knowledge fragments]] and [[Theory|theories]], and theories into [[Discovery|discoveries]].
+
+{{Infobox
+| image      = Quaesitum.png
+| type       = Machine
+| id         = 199:4
+| hardness   = 2.0
+| resistance = 15.0
+| stack      = 64
+| made       = Crafting table
+}}
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Feather|link=mcw:Feather|icon=MC Feather.png}}
+|B1={{Slot|Glass Bottle|link=mcw:Glass Bottle|icon=MC Glass Bottle.png}}
+|C1={{Slot|Ink Sac|link=mcw:Ink Sac|icon=MC Ink Sac.png}}
+|A2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|C2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|A3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|B3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|C3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|Output={{Slot|Quaesitum|icon=Quaesitum.png}}
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+=== Slots ===
+{| class="wikitable"
+! Slot !! Contents
+|-
+| Main || The item being researched: any item, a [[Knowledge Fragment]], or a [[Theory]]
+|-
+| Two secondary slots || Optional items that add to the chance of success
+|-
+| Paper || [[mcw:Paper|Paper]]. Required; one sheet is used for each fragment, theory or discovery produced
+|-
+| Nine output slots || Results
+|}
+
+The Quaesitum only works while there is paper in the paper slot and an item in the main slot. Removing either resets progress.
+
+=== Time ===
+A cycle takes 130 ticks (6.5 s). For a theory, it takes 130 + 30 × (difficulty − 2) ticks: 70 ticks for a Trivial theory up to 220 ticks for a Tortuous one. Boosters shorten this (see below), to a minimum of 20 ticks. When the cycle finishes, the result is rolled and the next cycle starts.
+
+=== Boosters ===
+[[mcw:Bookshelf|Bookshelves]] and [[Brain-in-a-Jar|Brains-in-a-Jar]] act as boosters when placed like bookshelves around a vanilla enchantment table: two blocks away from the Quaesitum, at its level or one block higher, with air in the two blocks between them and the Quaesitum. Up to 32 positions are counted.
+
+{| class="wikitable"
+! Booster !! Cycle time !! Success bonus !! Item loss
+|-
+| Bookshelf || −2 ticks || +1 || —
+|-
+| [[File:Brain-in-a-Jar.png|32px|link=|Brain-in-a-Jar]] Brain-in-a-Jar || −4 ticks || +2 || −1%
+|}
+
+The success bonus is a percentage multiplier, applied differently per mode (below).
+
+== Mechanics ==
+Each cycle works in one of three modes, depending on the main item. "Value" is the item's research value and "category" its research category (see [[List of research#Research items]]); items that are not listed there use the square root of their [[Item vis values|vis value]] (at least 1) and a random category: Lost 94%, Forbidden 3%, Tainted 2%, Eldritch 1%.
+
+=== Researching an item ===
+For any item that is not a fragment or theory:
+* Chance pool = value of the main item × (100 + success bonus) / 100, plus for each secondary item its value if its category matches the main item's, or half its value (minimum 1) otherwise.
+* The Quaesitum then repeatedly rolls a number from 0 to 99, lowered by 2 for each rare and by 4 for each epic item in the main and secondary slots. If the roll is below the pool:
+** If the main item can lead to specific research (artifacts and similar items) that is not yet known and whose prerequisites are met, it has a 1 in 33 chance (12 in 33 for restricted research) to produce a [[Theory]] for that research, costing 50 from the pool.
+** Otherwise, if the roll was 0 or more, it produces a [[Knowledge Fragment]] of the main item's category, costing the roll from the pool.
+** If the roll was negative (possible only with rare or epic items), it produces a theory for a random available research of that category, costing 25 from the pool.
+* This repeats until a roll is not below the remaining pool, so high-value items can produce several results per cycle.
+* Afterwards, each item in the main and secondary slots is consumed with a chance of 75%, minus 1% per Brain-in-a-Jar, minus 5% for each uncommon, 10% for each rare and 15% for each epic item checked so far. The slots are checked in order and the reductions accumulate, so a rare item in the main slot also protects the secondary items.
+
+=== Researching a knowledge fragment ===
+* Chance = 12.5 × (100 + success bonus) / 50 (25% without boosters), plus for each secondary item half its value if its category matches the fragment's, or a third otherwise (each at least 1).
+* On success, it produces a theory for a random research of the fragment's category that is not restricted, not yet known, and whose prerequisites are met. If no such research is left, it produces a fragment of the same category instead, plus a 50% chance of a fragment of a random category.
+* Each item in the main and secondary slots is then consumed with a chance of 80%, with the same reductions as above.
+
+=== Researching a theory ===
+A theory has a difficulty from Trivial (0) to Tortuous (5) and a progress from 0 to 5.
+* Success chance = (50 − 2 × difficulty²) × (100 + success bonus) / 80, limited to 5–90%, plus for each secondary item its value if its category matches the theory's, or half its value (minimum 1) otherwise.
+* On success, progress increases by 1. At progress 5 the theory and one paper are used up and a [[Discovery]] for that research is produced.
+* On failure, a second roll against the failure chance, 5 + difficulty² − (number of Brains-in-a-Jar) (minimum 5%), decides whether there is a setback: progress drops by 1, or, at progress 0, there is a 1 in 20 chance that the theory becomes one difficulty level harder (a Tortuous theory is destroyed instead).
+* Secondary items are consumed with a chance of 100%, minus 1% per Brain-in-a-Jar and the rarity reductions above. The theory itself is not consumed by this roll.
+
+{| class="wikitable"
+! Difficulty !! Cycle time !! Base success !! Base failure
+|-
+| Trivial (0) || 70 ticks || 63% || 5%
+|-
+| Easy (1) || 100 ticks || 60% || 6%
+|-
+| Moderate (2) || 130 ticks || 53% || 9%
+|-
+| Hard (3) || 160 ticks || 40% || 14%
+|-
+| Tricky (4) || 190 ticks || 23% || 21%
+|-
+| Tortuous (5) || 220 ticks || 5% || 30%
+|}
+Base values are without boosters or secondary items.
+
+When a new theory is created, its difficulty is the research's listed difficulty adjusted by a random roll: −2 (10%), −1 (20%), unchanged (40%), +1 (20%), +2 (10%), limited to 0–5.
+
+== Notes ==
+* The Quaesitum does not respond to redstone.
+
+[[Category:Machines]]
+[[Category:Research]] [[Category:Thaumcraft 2]]

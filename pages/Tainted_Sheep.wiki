@@ -1,0 +1,34 @@
+The '''Tainted Sheep''' is a hostile mob created when a sheep walks on [[Tainted Ground]]. It attacks players and villagers and turns grass into Tainted Ground.
+
+{{Infobox
+| type       = Mob
+| health     = 20 (10 hearts)
+| armor      = 1
+| experience = 5
+| spawn      = Sheep on Tainted Ground
+| drops      = [[Taint Spores]], [[Tainted Organ]], [[Writhing Taint Tendrils]]
+}}
+
+== Spawning ==
+Tainted Sheep do not spawn naturally. A [[mcw:Sheep|sheep]] that walks on [[Tainted Ground]] is replaced by one with a chance of (1 + ''taint'' ÷ 500, rounded down)% per step, where ''taint'' is the taint in that chunk's [[aura]] (with the default aura maximum of 15,000).
+ It does not despawn, but is removed in Peaceful difficulty.
+
+== Behavior ==
+
+Tainted Sheep target players (only ones they can see) and [[mcw:Villager|villagers]] within 12 blocks, and fight back against anything that hurts them. They chase targets at movement speed 0.35 and wander at 0.23. They deal 3 damage (1.5 hearts) per hit, before the difficulty adjustment for players.
+
+Like a vanilla sheep, a Tainted Sheep grazes (a 1 in 250 chance each tick while standing on grass or in tall grass). Instead of turning grass into dirt, it turns the block below into [[Tainted Ground]].
+
+== Shearing ==
+
+A Tainted Sheep can be sheared once for 1–3 [[mcw:Wool|purple wool]]. Its wool does not grow back.
+
+== Drops ==
+
+* 1 in 3: 1 [[Taint Spores]]
+* otherwise 1 in 3: 1 [[Tainted Organ]]
+* otherwise 1 in 50: 1 [[Writhing Taint Tendrils]]
+
+At most one item drops. Looting has no effect.
+
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

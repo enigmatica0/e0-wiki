@@ -1,0 +1,250 @@
+The '''vis value''' of an item is the amount of [[vis]] it gives when melted in a [[Crucible]], before the crucible's conversion rate is applied. Unless an item has its own research value (see [[List of research#Research items|research items]]), its research value in the [[Quaesitum]] is the square root of its vis value, rounded, and at least 1.
+
+== Derived values ==
+Items not in the table below get a value from their recipe when it is first asked for (melting, research), and a positive result is kept for the rest of the session:
+* An item made in the [[Thaumic Infuser]] or [[Dark Infuser]] is worth the infusion's vis cost plus the value of each ingredient.
+* Otherwise the first crafting recipe that makes the item is used: the values of its ingredients are added up and divided by the number of items the recipe makes. Ingredients without a listed value are worked out from their own recipes in the same way, up to 8 levels deep; an ingredient that leads back to an item already being worked out counts as 0. If any ingredient is worth 0, the item is worth 0. (Original TC2 went only one level deep, so values depended on what had been melted before; Enigmatica Zero changed this.)
+* Items with no recipe and no listed value are worth 0 and cannot be melted.
+
+== Base values ==
+{| class="wikitable sortable"
+! Item !! Vis
+|-
+| {{Item|mcw:Apple|Apple|icon=MC Apple.png|size=24px}} || 4
+|-
+| {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}} || 25
+|-
+| {{Item|mcw:Blaze Rod|Blaze Rod|icon=MC Blaze Rod.png|size=24px}} || 36
+|-
+| {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}} || 4
+|-
+| {{Item|mcw:Brick|Brick|icon=MC Brick.png|size=24px}} || 2
+|-
+| {{Item|mcw:Brown Mushroom|Brown Mushroom|icon=MC Brown Mushroom.png|size=24px}} || 4
+|-
+| {{Item|mcw:Cactus|Cactus|icon=MC Cactus.png|size=24px}} || 2
+|-
+| {{Item|mcw:Cactus Green|Cactus Green|icon=MC Cactus Green.png|size=24px}} || 4
+|-
+| {{Item|Cinderpearl Pod|icon=Cinderpearl Pod.png|size=24px}} || 9
+|-
+| {{Item|Cinnabar Ore|icon=Cinnabar Ore.png|size=24px}} || 16
+|-
+| {{Item|mcw:Clay|Clay|icon=MC Clay.png|size=24px}} || 1
+|-
+| {{Item|mcw:Coal|Coal|icon=MC Coal.png|size=24px}} || 2
+|-
+| {{Item|mcw:Coal Ore|Coal Ore|icon=MC Coal Ore.png|size=24px}} || 2
+|-
+| {{Item|mcw:Cobblestone|Cobblestone|icon=MC Cobblestone.png|size=24px}} || 0.1
+|-
+| {{Item|mcw:Cobweb|Cobweb|icon=MC Cobweb.png|size=24px}} || 4
+|-
+| {{Item|mcw:Cocoa Beans|Cocoa Beans|icon=MC Cocoa Beans.png|size=24px}} || 25
+|-
+| {{Item|Congealed Taint|icon=Congealed Taint.png|size=24px}} || 16
+|-
+| {{Item|mcw:Cooked Chicken|Cooked Chicken|icon=MC Cooked Chicken.png|size=24px}} || 5
+|-
+| {{Item|mcw:Cooked Fish|Cooked Fish|icon=MC Cooked Fish.png|size=24px}} || 5
+|-
+| {{Item|mcw:Cooked Porkchop|Cooked Porkchop|icon=MC Cooked Porkchop.png|size=24px}} || 5
+|-
+| {{Item|mcw:Dandelion|Dandelion|icon=MC Dandelion.png|size=24px}} || 4
+|-
+| {{Item|mcw:Dead Bush|Dead Bush|icon=MC Dead Bush.png|size=24px}} || 2
+|-
+| {{Item|Depleted Crystal|icon=Depleted Crystal.png|size=24px}} || 4
+|-
+| {{Item|mcw:Diamond|Diamond|icon=MC Diamond.png|size=24px}} || 64
+|-
+| {{Item|mcw:Diamond Ore|Diamond Ore|icon=MC Diamond Ore.png|size=24px}} || 64
+|-
+| {{Item|mcw:Dirt|Dirt|icon=MC Dirt.png|size=24px}} || 1
+|-
+| [[Discovery]] || 50
+|-
+| {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}} || 25
+|-
+| {{Item|mcw:Egg|Egg|icon=MC Egg.png|size=24px}} || 5
+|-
+| {{Item|mcw:End Stone|End Stone|icon=MC End Stone.png|size=24px}} || 2
+|-
+| {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}} || 64
+|-
+| {{Item|mcw:Feather|Feather|icon=MC Feather.png|size=24px}} || 4
+|-
+| {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}} || 25
+|-
+| {{Item|mcw:Flint|Flint|icon=MC Flint.png|size=24px}} || 1
+|-
+| {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}} || 64
+|-
+| {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}} || 1
+|-
+| {{Item|mcw:Glowstone Dust|Glowstone Dust|icon=MC Glowstone Dust.png|size=24px}} || 9
+|-
+| {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}} || 27
+|-
+| {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}} || 3
+|-
+| {{Item|mcw:Gold Ore|Gold Ore|icon=MC Gold Ore.png|size=24px}} || 25
+|-
+| {{Item|mcw:Grass Block|Grass Block|icon=MC Grass Block.png|size=24px}} || 1
+|-
+| {{Item|mcw:Gravel|Gravel|icon=MC Gravel.png|size=24px}} || 1
+|-
+| {{Item|Greatwood Log|icon=Greatwood Log.png|size=24px}} || 2.5
+|-
+| {{Item|mcw:Gunpowder|Gunpowder|icon=MC Gunpowder.png|size=24px}} || 10
+|-
+| {{Item|mcw:Ice|Ice|icon=MC Ice.png|size=24px}} || 1
+|-
+| {{Item|mcw:Ink Sac|Ink Sac|icon=MC Ink Sac.png|size=24px}} || 4
+|-
+| {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}} || 5
+|-
+| {{Item|mcw:Iron Ore|Iron Ore|icon=MC Iron Ore.png|size=24px}} || 4
+|-
+| {{Item|mcw:Lapis Lazuli|Lapis Lazuli|icon=MC Lapis Lazuli.png|size=24px}} || 9
+|-
+| {{Item|mcw:Lapis Lazuli Ore|Lapis Lazuli Ore|icon=MC Lapis Lazuli Ore.png|size=24px}} || 9
+|-
+| {{Item|mcw:Lava Bucket|Lava Bucket|icon=MC Lava Bucket.png|size=24px}} || 17
+|-
+| {{Item|mcw:Leather|Leather|icon=MC Leather.png|size=24px}} || 4
+|-
+| {{Item|mcw:Leaves|Leaves|icon=MC Leaves.png|size=24px}} || 2
+|-
+| {{Item|mcw:Lily Pad|Lily Pad|icon=MC Lily Pad.png|size=24px}} || 3
+|-
+| {{Item|mcw:Melon|Melon|icon=MC Melon.png|size=24px}} || 2
+|-
+| {{Item|mcw:Milk Bucket|Milk Bucket|icon=MC Milk Bucket.png|size=24px}} || 18
+|-
+| {{Item|mcw:Moss Stone|Moss Stone|icon=MC Moss Stone.png|size=24px}} || 4
+|-
+| {{Item|mcw:Music Disc (11)|Music Disc (11)|icon=MC Music Disc (11).png|size=24px}} || 100
+|-
+| {{Item|mcw:Music Disc (13)|Music Disc (13)|icon=MC Music Disc (13).png|size=24px}} || 100
+|-
+| {{Item|mcw:Music Disc (cat)|Music Disc (cat)|icon=MC Music Disc (cat).png|size=24px}} || 100
+|-
+| {{Item|mcw:Music Disc (chirp)|Music Disc (chirp)|icon=MC Music Disc (chirp).png|size=24px}} || 100
+|-
+| {{Item|mcw:Music Disc (far)|Music Disc (far)|icon=MC Music Disc (far).png|size=24px}} || 100
+|-
+| {{Item|mcw:Music Disc (mall)|Music Disc (mall)|icon=MC Music Disc (mall).png|size=24px}} || 100
+|-
+| {{Item|mcw:Music Disc (mellohi)|Music Disc (mellohi)|icon=MC Music Disc (mellohi).png|size=24px}} || 100
+|-
+| {{Item|mcw:Music Disc (stal)|Music Disc (stal)|icon=MC Music Disc (stal).png|size=24px}} || 100
+|-
+| {{Item|mcw:Music Disc (strad)|Music Disc (strad)|icon=MC Music Disc (strad).png|size=24px}} || 100
+|-
+| {{Item|mcw:Music Disc (ward)|Music Disc (ward)|icon=MC Music Disc (ward).png|size=24px}} || 100
+|-
+| {{Item|mcw:Mycelium|Mycelium|icon=MC Mycelium.png|size=24px}} || 3
+|-
+| {{Item|mcw:Nether Brick|Nether Brick|icon=MC Nether Brick.png|size=24px}} || 2
+|-
+| {{Item|mcw:Nether Wart|Nether Wart|icon=MC Nether Wart.png|size=24px}} || 4
+|-
+| {{Item|mcw:Netherrack|Netherrack|icon=MC Netherrack.png|size=24px}} || 1
+|-
+| {{Item|Nitor|icon=Nitor.png|size=24px}} || 30
+|-
+| {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}} || 2
+|-
+| {{Item|mcw:Obsidian|Obsidian|icon=MC Obsidian.png|size=24px}} || 16
+|-
+| {{Item|mcw:Pumpkin|Pumpkin|icon=MC Pumpkin.png|size=24px}} || 4
+|-
+| {{Item|Quicksilver|icon=Quicksilver.png|size=24px}} || 17
+|-
+| {{Item|mcw:Raw Beef|Raw Beef|icon=MC Raw Beef.png|size=24px}} || 4
+|-
+| {{Item|mcw:Raw Chicken|Raw Chicken|icon=MC Raw Chicken.png|size=24px}} || 4
+|-
+| {{Item|mcw:Raw Fish|Raw Fish|icon=MC Raw Fish.png|size=24px}} || 4
+|-
+| {{Item|mcw:Raw Porkchop|Raw Porkchop|icon=MC Raw Porkchop.png|size=24px}} || 4
+|-
+| {{Item|mcw:Red Mushroom|Red Mushroom|icon=MC Red Mushroom.png|size=24px}} || 4
+|-
+| {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}} || 6
+|-
+| {{Item|mcw:Redstone Ore|Redstone Ore|icon=MC Redstone Ore.png|size=24px}} || 16
+|-
+| {{Item|mcw:Rose|Rose|icon=MC Rose.png|size=24px}} || 4
+|-
+| {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}} || 4
+|-
+| {{Item|mcw:Saddle|Saddle|icon=MC Saddle.png|size=24px}} || 64
+|-
+| {{Item|mcw:Sand|Sand|icon=MC Sand.png|size=24px}} || 1
+|-
+| {{Item|mcw:Sandstone|Sandstone|icon=MC Sandstone.png|size=24px}} || 1
+|-
+| {{Item|mcw:Sapling|Sapling|icon=MC Sapling.png|size=24px}} || 2
+|-
+| {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}} || 16
+|-
+| {{Item|mcw:Seeds|Seeds|icon=MC Seeds.png|size=24px}} || 4
+|-
+| {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}} || 25
+|-
+| {{Item|mcw:Slimeball|Slimeball|icon=MC Slimeball.png|size=24px}} || 25
+|-
+| {{Item|mcw:Snowball|Snowball|icon=MC Snowball.png|size=24px}} || 0.25
+|-
+| {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}} || 16
+|-
+| {{Item|mcw:Soul Sand|Soul Sand|icon=MC Soul Sand.png|size=24px}} || 2
+|-
+| {{Item|mcw:Spider Eye|Spider Eye|icon=MC Spider Eye.png|size=24px}} || 9
+|-
+| {{Item|mcw:Steak|Steak|icon=MC Steak.png|size=24px}} || 5
+|-
+| {{Item|mcw:Stick|Stick|icon=MC Stick.png|size=24px}} || 0.25
+|-
+| {{Item|mcw:Stone|Stone|icon=MC Stone.png|size=24px}} || 1
+|-
+| {{Item|mcw:Stone Bricks|Stone Bricks|icon=MC Stone Bricks.png|size=24px}} || 1
+|-
+| {{Item|mcw:String|String|icon=MC String.png|size=24px}} || 4
+|-
+| {{Item|mcw:Sugar Cane|Sugar Cane|icon=MC Sugar Cane.png|size=24px}} || 4
+|-
+| {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}} || 9
+|-
+| {{Item|Tainted Log|icon=Tainted Log.png|size=24px}} || 10
+|-
+| {{Item|Tainted Vis Ore|icon=Tainted Vis Ore.png|size=24px}} || 9
+|-
+| {{Item|mcw:Tall Grass|Tall Grass|icon=MC Tall Grass.png|size=24px}} || 2
+|-
+| {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}} || 35
+|-
+| [[Theory]] || 20
+|-
+| {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}} || 25
+|-
+| {{Item|mcw:Vines|Vines|icon=MC Vines.png|size=24px}} || 4
+|-
+| {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}} || 25
+|-
+| {{Item|Void Compass|icon=Void Compass.png|size=24px}} || 250
+|-
+| {{Item|mcw:Water Bucket|Water Bucket|icon=MC Water Bucket.png|size=24px}} || 16
+|-
+| {{Item|mcw:Wheat|Wheat|icon=MC Wheat.png|size=24px}} || 4
+|-
+| {{Item|mcw:Wooden Planks|Wooden Planks|icon=MC Wooden Planks.png|size=24px}} || 0.5
+|-
+| {{Item|mcw:Wool|Wool|icon=MC Wool.png|size=24px}} || 4
+|-
+| {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}} || 25
+|}
+
+[[Category:Lists]] [[Category:Mechanics]] [[Category:Thaumcraft 2]]

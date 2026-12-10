@@ -1,0 +1,65 @@
+{{Infobox
+| image      = Shard of strange metal.png
+| type       = Item (6 variants)
+| stack      = 64
+}}
+'''Eldritch Artifacts''' are six items used for [[research]] in the Eldritch category (category 3). Each variant has a fixed research value: higher rarities are worth more.
+
+== Variants ==
+{| class="wikitable"
+! Icon !! Metadata !! Name !! Rarity !! Research value !! Leads to research
+|-
+| [[File:Shard of strange metal.png|32px|Shard of strange metal]] || 0 || {{anchor|Shard of strange metal}}'''Shard of strange metal''' || Common || 10 || [[File:Void Ingot.png|32px|link=Void Ingot|Void Ingot]] [[Void Ingot]]
+|-
+| [[File:Eldritch Mechanism.png|32px|Eldritch Mechanism]] || 1 || {{anchor|Eldritch Mechanism}}'''Eldritch Mechanism''' || Common || 10 || [[Void Cutter]], [[Void Crusher]], [[Inert Eldritch Keystone]]
+|-
+| [[File:Opalescent Eye.png|32px|Opalescent Eye]] || 2 || {{anchor|Opalescent Eye}}'''Opalescent Eye''' || Uncommon || 20 || —
+|-
+| [[File:Disturbing Mirror.png|32px|Disturbing Mirror]] || 3 || {{anchor|Disturbing Mirror}}'''Disturbing Mirror''' || Uncommon || 20 || [[File:Void Bracelet.png|32px|link=Void Bracelet|Void Bracelet]] [[Void Bracelet]]
+|-
+| [[File:Glowing Eldritch Device.png|32px|Glowing Eldritch Device]] || 4 || {{anchor|Glowing Eldritch Device}}'''Glowing Eldritch Device''' || Rare || 40 || —
+|-
+| [[File:Eldritch Repository.png|32px|Eldritch Repository]] || 5 || {{anchor|Eldritch Repository}}'''Eldritch Repository''' || Epic || 80 || —
+|}
+
+"Leads to research" lists research entries the item can produce a [[Theory]] for directly when researched in the [[Quaesitum]] (1 in 33 chance per attempt; 12 in 33 for restricted research).
+
+== Obtaining ==
+<!-- generated:recipes Eldritch Mechanism begin -->
+=== Eldritch Mechanism ===
+==== Crafting ====
+Requires the research [[List of research#Eldritch Mechanism|Eldritch Mechanism]].
+{{Scroll
+|title=Eldritch Mechanism
+|type=craft
+|B1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|text=These strange mechanism are useful for many of the eldritch devices that can be found in the monoliths. They are also good sources of knowledge to learn more about this strange and arcane technology.
+}}
+<!-- generated:recipes Eldritch Mechanism end -->
+
+* Chests in [[Void Lock]] chambers: mostly variants 0–1, less often 2–3, rarely 4 and 5.
+* World generation chest loot: variants 0–3, rare (see [[Artifact#World generation chest loot]]).
+* [[Relic Hunter]]: variants 0–1 from level II, 2–3 from level III.
+
+== Usage ==
+<!-- generated:uses Eldritch Mechanism begin -->
+==== Eldritch Mechanism ====
+* {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}} (crafting, research Darkness Generator)
+* {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}} (crafting, research Inert Eldritch Keystone)
+* {{Item|Void Chest|icon=Void Chest.png|size=24px}} (crafting, research Void Chest)
+* {{Item|Void Crusher|icon=Void Crusher.png|size=24px}} (crafting, research Void Crusher)
+* {{Item|Void Cutter|icon=Void Cutter.png|size=24px}} (crafting, research Void Cutter)
+* {{Item|Void Interface|icon=Void Interface.png|size=24px}} (crafting, research Void Interface)
+<!-- generated:uses Eldritch Mechanism end -->
+
+Artifacts are researched in the [[Quaesitum]], either in the main slot or in one of the two secondary slots. In the main slot, an artifact's research value sets how many [[Knowledge Fragment|Fragments of Eldritch Knowledge]] it yields per cycle. In a secondary slot, it adds its full value to the success chance when its category matches the item being researched, and half its value otherwise. Each cycle can consume the artifacts used; rarer artifacts are less likely to be consumed. The exact formulas are on the [[Quaesitum]] page.
+
+== See also ==
+* [[Artifact]] – all artifact types and world generation chest loot
+* [[List of research]]
+
+[[Category:Items]] [[Category:Research]] [[Category:Thaumcraft 2]]

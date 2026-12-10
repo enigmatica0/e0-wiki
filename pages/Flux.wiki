@@ -1,0 +1,29 @@
+'''Flux''' is the "bad vibes" value of a chunk's [[aura]], a counter from 0 to 100. Machines and other sources add to it; over time it turns into [[Taint|taint]] and drains [[vis]]. Its counterpart is the "good vibes" value, which turns into vis.
+
+== Sources ==
+
+Machines and items that add flux raise the bad vibes of the chunk they are in; the amounts are on each source's page. Several sources in one chunk add up. Values above 100 are cut back to 100 at the chunk's next aura update.
+
+== Aura update ==
+
+Each chunk's aura is updated in turn. One update applies these steps in order:
+
+{| class="wikitable"
+! Condition !! Effect
+|-
+| Flux above 50 and good vibes 0 || Vis −1, flux −5
+|-
+| Flux and good vibes both above 0 || Both −1
+|-
+| Chance of (good vibes)% || Vis +1, good vibes − max(1, vis ÷ (aura maximum ÷ 10))
+|-
+| Chance of (flux)% || Taint +1, flux − max(1, taint ÷ (aura maximum ÷ 10))
+|}
+
+With the default aura maximum of 15,000 the divisor in the last two rows is 1,500.
+
+Flux therefore goes away in three ways: it cancels against good vibes, it drains vis while it is above 50 with no good vibes, and it is used up when it turns into taint. Flux left alone in a chunk becomes taint.
+
+After the update, vis and taint also flow between neighbouring chunks. A chunk whose taint is above half the aura maximum starts to taint its blocks (see [[Taint]]).
+
+[[Category:Mechanics]] [[Category:Thaumcraft 2]]

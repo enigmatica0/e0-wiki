@@ -1,0 +1,41 @@
+{{Infobox
+| image      = Void Metal Boots.png
+| type = Armor
+| id = 2461
+| armor = 3
+| stack = 1
+| durability = 585
+| made = Crafting table
+| research = Void Ingot
+}}
+
+The '''Void Metal Boots''' are boots made from [[Void Ingot|Void Ingots]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Void Ingot|Void Ingot]].
+{{Scroll
+|title=Void Ingot
+|type=craft
+|A1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Void Metal Boots|icon=Void Metal Boots.png|size=24px}}
+|text=This strange, dark metal seems to suck in the light around it. You can also create simple armor from these ingots that has similar properties to diamond armor, but is more durable and easier to enchant. You can't craft tools... yet.
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Void Metal Boots give 3 armor points, the same as [[mcw:Armor|diamond boots]], with 585 durability (429 for diamond) and enchantability 17. They have no other effect.
+
+== See also ==
+
+* [[Void Metal Helm]]
+* [[Void Metal Chestplate]]
+* [[Void Metal Leggings]]
+
+[[Category:Items]] [[Category:Armor]] [[Category:Void]] [[Category:Thaumcraft 2]]

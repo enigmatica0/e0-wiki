@@ -1,0 +1,64 @@
+{{Infobox
+| image      = Thaumic Generator.png
+| type       = Block
+| id         = 197:5
+| made       = Crafting table
+}}
+
+The '''Thaumic Generator''' is a machine that converts [[Vis]] into BuildCraft MJ, IndustrialCraft 2 EU and RedPower 2 blutricity. It stores up to 5,000 energy units and powers adjacent machines.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Thaumic Generator|Thaumic Generator]].
+{{Scroll
+|title=Thaumic Generator
+|type=craft
+|A1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png|size=24px}}
+|B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|C1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png|size=24px}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|B2={{Slot|Stabilized Singularity|icon=Stabilized Singularity.png|size=24px}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|A3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png|size=24px}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|C3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png|size=24px}}
+|out={{Slot|Thaumic Generator|icon=Thaumic Generator.png|size=24px}}
+|text=This device converts vis into pure energy usable by many devices. It generates Industrialcraft EU, RedPower Blutricity and BuildCraft MJ.
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The generator draws pure [[Vis]] from adjacent [[Vis Conduit|conduits]] and other vis-connected blocks; tainted vis is not used.
+
+=== Energy storage ===
+Stores up to 5,000 energy (10,000 with [[Contained Emptiness]]). Each tick, while not powered by redstone and not full, it draws 0.000667 × min(75 × moon, free capacity) vis and adds 150 energy per vis drawn, so it gains up to 7.5 × moon energy (0.05 × moon vis) per tick. Moon = (2 + |moon phase − 4|) × 0.2: 1.2 at full moon, 0.4 at new moon. It does not draw when the amount would be 0.00667 vis or less (10 or less free capacity).
+
+=== Power output ===
+Every tick, in this order:
+* BuildCraft: up to 2 MJ to the first adjacent machine that accepts power; each MJ costs 3 stored energy.
+* IndustrialCraft 2: up to 15 EU into the energy net, 1 stored energy per EU; unused EU returns to storage.
+* RedPower 2 (if installed): up to 8 energy into the first adjacent blutricity conductor whose voltage is 100 or less.
+
+=== Upgrades ===
+Two upgrade slots:
+* [[Quicksilver Core]]: moon value +0.2.
+* [[Stabilized Singularity]]: vis drawn ×0.8. The energy gained is reduced by the same factor, so energy per vis stays 150.
+* [[Contained Emptiness]]: storage 10,000.
+
+=== Redstone ===
+While the generator or the block above it is powered by redstone, it neither draws vis nor outputs energy.
+
+== Mechanics ==
+
+Lightning arcs are drawn to the machines it powers. When it outputs power on the first tick of each 70-tick cycle, it adds 1 [[flux]] to its aura chunk, i.e. at most 1 flux per 3.5 seconds.
+
+== See also ==
+
+* [[Vis Condenser]]
+* [[Vis Crystalizer]]
+* [[Vis]]
+
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

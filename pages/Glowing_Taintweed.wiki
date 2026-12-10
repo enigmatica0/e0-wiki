@@ -1,0 +1,24 @@
+{{Infobox
+| image      = Glowing Taintweed.png
+| type       = Block / Item
+| id         = Block 212 (metadata 2), Item 2405 (metadata 2)
+| hardness   = 0.0
+| light      = 7
+| drops      = [[Taint Spores]] (10% chance)
+}}
+
+The '''Glowing Taintweed''' is a plant that grows on [[Tainted Ground|taint blocks]] in tainted areas. It is the glowing variant of [[Taintweed]].
+
+== Obtaining ==
+=== Natural generation ===
+Each time [[taint]] tries to spread, it checks the 3×3×3 blocks around a point. A taint block there with air above it and no Taintweed or Glowing Taintweed within 3 blocks of that air block can grow a weed on top. The weed is Glowing Taintweed with a chance of 1 in 4, otherwise Taintweed. Spreading happens from random ticks of tainted blocks in chunks whose taint is at least 25% of the aura maximum, when tainted areas are generated, and from some tainted mobs. It does not happen within 3 blocks of a [[Silverwood Log]] or a Totem of Dawn.
+
+=== Harvesting ===
+The plant breaks instantly. Broken by hand or with a tool, it drops [[Taint Spores]] with a chance of 1 in 10 and nothing otherwise. Breaking it with [[mcw:Shears|shears]] drops the Glowing Taintweed item.
+
+== Usage ==
+The block gives off light level 7. The item can be planted on top of a taint block, grass, dirt or sand.
+
+A [[Totem of Dawn]] removes tainted blocks and plants within 2 blocks of itself, including this plant.
+
+[[Category:Blocks]] [[Category:Plants]] [[Category:Taint]] [[Category:Thaumcraft 2]]

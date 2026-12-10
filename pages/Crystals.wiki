@@ -1,0 +1,48 @@
+{{Infobox
+| image      = Vis Crystal.png
+| type       = Item
+| id         = 2400
+| rarity     = Uncommon
+| stackable  = 64
+}}
+
+'''Crystals''' are one item with seven variants (metadata values): five elemental crystals, the [[Tainted Crystal]] and the [[Depleted Crystal]]. They are crafting and [[Infusion|infusion]] ingredients and the fuel of the [[Vis Condenser]].
+
+== Types ==
+
+{| class="wikitable"
+! Metadata !! Name
+|-
+| 0 || [[Vis Crystal]]
+|-
+| 1 || [[Vaporous Crystal]]
+|-
+| 2 || [[Aqueous Crystal]]
+|-
+| 3 || [[Earthen Crystal]]
+|-
+| 4 || [[Fiery Crystal]]
+|-
+| 5 || [[Tainted Crystal]]
+|-
+| 6 || [[Depleted Crystal]]
+|}
+
+All crystals except the Depleted Crystal have the enchantment glint.
+
+== Obtaining ==
+
+* Breaking a [[Vis Ore]] cluster drops one crystal of its type per crystal in the cluster (2 when generated, growing up to 5).
+* [[Wisp|Wisps]] drop crystals of their own type with a 5 in 9 chance (about 56%): 1 crystal, up to 1 + the Looting level.
+* [[Thaumic Slime|Thaumic Slimes]] of size 3 or more drop Vis Crystals with a 50% chance: 1, up to 1 + the Looting level.
+* The [[Thaumic Crystalizer]] grows crystals from a crystal in its seed slot.
+* Depleted Crystals are left over when crystals are used: each elemental crystal (metadata 0–4) consumed by the [[Thaumic Infuser]] leaves one with a 50% chance, and the [[Vis Condenser]] leaves one per crystal it burns.
+
+== Usage ==
+
+* Nine crystals of one type (not Depleted) craft one Vis Ore cluster of that type.
+* Ingredient in crafting and infusion recipes; see each crystal's page.
+* Fuel for the [[Vis Condenser]] (Tainted Crystals only with the [[Concentrated Evil]] upgrade).
+* A crystal can be placed into a [[Void Cube]].
+
+[[Category:Items]] [[Category:Thaumcraft 2]]

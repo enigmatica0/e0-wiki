@@ -1,0 +1,47 @@
+{{Infobox
+| image      = Wand of Lightning.png
+| type       = Weapon
+| durability = 100
+| made       = Infuser
+}}
+
+The '''Wand of Lightning''' is a wand that strikes the entity the player is looking at, up to 25 blocks away, with an electric bolt.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Wand of Lightning
+|type=infusion
+|vis=75 Vis
+|i1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Wand of Lightning|icon=Wand of Lightning.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, using 75 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Right-clicking while pointing at an entity within 25 blocks fires a bolt at it and costs 1 durability; with no entity in sight nothing happens. Living entities touched by the bolt take 5 magic damage plus 1 per level of [[Potency]], which ignores armor, and get Slowness for 6 seconds on Normal difficulty or 12 seconds on Hard (none on Easy or Peaceful).
+
+The wand cannot be repaired by crafting; vis repair (e.g. [[Self Repair]] or a [[Thaumic Restorer]]) costs 1.0 vis per point of damage.
+
+== Properties ==
+
+* Durability: 100
+* Stack size: 1
+* Rarity: rare
+* Enchantability: 5
+* Enchantments: [[Self Repair]], [[mcw:Unbreaking|Unbreaking]], [[Potency]]
+
+== See also ==
+
+* [[Wand of Fire]]
+* [[Wand of Reversal]]
+* [[Wand of Bone]]
+* [[Wand of Equal Trade]]
+* [[Wand of Water]]
+
+[[Category:Weapons]] [[Category:Items]] [[Category:Wands]] [[Category:Thaumcraft 2]]

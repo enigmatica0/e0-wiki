@@ -1,0 +1,60 @@
+{{Infobox
+| image      = Void Crusher.png
+| type = Tool
+| id = 2462
+| tool = Pickaxe
+| hardness =
+| resistance =
+| stack = 1
+| durability = 2000
+| damage = 5
+| made = Crafting table
+| research =
+}}
+
+The '''Void Crusher''' is a tool made from [[Void Ingot|void metal]] that works as both a pickaxe and a shovel.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Void Crusher|Void Crusher]].
+{{Scroll
+|title=Void Crusher
+|type=craft
+|A1={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Void Crusher|icon=Void Crusher.png|size=24px}}
+|text=This versatile tool crafted from void metal is able to crush rock, dirt or even stranger materials. It is not a bad weapon either and will knock back any foes you attack.
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Elemental Crusher|icon=Elemental Crusher.png|size=24px}} (infusion, research Elemental Crusher)
+<!-- generated:uses end -->
+
+The crusher mines at speed 8 (the same as a diamond pickaxe) all stone and metal blocks and the blocks a vanilla shovel is fast on (dirt, grass, sand, gravel, clay, snow, soul sand, mycelium, farmland). It mines [[mcw:Obsidian|obsidian]] at speed 40 and [[Tainted Ground]] at speed 10. It can harvest every block a diamond pickaxe can, including obsidian, and snow.
+
+It deals 5 damage (2.5 hearts). Each hit knocks the target back a second time, on top of the normal knockback, and costs 1 durability, as does each block mined.
+
+== Mechanics ==
+
+{| class="wikitable"
+! Stat !! Value
+|-
+| Durability || 2000
+|-
+| Mining speed || 8 (obsidian 40, Tainted Ground 10)
+|-
+| Harvest level || 3
+|-
+| Damage || 5
+|-
+| Enchantability || 17
+|}
+
+[[Category:Items]] [[Category:Tools]] [[Category:Void]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,61 @@
+{{Infobox
+| image      = Arcane Seal.png
+| type       = Block / Item
+| stack      = 16
+| made       = Thaumic Infuser
+}}
+
+The '''Arcane Seal''' is a small block placed on the face of another block. Up to three [[Runic Essence|runic essences]] set into it decide what it does; see [[List of seal combinations]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Arcane Seal
+|type=infusion
+|vis=25 Vis
+|i1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|i2={{Slot|Redstone|link=mcw:Redstone|icon=MC Redstone.png|size=24px}}
+|out={{Slot|Arcane Seal|icon=Arcane Seal.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, {{Item|mcw:Redstone|Redstone|icon=MC Redstone.png|size=24px}}, using 25 [[vis]].
+<!-- generated:recipes end -->
+
+== Placement ==
+
+A seal can only be placed against the solid face of a block and faces away from that block; its effect works in that direction. If the block it is attached to stops being solid on that face, the seal is removed.
+
+== Runes ==
+
+Using a [[Runic Essence]] on a seal puts that rune into the first of the seal's three empty slots, in order; the first rune decides the seal's type, the second and third modify it. Each rune added makes the seal wait 60 ticks (3 seconds) before it next acts. The [[Wand of Reversal]] can take runes back out.
+
+== Usage ==
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Void Bracelet|icon=Void Bracelet.png|size=24px}} (infusion, research Void Bracelet)
+<!-- generated:uses end -->
+
+What a seal does depends on its first rune:
+
+* [[Runic Essence: Magic|Magic]]: raising the chunk's aura boost (see [[Aura#Boost|Aura]]), portals between seals, entity detectors that give off a redstone signal.
+* [[Runic Essence: Air|Air]]: pushing or pulling entities, shocking them, picking up items.
+* [[Runic Essence: Water|Water]]: hydrating farmland, healing, slowing (freezing) entities, fertilizing crops.
+* [[Runic Essence: Earth|Earth]]: tilling, replanting and harvesting crops.
+* [[Runic Essence: Fire|Fire]]: damaging entities with beams or scorching flames.
+* [[Runic Essence: Dark|Dark]]: removing vis and taint from the chunk, removing hostile mobs as they spawn.
+
+== Mechanics ==
+
+After acting, a seal waits a delay that depends on its runes (from 2 to 100 ticks) before it acts again.
+
+A seal does nothing while it, or the block above it, is powered by [[mcw:Redstone|redstone]]. The exception is the detector seals (Magic + Fire as first two runes), which keep working while powered. A detector seal gives off a redstone signal while it sees a matching entity in front of it.
+
+== See also ==
+
+* [[Runic Essence]]
+* [[List of seal combinations]]
+* [[Thaumic Infuser]]
+
+[[Category:Blocks]] [[Category:Machines]] [[Category:Seals]] [[Category:Thaumcraft 2]]

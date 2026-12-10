@@ -1,0 +1,45 @@
+{{Infobox
+| type       = Enchantment
+}}
+
+'''Potency''' is an enchantment for four Thaumcraft wands that strengthens their effect.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Research ===
+Requires the research [[List of research#Potency|Potency]].
+{{Scroll
+|type=ench
+|title=Potency Enchantment
+|text=This enchantment enhances the effect of certain magical items like wands. It boosts things like damage, range, area of effect or number of blocks effected. The exact attribute it boosts varies from item to item.
+}}
+<!-- generated:recipes end -->
+
+== Effect ==
+
+{| class="wikitable"
+! Wand !! Effect per level
+|-
+| [[Wand of Lightning]] || +1 bolt damage (base 5)
+|-
+| [[Wand of Fire]] || +1 fire damage (base 3)
+|-
+| [[Wand of Reversal]] || lowers the chance that a rune or upgrade removed from a block is destroyed to 1 in (6 + 2 × level)
+|-
+| [[Wand of Equal Trade]] || +8 to the number of blocks swapped per use (base 16)
+|}
+
+== Enchanting ==
+
+Maximum level 5. Enchantability needed per level:
+* Level 1: 15–65
+* Level 2: 30–80
+* Level 3: 45–95
+* Level 4: 60–110
+* Level 5: 75–125
+
+== See also ==
+
+* [[Enchantments]]
+
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

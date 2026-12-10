@@ -1,0 +1,45 @@
+{{Infobox
+| image      = Void Interface.png
+| type = Block
+| id = 197:2
+| stack = 64
+| hardness = 3.0
+| resistance = 17.0
+| tool =
+| made = Crafting table
+| research =
+}}
+
+The '''Void Interface''' is a block placed on top of a [[Void Chest]]. It links all Void Chests that have an interface on the same network, so each of them can be opened from any of the interfaces.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Void Interface|Void Interface]].
+{{Scroll
+|title=Void Interface
+|type=craft
+|B1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B2={{Slot|Portable Hole|icon=Portable Hole.png|size=24px}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B3={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|C3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Void Interface|icon=Void Interface.png|size=24px}}
+|text=This device seems to be designed to attach on top of a Void Chest. It allows you to link other Void Chests with this attachment into one of six networks of shared inventories.
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The interface can only be placed directly on top of a Void Chest; placed anywhere else, or if the chest below is removed, it drops as an item. A newly placed interface gets a random network, one of six (shown by a rune on the block). The network can be changed in the interface's GUI.
+
+Right-clicking the interface opens one linked chest at a time; the GUI pages through all chests on the network, sorted by distance from the interface, nearest (its own chest) first. The player must stay within 8 blocks of the interface; the linked chests can be anywhere.
+
+To pipes and other automation, the interface is one inventory made of the slots of all linked chests: 72 × the number of linked chests.
+
+While at least two chests are linked, small lightning bolts arc from the top of the interface.
+
+[[Category:Blocks]] [[Category:Machines]] [[Category:Void]] [[Category:Thaumcraft 2]]

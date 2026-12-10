@@ -1,0 +1,29 @@
+{{Infobox
+| type       = Mob
+| health     = 8 (4 hearts)
+| armor      = 0
+| experience = 0
+| drops      = [[Tainted Fruit]]
+}}
+
+The '''Grub''' is a small hostile mob spawned by [[Tainted Tree|Tainted Trees]]. It is a reskinned [[mcw:Silverfish|Silverfish]] with a stronger bite.
+
+== Spawning ==
+
+Grubs do not spawn naturally. A Tainted Tree spawns one:
+* with a 1 in 3 chance each time it is damaged;
+* with a 1 in 3 chance every 25 ticks (1.25 seconds) while it is angry and its target is within 10 blocks.
+
+The grub appears 4 blocks above the tree's base, up to 2 blocks to the side, with a gore sound. It takes no fall damage from the drop.
+
+Grubs can despawn.
+
+== Behavior ==
+
+Grubs move and target like silverfish. They bite for 2 damage (1 heart) when within 2 blocks of their target, at most once every 20 ticks (1 second). They give no experience.
+
+== Drops ==
+
+* 1 [[Tainted Fruit]] (1 in 10 chance).
+
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

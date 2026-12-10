@@ -1,0 +1,58 @@
+{{Infobox
+| image      = Hoe of the Mystic.png
+| type       = Tool
+| durability = 400
+| made       = Crafting table
+}}
+
+The '''Hoe of the Mystic''' is an elemental [[Thaumium Hoe]] that tills a whole patch of soil at once and harvests connected crops.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Hoe of the Mystic|Hoe of the Mystic]].
+{{Scroll
+|title=Hoe of the Mystic
+|type=craft
+|A1={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|B1={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|B2={{Slot|Thaumium Hoe|icon=Thaumium Hoe.png|size=24px}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Hoe of the Mystic|icon=Hoe of the Mystic.png|size=24px}}
+|text=This mystical hoe is capable of tilling or harvesting a large field at once. Holding shift supresses this power.
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Using the hoe on the top or side of a grass or dirt block with air above it starts tilling: the block and then neighbouring grass and dirt blocks at the same height are turned into farmland one after another, up to 32 blocks, each costing 1 durability.
+
+Breaking fully grown wheat, a pumpkin or a melon with the hoe also breaks all connected blocks of the same kind (and growth stage), one after another, each costing 1 durability.
+
+Sneaking suppresses both effects. With the config option toolShift set to true, this is reversed: the effects only work while sneaking.
+
+== Mechanics ==
+
+{| class="wikitable"
+! Stat !! Value
+|-
+| Durability || 400
+|-
+| Enchantability || 5
+|-
+| Accepted enchantments || [[Self Repair]], [[mcw:Unbreaking|Unbreaking]]
+|-
+| Repair cost in the [[Thaumic Restorer]] || 0.5 vis per point
+|}
+
+== See also ==
+
+* [[Sword of the Zephyr]]
+* [[Axe of the Stream]]
+* [[Pickaxe of the Core]]
+* [[Shovel of Renewal]]
+* [[Bow of Bone]]
+* [[Elemental Crusher]]
+* [[Elemental Cutter]]
+
+[[Category:Tools]] [[Category:Items]] [[Category:Elemental tools]] [[Category:Thaumcraft 2]]

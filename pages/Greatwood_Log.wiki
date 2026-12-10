@@ -1,0 +1,43 @@
+{{Infobox
+| image      = Greatwood Log.png
+| type = Block
+| hardness = 2.5
+| tool = Axe
+| flammability = 75
+| fire spread = 2
+}}
+
+The '''Greatwood Log''' is the wood of greatwood trees, large trees with a 2×2 trunk.
+
+== Obtaining ==
+
+=== Natural generation ===
+
+Greatwood trees generate in Taiga biomes (and, if Extrabiomes XL is installed, Meadow, Autumn Woods, Woodlands, Rainforest, Green Hills and Forested Island) in chunks whose aura vis is above 53% of the maximum. Their trunk and branches are Greatwood Logs; their leaves are [[Greatwood Leaves]].
+
+A [[Greatwood Sapling]] grows into the same tree.
+
+=== Breaking ===
+
+Greatwood Logs drop themselves.
+
+== Properties ==
+
+* Hardness: 2.5
+* Material: Wood
+* Flammability: 75
+* Fire spread speed: 2
+
+== Usage ==
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} (infusion)
+* {{Item|Greatwood Planks|icon=Greatwood Planks.png|size=24px}} (crafting)
+<!-- generated:uses end -->
+
+== Mechanics ==
+Greatwood Logs have no effect on the aura.
+
+The trunk is made of four kinds of log (metadata 6–9), one for each corner of the 2×2 trunk, each textured to fit its corner. When placed, a log of metadata 6–9 takes one of these four from the direction the player is facing. All four drop the same item (metadata 9), so they stack together. Branch logs (metadata 5) drop a separate item (metadata 5), also named Greatwood Log, that does not stack with the trunk logs.
+
+[[Category:Blocks]] [[Category:World generation]] [[Category:Thaumcraft 2]]

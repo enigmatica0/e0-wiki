@@ -1,0 +1,26 @@
+{{Infobox
+| image      = Zombie Brain.png
+| type       = Item
+| stack      = 64
+}}
+
+The '''Zombie Brain''' is an item dropped by [[Brainy Zombie|Brainy Zombies]], used in recipes and in research.
+
+== Obtaining ==
+
+A [[Brainy Zombie]] drops a Zombie Brain with a 1 in 3 chance when killed. A [[Cerebral Enhancer]] over a zombie spawner turns its zombies into Brainy Zombies.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}} (dark infusion, research Brain-in-a-Jar)
+* {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}} (dark infusion, research Charm of the Dead)
+* {{Item|Collected Wisdom|icon=Collected Wisdom.png|size=24px}} (infusion, research Collected Wisdom)
+<!-- generated:uses end -->
+
+In the [[Quaesitum]], a Zombie Brain is a Forbidden research item with research value 20 (see [[List of research#Research items|research items]]); it can lead to the [[Cerebral Enhancer]].
+
+A Zombie Brain melted in a [[Crucible]] gives 25 vis.
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

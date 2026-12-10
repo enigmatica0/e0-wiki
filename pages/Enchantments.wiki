@@ -1,0 +1,60 @@
+Thaumcraft adds nine enchantments. They can be applied with the [[Thaumic Enchanter]] and the [[Occultic Enchanter]], which can also put them (and vanilla enchantments) on Thaumcraft items that accept them, such as wands and the [[Crystalline Bell]].
+
+== Enchantment list ==
+
+{| class="wikitable"
+! Name !! Applies to !! Max level !! Available !! Effect
+|-
+| [[Ice Aspect]] || Weapons || II || Always || Slows the struck entity for 4 seconds: horizontal speed × 0.67 (I) or × 0.34 (II) every tick.
+|-
+| [[Venom Aspect]] || Weapons || II || Always || Poisons the struck entity for 80 ticks (4 seconds) with Poison II at level I and Poison III at level II.
+|-
+| [[Swimming]] || Leggings || III || Always || Extra push while swimming forward in water, 0.2 per level.
+|-
+| [[Striding]] || Boots || III || Always || Ground movement speed × (1 + 0.2 × level).
+|-
+| [[Vampiric]] || Weapons || III || Research || Hitting a living entity that is not undead heals the attacker by 1 health (half a heart) with a chance of level in 8.
+|-
+| [[Soulstealer]] || Weapons || III || Research || A struck mob with at least 10 maximum health that dies within 2 seconds may drop a [[Soul Fragment]].
+|-
+| [[Relic Hunter]] || Weapons || III || Research || A struck mob with at least 10 maximum health that dies within 2 seconds may drop an artifact.
+|-
+| [[Self Repair]] || Any repairable item || I || Research || Every 2 seconds, restores 1 durability to each enchanted item in the main inventory or armour slots, using 1 [[vis]] from the local [[aura]] per 2 points. Cannot be combined with Unbreaking.
+|-
+| [[Potency]] || Wands || V || Research || [[Wand of Fire]] and [[Wand of Lightning]]: +1 damage per level. [[Wand of Reversal]]: the chance that a pulled item is destroyed drops from 1 in 6 to 1 in (6 + 2 × level). [[Wand of Equal Trade]]: replaces up to 16 + 8 × level blocks per use.
+|}
+
+"Research" means the enchantment exists only after its research project has been completed.
+
+== Enchanting ==
+
+Enchantability ranges per level:
+
+{| class="wikitable"
+! Name !! Minimum !! Maximum
+|-
+| Ice Aspect || 10 + 20 × (level − 1) || 51 + 10 × level
+|-
+| Venom Aspect || 10 + 20 × (level − 1) || 51 + 10 × level
+|-
+| Swimming || 15 + 15 × (level − 1) || minimum + 50
+|-
+| Striding || 15 + 15 × (level − 1) || minimum + 50
+|-
+| Vampiric || 25 + 20 × (level − 1) || 51 + 10 × level
+|-
+| Soulstealer || 30 + 20 × (level − 1) || 51 + 10 × level
+|-
+| Relic Hunter || 15 + 20 × (level − 1) || 51 + 10 × level
+|-
+| Self Repair || 35 || 61
+|-
+| Potency || 15 + 15 × (level − 1) || minimum + 50
+|}
+
+== See also ==
+
+* [[Thaumium Ingot|Thaumium]] tools and armor
+* [[:Category:Wands|Wands]]
+
+[[Category:Mechanics]] [[Category:Enchantments]] [[Category:Thaumcraft 2]]

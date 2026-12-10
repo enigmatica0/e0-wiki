@@ -1,0 +1,43 @@
+{{Infobox
+| image      = Taint Spores.png
+| type       = Item (6 variants)
+| stack      = 64
+}}
+'''Tainted Artifacts''' are six items used for [[research]] in the Tainted category (category 2). Each variant has a fixed research value: higher rarities are worth more.
+
+== Variants ==
+{| class="wikitable"
+! Icon !! Metadata !! Name !! Rarity !! Research value !! Leads to research
+|-
+| [[File:Taint Spores.png|32px|Taint Spores]] || 0 || {{anchor|Taint Spores}}'''Taint Spores''' || Common || 10 || —
+|-
+| [[File:Tainted Organ.png|32px|Tainted Organ]] || 1 || {{anchor|Tainted Organ}}'''Tainted Organ''' || Common || 10 || —
+|-
+| [[File:Tainted Fruit.png|32px|Tainted Fruit]] || 2 || {{anchor|Tainted Fruit}}'''Tainted Fruit''' || Uncommon || 20 || —
+|-
+| [[File:Tainted Branch.png|32px|Tainted Branch]] || 3 || {{anchor|Tainted Branch}}'''Tainted Branch''' || Uncommon || 20 || —
+|-
+| [[File:Intact Taintspore Pod.png|32px|Intact Taintspore Pod]] || 4 || {{anchor|Intact Taintspore Pod}}'''Intact Taintspore Pod''' || Rare || 40 || —
+|-
+| [[File:Writhing Taint Tendrils.png|32px|Writhing Taint Tendrils]] || 5 || {{anchor|Writhing Taint Tendrils}}'''Writhing Taint Tendrils''' || Epic || 80 || —
+|}
+
+"Leads to research" lists research entries the item can produce a [[Theory]] for directly when researched in the [[Quaesitum]] (1 in 33 chance per attempt; 12 in 33 for restricted research).
+
+== Obtaining ==
+* [[Tainted Chicken]], [[Tainted Cow]], [[Tainted Pig]], [[Tainted Sheep]], [[Tainted Creeper]] and [[Tainted Villager]]: Taint Spores (1 in 3), otherwise Tainted Organ (2 in 9), otherwise Writhing Taint Tendrils (1 in 50, about 0.9% overall).
+* [[Taintweed]] and [[Glowing Taintweed]]: Taint Spores, 1 in 10 chance when broken.
+* [[Grub]]s: Tainted Fruit, 1 in 10 chance on death.
+* [[Tainted Leaves]]: Tainted Fruit or Tainted Branch (equal chance), 1 in 100 when broken or when they decay.
+* [[Tainted Tree]]s: Tainted Branch, (2 + looting level) rolls at 50% each on death.
+* Taintspore pods on [[Tainted Ground]]: Intact Taintspore Pod, 1 in 15 chance when broken (higher with Fortune).
+* [[Relic Hunter]]: variants 0–1 from level II, 2–3 from level III.
+
+== Usage ==
+Artifacts are researched in the [[Quaesitum]], either in the main slot or in one of the two secondary slots. In the main slot, an artifact's research value sets how many [[Knowledge Fragment|Fragments of Tainted Knowledge]] it yields per cycle. In a secondary slot, it adds its full value to the success chance when its category matches the item being researched, and half its value otherwise. Each cycle can consume the artifacts used; rarer artifacts are less likely to be consumed. The exact formulas are on the [[Quaesitum]] page.
+
+== See also ==
+* [[Artifact]] – all artifact types and world generation chest loot
+* [[List of research]]
+
+[[Category:Items]] [[Category:Research]] [[Category:Thaumcraft 2]]

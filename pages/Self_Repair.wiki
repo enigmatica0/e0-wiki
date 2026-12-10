@@ -1,0 +1,34 @@
+{{Infobox
+| type       = Enchantment
+}}
+
+'''Self Repair''' is an enchantment that automatically repairs damaged items using [[Vis]].
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Research ===
+Requires the research [[List of research#Self Repair|Self Repair]].
+{{Scroll
+|type=ench
+|title=Self Repair Enchantment
+|text=Items imbued with this enchantment will slowly repair themselves over time. The mystical energy required for this enchantment is drawn directly out of the local aura.
+}}
+<!-- generated:recipes end -->
+
+== Effect ==
+
+Every 2 seconds (real time, per player), each damaged item with Self Repair in the player's armor slots or main inventory (36 slots) loses 1 point of damage, as long as the [[aura]] chunk the player stands in has more than 0 vis. One aura vis is used for every 2 points repaired. Only items that are vis-repairable or normally repairable are affected.
+
+== Enchanting ==
+
+* Maximum level: 1
+* Minimum enchantability: 35
+* Weight: 2
+* Applies to vis-repairable Thaumcraft items and to items that can be repaired normally (tools, weapons, armor).
+* Cannot be combined with [[mcw:Unbreaking|Unbreaking]].
+
+== See also ==
+
+* [[Enchantments]]
+
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

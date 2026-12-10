@@ -1,0 +1,51 @@
+{{Infobox
+| image      = Everfull Urn.png
+| type = Block
+| id = 199:8
+| stack = 64
+| hardness = 2
+| resistance =
+| tool =
+| light = 0
+| made =
+| research =
+}}
+
+The '''Everfull Urn''' is a block that gives unlimited water: right-clicking it with an empty container fills the container.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Everfull Urn|Everfull Urn]].
+{{Scroll
+|title=Everfull Urn
+|type=infusion
+|vis=25 Vis
+|i1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|i2={{Slot|Water Bucket|link=mcw:Water Bucket|icon=MC Water Bucket.png|size=24px}}
+|i3={{Slot|Water Bucket|link=mcw:Water Bucket|icon=MC Water Bucket.png|size=24px}}
+|i4={{Slot|Brick|link=mcw:Brick|icon=MC Brick.png|size=24px}}
+|i5={{Slot|Brick|link=mcw:Brick|icon=MC Brick.png|size=24px}}
+|i6={{Slot|Brick|link=mcw:Brick|icon=MC Brick.png|size=24px}}
+|out={{Slot|Everfull Urn|icon=Everfull Urn.png|size=24px}}
+|text=A small fountain of pure water always flows from the top of this urn, making it a perfect water source to fill your buckets, bottles or other liquid containers. Filling from it does cause a tiny amount of taint charge.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Water Bucket|Water Bucket|icon=MC Water Bucket.png|size=24px}}, {{Item|mcw:Water Bucket|Water Bucket|icon=MC Water Bucket.png|size=24px}}, {{Item|mcw:Brick|Brick|icon=MC Brick.png|size=24px}}, {{Item|mcw:Brick|Brick|icon=MC Brick.png|size=24px}}, {{Item|mcw:Brick|Brick|icon=MC Brick.png|size=24px}}, using 25 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Right-clicking the urn with:
+* an [[mcw:Bucket|Empty Bucket]] turns it into a Water Bucket;
+* a [[mcw:Glass Bottle|Glass Bottle]] takes one bottle from the stack and gives a Water Bottle;
+* a Forestry wax capsule, refractory capsule or can, or an IndustrialCraft 2 empty cell, takes one and gives the water-filled version.
+
+Each fill adds 1 [[flux]] to the urn's aura chunk.
+
+== Mechanics ==
+
+On the client, the urn spawns water wisps that rise from its top to 4.5–5.5 blocks above it, spreading up to 1 block sideways: every tick with fancy graphics (unless Thaumcraft's low-graphics option is on), every 3 ticks otherwise. Every 33 ticks (1.65 seconds) it plays a water sound at a random pitch between 0.5 and 1.5.
+
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

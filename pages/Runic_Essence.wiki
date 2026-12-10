@@ -1,0 +1,171 @@
+'''Runic Essence''' is a family of six items that are set into [[Seal|seals]] as runes. The runes on a seal decide what it does.
+
+<!-- generated:variants begin -->
+== Variants ==
+{| class="wikitable"
+! Icon !! Name !! Metadata
+|-
+| [[File:Runic Essence- Magic.png|32px|link=Runic Essence: Magic|Runic Essence: Magic]] || [[File:Runic Essence- Magic.png|32px|link=Runic Essence: Magic|Runic Essence: Magic]] [[Runic Essence: Magic]] || 0
+|-
+| [[File:Runic Essence- Air.png|32px|link=Runic Essence: Air|Runic Essence: Air]] || [[File:Runic Essence- Air.png|32px|link=Runic Essence: Air|Runic Essence: Air]] [[Runic Essence: Air]] || 1
+|-
+| [[File:Runic Essence- Water.png|32px|link=Runic Essence: Water|Runic Essence: Water]] || [[File:Runic Essence- Water.png|32px|link=Runic Essence: Water|Runic Essence: Water]] [[Runic Essence: Water]] || 2
+|-
+| [[File:Runic Essence- Earth.png|32px|link=Runic Essence: Earth|Runic Essence: Earth]] || [[File:Runic Essence- Earth.png|32px|link=Runic Essence: Earth|Runic Essence: Earth]] [[Runic Essence: Earth]] || 3
+|-
+| [[File:Runic Essence- Fire.png|32px|link=Runic Essence: Fire|Runic Essence: Fire]] || [[File:Runic Essence- Fire.png|32px|link=Runic Essence: Fire|Runic Essence: Fire]] [[Runic Essence: Fire]] || 4
+|-
+| [[File:Runic Essence- Dark.png|32px|link=Runic Essence: Dark|Runic Essence: Dark]] || [[File:Runic Essence- Dark.png|32px|link=Runic Essence: Dark|Runic Essence: Dark]] [[Runic Essence: Dark]] || 5
+|}
+<!-- generated:variants end -->
+
+== Obtaining ==
+
+<!-- generated:recipes Runic Essence: Air begin -->
+=== Runic Essence: Air ===
+==== Infusion ====
+{{Scroll
+|title=Runic Essence: Air
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i2={{Slot|Gold Nugget|link=mcw:Gold Nugget|icon=MC Gold Nugget.png|size=24px}}
+|i3={{Slot|Nitor|icon=Nitor.png|size=24px}}
+|out={{Slot|Runic Essence: Air|icon=Runic Essence- Air.png|n=2|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 15 [[vis]].
+<!-- generated:recipes Runic Essence: Air end -->
+
+<!-- generated:recipes Runic Essence: Dark begin -->
+=== Runic Essence: Dark ===
+==== Infusion ====
+{{Scroll
+|title=Runic Essence: Dark
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|i2={{Slot|Gold Nugget|link=mcw:Gold Nugget|icon=MC Gold Nugget.png|size=24px}}
+|i3={{Slot|Nitor|icon=Nitor.png|size=24px}}
+|out={{Slot|Runic Essence: Dark|icon=Runic Essence- Dark.png|n=2|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 15 [[vis]].
+<!-- generated:recipes Runic Essence: Dark end -->
+
+<!-- generated:recipes Runic Essence: Earth begin -->
+=== Runic Essence: Earth ===
+==== Infusion ====
+{{Scroll
+|title=Runic Essence: Earth
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|i2={{Slot|Gold Nugget|link=mcw:Gold Nugget|icon=MC Gold Nugget.png|size=24px}}
+|i3={{Slot|Nitor|icon=Nitor.png|size=24px}}
+|out={{Slot|Runic Essence: Earth|icon=Runic Essence- Earth.png|n=2|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 15 [[vis]].
+<!-- generated:recipes Runic Essence: Earth end -->
+
+<!-- generated:recipes Runic Essence: Fire begin -->
+=== Runic Essence: Fire ===
+==== Infusion ====
+{{Scroll
+|title=Runic Essence: Fire
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|i2={{Slot|Gold Nugget|link=mcw:Gold Nugget|icon=MC Gold Nugget.png|size=24px}}
+|i3={{Slot|Nitor|icon=Nitor.png|size=24px}}
+|out={{Slot|Runic Essence: Fire|icon=Runic Essence- Fire.png|n=2|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 15 [[vis]].
+<!-- generated:recipes Runic Essence: Fire end -->
+
+<!-- generated:recipes Runic Essence: Magic begin -->
+=== Runic Essence: Magic ===
+==== Infusion ====
+{{Scroll
+|title=Runic Essence: Magic
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|i2={{Slot|Gold Nugget|link=mcw:Gold Nugget|icon=MC Gold Nugget.png|size=24px}}
+|i3={{Slot|Nitor|icon=Nitor.png|size=24px}}
+|out={{Slot|Runic Essence: Magic|icon=Runic Essence- Magic.png|n=2|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 15 [[vis]].
+<!-- generated:recipes Runic Essence: Magic end -->
+
+<!-- generated:recipes Runic Essence: Water begin -->
+=== Runic Essence: Water ===
+==== Infusion ====
+{{Scroll
+|title=Runic Essence: Water
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|i2={{Slot|Gold Nugget|link=mcw:Gold Nugget|icon=MC Gold Nugget.png|size=24px}}
+|i3={{Slot|Nitor|icon=Nitor.png|size=24px}}
+|out={{Slot|Runic Essence: Water|icon=Runic Essence- Water.png|n=2|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Gold Nugget|Gold Nugget|icon=MC Gold Nugget.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 15 [[vis]].
+<!-- generated:recipes Runic Essence: Water end -->
+
+Each essence is made in a [[Thaumic Infuser]] from its own crystal, a [[mcw:Gold Nugget|Gold Nugget]] and a [[Nitor]], using 15 vis, and gives 2 essences.
+
+== Usage ==
+<!-- generated:uses Runic Essence: Air begin -->
+==== Runic Essence: Air ====
+* {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} (crafting)
+* {{Item|Void Bracelet|icon=Void Bracelet.png|size=24px}} (infusion, research Void Bracelet)
+<!-- generated:uses Runic Essence: Air end -->
+
+<!-- generated:uses Runic Essence: Dark begin -->
+==== Runic Essence: Dark ====
+* {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} (crafting)
+<!-- generated:uses Runic Essence: Dark end -->
+
+<!-- generated:uses Runic Essence: Earth begin -->
+==== Runic Essence: Earth ====
+* {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} (crafting)
+<!-- generated:uses Runic Essence: Earth end -->
+
+<!-- generated:uses Runic Essence: Fire begin -->
+==== Runic Essence: Fire ====
+* {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} (crafting)
+<!-- generated:uses Runic Essence: Fire end -->
+
+<!-- generated:uses Runic Essence: Magic begin -->
+==== Runic Essence: Magic ====
+* {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} (crafting)
+* {{Item|Void Bracelet|icon=Void Bracelet.png|size=24px}} (infusion, research Void Bracelet)
+<!-- generated:uses Runic Essence: Magic end -->
+
+<!-- generated:uses Runic Essence: Water begin -->
+==== Runic Essence: Water ====
+* {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} (crafting)
+<!-- generated:uses Runic Essence: Water end -->
+
+=== Seals ===
+
+Right-clicking a placed seal with a Runic Essence sets the essence as the seal's next rune and uses up one essence. A seal holds up to three runes: the first sets the seal's main effect and the second and third modify it. The effects of each combination are listed in [[List of seal combinations]].
+
+A [[Wand of Reversal]] used on a seal removes its last rune and drops the essence.
+
+== Properties ==
+
+* Stack size: 16
+* Rarity: Uncommon (all types)
+
+== See also ==
+
+* [[Seal]]
+* [[List of seal combinations]]
+
+[[Category:Items]] [[Category:Seals]] [[Category:Thaumcraft 2]]

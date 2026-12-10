@@ -1,0 +1,61 @@
+'''Thaumcraft 2''' is a magic mod for Minecraft 1.2.5. These pages document version 2.1.6d as played in Enigmatica Zero, which runs it on a multiplayer server through a port of the mod with some fixes and additions. Values on these pages are taken from the port's source code; where Enigmatica Zero changed something, the page says so. Block IDs are the pack's (config/ThaumCraft2.cfg), not Thaumcraft's defaults.
+
+== Overview ==
+
+Every chunk has an [[Aura]] holding [[Vis]] and [[Taint]]. Its starting values depend on the biome (see [[World generation]]), and it changes over time through good vibes and [[Flux|flux]] (bad vibes): good vibes raise vis, flux raises taint. When a chunk's taint passes half the aura maximum, taint starts spreading over its blocks.
+
+Most of the mod's machines run on vis made by melting items in a [[Crucible]]. Melting yields pure and tainted vis; [[Vis Conduit|vis conduits]] carry it to machines such as the [[Thaumic Infuser]], which uses pure vis, and the [[Dark Infuser]], which also uses tainted vis.
+
+Most recipes are locked behind [[Research]], done in the [[Quaesitum]].
+
+== Enigmatica Zero ==
+
+* Research is shared: a discovery used by any player unlocks its recipe for everyone on the server.
+* Crucible [[Item vis values|vis values]] of crafted items are worked out through the whole recipe chain.
+* Greatwood and Silverwood logs craft into their own planks.
+* A [[Traveling Trunk]] follows the player who placed it rather than the nearest player.
+
+== Mechanics ==
+* [[Aura]] – per-chunk vis and taint storage, regeneration, biome effects
+* [[Vis]] – how vis is produced, moved and consumed
+* [[Flux]] – what happens when an aura is overloaded or drained
+* [[Taint]] – spread, effects on blocks and mobs, purification
+* [[Research]] – theories, discoveries and the [[Quaesitum]]; [[List of research]]
+* [[Arcane Seal|Seals]] – runes, effects and portals; [[List of seal combinations]]
+* [[Item vis values]] – how much vis each item gives in a crucible
+
+== Machines ==
+; Alchemy
+: [[Crucible]] · [[Crucible of Eyes]] · [[Thaumium Crucible]] · [[Crucible of Souls]] · [[Arcane Furnace]] · [[Arcane Bellows]]
+; Vis production and storage
+: [[Vis Condenser]] · [[Thaumic Generator]] · [[Thaumic Crystalizer]] · [[Vis Storage Tank]] · [[Thaumium Reinforced Tank]]
+; Vis transport
+: [[Vis Conduit]] · [[Thaumium Conduit]] · [[Vis Pump]] · [[Vis Valve]] · [[Advanced Vis Valve]] · [[Vis Filter]] · [[Vis Purifier]]
+; Infusion and enchanting
+: [[Thaumic Infuser]] · [[Dark Infuser]] · [[Thaumic Enchanter]] · [[Occultic Enchanter]] · [[Infusion recipes]]
+; Other
+: [[Arcane Bore]] · [[Thaumic Duplicator]] · [[Thaumic Restorer]] · [[Darkness Generator]] · [[Brain-in-a-Jar]] · [[Everfull Urn]] · [[Brazier of Souls]] · [[Totem of Dawn]] · [[Totem of Dusk]] · [[Machine Upgrades]]
+
+== Items ==
+; Materials
+: [[Quicksilver]] · [[Thaumium Ingot]] · [[Void Ingot]] · [[Crystals]] · [[Nitor]] · [[Alumentum]] · [[Runic Essence]] · [[Enchanted Wood]] · [[Enchanted Silverwood]] · [[Enchanted Fabric]] · [[Animated Piston]]
+; Tools and weapons
+: [[Thaumium Pickaxe|Thaumium tools]] · [[Sword of the Zephyr]] · [[Axe of the Stream]] · [[Pickaxe of the Core]] · [[Shovel of Renewal]] · [[Hoe of the Mystic]] · [[Bow of Bone]] · [[Elemental Crusher]] · [[Elemental Cutter]] · [[Void Crusher]] · [[Void Cutter]]
+; Wands
+: [[Wand of Fire]] · [[Wand of Lightning]] · [[Wand of Water]] · [[Wand of Reversal]] · [[Wand of Bone]] · [[Wand of Equal Trade]]
+; Armor
+: [[Thaumium Helm|Thaumium armor]] · [[Void Metal Helm|Void metal armor]] · [[Boots of Striding]] · [[Boots of the Meteor]] · [[Seven League Boots]] · [[Goggles of Revealing]] · [[Mask of Cruelty]]
+; Charms and devices
+: [[Charm of Life]] · [[Charm of Vigor]] · [[Charm of the Dead]] · [[Charm of Cleansing]] · [[Charm of Souls]] · [[Vis Detector]] · [[Crystal Ball]] · [[Crystalline Bell]] · [[Dawnstone]] · [[Custom Potions|Potions]]
+; Void
+: [[Void Chest]] · [[Void Interface]] · [[Portable Hole]] · [[Arcane Singularity]] · [[Void Bracelet]] · [[Void Compass]] · [[Eldritch Keystone]] · [[Traveling Trunk]] · [[Flying Carpet]]
+; Research
+: [[Thaumonomicon]] · [[Theory]] · [[Discovery]] · [[Knowledge Fragment]] · [[Artifact]]s
+* [[Enchantments]] · [[Crafting recipes]]
+
+== World ==
+* [[World generation]] – [[Vis Ore]], [[Cinnabar Ore]], [[Greatwood Log|Greatwood]] and [[Silverwood Log|Silverwood]] trees, [[Shimmerleaf]], [[Cinderpearl]], [[Monolith]]s
+* Taint: [[Tainted Ground]] · [[Tainted Log]] · [[Taintweed]] · [[Glowing Taintweed]]
+* Mobs: [[Wisp]] · [[Thaumic Slime]] · [[Brainy Zombie]] · [[Grub]] · [[Skeleton Ally]] · [[Tainted Tree]] · [[Tainted Chicken]] · [[Tainted Cow]] · [[Tainted Pig]] · [[Tainted Sheep]] · [[Tainted Creeper]] · [[Tainted Villager]]
+
+[[Category:Thaumcraft 2]]

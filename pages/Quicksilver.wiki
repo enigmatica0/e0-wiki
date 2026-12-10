@@ -1,0 +1,30 @@
+{{Infobox
+| image      = Quicksilver.png
+| type       = Item
+| stack      = Yes
+| made       = Furnace
+}}
+
+'''Quicksilver''' is a crafting component obtained by smelting [[Cinnabar Ore]].
+
+== Obtaining ==
+
+=== Smelting ===
+Smelting one [[Cinnabar Ore]] in a furnace gives one Quicksilver.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Quicksilver Core|icon=Quicksilver Core.png|size=24px}} (infusion, research Quicksilver Core)
+* {{Item|Void Ingot|icon=Void Ingot.png|size=24px}} (dark infusion, research Void Ingot)
+<!-- generated:uses end -->
+
+In a [[Crucible]], Quicksilver is worth 17 [[vis]].
+
+== See also ==
+
+* [[Cinnabar Ore]]
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

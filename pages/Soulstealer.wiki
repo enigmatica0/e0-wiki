@@ -1,0 +1,31 @@
+{{Infobox
+| type       = Enchantment
+}}
+
+'''Soulstealer''' is a weapon enchantment that harvests [[Soul Fragment|soul fragments]] from killed mobs.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Research ===
+Requires the research [[List of research#Soulstealer|Soulstealer]].
+{{Scroll
+|type=ench
+|title=Soulstealer Enchantment
+|text=Weapons with this enchantment causes the attacked creature's spirit to be trapped in the mortal realm. If the creature is slain there is a chance the spirit will remain behind as a soul fragment. The chance of this occurring depends on the level of the enchantment and the lifeforce of the creature attacked. Soul fragments have various uses in dark magic.
+}}
+<!-- generated:recipes end -->
+
+== Effect ==
+
+When a mob is hit in melee with a Soulstealer weapon, it is marked for 2 seconds (real time; hitting it again restarts the timer). If it dies while marked and its maximum health is 10 or more (5 hearts), it drops a [[Soul Fragment]] with a chance of (max health ÷ 2 + 5 × level + 1)%, max health counted in half-hearts and the division rounded down. For example, a mob with 20 health killed with Soulstealer I drops one with a 16% chance. An Ender Dragon that dies while marked always drops 11.
+
+== Enchanting ==
+
+Weapon enchantment, levels I–III, weight 2. Minimum enchantment level 30 + 20 × (level − 1).
+
+== See also ==
+
+* [[Vampiric]]
+* [[Enchantments]]
+
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

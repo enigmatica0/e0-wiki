@@ -1,0 +1,49 @@
+{{Infobox
+| image      = Charm of Vigor.png
+| type       = Charm
+| durability = 100
+| made       = Infuser
+}}
+
+The '''Charm of Vigor''' is a charm that restores hunger and allows the player to breathe underwater when carried.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Charm of Vigor|Charm of Vigor]].
+{{Scroll
+|title=Charm of Vigor
+|type=infusion
+|vis=75 Vis
+|i1={{Slot|Golden Apple|link=mcw:Golden Apple|icon=MC Golden Apple.png|size=24px}}
+|i2={{Slot|Raw Fish|link=mcw:Raw Fish|icon=MC Raw Fish.png|size=24px}}
+|out={{Slot|Charm of Vigor|icon=Charm of Vigor.png|size=24px}}
+|text=If this charm is kept on your person it will keep you fed and protect you from drowning. Keep in mind that it can wear out and will be destroyed if overused.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Golden Apple|Golden Apple|icon=MC Golden Apple.png|size=24px}}, {{Item|mcw:Raw Fish|Raw Fish|icon=MC Raw Fish.png|size=24px}}, using 75 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+When carried anywhere in the inventory, the Charm of Vigor checks once per second (real time, one timer per player):
+* If the player's food level is below 20, it restores 1 food point (half a shank, no saturation).
+* If the player's air is below 150 (half the bubble bar), it refills air to 300 (full).
+
+Each of these costs 1 durability. The charm breaks after 100 uses.
+
+== Properties ==
+
+* Durability: 100
+* Stack size: 1
+* Vis repair cost: 0.5 per point of damage
+* Enchantments: [[Self Repair]] only (enchantability 5)
+
+== See also ==
+
+* [[Charm of Life]]
+* [[Charm of the Dead]]
+* [[Charm of Cleansing]]
+* [[Charm of Souls]]
+
+[[Category:Charms]] [[Category:Items]] [[Category:Thaumcraft 2]]

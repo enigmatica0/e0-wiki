@@ -1,0 +1,71 @@
+{{Infobox
+| image      = Wand of Reversal.png
+| type       = Tool
+| durability = 50
+| made       = Infuser
+}}
+
+The '''Wand of Reversal''' is a wand that takes runes back out of [[Arcane Seal|seals]], upgrades out of machines and [[Traveling Trunk|Traveling Trunks]], and packs Traveling Trunks back into items.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Wand of Reversal|Wand of Reversal]].
+{{Scroll
+|title=Wand of Reversal
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}
+|i2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Wand of Reversal|icon=Wand of Reversal.png|size=24px}}
+|text=Turn back the hands of time with this mystical wand. This wand allows you to retrieve runic essences and upgrades once they have been placed, though success isn't guaranteed. It can also be used to retrieve animated chests.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, using 50 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Using the wand on:
+* an [[Arcane Seal]]: removes the last rune set in it (third, then second, then first). The seal then waits 60 ticks (3 seconds) before it acts again.
+* a machine that takes upgrades ([[Thaumic Infuser]], [[Dark Infuser]], [[Thaumic Duplicator]], [[Thaumic Restorer]], [[Thaumic Crystalizer]], [[Thaumic Generator]], [[Vis Condenser]], [[Occultic Enchanter]]): removes the last upgrade installed.
+* a [[Traveling Trunk]]: removes its last upgrade; a trunk without upgrades is turned back into a Traveling Trunk item and drops its contents.
+
+Each removal costs 1 durability. The removed rune, upgrade or trunk flies towards the player, but may be destroyed instead (with a fizz).
+
+== Mechanics ==
+
+The chance that the removed item is kept is (5 + 2 × ''P'') / (6 + 2 × ''P''), where ''P'' is the wand's [[Potency]] level. Potency only counts for blocks; for trunks the chance is always 5/6.
+
+{| class="wikitable"
+! Potency !! Chance kept
+|-
+| 0 || 5/6 (83.3%)
+|-
+| 1 || 7/8 (87.5%)
+|-
+| 2 || 9/10 (90%)
+|}
+
+{| class="wikitable"
+! Stat !! Value
+|-
+| Durability || 50
+|-
+| Enchantability || 5
+|-
+| Accepted enchantments || [[Self Repair]], [[mcw:Unbreaking|Unbreaking]], [[Potency]]
+|-
+| Repair cost in the [[Thaumic Restorer]] || 1.0 vis per point
+|}
+
+== See also ==
+
+* [[Wand of Fire]]
+* [[Wand of Lightning]]
+* [[Wand of Water]]
+* [[Wand of Bone]]
+* [[Wand of Equal Trade]]
+* [[Arcane Seal]]
+
+[[Category:Tools]] [[Category:Items]] [[Category:Wands]] [[Category:Thaumcraft 2]]

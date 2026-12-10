@@ -1,0 +1,54 @@
+{{Infobox
+| image      = Vis Crystal.png
+| type       = Item
+| stack      = Yes
+| made       = Thaumic Crystalizer
+}}
+
+The '''Vis Crystal''' is the plain [[Crystals|crystal]], a crafting material that holds [[Vis]].
+
+== Obtaining ==
+
+=== Natural generation ===
+Mining [[Vis Ore]] drops one Vis Crystal for each crystal grown on the ore block.
+
+=== Thaumic Crystalizer ===
+The [[Thaumic Crystalizer]] turns a crystal into one of a random type. Vis, Vaporous, Aqueous, Earthen and Fiery each have a weight of 1; in Plains, Mushroom Island, Mushroom Island Shore, Jungle and Jungle Hills biomes the Vis weight is 2.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Advanced Vis Valve|icon=Advanced Vis Valve.png|size=24px}} (crafting, research Advanced Vis Valve)
+* {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}} (crafting)
+* {{Item|Collected Wisdom|icon=Collected Wisdom.png|size=24px}} (infusion, research Collected Wisdom)
+* {{Item|Concentrated Vis|icon=Concentrated Vis.png|size=24px}} (infusion, research Concentrated Vis)
+* {{Item|Crucible|icon=Crucible.png|size=24px}} (crafting)
+* {{Item|Crystalline Glass|icon=Crystalline Glass.png|size=24px}} (infusion, research Crystalline Glass)
+* {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}} (infusion)
+* {{Item|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}} (infusion)
+* {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} (infusion)
+* {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}} (infusion)
+* {{Item|Hoe of the Mystic|icon=Hoe of the Mystic.png|size=24px}} (crafting, research Hoe of the Mystic)
+* {{Item|Runic Essence: Magic|icon=Runic Essence- Magic.png|size=24px}} (infusion)
+* {{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}} (crafting, research Thaumic Crystalizer)
+* {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} (crafting)
+* {{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}} (infusion)
+* {{Item|Totem of Dawn|icon=Totem of Dawn.png|size=24px}} (infusion, research Totem of Dawn)
+* {{Item|Vis Condenser|icon=Vis Condenser.png|size=24px}} (crafting)
+* {{Item|Vis Detector|icon=Vis Detector.png|size=24px}} (infusion)
+* {{Item|Vis Ore|icon=Vis Ore.png|size=24px}} (crafting)
+<!-- generated:uses end -->
+
+Vis Crystals are consumed in the [[Crucible]] for 25 vis each.
+
+== See also ==
+
+* [[Vaporous Crystal]]
+* [[Aqueous Crystal]]
+* [[Earthen Crystal]]
+* [[Fiery Crystal]]
+* [[Tainted Crystal]]
+* [[Depleted Crystal]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

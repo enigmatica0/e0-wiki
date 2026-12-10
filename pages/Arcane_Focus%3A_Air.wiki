@@ -1,0 +1,43 @@
+{{Infobox
+| image      = Arcane Focus- Air.png
+| type       = Item / Tool
+| durability = 2000
+| stack      = No (1)
+}}
+
+The '''Arcane Focus: Air''' is an [[Arcane Focus]] for the [[Arcane Bore]] that mines faster than the other foci.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Arcane Focus: Air|Arcane Focus: Air]].
+{{Scroll
+|title=Arcane Focus: Air
+|type=infusion
+|vis=10 Vis
+|i1={{Slot|Arcane Focus|icon=Arcane Focus.png|size=24px}}
+|i2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|out={{Slot|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}}
+|text=This arcane focus has medium range and spread, but has improved speed.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, using 10 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Placed in the focus slot of a powered [[Arcane Bore]], it sets the bore to:
+
+* Range: 40 blocks along the bore's facing.
+* Spread: each attempt picks a column offset by −2 to +2 blocks on both cross axes, weighted toward the centre (a 5×5 cross-section).
+* Speed: one mining cycle every 3 ticks (0.15 seconds), against every 5 ticks for the other foci.
+
+Each block mined costs the focus 1 durability; it has 2,000 durability (the plain Arcane Focus has 2,500) and is destroyed when it runs out. Each mining cycle also uses one of the bore's 250 cycles per [[Arcane Singularity]], so a singularity lasts 750 ticks (37.5 seconds) with this focus. Repairing costs 0.05 vis per point of damage.
+
+== See also ==
+
+* [[Arcane Focus]]
+* [[Arcane Bore]]
+
+[[Category:Items]]
+[[Category:Tools]] [[Category:Thaumcraft 2]]

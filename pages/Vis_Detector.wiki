@@ -1,0 +1,122 @@
+{{Infobox
+| image      = Vis Detector.png
+| type       = Item
+| stack      = 1
+| made       = Infuser
+}}
+
+The '''Vis Detector''' is an item that shows the [[aura]]'s [[vis]] in the current chunk and reads the vis stored in machines, conduits and tanks. It has two variants, the [[Taint Detector]] and the [[Thaumometer]].
+
+<!-- generated:variants begin -->
+== Variants ==
+{| class="wikitable"
+! Icon !! Name !! Metadata
+|-
+| [[File:Vis Detector.png|32px|link=|Vis Detector]] || [[File:Vis Detector.png|32px|link=|Vis Detector]] '''Vis Detector''' || 0
+|-
+| [[File:Taint Detector.png|32px|link=Taint Detector|Taint Detector]] || [[File:Taint Detector.png|32px|link=Taint Detector|Taint Detector]] [[Taint Detector]] || 1
+|-
+| [[File:Thaumometer.png|32px|link=Thaumometer|Thaumometer]] || [[File:Thaumometer.png|32px|link=Thaumometer|Thaumometer]] [[Thaumometer]] || 2
+|}
+<!-- generated:variants end -->
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Vis Detector
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|i2={{Slot|Compass|link=mcw:Compass|icon=MC Compass.png|size=24px}}
+|i3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|out={{Slot|Vis Detector|icon=Vis Detector.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Compass|Compass|icon=MC Compass.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, using 50 [[vis]].
+<!-- generated:recipes end -->
+
+<!-- generated:recipes Taint Detector begin -->
+=== Taint Detector ===
+==== Infusion ====
+{{Scroll
+|title=Taint Detector
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|i2={{Slot|Compass|link=mcw:Compass|icon=MC Compass.png|size=24px}}
+|i3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|out={{Slot|Taint Detector|icon=Taint Detector.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Compass|Compass|icon=MC Compass.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, using 50 [[vis]].
+<!-- generated:recipes Taint Detector end -->
+
+<!-- generated:recipes Thaumometer begin -->
+=== Thaumometer ===
+==== Infusion ====
+{{Scroll
+|title=Thaumometer
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Vis Detector|icon=Vis Detector.png|size=24px}}
+|i2={{Slot|Taint Detector|icon=Taint Detector.png|size=24px}}
+|i3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i4={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|i5={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|i6={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|out={{Slot|Thaumometer|icon=Thaumometer.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Detector|icon=Vis Detector.png|size=24px}}, {{Item|Taint Detector|icon=Taint Detector.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, using 50 [[vis]].
+<!-- generated:recipes Thaumometer end -->
+
+== Usage ==
+
+<!-- generated:uses Taint Detector begin -->
+==== Taint Detector ====
+* {{Item|Thaumometer|icon=Thaumometer.png|size=24px}} (infusion)
+<!-- generated:uses Taint Detector end -->
+
+<!-- generated:uses Thaumometer begin -->
+==== Thaumometer ====
+* {{Item|Goggles of Revealing|icon=Goggles of Revealing.png|size=24px}} (crafting, research Goggles of Revealing)
+<!-- generated:uses Thaumometer end -->
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} (crafting)
+* {{Item|Thaumometer|icon=Thaumometer.png|size=24px}} (infusion)
+<!-- generated:uses end -->
+
+=== Aura display ===
+While a detector is anywhere in the player's inventory, a bar in the bottom right corner of the screen shows the current chunk's aura:
+
+* Vis Detector: vis.
+* Taint Detector: taint.
+* Thaumometer, or a Vis Detector and a Taint Detector carried together: both. The Thaumometer also shows an arrow when the value is rising or falling.
+
+An icon below a bar shows when the chunk has good vibes (vis bar) or bad vibes (taint bar); see [[Aura#Vibes|Aura]].
+
+=== Reading blocks ===
+Using a detector on a block that holds vis (a machine, conduit or tank) prints its contents in chat:
+
+; Vis Detector (metadata 0)
+: The pure vis stored, and the block's vis suction if above 0.
+; Taint Detector (metadata 1)
+: The tainted vis stored, and the block's taint suction if above 0.
+; Thaumometer (metadata 2)
+: Pure and tainted vis, each also as a percentage of the block's capacity, the total fill percentage, and both suctions if either is above 0.
+
+== Properties ==
+
+* Stack size: 1
+* Rarity: Uncommon
+
+== See also ==
+
+* [[Goggles of Revealing]]
+* [[Vis]]
+* [[Taint]]
+
+[[Category:Items]] [[Category:Thaumcraft 2]]

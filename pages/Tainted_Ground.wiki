@@ -1,0 +1,81 @@
+{{Infobox
+| image      = Tainted Ground.png
+| type       = Block
+| id         = 213
+| hardness   = 5.0
+| resistance = 10.0
+| light      = 2
+| tool       = Any
+| drops      = [[Congealed Taint]] (some variants)
+}}
+
+The '''Tainted Ground''' block is what [[Taint]] turns soil, stone and ores into. Living creatures that walk on it can be turned into tainted mobs.
+
+== Properties ==
+
+Tainted Ground has hardness 5.0 and blast resistance 10.0 (the same as stone), and gives off light level 2. No tool is needed to break it; the [[Shovel of Renewal]] mines it at speed 20.
+
+The metadata records the block it replaced:
+
+{| class="wikitable"
+! Metadata !! Replaced block !! Turns back into
+|-
+| 0 || Dirt, Grass, Farmland || Dirt
+|-
+| 1 || Sand, Sandstone || Sand
+|-
+| 2 || Stone || Stone
+|-
+| 3 || Gravel || Gravel
+|-
+| 4 || Mycelium || Mycelium
+|-
+| 5 || Coal Ore || Coal Ore
+|-
+| 6 || Diamond Ore || Diamond Ore
+|-
+| 7 || Gold Ore || Gold Ore
+|-
+| 8 || Iron Ore || Iron Ore
+|-
+| 9 || Redstone Ore || Redstone Ore
+|-
+| 10 || (taint spore pod, see below) || removed (1 in 3 chance each time)
+|-
+| 11 || Lapis Lazuli Ore || never
+|-
+| 12 || [[Vis Ore]] || never
+|-
+| 15 || Netherrack, Soul Sand, Glowstone, Clay, Pumpkin, Melon, Cactus, Sponge, Wool || never
+|}
+
+=== Drops ===
+
+* Metadata 0–4 and 15: nothing.
+* Metadata 5–9, 11 and 12: a [[Congealed Taint]] with a chance of (metadata + Fortune level) in 16.
+* Metadata 10: an [[Intact Taintspore Pod]] (Tainted Artifact) with a chance of (Fortune level + 1) in 15.
+
+=== Entity conversion ===
+
+Each time a living creature steps on Tainted Ground (any metadata except 10), it is converted with a chance of (1 + ''t'')%, where ''t'' = aura taint ÷ (aura maximum ÷ 30), rounded down; with the default aura maximum of 15,000 that is taint ÷ 500.
+
+* [[mcw:Pig|Pig]] → [[Tainted Pig]]
+* [[mcw:Chicken|Chicken]] → [[Tainted Chicken]]
+* [[mcw:Creeper|Creeper]] → [[Tainted Creeper]]
+* [[mcw:Sheep|Sheep]] → [[Tainted Sheep]]
+* [[mcw:Cow|Cow]] → [[Tainted Cow]]
+* [[mcw:Villager|Villager]] → [[Tainted Villager]]
+* [[Wisp]] → becomes a hostile taint wisp (the same entity, changed to type 5)
+
+The new mob appears at the old one's position and facing; the old one is removed.
+
+=== Taint spore pod ===
+
+Metadata 10 is a taint spore pod. It has no solid top surface, and touching, walking on or hitting it makes it start deflating. See [[Taint#Taint Spread|Taint]].
+
+== Mechanics ==
+
+On each random tick, Tainted Ground runs the taint spread or recede check for its aura chunk. If the chunk's taint is below 25% of the aura maximum, the block turns back as shown in the table: always if the chunk's vis is above 30% of the maximum, with a 1 in 5 chance above 20%, and 1 in 10 above 10%. A splash [[Potion of Purity]] also restores taint blocks within 4 blocks, and a [[Totem of Dawn]] restores one taint block within 2 blocks on each of its random ticks.
+
+[[Category:Blocks]]
+[[Category:Taint]] [[Category:Thaumcraft 2]]

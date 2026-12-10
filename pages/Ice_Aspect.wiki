@@ -1,0 +1,28 @@
+{{Infobox
+| type       = Enchantment
+}}
+
+'''Ice Aspect''' is a weapon enchantment that slows struck enemies.
+
+== Effect ==
+
+When a player hits a living entity with an Ice Aspect weapon, the entity is slowed for 4 seconds (4,000 milliseconds of real time). Every tick during that time its horizontal velocity is multiplied by:
+* Level I: 0.67 (33% reduction)
+* Level II: 0.34 (66% reduction)
+
+Hitting the entity again restarts the 4 seconds. Sparkles appear around a slowed entity.
+
+== Enchanting ==
+
+Weapon enchantment, maximum level II. Enchantment ID 202 by default.
+
+Enchantability range:
+* Level I: 10–61
+* Level II: 30–71
+
+== See also ==
+
+* [[Venom Aspect]]
+* [[Enchantments]]
+
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

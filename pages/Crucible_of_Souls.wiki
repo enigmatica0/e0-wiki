@@ -1,0 +1,53 @@
+{{Infobox
+| image      = Crucible of Souls.png
+| type       = Block
+| id         = 197:3
+| made       = Dark Infuser
+| vis        = 750 (capacity)
+}}
+
+The '''Crucible of Souls''' is a crucible that drains vis from living creatures near it instead of melting items. It holds up to 750 vis.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Crucible of Souls|Crucible of Souls]].
+{{Scroll
+|title=Crucible of Souls
+|type=dark
+|vis=33 Vis / 16 Taint
+|i1={{Slot|Crucible|icon=Crucible.png|size=24px}}
+|i2={{Slot|Bone|link=mcw:Bone|icon=MC Bone.png|size=24px}}
+|i3={{Slot|Rotten Flesh|link=mcw:Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}
+|i4={{Slot|Ghast Tear|link=mcw:Ghast Tear|icon=MC Ghast Tear.png|size=24px}}
+|i5={{Slot|Soul Fragment|icon=Soul Fragment.png|size=24px}}
+|out={{Slot|Crucible of Souls|icon=Crucible of Souls.png|size=24px}}
+|text=This crucible does not burn physical objects to create vis. Instead it consumes the life force of nearby creatures and converts it into dark energy. This crucible is quite inefficient and produces a lot of tainted vis.
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Crucible|icon=Crucible.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, {{Item|mcw:Rotten Flesh|Rotten Flesh|icon=MC Rotten Flesh.png|size=24px}}, {{Item|mcw:Ghast Tear|Ghast Tear|icon=MC Ghast Tear.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}}, using 33 [[vis]] and 16 [[taint|tainted vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Every 20 ticks (1 second), minus 2 ticks for each [[Arcane Bellows]] next to it, the crucible drains every valid creature in a 9×9×9 area centred on it. It only does this while it holds at most 749 vis; items thrown in are not melted.
+
+A creature is valid unless it is a player, a wolf or ocelot (tamed or not), a [[Traveling Trunk]] or a [[Skeleton Ally]], or is currently hurt or dying. Each drained creature:
+* takes 1 damage and gets Hunger for 150 seconds;
+* adds 1 vis to the crucible (0.5 for undead), of which 40% is pure and the rest tainted.
+
+On top of a burning [[Arcane Furnace]] the pure share rises by 0.1 plus 0.025 per bellows on the furnace (another 0.1 if the furnace is boosted), up to 100%.
+
+A [[mcw:Snow Golem|snow golem]] in range is destroyed with a puff of smoke (it still yields vis). Each pulse that drains at least one creature adds 1 [[Flux|flux]] to the chunk's [[aura]].
+
+Overflow and output work as for the [[Crucible]]. It gives no redstone signal.
+
+== See also ==
+
+* [[Crucible|Crucible (Tier 1)]]
+* [[Crucible of Eyes|Crucible (Tier 2)]]
+* [[Thaumium Crucible|Crucible (Tier 3)]]
+* [[Crucible Recipes]]
+
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,160 @@
+{{Infobox
+| image      = Enchanted Wood.png
+| type       = Item
+| stack      = Yes
+}}
+
+'''Enchanted Wood''' is a crafting material made by infusing wood with a [[Crystals|crystal]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Enchanted Wood
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|i2={{Slot|Oak Wood|link=mcw:Oak Wood|icon=MC Oak Wood.png|size=24px}}
+|out={{Slot|Enchanted Wood|icon=Enchanted Wood.png|n=4|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}}, using 15 [[vis]].
+
+{{Scroll
+|title=Enchanted Wood
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|i2={{Slot|Greatwood Log|icon=Greatwood Log.png|size=24px}}
+|out={{Slot|Enchanted Wood|icon=Enchanted Wood.png|n=5|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|Greatwood Log|icon=Greatwood Log.png|size=24px}}, using 15 [[vis]].
+
+{{Scroll
+|title=Enchanted Wood
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i2={{Slot|Oak Wood|link=mcw:Oak Wood|icon=MC Oak Wood.png|size=24px}}
+|out={{Slot|Enchanted Wood|icon=Enchanted Wood.png|n=4|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}}, using 15 [[vis]].
+
+{{Scroll
+|title=Enchanted Wood
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i2={{Slot|Greatwood Log|icon=Greatwood Log.png|size=24px}}
+|out={{Slot|Enchanted Wood|icon=Enchanted Wood.png|n=5|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Greatwood Log|icon=Greatwood Log.png|size=24px}}, using 15 [[vis]].
+
+{{Scroll
+|title=Enchanted Wood
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|i2={{Slot|Oak Wood|link=mcw:Oak Wood|icon=MC Oak Wood.png|size=24px}}
+|out={{Slot|Enchanted Wood|icon=Enchanted Wood.png|n=4|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}}, using 15 [[vis]].
+
+{{Scroll
+|title=Enchanted Wood
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|i2={{Slot|Greatwood Log|icon=Greatwood Log.png|size=24px}}
+|out={{Slot|Enchanted Wood|icon=Enchanted Wood.png|n=5|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Greatwood Log|icon=Greatwood Log.png|size=24px}}, using 15 [[vis]].
+
+{{Scroll
+|title=Enchanted Wood
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|i2={{Slot|Oak Wood|link=mcw:Oak Wood|icon=MC Oak Wood.png|size=24px}}
+|out={{Slot|Enchanted Wood|icon=Enchanted Wood.png|n=4|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}}, using 15 [[vis]].
+
+{{Scroll
+|title=Enchanted Wood
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|i2={{Slot|Greatwood Log|icon=Greatwood Log.png|size=24px}}
+|out={{Slot|Enchanted Wood|icon=Enchanted Wood.png|n=5|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Greatwood Log|icon=Greatwood Log.png|size=24px}}, using 15 [[vis]].
+
+{{Scroll
+|title=Enchanted Wood
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|i2={{Slot|Oak Wood|link=mcw:Oak Wood|icon=MC Oak Wood.png|size=24px}}
+|out={{Slot|Enchanted Wood|icon=Enchanted Wood.png|n=4|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Oak Wood|Oak Wood|icon=MC Oak Wood.png|size=24px}}, using 15 [[vis]].
+
+{{Scroll
+|title=Enchanted Wood
+|type=infusion
+|vis=15 Vis
+|i1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|i2={{Slot|Greatwood Log|icon=Greatwood Log.png|size=24px}}
+|out={{Slot|Enchanted Wood|icon=Enchanted Wood.png|n=5|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Greatwood Log|icon=Greatwood Log.png|size=24px}}, using 15 [[vis]].
+<!-- generated:recipes end -->
+
+Any crystal except the Tainted and Depleted Crystal works. Vanilla wood of any type gives 4, a [[Greatwood Log]] gives 5.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Arcane Bellows|icon=Arcane Bellows.png|size=24px}} (crafting)
+* {{Item|Arcane Bore|icon=Arcane Bore.png|size=24px}} (crafting)
+* {{Item|Arcane Tinkering Tool|icon=Arcane Tinkering Tool.png|size=24px}} (crafting)
+* {{Item|Axe of the Stream|icon=Axe of the Stream.png|size=24px}} (crafting, research Axe of the Stream)
+* {{Item|Hoe of the Mystic|icon=Hoe of the Mystic.png|size=24px}} (crafting, research Hoe of the Mystic)
+* {{Item|Pickaxe of the Core|icon=Pickaxe of the Core.png|size=24px}} (crafting, research Pickaxe of the Core)
+* {{Item|Shovel of Renewal|icon=Shovel of Renewal.png|size=24px}} (crafting, research Shovel of Renewal)
+* {{Item|Sword of the Zephyr|icon=Sword of the Zephyr.png|size=24px}} (crafting, research Sword of the Zephyr)
+* {{Item|Thaumic Duplicator|icon=Thaumic Duplicator.png|size=24px}} (crafting, research Thaumic Duplicator)
+* {{Item|Thaumic Generator|icon=Thaumic Generator.png|size=24px}} (crafting, research Thaumic Generator)
+* {{Item|Thaumic Restorer|icon=Thaumic Restorer.png|size=24px}} (crafting, research Thaumic Restorer)
+* {{Item|Traveling Trunk|icon=Traveling Trunk.png|size=24px}} (crafting, research Traveling Trunk)
+* {{Item|Vis Condenser|icon=Vis Condenser.png|size=24px}} (crafting)
+* {{Item|Vis Filter|icon=Vis Filter.png|size=24px}} (crafting)
+* {{Item|Vis Pump|icon=Vis Pump.png|size=24px}} (crafting)
+* {{Item|Vis Storage Tank|icon=Vis Storage Tank.png|size=24px}} (crafting)
+* {{Item|Wand of Equal Trade|icon=Wand of Equal Trade.png|size=24px}} (infusion)
+* {{Item|Wand of Fire|icon=Wand of Fire.png|size=24px}} (infusion)
+* {{Item|Wand of Lightning|icon=Wand of Lightning.png|size=24px}} (infusion)
+* {{Item|Wand of Reversal|icon=Wand of Reversal.png|size=24px}} (infusion, research Wand of Reversal)
+* {{Item|Wand of Water|icon=Wand of Water.png|size=24px}} (infusion)
+<!-- generated:uses end -->
+
+In the [[Crucible]] Enchanted Wood is worth 42 vis (its first infusion recipe: 15 vis + a Vis Crystal at 25 + wood at 2).
+
+== See also ==
+
+* [[Enchanted Silverwood]]
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

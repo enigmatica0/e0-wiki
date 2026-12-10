@@ -1,0 +1,50 @@
+{{Infobox
+| image      = Void Glass.png
+| type       = Block
+| id         = 3016:1
+| hardness   = 0.3
+| resistance = 1.5
+| stack      = Yes (64)
+}}
+
+'''Void Glass''' is a dark purple, translucent glass made in the [[Dark Infuser]]. It is an Enigmatica Zero addition and an uncommon item.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Void Glass|Void Glass]].
+{{Scroll
+|title=Void Glass
+|type=dark
+|vis=10 Vis / 5 Taint
+|i1={{Slot|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}
+|i2={{Slot|Depleted Crystal|icon=Depleted Crystal.png|size=24px}}
+|i3={{Slot|Depleted Crystal|icon=Depleted Crystal.png|size=24px}}
+|out={{Slot|Void Glass|icon=Void Glass.png|n=4|size=24px}}
+|text=Using depleted vis crystals as a base somehow creates an even more perfect form of glass. This one almost seems to drink the light that touches it, but surely that is a trick of the eye...
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}, {{Item|Depleted Crystal|icon=Depleted Crystal.png|size=24px}}, {{Item|Depleted Crystal|icon=Depleted Crystal.png|size=24px}}, using 10 [[vis]] and 5 [[taint|tainted vis]].
+<!-- generated:recipes end -->
+
+The recipe cost of 15 is split by the dark infuser into 10 vis and 5 taint. It makes 4.
+
+=== Breaking ===
+
+Like glass it drops nothing, except when broken with a [[mcw:Silk Touch|Silk Touch]] tool.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+<!-- generated:uses end -->
+
+Built entirely from Void Glass, an [[Advanced Vis Purifier]] destroys taint twice as fast as with plain glass.
+
+== Properties ==
+
+* Translucent, tinted #302259. Adjacent blocks of the same glass join, as with [[Crystalline Glass]].
+* Light passes through it.
+* Block ID 3016 in the pack's config, metadata 1.
+
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

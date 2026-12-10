@@ -1,0 +1,49 @@
+{{Infobox
+| image      = Congealed Taint.png
+| type       = Item
+| stack      = 64
+}}
+
+'''Congealed Taint''' is an item dropped by [[Tainted Ground]] that has replaced an ore.
+
+== Obtaining ==
+
+When [[taint]] spreads into an ore block, the ore becomes a tainted ore variant of Tainted Ground. Breaking one drops 1 Congealed Taint with a chance of (variant + Fortune level) in 16:
+
+{| class="wikitable"
+! Original ore !! Chance without Fortune
+|-
+| [[mcw:Coal Ore|Coal Ore]] || 5 in 16
+|-
+| [[mcw:Diamond Ore|Diamond Ore]] || 6 in 16
+|-
+| [[mcw:Gold Ore|Gold Ore]] || 7 in 16
+|-
+| [[mcw:Iron Ore|Iron Ore]] || 8 in 16
+|-
+| [[mcw:Redstone Ore|Redstone Ore]] || 9 in 16
+|-
+| [[mcw:Lapis Lazuli Ore|Lapis Lazuli Ore]] || 11 in 16
+|-
+| Thaumcraft vis ores || 12 in 16
+|}
+
+Other Tainted Ground drops nothing.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Concentrated Taint|icon=Concentrated Taint.png|size=24px}} (dark infusion, research Concentrated Taint)
+<!-- generated:uses end -->
+
+In a [[Crucible]], Congealed Taint dissolves into 16 vis.
+
+== See also ==
+
+* [[Seed of Darkness]]
+* [[Tainted Crystal]]
+* [[Crucible Recipes]]
+* [[Taint]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

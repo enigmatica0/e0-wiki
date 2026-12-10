@@ -1,0 +1,42 @@
+{{Infobox
+| type       = Enchantment
+}}
+
+'''Relic Hunter''' is a weapon enchantment that gives a chance of an [[Artifact|artifact]] dropping from mobs killed with the weapon.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Research ===
+Requires the research [[List of research#Relic Hunter|Relic Hunter]].
+{{Scroll
+|type=ench
+|title=Relic Hunter Enchantment
+|text=This enchantment has a small chance of revealing an artifact when you slay a foe with a weapon bearing it. Higher levels of the enchantment increases both the occurance and quality of the artifacts found.
+}}
+<!-- generated:recipes end -->
+
+== Effect ==
+A melee hit with a weapon that has Relic Hunter marks the target for 2 seconds. If the mob dies while marked and has a maximum health of at least 10, one roll is made on a loot table that depends on the enchantment level. An [[mcw:Ender Dragon|Ender Dragon]] gets six more rolls at one level higher.
+
+{| class="wikitable"
+! Level !! Chance of an artifact per roll !! Possible artifacts
+|-
+| I || 24 in 224 (about 11%) || [[Lost Artifact|Lost]] and [[Forbidden Artifact|Forbidden]] artifacts, damage values 0–1
+|-
+| II || 84 in 284 (about 30%) || as I, plus Lost and Forbidden 2–3, [[Eldritch Artifact|Eldritch]] and [[Tainted Artifact|Tainted]] 0–1
+|-
+| III || 130 in 330 (about 39%) || as II, plus Eldritch and Tainted 2–3, Lost and Forbidden 4
+|-
+| IV (only the Ender Dragon's bonus rolls with a level III weapon) || 168 in 368 (about 46%) || as III
+|}
+Within a roll, artifacts of the lower tiers are more common than the rarer ones added at higher levels.
+
+== Enchanting ==
+Relic Hunter applies to weapons and has three levels. Its enchantability range starts at 15 for level I, 35 for level II and 55 for level III.
+
+== See also ==
+
+* [[Soulstealer]]
+* [[Enchantments]]
+
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

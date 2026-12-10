@@ -1,0 +1,38 @@
+{{Infobox
+| type       = Mob
+| health     = 75 (37.5 hearts)
+| armor      = 1
+| experience = 15
+| spawn      = Chunks with taint of at least 40% of the aura maximum
+| drops      = [[Tainted Branch]]
+}}
+
+The '''Tainted Tree''' is a stationary hostile mob that spawns in heavily [[Taint|tainted]] areas. It reflects arrows and spawns [[Grub|Grubs]] when angered.
+
+== Spawning ==
+
+Tainted Trees spawn like other hostile mobs (spawn weight 3, groups of 1) in the standard Overworld biomes, but only where:
+* the chunk's [[aura]] has taint of at least 40% of the aura maximum (6,000 by default);
+* the usual hostile-mob light rule is met;
+* the 3×3 area 5 blocks tall at the spawn spot holds only air or tall grass;
+* no other Tainted Tree is within 64 blocks horizontally and 12 blocks vertically.
+
+They do not despawn.
+
+== Behavior ==
+
+Tainted Trees never move or turn. With a 1 in 100 chance each tick a tree runs the [[Taint|taint spread]] routine at its own position.
+
+=== Arrows ===
+
+Every tick, each arrow within about 6 blocks of the tree has its velocity and rotation reversed. If the arrow was shot by a living entity, the tree targets that shooter with an anger of 500.
+
+=== Anger ===
+
+Taking damage sets the tree's anger to 1,000 and makes it target the damage source; each hit also has a 1 in 3 chance to spawn a [[Grub]]. While it has a target and anger above 0, the tree looks angry, anger drops by 1 per tick, and every 25 ticks (1.25 seconds), if the target is within 10 blocks and level with it, there is a 1 in 3 chance to spawn a Grub. Grubs appear 4 blocks above the tree, within 2 blocks horizontally. The tree has no attack of its own.
+
+== Drops ==
+
+On death the tree makes 2 + (Looting level) rolls, each with a 50% chance to drop one [[Tainted Branch]]. It gives 15 experience.
+
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

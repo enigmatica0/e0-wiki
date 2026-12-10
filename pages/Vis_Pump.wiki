@@ -1,0 +1,53 @@
+{{Infobox
+| image      = Vis Pump.png
+| type       = Block / Machine
+| id         = 198:9
+| vis        = 16 pure + 16 taint
+| stack      = Yes (64)
+}}
+
+The '''Vis Pump''' is a directional transport block that actively draws [[Vis]] from adjacent IConnection blocks into itself. It requires redstone power to operate and can be rotated to face any direction.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B2={{Slot|Vis Conduit|icon=Vis Conduit.png}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Arcane Bellows|icon=Arcane Bellows.png}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Vis Pump|icon=Vis Pump.png}}
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Vis Pump moves [[vis]] along one axis. Each tick it takes 1 vis (split between pure and taint where both are there) straight from the conduit or source in front of it, whatever their suction, and holds up to 16 pure and 16 taint, as much as a [[Vis Valve]]. Conduits behind it drain it like a source.
+
+=== Redstone ===
+
+A redstone signal on the pump stops it; unpowered it runs.
+
+=== Connections and suction ===
+
+It connects only on its front and back. Towards the front it has suction 20, plus 10 for each [[Arcane Bellows]] boosting it from one of its four horizontal sides; towards the back 0, so the line in front of it flows towards it and the line behind it is fed from it. While powered its suction is 0 on both sides.
+
+=== Rotation ===
+
+The [[Arcane Tinkering Tool]] turns it through all six directions, two per axis.
+
+== See also ==
+
+* [[Vis Conduit]]
+* [[Thaumium Conduit]]
+* [[Vis Storage Tank]]
+* [[Arcane Bellows]]
+
+[[Category:Blocks]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

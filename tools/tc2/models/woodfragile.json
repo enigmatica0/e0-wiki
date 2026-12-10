@@ -1,0 +1,939 @@
+{
+ "Vis Condenser": {
+  "boxes": [
+   {
+    "from": [
+     3,
+     12,
+     3
+    ],
+    "to": [
+     13,
+     16,
+     13
+    ],
+    "faces": {
+     "down": 113,
+     "up": 113,
+     "north": 112,
+     "south": 112,
+     "east": 112,
+     "west": 112
+    }
+   },
+   {
+    "from": [
+     3,
+     0,
+     3
+    ],
+    "to": [
+     13,
+     4,
+     13
+    ],
+    "faces": {
+     "down": 113,
+     "up": 113,
+     "north": 112,
+     "south": 112,
+     "east": 112,
+     "west": 112
+    }
+   },
+   {
+    "from": [
+     6,
+     2,
+     0
+    ],
+    "to": [
+     10,
+     14,
+     16
+    ],
+    "faces": {
+     "down": 114,
+     "up": 114,
+     "north": 114,
+     "south": 114,
+     "east": 114,
+     "west": 114
+    }
+   },
+   {
+    "from": [
+     0,
+     2,
+     6
+    ],
+    "to": [
+     16,
+     14,
+     10
+    ],
+    "faces": {
+     "down": 114,
+     "up": 114,
+     "north": 114,
+     "south": 114,
+     "east": 114,
+     "west": 114
+    }
+   }
+  ]
+ },
+ "Thaumic Duplicator": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 70,
+     "up": 70,
+     "north": 72,
+     "south": 72,
+     "east": 72,
+     "west": 71
+    }
+   },
+   {
+    "from": [
+     4,
+     3,
+     4
+    ],
+    "to": [
+     12,
+     7,
+     12
+    ],
+    "texture": "duplicator.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     6,
+     -1,
+     6
+    ],
+    "to": [
+     10,
+     3,
+     10
+    ],
+    "texture": "duplicator.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     0,
+     12
+    ]
+   },
+   {
+    "from": [
+     4,
+     9,
+     4
+    ],
+    "to": [
+     12,
+     13,
+     12
+    ],
+    "texture": "duplicator.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     6,
+     13,
+     6
+    ],
+    "to": [
+     10,
+     17,
+     10
+    ],
+    "texture": "duplicator.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     0,
+     12
+    ]
+   }
+  ]
+ },
+ "Thaumic Restorer": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 86,
+     "up": 86,
+     "north": 87,
+     "south": 87,
+     "east": 87,
+     "west": 87
+    }
+   },
+   {
+    "from": [
+     7.14,
+     2.36,
+     2.36
+    ],
+    "to": [
+     8.86,
+     13.64,
+     13.64
+    ],
+    "texture": "gear.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     2.36,
+     2.36,
+     7.14
+    ],
+    "to": [
+     13.64,
+     13.64,
+     8.86
+    ],
+    "texture": "gear.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     2.36,
+     7.14,
+     2.36
+    ],
+    "to": [
+     13.64,
+     8.86,
+     13.64
+    ],
+    "texture": "gear.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "Totem of Dawn": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 127,
+     "up": 126,
+     "north": 125,
+     "south": 124,
+     "east": 123,
+     "west": 122
+    }
+   }
+  ]
+ },
+ "Totem of Dusk": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 143,
+     "up": 142,
+     "north": 141,
+     "south": 140,
+     "east": 139,
+     "west": 138
+    }
+   }
+  ]
+ },
+ "Vis Conduit": {
+  "boxes": [
+   {
+    "from": [
+     6,
+     0,
+     6
+    ],
+    "to": [
+     10,
+     16,
+     10
+    ],
+    "faces": {
+     "down": 28,
+     "up": 28,
+     "north": 28,
+     "south": 28,
+     "east": 28,
+     "west": 28
+    }
+   }
+  ]
+ },
+ "Thaumium Conduit": {
+  "boxes": [
+   {
+    "from": [
+     5,
+     0,
+     5
+    ],
+    "to": [
+     11,
+     16,
+     11
+    ],
+    "faces": {
+     "down": {
+      "sheet": "conduits",
+      "index": 1
+     },
+     "up": {
+      "sheet": "conduits",
+      "index": 1
+     },
+     "north": {
+      "sheet": "conduits",
+      "index": 0
+     },
+     "south": {
+      "sheet": "conduits",
+      "index": 0
+     },
+     "east": {
+      "sheet": "conduits",
+      "index": 0
+     },
+     "west": {
+      "sheet": "conduits",
+      "index": 0
+     }
+    }
+   }
+  ]
+ },
+ "Vis Filter": {
+  "boxes": [
+   {
+    "from": [
+     2,
+     0,
+     2
+    ],
+    "to": [
+     14,
+     3,
+     14
+    ],
+    "faces": {
+     "down": 66,
+     "up": 66,
+     "north": 65,
+     "south": 65,
+     "east": 65,
+     "west": 65
+    }
+   },
+   {
+    "from": [
+     2,
+     13,
+     2
+    ],
+    "to": [
+     14,
+     16,
+     14
+    ],
+    "faces": {
+     "down": 66,
+     "up": 66,
+     "north": 65,
+     "south": 65,
+     "east": 65,
+     "west": 65
+    }
+   },
+   {
+    "from": [
+     3,
+     3,
+     3
+    ],
+    "to": [
+     13,
+     13,
+     13
+    ],
+    "faces": {
+     "down": 66,
+     "up": 66,
+     "north": 65,
+     "south": 65,
+     "east": 65,
+     "west": 65
+    }
+   }
+  ]
+ },
+ "Arcane Bellows": {
+  "boxes": [
+   {
+    "from": [
+     2,
+     0,
+     2
+    ],
+    "to": [
+     14,
+     2,
+     14
+    ],
+    "texture": "Bellows.png",
+    "texsize": [
+     128,
+     64
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     2,
+     14,
+     2
+    ],
+    "to": [
+     14,
+     16,
+     14
+    ],
+    "texture": "Bellows.png",
+    "texsize": [
+     128,
+     64
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     2,
+     7,
+     2
+    ],
+    "to": [
+     14,
+     9,
+     14
+    ],
+    "texture": "Bellows.png",
+    "texsize": [
+     128,
+     64
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     3,
+     1.66,
+     3
+    ],
+    "to": [
+     13,
+     14.86,
+     13
+    ],
+    "texture": "Bellows.png",
+    "texsize": [
+     64,
+     32
+    ],
+    "uv": [
+     48,
+     0
+    ]
+   },
+   {
+    "from": [
+     6,
+     6,
+     14
+    ],
+    "to": [
+     10,
+     10,
+     16
+    ],
+    "texture": "Bellows.png",
+    "texsize": [
+     128,
+     64
+    ],
+    "uv": [
+     0,
+     36
+    ]
+   }
+  ]
+ },
+ "Vis Storage Tank": {
+  "boxes": [
+   {
+    "from": [
+     1,
+     0,
+     1
+    ],
+    "to": [
+     15,
+     16,
+     15
+    ],
+    "faces": {
+     "down": 26,
+     "up": 26,
+     "north": 27,
+     "south": 27,
+     "east": 27,
+     "west": 27
+    }
+   }
+  ]
+ },
+ "Brain-in-a-Jar": {
+  "boxes": [
+   {
+    "from": [
+     4,
+     0,
+     4
+    ],
+    "to": [
+     12,
+     2,
+     12
+    ],
+    "faces": {
+     "down": 168,
+     "up": 168,
+     "north": 167,
+     "south": 167,
+     "east": 167,
+     "west": 167
+    }
+   },
+   {
+    "from": [
+     4,
+     13,
+     4
+    ],
+    "to": [
+     12,
+     16,
+     12
+    ],
+    "faces": {
+     "down": 168,
+     "up": 168,
+     "north": 167,
+     "south": 167,
+     "east": 167,
+     "west": 167
+    }
+   },
+   {
+    "from": [
+     2,
+     2,
+     2
+    ],
+    "to": [
+     14,
+     13,
+     14
+    ],
+    "faces": {
+     "down": 166,
+     "up": 166,
+     "north": 166,
+     "south": 166,
+     "east": 166,
+     "west": 166
+    }
+   },
+   {
+    "from": [
+     4,
+     6.2,
+     5
+    ],
+    "to": [
+     12,
+     11.2,
+     11
+    ],
+    "texture": "brain.png",
+    "texsize": [
+     128,
+     64
+    ],
+    "uv": [
+     0,
+     0
+    ]
+   },
+   {
+    "from": [
+     8,
+     4.7,
+     6
+    ],
+    "to": [
+     11.5,
+     6.2,
+     10
+    ],
+    "texture": "brain.png",
+    "texsize": [
+     128,
+     64
+    ],
+    "uv": [
+     64,
+     0
+    ]
+   },
+   {
+    "from": [
+     7,
+     3.2,
+     7.5
+    ],
+    "to": [
+     8,
+     6.2,
+     8.5
+    ],
+    "texture": "brain.png",
+    "texsize": [
+     128,
+     64
+    ],
+    "uv": [
+     0,
+     32
+    ]
+   }
+  ]
+ },
+ "Vis Valve": {
+  "boxes": [
+   {
+    "from": [
+     6,
+     0,
+     6
+    ],
+    "to": [
+     10,
+     16,
+     10
+    ],
+    "faces": {
+     "down": 28,
+     "up": 28,
+     "north": 28,
+     "south": 28,
+     "east": 28,
+     "west": 28
+    }
+   },
+   {
+    "from": [
+     4,
+     4,
+     4
+    ],
+    "to": [
+     12,
+     12,
+     12
+    ],
+    "faces": {
+     "down": 9,
+     "up": 9,
+     "north": 9,
+     "south": 9,
+     "east": 9,
+     "west": 9
+    }
+   }
+  ]
+ },
+ "Vis Purifier": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 117,
+     "up": 117,
+     "north": 116,
+     "south": 116,
+     "east": 117,
+     "west": 117
+    }
+   }
+  ]
+ },
+ "Advanced Vis Valve": {
+  "boxes": [
+   {
+    "from": [
+     6,
+     0,
+     6
+    ],
+    "to": [
+     10,
+     16,
+     10
+    ],
+    "faces": {
+     "down": 28,
+     "up": 28,
+     "north": 28,
+     "south": 28,
+     "east": 28,
+     "west": 28
+    }
+   },
+   {
+    "from": [
+     4,
+     4,
+     4
+    ],
+    "to": [
+     12,
+     12,
+     12
+    ],
+    "faces": {
+     "down": 25,
+     "up": 25,
+     "north": 25,
+     "south": 25,
+     "east": 25,
+     "west": 25
+    }
+   }
+  ]
+ },
+ "Vis Pump": {
+  "boxes": [
+   {
+    "from": [
+     2,
+     0,
+     2
+    ],
+    "to": [
+     14,
+     2,
+     14
+    ],
+    "faces": {
+     "down": 132,
+     "up": 132,
+     "north": 131,
+     "south": 131,
+     "east": 131,
+     "west": 131
+    }
+   },
+   {
+    "from": [
+     3,
+     2,
+     3
+    ],
+    "to": [
+     13,
+     4,
+     13
+    ],
+    "faces": {
+     "down": 132,
+     "up": 132,
+     "north": 131,
+     "south": 131,
+     "east": 131,
+     "west": 131
+    }
+   },
+   {
+    "from": [
+     0,
+     4,
+     0
+    ],
+    "to": [
+     16,
+     10,
+     16
+    ],
+    "faces": {
+     "down": 132,
+     "up": 132,
+     "north": 131,
+     "south": 131,
+     "east": 131,
+     "west": 131
+    }
+   },
+   {
+    "from": [
+     2,
+     10,
+     2
+    ],
+    "to": [
+     14,
+     16,
+     14
+    ],
+    "faces": {
+     "down": 132,
+     "up": 132,
+     "north": 131,
+     "south": 131,
+     "east": 131,
+     "west": 131
+    }
+   }
+  ]
+ },
+ "Vis Purifier (vertical)": {
+  "boxes": [
+   {
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     16,
+     16,
+     16
+    ],
+    "faces": {
+     "down": 116,
+     "up": 116,
+     "north": 118,
+     "south": 118,
+     "east": 118,
+     "west": 118
+    }
+   }
+  ]
+ }
+}

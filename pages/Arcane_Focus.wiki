@@ -1,0 +1,62 @@
+{{Infobox
+| image      = Arcane Focus.png
+| type       = Item / Tool
+| durability = 2500
+| stack      = No (1)
+}}
+
+An '''Arcane Focus''' is an item placed in the focus slot of the [[Arcane Bore]]; the focus sets how far, how wide and how fast the bore mines. The plain focus is the base for four elemental foci.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|B1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|Output={{Slot|Arcane Focus|icon=Arcane Focus.png}}
+}}
+<!-- generated:recipes end -->
+
+== Variants ==
+{| class="wikitable"
+! Focus !! Range !! Mining area !! Ticks per block !! Durability !! Other
+|-
+| [[Arcane Focus]] || 40 || 3×3 || 5 || 2500 ||
+|-
+| [[Arcane Focus: Air]] || 40 || 5×5 || 3 || 2000 ||
+|-
+| [[Arcane Focus: Water]] || 80 || 5×5 || 5 || 2000 ||
+|-
+| [[Arcane Focus: Earth]] || 40 || 9×9 || 5 || 2000 ||
+|-
+| [[Arcane Focus: Fire]] || 40 || 5×5 || 5 || 2000 || Consumes cheap items
+|}
+
+The elemental foci are made in the [[Thaumic Infuser]] from an Arcane Focus and the matching elemental crystal.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Arcane Focus: Air|icon=Arcane Focus- Air.png|size=24px}} (infusion, research Arcane Focus: Air)
+* {{Item|Arcane Focus: Earth|icon=Arcane Focus- Earth.png|size=24px}} (infusion, research Arcane Focus: Earth)
+* {{Item|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}} (infusion, research Arcane Focus: Fire)
+* {{Item|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}} (infusion, research Arcane Focus: Water)
+<!-- generated:uses end -->
+
+Place a focus in the bore's focus slot; any other item put there is ejected (an [[Arcane Singularity]] moves to the fuel slot). While powered and fuelled, the bore picks a random line through the focus's area (positions near the centre are more likely) and follows it forward up to the range, mining the first block that is not air, water, bedrock or unbreakable; it tries up to 4 lines per attempt. Each mined block costs the focus 1 durability; the focus breaks after its durability runs out. The ticks-per-block value is the time between mining attempts (one attempt every 5 ticks is 4 blocks per second).
+
+The bore pulls dropped items in its working area towards itself. With the Fire focus, collected items worth more than 0 and less than 2 vis in the [[Crucible]] are destroyed and each adds 1 to the bore's remaining run time.
+
+The [[Thaumic Restorer]] repairs foci at 0.05 vis per point of damage.
+
+== See also ==
+
+* [[Arcane Bore]]
+* [[Arcane Singularity]]
+
+[[Category:Items]]
+[[Category:Tools]] [[Category:Thaumcraft 2]]

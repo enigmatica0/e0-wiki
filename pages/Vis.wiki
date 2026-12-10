@@ -1,0 +1,20 @@
+'''Vis''' is magical energy. Each chunk's [[Aura]] holds a vis value from 0 to the aura maximum (15,000 by default). Separately, [[Crucible|crucibles]] melt items into pure and tainted vis, which [[Vis Conduit|vis conduits]] carry to machines.
+
+== Regeneration ==
+
+Aura vis regenerates through the aura's good vibes counter (0–100). On each [[Aura#Update rate|aura update]]:
+* If good vibes > 0, there is a (good vibes)% chance that vis increases by 1. When it does, good vibes decrease by max(1, vis ÷ 1,500).
+* If both good vibes and [[Flux|flux]] (bad vibes) are above 0, each decreases by 1.
+* If flux > 50 and good vibes are 0, vis decreases by 1 and flux by 5.
+
+Sources of good vibes include [[Silverwood Log|Silverwood Logs]], the [[Totem of Dawn]] and [[Vis Ore]] in low-vis chunks.
+
+== Chunk-to-chunk transfer ==
+
+On each update a chunk checks its four orthogonal neighbours in the same dimension. If a neighbour has more than 2,000 vis more (the aura maximum ÷ 7.5), and the chunk is below the maximum, max(1, ''difference'' × 10 ÷ 15,000) vis moves from the neighbour to the chunk.
+
+== Relationship to flux and taint ==
+
+Flux does not turn vis into taint directly. On each update there is a (flux)% chance that the chunk's [[taint]] increases by 1, in addition to any vis change; flux then decreases by max(1, taint ÷ 1,500).
+
+[[Category:Mechanics]] [[Category:Thaumcraft 2]]

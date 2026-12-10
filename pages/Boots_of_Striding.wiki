@@ -1,0 +1,54 @@
+{{Infobox
+| image      = Boots of Striding.png
+| type       = Armor
+| armor      = 1
+| durability = 325
+| made       = Infuser
+}}
+
+The '''Boots of Striding''' are boots that make the wearer move faster, step up full blocks and jump higher.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Boots of Striding
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|i2={{Slot|Leather Boots|link=mcw:Leather Boots|icon=MC Leather Boots.png|size=24px}}
+|i3={{Slot|Feather|link=mcw:Feather|icon=MC Feather.png|size=24px}}
+|out={{Slot|Boots of Striding|icon=Boots of Striding.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Leather Boots|Leather Boots|icon=MC Leather Boots.png|size=24px}}, {{Item|mcw:Feather|Feather|icon=MC Feather.png|size=24px}}, using 50 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}} (infusion, research Seven League Boots)
+<!-- generated:uses end -->
+
+While worn, and while the wearer is not riding a [[Flying Carpet]]:
+
+* Ground movement speed is 0.15 instead of the normal 0.1.
+* Air movement speed is 0.04 instead of the normal 0.02.
+* Step height is 1 block instead of 0.5, so the wearer walks up full blocks.
+* Jumping adds 0.3 to vertical motion (capped at 0.85). The boost is not applied while sneaking. Each boosted jump adds 0.1 exhaustion.
+* The fall distance used for fall damage is divided by 2.
+
+== Properties ==
+
+* Armor: 1 point
+* Durability: 325
+* Rarity: Uncommon
+
+== See also ==
+
+* [[Boots of the Meteor]]
+* [[Seven League Boots]]
+* [[Thaumium Boots]]
+
+[[Category:Armor]] [[Category:Items]] [[Category:Thaumcraft 2]]

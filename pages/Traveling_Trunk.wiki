@@ -1,0 +1,77 @@
+{{Infobox
+| image      = Traveling Trunk.png
+| type = Mob
+| health = 50
+| spawn = Not naturally spawned
+| drops = Inventory contents
+}}
+
+The '''Traveling Trunk''' is a chest creature that follows its owner and carries 27 stacks of items. It has 50 health (25 hearts) and can take [[Upgrades|upgrades]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Traveling Trunk|Traveling Trunk]].
+{{Scroll
+|title=Traveling Trunk
+|type=craft
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|B2={{Slot|Soul Fragment|icon=Soul Fragment.png|size=24px}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Traveling Trunk|icon=Traveling Trunk.png|size=24px}}
+|text=This magical chest follows you around wherever you go. As long as you keep it fed (or keep food in it's inventory) it should remain healthy and strong. It's a bit noisy and clumsy, but at least it's fireproof.
+}}
+<!-- generated:recipes end -->
+
+Using the crafted item on a block places a trunk on top of it.
+
+== Behavior ==
+
+=== Owner and following ===
+A trunk without an owner adopts the first player who comes within 4 blocks (normally whoever placed it); it then follows only that player (an Enigmatica Zero multiplayer change: in Thaumcraft 2 it followed the nearest player). While the owner is within 64 blocks, the trunk hops toward them when more than 5 blocks away. If the owner is more than 20 blocks away, or the trunk is in water more than 8 blocks away while the owner is not, it teleports to a free spot next to the owner.
+
+The trunk's inventory screen has a button that switches between following and staying in place.
+
+=== Inventory ===
+Right-clicking opens its 27-slot inventory (36 with Contained Emptiness). Right-clicking with food while it is hurt feeds it instead.
+
+=== Healing ===
+When its health is at or below 25, it eats the first food item in its inventory, healing by that food's value, and repeats every 10–24 ticks while it stays at or below half health.
+
+=== Combat ===
+When hurt by a creature (or by an arrow from one), the trunk attacks that creature for 300 ticks (15 seconds); it never attacks its owner. Its bite deals 1 damage (2 with Harnessed Rage) every 10–14 ticks at a range of 1.5 blocks.
+
+=== Upgrades ===
+Up to two different upgrades, applied by right-clicking the trunk with them:
+
+{| class="wikitable"
+! Upgrade !! Effect
+|-
+| [[Quicksilver Core]] || faster hops
+|-
+| [[Stabilized Singularity]] || pulls dropped items within 3 blocks toward itself while it has a free slot, and picks up items it touches
+|-
+| [[Harnessed Rage]] || picks a random creature within 16 blocks horizontally and 4 vertically; if it is a visible hostile mob, attacks it for 600 ticks (30 seconds); +1 bite damage
+|-
+| [[Contained Emptiness]] || 36 slots; the trunk grows from 0.8 to 0.9 blocks
+|}
+
+A [[Wand of Reversal]] used on the trunk removes an upgrade; with no upgrades left it packs the trunk back into its item and drops the inventory. Either way the removed item has a 1 in 6 chance to be destroyed.
+
+=== Properties ===
+* Immune to fire and drowning; takes no fall damage.
+* Drops its whole inventory when killed, but not itself.
+* Gives 7 experience when killed.
+* Never despawns.
+
+== Notes ==
+* Because of an operator-precedence bug in Thaumcraft 2's damage formula, the bite deals 1 damage no matter which other upgrades the trunk has (2 with Harnessed Rage).
+
+[[Category:Mobs]] [[Category:Void]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,56 @@
+{{Infobox
+| image      = Arcane Furnace.png
+| type       = Machine
+| id         = 197:4
+| made       = Infuser
+}}
+
+The '''Arcane Furnace''' is a smelting machine with nine input and nine output slots. It smelts one item at a time like a furnace, and can be sped up with [[vis]] and [[Arcane Bellows]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Arcane Furnace
+|type=infusion
+|vis=20 Vis
+|i1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|i2={{Slot|Furnace|link=mcw:Furnace|icon=MC Furnace.png|size=24px}}
+|i3={{Slot|Block of Iron|link=mcw:Block of Iron|icon=MC Block of Iron.png|size=24px}}
+|out={{Slot|Arcane Furnace|icon=Arcane Furnace.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Furnace|Furnace|icon=MC Furnace.png|size=24px}}, {{Item|mcw:Block of Iron|Block of Iron|icon=MC Block of Iron.png|size=24px}}, using 20 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Arcane Furnace contains 19 inventory slots:
+* Slots 0–8: output (accessible from top)
+* Slots 9–17: input (accessible from sides)
+* Slot 18: fuel (accessible from bottom)
+
+The furnace burns ordinary fuel and smelts like a vanilla furnace. [[Vis]] is optional: it stores up to 5 vis, taken from [[Vis Conduit|vis conduits]] or other vis sources on any side except the top, and spends it on the boosts below.
+
+=== Fuel ===
+Fuel goes in slot 18 and burns for its normal burn time (coal 1,600 ticks). Fuel is only burned while there is something to smelt or a crucible above to heat. When a new fuel item is lit and the furnace holds at least (burn time ÷ 1,600) vis, that much vis is used and the fuel burns 25% longer (1 vis for a piece of coal, which then lasts 2,000 ticks).
+
+=== Smelting speed ===
+Each item takes 180 ticks (9 s). If the furnace holds at least 0.25 vis when an item starts, it uses 0.25 vis and the item takes 100 ticks (5 s) instead. Each [[Arcane Bellows]] pointed at the furnace shortens this further: by 10% per bellows for the first item after new fuel is lit, and by 20% per bellows for the following items.
+
+=== Duplication ===
+After each item is smelted, there is a (5 + 7 × bellows) in 90 chance to produce a second copy, if the furnace holds at least 0.5 vis; this uses 0.5 vis and adds 2 [[flux]] to the chunk's aura. The roll is repeated after each success, so one item can give several extra copies.
+
+=== Redstone ===
+The furnace stops working (smelting and fuel use) while it receives a redstone signal.
+
+== Mechanics ==
+
+Input slots are checked in order (9 to 17); the result goes into the first output slot (0 to 8) that is empty or holds the same item with room left.
+
+== Notes ==
+
+A [[Crucible]] placed on top of a burning Arcane Furnace melts items 20% faster (5% more per bellows on the furnace) and turns 10% more of their vis into pure vis instead of tainted vis (+2.5% per bellows, +10% more if the furnace is vis-boosted, up to 100%).
+
+[[Category:Machines]]  [[Category:Thaumcraft 2]]

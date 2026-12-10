@@ -1,0 +1,56 @@
+{{Infobox
+| image      = Brazier of Souls.png
+| type = Block
+| id = 197:11
+| stack = 64
+| hardness =
+| resistance =
+| tool =
+| light = 15 while burning
+| made =
+| research =
+}}
+
+The '''Brazier of Souls''' is a block that burns [[Soul Fragment|Soul Fragments]] to pull [[vis]] and [[taint]] from neighbouring [[aura]] chunks into its own chunk.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Brazier of Souls|Brazier of Souls]].
+{{Scroll
+|title=Brazier of Souls
+|type=craft
+|A1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B1={{Slot|Soul Fragment|icon=Soul Fragment.png|size=24px}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B2={{Slot|Extract of Warmest Fire|icon=Extract of Warmest Fire.png|size=24px}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Brazier of Souls|icon=Brazier of Souls.png|size=24px}}
+|text=Ever wanted to read your Thaumonomicon by the light of burning souls? Here is your chance! The tormented glow of the souls also seems to draw vis and taint from surrounding chunks to raise the levels of the chunk the brazier is placed in.
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+=== Fuel ===
+
+The brazier has one slot that accepts [[Soul Fragment|Soul Fragments]] (from any side when automated). Each fragment burns for 6000 ticks (5 minutes). The next fragment is taken when the burn time runs out. Remaining burn time is saved with the world.
+
+While burning, the brazier gives off light level 15.
+
+=== Redstone ===
+
+While the brazier receives a redstone signal it does nothing: it does not light new fuel, its burn time does not go down, and it does not move aura.
+
+== Mechanics ==
+
+While burning, the brazier acts once per cycle. Each time it picks one of the four chunks next to its own (north, south, east or west) at random, then:
+* with a 50% chance, moves 1 vis from that chunk to its own chunk, if that chunk has vis and its own chunk is below the aura maximum;
+* otherwise moves 1 taint from that chunk to its own chunk, under the same conditions.
+
+The cycle length depends on the moon phase: 21 ticks (1.05 s) at full moon, 10 ticks longer for each phase away from full moon, up to 61 ticks (3.05 s) at new moon.
+
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,112 @@
+An '''Artifact''' is an item used as research material in the [[Quaesitum]]. Four types of artifacts exist (Lost, Forbidden, Tainted, Eldritch), each with six variants of varying rarity. Researching an artifact yields [[Knowledge Fragment]]s and [[Theory|Theories]]; artifacts in the booster slots raise the success value of the research.
+
+== Artifact Types ==
+
+Four artifact types exist, each with six variants (metadata 0–5) of increasing rarity. The category is used to match booster items to the main item.
+
+; [[Lost Artifact]]
+: Category 0. Research value 10–80.
+
+; [[Forbidden Artifact]]
+: Category 1. Research value 10–80.
+
+; [[Tainted Artifact]]
+: Category 2. Research value 10–80.
+
+; [[Eldritch Artifact]]
+: Category 3. Research value 10–80.
+
+== Variants ==
+
+Each artifact type has six variants (metadata 0–5):
+
+{| class="wikitable"
+! Metadata !! Rarity !! Research Value
+|-
+| 0 || Common || 10
+|-
+| 1 || Common || 10
+|-
+| 2 || Uncommon || 20
+|-
+| 3 || Uncommon || 20
+|-
+| 4 || Rare || 40
+|-
+| 5 || Exceptional (Epic) || 80
+|}
+
+== Usage ==
+
+Artifacts are used in the [[Quaesitum]] as either primary research items or booster items. See [[Quaesitum#Researching an item|Quaesitum]] for detailed formulas.
+
+=== Primary Research Item ===
+
+Place an artifact in the main slot of a [[Quaesitum]]:
+
+* The success value starts at the artifact's research value; results are [[Knowledge Fragment]]s, random [[Theory|Theories]] of the artifact's category, or (for artifacts linked to specific research) a Theory for that research.
+* Booster items of the same category add their full research value, others half.
+* After the research, the main item and each booster are consumed with a separate loss roll (see below), so the main artifact is not safe from loss.
+
+=== Booster Items ===
+
+Place an artifact in Slots 1 or 2 of a [[Quaesitum]]:
+
+* The artifact's research value is added to the chance pool if its category matches the main item, or half its value otherwise (minimum 1).
+* The base loss chance for item research is 75%. Items are checked in order (main slot, slot 1, slot 2); each item's rarity lowers the loss chance by 5 (Uncommon), 10 (Rare) or 15 (Epic) percentage points for itself and for every item checked after it.
+* Rare and Epic items in any of the three slots also lower each result roll by 2 and 4, making further results more likely.
+
+== Research Value ==
+
+Research value determines the artifact's effectiveness:
+
+* Metadata 0–1 (Common): 10
+* Metadata 2–3 (Uncommon): 20
+* Metadata 4 (Rare): 40
+* Metadata 5 (Epic): 80
+
+Higher values increase the success value. Protection from loss depends on rarity, not value.
+
+== Notes ==
+
+* Artifacts stack up to 64.
+
+== World generation chest loot ==
+When a chunk generates, every empty slot of every chest in it (dungeons and other structures) is filled from this table. Each slot rolls a number from 0 to 1,082; rolls of 361 or more leave the slot empty, so about two thirds of slots stay empty.
+
+{| class="wikitable sortable"
+! Item !! Weight !! Chance per slot
+|-
+| [[Lost Artifact]] / [[Forbidden Artifact]], variant 0 || 50 each || 4.6% each
+|-
+| Lost / Forbidden Artifact, variant 1 || 50 each || 4.6% each
+|-
+| Lost / Forbidden Artifact, variant 2 || 25 each || 2.3% each
+|-
+| Lost / Forbidden Artifact, variant 3 || 25 each || 2.3% each
+|-
+| Lost / Forbidden Artifact, variant 4 || 12 each || 1.1% each
+|-
+| Lost / Forbidden Artifact, variant 5 || 6 each || 0.55% each
+|-
+| [[Thaumium Ingot]] ×1–3 || 15 || 1.4%
+|-
+| [[Eldritch Artifact]], variant 0 or 1 || 3 || 0.28%
+|-
+| [[Eldritch Artifact]], variant 2 or 3 || 1 || 0.09%
+|-
+| Each of [[Sword of the Zephyr]], [[Axe of the Stream]], [[Pickaxe of the Core]], [[Shovel of Renewal]], [[Hoe of the Mystic]], [[Bow of Bone]] || 1 each || 0.09% each
+|}
+Variant numbers are the item's metadata; see each artifact page for names. Chests in [[Void Lock]] chambers use a separate table with Eldritch Artifacts, and the [[Relic Hunter]] enchantment makes mobs drop artifacts.
+
+== See also ==
+
+* [[Lost Artifact]]
+* [[Forbidden Artifact]]
+* [[Tainted Artifact]]
+* [[Eldritch Artifact]]
+* [[Quaesitum]]
+* [[Research]]
+
+[[Category:Items]]
+[[Category:Research]] [[Category:Thaumcraft 2]]

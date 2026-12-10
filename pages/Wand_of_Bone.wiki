@@ -1,0 +1,47 @@
+{{Infobox
+| image      = Wand of Bone.png
+| type       = Tool/Weapon
+| durability = 25
+| made       = Dark Infuser
+}}
+
+The '''Wand of Bone''' is a wand that summons [[Skeleton Ally|skeleton allies]].
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Wand of Bone|Wand of Bone]].
+{{Scroll
+|title=Wand of Bone
+|type=dark
+|vis=50 Vis / 25 Taint
+|i1={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|i2={{Slot|Bone|link=mcw:Bone|icon=MC Bone.png|size=24px}}
+|out={{Slot|Wand of Bone|icon=Wand of Bone.png|size=24px}}
+|text=This wand summons a skeletal archer that will attack nearby enemies. The undead minion will not follow you and will dissapear after a minute.
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}, {{Item|mcw:Bone|Bone|icon=MC Bone.png|size=24px}}, using 50 [[vis]] and 25 [[taint|tainted vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Bow of Bone|icon=Bow of Bone.png|size=24px}} (crafting, research Bow of Bone)
+<!-- generated:uses end -->
+
+Using the wand on the top face of a block summons a [[Skeleton Ally]] on that block; other faces do nothing. The ally disappears after 1,200 ticks (60 seconds). Each summon costs 1 durability, and the wand breaks after 25 summons.
+
+The wand accepts the [[Self Repair]] and [[mcw:Unbreaking|Unbreaking]] enchantments, not [[Potency]]. Repairing it in a [[Thaumic Restorer]] costs 1 vis per point of durability.
+
+== See also ==
+
+* [[Wand of Fire]]
+* [[Wand of Lightning]]
+* [[Wand of Water]]
+* [[Wand of Reversal]]
+* [[Wand of Equal Trade]]
+* [[Skeleton Ally]]
+
+[[Category:Tools]] [[Category:Weapons]] [[Category:Items]] [[Category:Wands]] [[Category:Thaumcraft 2]]

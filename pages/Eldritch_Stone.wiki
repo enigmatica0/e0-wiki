@@ -1,0 +1,49 @@
+{{Infobox
+| image      = Eldritch Stone.png
+| type = Block
+| id = 199:5
+| hardness = 10.0
+| resistance = 100.0
+| light = 12
+}}
+
+'''Eldritch Stone''' is a building block that gives off light and resists explosions. It is also used to craft the [[Darkness Generator]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Eldritch Stone|Eldritch Stone]].
+{{Scroll
+|title=Eldritch Stone
+|type=craft
+|A1={{Slot|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}
+|B1={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png|size=24px}}
+|C1={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png|size=24px}}
+|A2={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png|size=24px}}
+|B2={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png|size=24px}}
+|out={{Slot|Eldritch Stone|icon=Eldritch Stone.png|n=4|size=24px}}
+|text=This stone has the same appearance as that which makes up the bulk of a monoliths structure, but you are not quite able to duplicate it's indestructability.
+}}
+<!-- generated:recipes end -->
+
+== Properties ==
+
+{| class="wikitable"
+! Property !! Value
+|-
+| Hardness || 10.0
+|-
+| Blast resistance || 100.0
+|-
+| Light level || 12
+|}
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}} (crafting, research Darkness Generator)
+<!-- generated:uses end -->
+
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

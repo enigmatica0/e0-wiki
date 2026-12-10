@@ -1,0 +1,91 @@
+{{Infobox
+| image      = Vis Conduit.png
+| type       = Block / Machine
+| id         = 198:0
+| vis        = 4 pure + 4 taint
+| stack      = Yes (64)
+}}
+
+The '''Vis Conduit''' is a basic transport block for [[Vis]] and [[Taint]]. It carries [[vis]] to and from adjacent [[Vis]] sources and machines.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png}}
+|B1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C1={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png}}
+|A2={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|B2={{Slot|Redstone|link=mcw:Redstone|icon=MC Redstone.png}}
+|C2={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|A3={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png}}
+|B3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C3={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png}}
+|Output={{Slot|Vis Conduit|icon=Vis Conduit.png|n=8}}
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}} (infusion, research Thaumic Enchanter)
+* {{Item|Vis Condenser|icon=Vis Condenser.png|size=24px}} (crafting)
+* {{Item|Vis Filter|icon=Vis Filter.png|size=24px}} (crafting)
+* {{Item|Vis Pump|icon=Vis Pump.png|size=24px}} (crafting)
+* {{Item|Vis Valve|icon=Vis Valve.png|size=24px}} (crafting)
+<!-- generated:uses end -->
+
+A conduit holds up to 4 pure [[vis]] and, separately, up to 4 taint, and connects on all six sides. (In Thaumcraft 2 the 4 were shared, so taint stranded in a conduit blocked the pure vis behind it.) It moves vis only towards higher [[#Suction|suction]]; it has no direction of its own.
+
+=== Display ===
+
+The fill level shows pure vis in blue and tainted vis in purple.
+
+== Mechanics ==
+
+=== Suction ===
+
+Each tick a conduit sets its pure and taint suction to the highest suction among its neighbours minus 1 (each kind separately), or 0 with no such neighbour. Suction therefore falls by 1 per conduit away from whatever creates it, and a line stops working where it reaches 0.
+
+{| class="wikitable"
+! Block !! Pure suction !! Taint suction !! Reach (conduits)
+|-
+| [[File:Vis Storage Tank.png|32px|link=Vis Storage Tank|Vis Storage Tank]] [[Vis Storage Tank]] || 10, +10 per boosting [[Arcane Bellows]]; 0 while full || same || 9
+|-
+| [[File:Vis Filter.png|32px|link=Vis Filter|Vis Filter]] [[Vis Filter]] || – || 15 || 14
+|-
+| [[File:Vis Purifier.png|32px|link=Vis Purifier|Vis Purifier]] [[Vis Purifier]] || – || 5 || 4
+|-
+| Machines drawing vis or taint ([[Infuser]], [[Dark Infuser]], etc.) || 50 while drawing || 50 while drawing || 49
+|-
+| Sources ([[Crucible]], a tank being emptied) || 0 || 0 || –
+|}
+
+=== Transfer ===
+
+A conduit with suction above 0 takes from each neighbour whose suction for a kind is lower than its own. From one neighbour per tick it takes at most a quarter of what that neighbour holds (pure and taint together), no more than 4 and no more than its free space for the kind it wants. The amount is split evenly between pure and tainted vis where the neighbour has both; a kind the conduit has no suction for goes back to the neighbour.
+
+A line of full conduits (4 + 4 each) therefore passes about 1 pure vis and 1 taint per tick (20 of each per second), less when it runs part full. A large source such as a crucible or tank can fill the first conduit at 4 per tick. Parallel lines add up.
+
+The [[Thaumium Conduit]] holds 9 + 9 and draws up to 9 per neighbour per tick, so a line of them passes 2.25 times as much. [[Vis Valve|Vis Valves]], [[Advanced Vis Valve|Advanced Vis Valves]] and the [[Vis Pump]] hold 16 + 16; the valves draw up to 16 per neighbour per tick.
+
+=== Tanks ===
+
+A tank pulls from any neighbour that is not a tank and has lower suction, and gives to any neighbour with higher suction. A conduit fed only by tanks has suction 9, so a conduit line between two tanks moves nothing. A tank is drained through conduits only by something whose suction still exceeds 10 at the tank: a filter within 4 conduits, a machine within 39, or anything once the tank is full (suction 0). A [[Vis Purifier]] (taint suction 5) never drains a tank that is not full.
+
+=== Branching ===
+
+At a junction, a branch receives vis only if its first conduit has higher suction than the junction conduit. The junction takes the highest branch value minus 1, so only branches whose suction arrives at the junction equal to the highest get any. The arriving value is the consumer's suction minus its distance in conduits. A branch that arrives even 1 lower gets nothing until the stronger branch stops pulling (a tank filling up, a machine finishing). Pure and tainted vis are routed separately, so one junction can send pure vis to a tank and taint to a filter.
+
+== See also ==
+
+* [[Thaumium Conduit]]
+* [[Vis Storage Tank]]
+* [[Vis Pump]]
+* [[Vis Valve]]
+* [[Advanced Vis Valve]]
+
+[[Category:Blocks]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

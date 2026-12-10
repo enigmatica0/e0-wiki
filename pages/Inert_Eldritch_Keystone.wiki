@@ -1,0 +1,41 @@
+{{Infobox
+| image      = Inert Eldritch Keystone.png
+| type = Item
+| id = 2481
+| stack = 16
+| durability = 0
+| made =
+| research =
+}}
+
+The '''Inert Eldritch Keystone''' is the inactive form of the [[Eldritch Keystone]]. It has no effect on a [[Void Lock]]; infusing it turns it into an [[Eldritch Keystone: Tlhutlh]], which opens locks.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Inert Eldritch Keystone|Inert Eldritch Keystone]].
+{{Scroll
+|title=Inert Eldritch Keystone
+|type=craft
+|B1={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|A2={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|C2={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|B3={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|out={{Slot|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}}
+|text=This mechanism looks like it would fit into the slots you have found in the monolith chamber walls. Unfortunately it is inert. You might need to research it further to discover the different ways it can be activated.
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Eldritch Keystone: Tlhutlh|icon=Eldritch Keystone- Tlhutlh.png|size=24px}} (infusion, research Eldritch Keystone: Tlhutlh)
+<!-- generated:uses end -->
+
+Right-clicking a void lock with the inert keystone does nothing.
+
+[[Eldritch Keystone|Eldritch keystones]] share one item ID: metadata 0 is the inert keystone, metadata 1 the Tlhutlh keystone. Both stack to 16.
+
+[[Category:Items]] [[Category:Void]] [[Category:Thaumcraft 2]]

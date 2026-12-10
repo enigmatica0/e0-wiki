@@ -1,0 +1,36 @@
+{{Infobox
+| image      = Contained Emptiness.png
+| type       = Item
+| id         = 2401:5
+}}
+
+The '''Contained Emptiness''' is a [[Machine Upgrades|machine upgrade]] that increases the capacity of the device it is fitted to.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Contained Emptiness|Contained Emptiness]].
+{{Scroll
+|title=Contained Emptiness
+|type=infusion
+|vis=75 Vis
+|i1={{Slot|Stone Slab|link=mcw:Stone Slab|icon=MC Stone Slab.png|size=24px}}
+|i2={{Slot|Portable Hole|icon=Portable Hole.png|size=24px}}
+|i3={{Slot|Depleted Crystal|icon=Depleted Crystal.png|size=24px}}
+|out={{Slot|Contained Emptiness|icon=Contained Emptiness.png|size=24px}}
+|text=Harnessing the power of the Void, this upgrade increases the capacity of devices or thaumic creations it is attached to.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|Portable Hole|icon=Portable Hole.png|size=24px}}, {{Item|Depleted Crystal|icon=Depleted Crystal.png|size=24px}}, using 75 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The tooltip reads "Increases capacity." It is accepted by:
+* [[Thaumic Generator]]: energy storage 10,000 instead of 5,000.
+* [[Occultic Enchanter]]: enchantment capacity (''boost'' + item enchantability) × 2.5 instead of × 2.
+* [[Traveling Trunk]]: inventory of 36 slots instead of 27.
+
+No other device accepts it.
+
+[[Category:Items]] [[Category:Thaumcraft 2]]

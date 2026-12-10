@@ -1,0 +1,60 @@
+{{Infobox
+| image      = Stabilized Singularity.png
+| type       = Item
+| id         = 2401:1
+| stack      = 16
+}}
+
+The '''Stabilized Singularity''' is a [[Machine Upgrades|machine upgrade]] that makes machines use less vis. Its tooltip reads "Improves efficiency".
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Stabilized Singularity|Stabilized Singularity]].
+{{Scroll
+|title=Stabilized Singularity
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Stone Slab|link=mcw:Stone Slab|icon=MC Stone Slab.png|size=24px}}
+|i2={{Slot|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}
+|i3={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|out={{Slot|Stabilized Singularity|icon=Stabilized Singularity.png|size=24px}}
+|text=This upgrade increases the efficiency of any devices or thaumic creations it is attached to.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}, {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, using 50 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Thaumic Generator|icon=Thaumic Generator.png|size=24px}} (crafting, research Thaumic Generator)
+<!-- generated:uses end -->
+
+{| class="wikitable"
+! Machine !! Effect
+|-
+| [[Thaumic Infuser]] || Recipe vis cost × 0.8
+|-
+| [[Dark Infuser]] || Recipe vis cost × 0.8
+|-
+| [[Thaumic Duplicator]] || Copy cost is 4 × the item's vis value instead of 5 ×
+|-
+| [[Thaumic Restorer]] || Vis per repaired point × 0.8
+|-
+| [[Thaumic Crystalizer]] || Vis per crystal 25 instead of 30 (depleted crystal input)
+|-
+| [[Vis Condenser]] || Condenses a point of vis at 20 progress instead of 25
+|-
+| [[Thaumic Generator]] || Vis per unit of energy × 0.8
+|-
+| [[Occultic Enchanter]] || Enchanting cost × 0.85 (minimum 25 still applies)
+|-
+| [[Traveling Trunk]] || Picks up dropped items: pulls items within 3 blocks towards itself while it has a free slot
+|}
+
+== Installation ==
+Right-clicking a machine with the upgrade puts it into a free upgrade slot, if the machine accepts that upgrade and does not already have one of the same kind. A [[Wand of Reversal]] removes the last installed upgrade and drops it. For the [[Traveling Trunk]], right-click the trunk.
+
+[[Category:Items]] [[Category:Thaumcraft 2]]

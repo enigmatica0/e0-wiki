@@ -1,0 +1,52 @@
+{{Infobox
+| image      = Quicksilver Core.png
+| type       = Item
+| id         = 2401:0
+| stack      = 16
+}}
+
+The '''Quicksilver Core''' is a [[Machine Upgrades|machine upgrade]] that makes machines work faster. Its tooltip reads "Improves speed".
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Quicksilver Core|Quicksilver Core]].
+{{Scroll
+|title=Quicksilver Core
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Stone Slab|link=mcw:Stone Slab|icon=MC Stone Slab.png|size=24px}}
+|i2={{Slot|Quicksilver|icon=Quicksilver.png|size=24px}}
+|i3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|out={{Slot|Quicksilver Core|icon=Quicksilver Core.png|size=24px}}
+|text=This upgrade increases the speed of devices or thaumic creations it is attached to.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Stone Slab|Stone Slab|icon=MC Stone Slab.png|size=24px}}, {{Item|Quicksilver|icon=Quicksilver.png|size=24px}}, {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, using 50 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+{| class="wikitable"
+! Machine !! Effect
+|-
+| [[Thaumic Infuser]] || Draws up to 0.5 more vis per tick (base 0.5 + 0.05 per boost point)
+|-
+| [[Dark Infuser]] || Draws up to 0.25 more vis and tainted vis per tick (base 0.25 + 0.025 per boost point)
+|-
+| [[Thaumic Duplicator]] || Draws up to 0.5 more vis per tick (base 0.5 + 0.05 per boost point)
+|-
+| [[Thaumic Restorer]] || Draws up to 0.5 more vis per tick (base 0.5 + 0.05 per boost point)
+|-
+| [[Thaumic Crystalizer]] || Draws up to 0.025 more vis per tick (base 0.025 + 0.0025 per boost point)
+|-
+| [[Vis Condenser]] || Maximum speed 1.25 instead of 1.0; spins up 20 times faster
+|-
+| [[Thaumic Generator]] || The moon-phase factor for vis intake is raised by 0.2
+|-
+| [[Traveling Trunk]] || Moves faster when following or chasing
+|}
+
+== Installation ==
+Right-clicking a machine with the upgrade puts it into a free upgrade slot, if the machine accepts that upgrade and does not already have one of the same kind. A [[Wand of Reversal]] removes the last installed upgrade and drops it. For the [[Traveling Trunk]], right-click the trunk.
+
+[[Category:Items]]  [[Category:Thaumcraft 2]]

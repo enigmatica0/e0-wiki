@@ -1,0 +1,718 @@
+The following items are made on a crafting table. Recipes marked with a research entry become available once that research is completed (see [[Research]]).
+
+{| class="wikitable sortable"
+! Result !! Recipe !! Research
+|-
+| {{Item|Advanced Vis Valve|icon=Advanced Vis Valve.png|size=24px}} || {{Crafting
+|B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|A2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B2={{Slot|Vis Valve|icon=Vis Valve.png}}
+|C2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|Output={{Slot|Advanced Vis Valve|icon=Advanced Vis Valve.png}}
+}} || Advanced Vis Valve
+|-
+| {{Item|Aqueous Vis Ore|icon=Aqueous Vis Ore.png|size=24px}} || {{Crafting
+|A1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|B1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|C1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|A2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|B2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|C2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|A3={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|B3={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|C3={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|Output={{Slot|Aqueous Vis Ore|icon=Aqueous Vis Ore.png}}
+}} || —
+|-
+| {{Item|Arcane Bellows|icon=Arcane Bellows.png|size=24px}} || {{Crafting
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png}}
+|B2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Arcane Bellows|icon=Arcane Bellows.png}}
+}} || —
+|-
+| {{Item|Arcane Bore|icon=Arcane Bore.png|size=24px}} || {{Crafting
+|A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B2={{Slot|Animated Piston|icon=Animated Piston.png}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|Output={{Slot|Arcane Bore|icon=Arcane Bore.png}}
+}} || —
+|-
+| {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}} || {{Crafting
+|B1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|Output={{Slot|Arcane Focus|icon=Arcane Focus.png}}
+}} || —
+|-
+| {{Item|Arcane Tinkering Tool|icon=Arcane Tinkering Tool.png|size=24px}} || {{Crafting
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B2={{Slot|Redstone|link=mcw:Redstone|icon=MC Redstone.png}}
+|C2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Arcane Tinkering Tool|icon=Arcane Tinkering Tool.png}}
+}} || —
+|-
+| {{Item|Axe of the Stream|icon=Axe of the Stream.png|size=24px}} || {{Crafting
+|A1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|B1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|A2={{Slot|Thaumium Axe|icon=Thaumium Axe.png}}
+|B2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Axe of the Stream|icon=Axe of the Stream.png}}
+}} || Axe of the Stream
+|-
+| {{Item|mcw:Blaze Powder|Blaze Powder|icon=MC Blaze Powder.png|size=24px}} || {{Crafting
+|A1={{Slot|Cinderpearl Pod|icon=Cinderpearl Pod.png}}
+|Output={{Slot|Blaze Powder|link=mcw:Blaze Powder|icon=MC Blaze Powder.png}}
+}} || —
+|-
+| {{Item|Bow of Bone|icon=Bow of Bone.png|size=24px}} || {{Crafting
+|B1={{Slot|Bone|link=mcw:Bone|icon=MC Bone.png}}
+|C1={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|A2={{Slot|Wand of Bone|icon=Wand of Bone.png}}
+|C2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|B3={{Slot|Bone|link=mcw:Bone|icon=MC Bone.png}}
+|C3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|Output={{Slot|Bow of Bone|icon=Bow of Bone.png}}
+}} || Bow of Bone
+|-
+| {{Item|Brazier of Souls|icon=Brazier of Souls.png|size=24px}} || {{Crafting
+|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B1={{Slot|Soul Fragment|icon=Soul Fragment.png}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B2={{Slot|Extract of Warmest Fire|icon=Extract of Warmest Fire.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Brazier of Souls|icon=Brazier of Souls.png}}
+}} || Brazier of Souls
+|-
+| {{Item|Crucible|icon=Crucible.png|size=24px}} || {{Crafting
+|A1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|A2={{Slot|Cauldron|link=mcw:Cauldron|icon=MC Cauldron.png}}
+|A3={{Slot|Furnace|link=mcw:Furnace|icon=MC Furnace.png}}
+|Output={{Slot|Crucible|icon=Crucible.png}}
+}} || —
+|-
+| {{Item|Crystal Ball|icon=Crystal Ball.png|size=24px}} || {{Crafting
+|A1={{Slot|Runic Essence: Air|icon=Runic Essence- Air.png}}
+|B1={{Slot|Runic Essence: Magic|icon=Runic Essence- Magic.png}}
+|C1={{Slot|Runic Essence: Water|icon=Runic Essence- Water.png}}
+|A2={{Slot|Runic Essence: Earth|icon=Runic Essence- Earth.png}}
+|B2={{Slot|Vis Detector|icon=Vis Detector.png}}
+|C2={{Slot|Runic Essence: Fire|icon=Runic Essence- Fire.png}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Runic Essence: Dark|icon=Runic Essence- Dark.png}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|Output={{Slot|Crystal Ball|icon=Crystal Ball.png}}
+}} || —
+|-
+| {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} || {{Crafting
+|A1={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
+|B1={{Slot|Stone Slab|link=mcw:Stone Slab|icon=MC Stone Slab.png}}
+|C1={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
+|A2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
+|B3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
+|C3={{Slot|Obsidian|link=mcw:Obsidian|icon=MC Obsidian.png}}
+|Output={{Slot|Dark Infuser|icon=Dark Infuser.png}}
+}} || Dark Infuser
+|-
+| {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}} || {{Crafting
+|B1={{Slot|Seed of Darkness|icon=Seed of Darkness.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B2={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A3={{Slot|Eldritch Stone|icon=Eldritch Stone.png}}
+|B3={{Slot|Eldritch Stone|icon=Eldritch Stone.png}}
+|C3={{Slot|Eldritch Stone|icon=Eldritch Stone.png}}
+|Output={{Slot|Darkness Generator|icon=Darkness Generator.png}}
+}} || Darkness Generator
+|-
+| {{Item|Earthen Vis Ore|icon=Earthen Vis Ore.png|size=24px}} || {{Crafting
+|A1={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B1={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|C1={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|A2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|C2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|A3={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B3={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|C3={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|Output={{Slot|Earthen Vis Ore|icon=Earthen Vis Ore.png}}
+}} || —
+|-
+| {{Item|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}} || {{Crafting
+|B1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+}} || Eldritch Mechanism
+|-
+| {{Item|Eldritch Stone|icon=Eldritch Stone.png|size=24px}} || {{Crafting
+|A1={{Slot|Seed of Darkness|icon=Seed of Darkness.png}}
+|B1={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|C1={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|A2={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|B2={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|shapeless=1
+|Output={{Slot|Eldritch Stone|icon=Eldritch Stone.png|n=4}}
+}} || Eldritch Stone
+|-
+| {{Item|Fiery Vis Ore|icon=Fiery Vis Ore.png|size=24px}} || {{Crafting
+|A1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|B1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|C1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|A2={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|B2={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|C2={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|A3={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|B3={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|C3={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|Output={{Slot|Fiery Vis Ore|icon=Fiery Vis Ore.png}}
+}} || —
+|-
+| {{Item|Goggles of Revealing|icon=Goggles of Revealing.png|size=24px}} || {{Crafting
+|A1={{Slot|Thaumometer|icon=Thaumometer.png}}
+|B1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|C1={{Slot|Thaumometer|icon=Thaumometer.png}}
+|A2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png}}
+|B2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png}}
+|C2={{Slot|Leather|link=mcw:Leather|icon=MC Leather.png}}
+|Output={{Slot|Goggles of Revealing|icon=Goggles of Revealing.png}}
+}} || Goggles of Revealing
+|-
+| {{Item|Greatwood Planks|icon=Greatwood Planks.png|size=24px}} || {{Crafting
+|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
+|Output={{Slot|Greatwood Planks|icon=Greatwood Planks.png|n=4}}
+}} || —
+|-
+| {{Item|Greatwood Planks|icon=Greatwood Planks.png|size=24px}} || {{Crafting
+|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
+|Output={{Slot|Greatwood Planks|icon=Greatwood Planks.png|n=4}}
+}} || —
+|-
+| {{Item|Greatwood Planks|icon=Greatwood Planks.png|size=24px}} || {{Crafting
+|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
+|Output={{Slot|Greatwood Planks|icon=Greatwood Planks.png|n=4}}
+}} || —
+|-
+| {{Item|Greatwood Planks|icon=Greatwood Planks.png|size=24px}} || {{Crafting
+|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
+|Output={{Slot|Greatwood Planks|icon=Greatwood Planks.png|n=4}}
+}} || —
+|-
+| {{Item|Greatwood Planks|icon=Greatwood Planks.png|size=24px}} || {{Crafting
+|A1={{Slot|Greatwood Log|icon=Greatwood Log.png}}
+|Output={{Slot|Greatwood Planks|icon=Greatwood Planks.png|n=4}}
+}} || —
+|-
+| {{Item|Hoe of the Mystic|icon=Hoe of the Mystic.png|size=24px}} || {{Crafting
+|A1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|B2={{Slot|Thaumium Hoe|icon=Thaumium Hoe.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Hoe of the Mystic|icon=Hoe of the Mystic.png}}
+}} || Hoe of the Mystic
+|-
+| {{Item|Inert Carpet|icon=Inert Carpet.png|size=24px}} || {{Crafting
+|A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B1={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png}}
+|C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|A2={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png}}
+|B2={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png}}
+|C2={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|Output={{Slot|Inert Carpet|icon=Inert Carpet.png}}
+}} || Inert Carpet
+|-
+| {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}} || {{Crafting
+|B1={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|A2={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|C2={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|B3={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|Output={{Slot|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png}}
+}} || Inert Eldritch Keystone
+|-
+| {{Item|Mask of Cruelty|icon=Mask of Cruelty.png|size=24px}} || {{Crafting
+|A1={{Slot|Totem of Dusk|icon=Totem of Dusk.png}}
+|B1={{Slot|Totem of Dusk|icon=Totem of Dusk.png}}
+|C1={{Slot|Totem of Dusk|icon=Totem of Dusk.png}}
+|A2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|B2={{Slot|Totem of Dusk|icon=Totem of Dusk.png}}
+|C2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|A3={{Slot|Totem of Dusk|icon=Totem of Dusk.png}}
+|B3={{Slot|Totem of Dusk|icon=Totem of Dusk.png}}
+|C3={{Slot|Totem of Dusk|icon=Totem of Dusk.png}}
+|Output={{Slot|Mask of Cruelty|icon=Mask of Cruelty.png}}
+}} || Mask of Cruelty
+|-
+| {{Item|Pickaxe of the Core|icon=Pickaxe of the Core.png|size=24px}} || {{Crafting
+|A1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|B1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|C1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|B2={{Slot|Thaumium Pickaxe|icon=Thaumium Pickaxe.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Pickaxe of the Core|icon=Pickaxe of the Core.png}}
+}} || Pickaxe of the Core
+|-
+| {{Item|Quaesitum|icon=Quaesitum.png|size=24px}} || {{Crafting
+|A1={{Slot|Feather|link=mcw:Feather|icon=MC Feather.png}}
+|B1={{Slot|Glass Bottle|link=mcw:Glass Bottle|icon=MC Glass Bottle.png}}
+|C1={{Slot|Ink Sac|link=mcw:Ink Sac|icon=MC Ink Sac.png}}
+|A2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|C2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|A3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|B3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|C3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|Output={{Slot|Quaesitum|icon=Quaesitum.png}}
+}} || —
+|-
+| {{Item|Shovel of Renewal|icon=Shovel of Renewal.png|size=24px}} || {{Crafting
+|B1={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|A2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B2={{Slot|Thaumium Shovel|icon=Thaumium Shovel.png}}
+|C2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Shovel of Renewal|icon=Shovel of Renewal.png}}
+}} || Shovel of Renewal
+|-
+| {{Item|Silverwood Planks|icon=Silverwood Planks.png|size=24px}} || {{Crafting
+|A1={{Slot|Silverwood Log|icon=Silverwood Log.png}}
+|Output={{Slot|Silverwood Planks|icon=Silverwood Planks.png|n=4}}
+}} || —
+|-
+| {{Item|mcw:Stick|Stick|icon=MC Stick.png|size=24px}} || {{Crafting
+|A1={{Slot|Greatwood Planks|icon=Greatwood Planks.png}}
+|A2={{Slot|Greatwood Planks|icon=Greatwood Planks.png}}
+|Output={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png|n=4}}
+}} || —
+|-
+| {{Item|mcw:Stick|Stick|icon=MC Stick.png|size=24px}} || {{Crafting
+|A1={{Slot|Silverwood Planks|icon=Silverwood Planks.png}}
+|A2={{Slot|Silverwood Planks|icon=Silverwood Planks.png}}
+|Output={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png|n=4}}
+}} || —
+|-
+| {{Item|Sword of the Zephyr|icon=Sword of the Zephyr.png|size=24px}} || {{Crafting
+|B1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|A2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B2={{Slot|Thaumium Sword|icon=Thaumium Sword.png}}
+|C2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Sword of the Zephyr|icon=Sword of the Zephyr.png}}
+}} || Sword of the Zephyr
+|-
+| {{Item|Tainted Vis Ore|icon=Tainted Vis Ore.png|size=24px}} || {{Crafting
+|A1={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|B1={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|C1={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|A2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|B2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|C2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|A3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|B3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|C3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|Output={{Slot|Tainted Vis Ore|icon=Tainted Vis Ore.png}}
+}} || —
+|-
+| {{Item|Thaumic Crystalizer|icon=Thaumic Crystalizer.png|size=24px}} || {{Crafting
+|A1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|A2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B2={{Slot|Diamond|link=mcw:Diamond|icon=MC Diamond.png}}
+|C2={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|Output={{Slot|Thaumic Crystalizer|icon=Thaumic Crystalizer.png}}
+}} || Thaumic Crystalizer
+|-
+| {{Item|Thaumic Duplicator|icon=Thaumic Duplicator.png|size=24px}} || {{Crafting
+|A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B1={{Slot|Animated Piston|icon=Animated Piston.png}}
+|C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Animated Piston|icon=Animated Piston.png}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|Output={{Slot|Thaumic Duplicator|icon=Thaumic Duplicator.png}}
+}} || Thaumic Duplicator
+|-
+| {{Item|Thaumic Generator|icon=Thaumic Generator.png|size=24px}} || {{Crafting
+|A1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B2={{Slot|Stabilized Singularity|icon=Stabilized Singularity.png}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|Output={{Slot|Thaumic Generator|icon=Thaumic Generator.png}}
+}} || Thaumic Generator
+|-
+| {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Crafting
+|A1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B1={{Slot|Stone Slab|link=mcw:Stone Slab|icon=MC Stone Slab.png}}
+|C1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|B3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|C3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|Output={{Slot|Thaumic Infuser|icon=Thaumic Infuser.png}}
+}} || —
+|-
+| {{Item|Thaumic Restorer|icon=Thaumic Restorer.png|size=24px}} || {{Crafting
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B2={{Slot|Animated Piston|icon=Animated Piston.png}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Thaumic Restorer|icon=Thaumic Restorer.png}}
+}} || Thaumic Restorer
+|-
+| {{Item|Thaumium Axe|icon=Thaumium Axe.png|size=24px}} || {{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|B2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A3={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|Output={{Slot|Thaumium Axe|icon=Thaumium Axe.png}}
+}} || —
+|-
+| {{Item|Thaumium Boots|icon=Thaumium Boots.png|size=24px}} || {{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|Output={{Slot|Thaumium Boots|icon=Thaumium Boots.png}}
+}} || —
+|-
+| {{Item|Thaumium Chestplate|icon=Thaumium Chestplate.png|size=24px}} || {{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|Output={{Slot|Thaumium Chestplate|icon=Thaumium Chestplate.png}}
+}} || —
+|-
+| {{Item|Thaumium Conduit|icon=Thaumium Conduit.png|size=24px}} || {{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Crystalline Glass|icon=Crystalline Glass.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Crystalline Glass|icon=Crystalline Glass.png}}
+|B2={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png}}
+|C2={{Slot|Crystalline Glass|icon=Crystalline Glass.png}}
+|A3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B3={{Slot|Crystalline Glass|icon=Crystalline Glass.png}}
+|C3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|Output={{Slot|Thaumium Conduit|icon=Thaumium Conduit.png|n=16}}
+}} || —
+|-
+| {{Item|Thaumium Helm|icon=Thaumium Helm.png|size=24px}} || {{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|Output={{Slot|Thaumium Helm|icon=Thaumium Helm.png}}
+}} || —
+|-
+| {{Item|Thaumium Hoe|icon=Thaumium Hoe.png|size=24px}} || {{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|A3={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|Output={{Slot|Thaumium Hoe|icon=Thaumium Hoe.png}}
+}} || —
+|-
+| {{Item|Thaumium Leggings|icon=Thaumium Leggings.png|size=24px}} || {{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|Output={{Slot|Thaumium Leggings|icon=Thaumium Leggings.png}}
+}} || —
+|-
+| {{Item|Thaumium Pickaxe|icon=Thaumium Pickaxe.png|size=24px}} || {{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B2={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|B3={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|Output={{Slot|Thaumium Pickaxe|icon=Thaumium Pickaxe.png}}
+}} || —
+|-
+| {{Item|Thaumium Shovel|icon=Thaumium Shovel.png|size=24px}} || {{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|A3={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|Output={{Slot|Thaumium Shovel|icon=Thaumium Shovel.png}}
+}} || —
+|-
+| {{Item|Thaumium Sword|icon=Thaumium Sword.png|size=24px}} || {{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A3={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|Output={{Slot|Thaumium Sword|icon=Thaumium Sword.png}}
+}} || —
+|-
+| {{Item|Thaumonomicon|icon=Thaumonomicon.png|size=24px}} || {{Crafting
+|B1={{Slot|Discovery}}
+|A2={{Slot|Discovery}}
+|B2={{Slot|Book|link=mcw:Book|icon=MC Book.png}}
+|C2={{Slot|Discovery}}
+|B3={{Slot|Discovery}}
+|Output={{Slot|Thaumonomicon|icon=Thaumonomicon.png}}
+}} || —
+|-
+| {{Item|Thaumonomicon|icon=Thaumonomicon.png|size=24px}} || {{Crafting
+|A1={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|B1={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|C1={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|A2={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|B2={{Slot|Book|link=mcw:Book|icon=MC Book.png}}
+|C2={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|A3={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|B3={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|C3={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|Output={{Slot|Thaumonomicon|icon=Thaumonomicon.png}}
+}} || —
+|-
+| {{Item|Traveling Trunk|icon=Traveling Trunk.png|size=24px}} || {{Crafting
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B2={{Slot|Soul Fragment|icon=Soul Fragment.png}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Traveling Trunk|icon=Traveling Trunk.png}}
+}} || Traveling Trunk
+|-
+| {{Item|Vaporous Vis Ore|icon=Vaporous Vis Ore.png|size=24px}} || {{Crafting
+|A1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|C1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|A2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|C2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|A3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|C3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|Output={{Slot|Vaporous Vis Ore|icon=Vaporous Vis Ore.png}}
+}} || —
+|-
+| {{Item|Vis Condenser|icon=Vis Condenser.png|size=24px}} || {{Crafting
+|B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|A2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B2={{Slot|Vis Conduit|icon=Vis Conduit.png}}
+|C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Vis Condenser|icon=Vis Condenser.png}}
+}} || —
+|-
+| {{Item|Vis Conduit|icon=Vis Conduit.png|size=24px}} || {{Crafting
+|A1={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png}}
+|B1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C1={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png}}
+|A2={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|B2={{Slot|Redstone|link=mcw:Redstone|icon=MC Redstone.png}}
+|C2={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|A3={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png}}
+|B3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C3={{Slot|Wooden Planks|link=mcw:Wooden Planks|icon=MC Wooden Planks.png}}
+|Output={{Slot|Vis Conduit|icon=Vis Conduit.png|n=8}}
+}} || —
+|-
+| {{Item|Vis Filter|icon=Vis Filter.png|size=24px}} || {{Crafting
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A2={{Slot|Vis Conduit|icon=Vis Conduit.png}}
+|B2={{Slot|Alumentum|icon=Alumentum.png}}
+|C2={{Slot|Vis Conduit|icon=Vis Conduit.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Vis Filter|icon=Vis Filter.png}}
+}} || —
+|-
+| {{Item|Vis Ore|icon=Vis Ore.png|size=24px}} || {{Crafting
+|A1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|A2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|B2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|A3={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|B3={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C3={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|Output={{Slot|Vis Ore|icon=Vis Ore.png}}
+}} || —
+|-
+| {{Item|Vis Pump|icon=Vis Pump.png|size=24px}} || {{Crafting
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B2={{Slot|Vis Conduit|icon=Vis Conduit.png}}
+|C2={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Arcane Bellows|icon=Arcane Bellows.png}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Vis Pump|icon=Vis Pump.png}}
+}} || —
+|-
+| {{Item|Vis Purifier|icon=Vis Purifier.png|size=24px}} || {{Crafting
+|A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B1={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png}}
+|C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|A2={{Slot|Silverwood Log|icon=Silverwood Log.png}}
+|B2={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png}}
+|C2={{Slot|Silverwood Log|icon=Silverwood Log.png}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|Output={{Slot|Vis Purifier|icon=Vis Purifier.png}}
+}} || Vis Purifier
+|-
+| {{Item|Vis Storage Tank|icon=Vis Storage Tank.png|size=24px}} || {{Crafting
+|A1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B1={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C1={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|A2={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C2={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|A3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|B3={{Slot|Glass Pane|link=mcw:Glass Pane|icon=MC Glass Pane.png}}
+|C3={{Slot|Enchanted Wood|icon=Enchanted Wood.png}}
+|Output={{Slot|Vis Storage Tank|icon=Vis Storage Tank.png}}
+}} || —
+|-
+| {{Item|Vis Valve|icon=Vis Valve.png|size=24px}} || {{Crafting
+|A1={{Slot|Vis Conduit|icon=Vis Conduit.png}}
+|B1={{Slot|Lever|link=mcw:Lever|icon=MC Lever.png}}
+|C1={{Slot|Vis Conduit|icon=Vis Conduit.png}}
+|Output={{Slot|Vis Valve|icon=Vis Valve.png}}
+}} || —
+|-
+| {{Item|Void Chest|icon=Void Chest.png|size=24px}} || {{Crafting
+|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B1={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B2={{Slot|Portable Hole|icon=Portable Hole.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Void Chest|icon=Void Chest.png}}
+}} || Void Chest
+|-
+| {{Item|Void Crusher|icon=Void Crusher.png|size=24px}} || {{Crafting
+|A1={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Void Crusher|icon=Void Crusher.png}}
+}} || Void Crusher
+|-
+| {{Item|Void Cutter|icon=Void Cutter.png|size=24px}} || {{Crafting
+|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Void Cutter|icon=Void Cutter.png}}
+}} || Void Cutter
+|-
+| {{Item|Void Interface|icon=Void Interface.png|size=24px}} || {{Crafting
+|B1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B2={{Slot|Portable Hole|icon=Portable Hole.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B3={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png}}
+|C3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Void Interface|icon=Void Interface.png}}
+}} || Void Interface
+|-
+| {{Item|Void Metal Boots|icon=Void Metal Boots.png|size=24px}} || {{Crafting
+|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Void Metal Boots|icon=Void Metal Boots.png}}
+}} || Void Ingot
+|-
+| {{Item|Void Metal Chestplate|icon=Void Metal Chestplate.png|size=24px}} || {{Crafting
+|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Void Metal Chestplate|icon=Void Metal Chestplate.png}}
+}} || Void Ingot
+|-
+| {{Item|Void Metal Helm|icon=Void Metal Helm.png|size=24px}} || {{Crafting
+|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Void Metal Helm|icon=Void Metal Helm.png}}
+}} || Void Ingot
+|-
+| {{Item|Void Metal Leggings|icon=Void Metal Leggings.png|size=24px}} || {{Crafting
+|A1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|B1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|C3={{Slot|Void Ingot|icon=Void Ingot.png}}
+|Output={{Slot|Void Metal Leggings|icon=Void Metal Leggings.png}}
+}} || Void Ingot
+|}
+
+[[Category:Lists]] [[Category:Thaumcraft 2]]

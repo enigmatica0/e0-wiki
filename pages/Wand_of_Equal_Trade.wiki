@@ -1,0 +1,46 @@
+{{Infobox
+| image      = Wand of Equal Trade.png
+| type       = Tool
+| durability = 500
+| made       = Infuser
+}}
+
+The '''Wand of Equal Trade''' is a wand that replaces blocks in the world with blocks from the player's inventory.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Wand of Equal Trade
+|type=infusion
+|vis=75 Vis
+|i1={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|i2={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Wand of Equal Trade|icon=Wand of Equal Trade.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}, using 75 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Using the wand on a block while sneaking sets that block type (including metadata) as the wand's target; a chat message names it. The target is stored on the wand.
+
+Using the wand on a block without sneaking replaces it with the target block, if the player has one in the main inventory and the clicked block is not already the target. The replacement then spreads to connected blocks of the same type as the clicked block (including diagonal neighbours), one more every 4 ticks or so. Only blocks with at least one side open to a non-opaque block are replaced. For each replaced block:
+* one target block is taken from the player's inventory,
+* the replaced block's drops go to the player's inventory (or drop at the player if it is full),
+* the wand loses 1 durability.
+
+One use replaces at most 16 blocks, plus 8 per level of [[Potency]]. It stops early when the player runs out of target blocks. Blocks that cannot be broken (such as bedrock) cannot be set as the target or replaced. The wand is destroyed when its 500 durability runs out.
+
+The wand cannot be repaired in a crafting grid. In a [[Thaumic Restorer]] each point costs 0.2 vis. It accepts the [[Self Repair]], [[mcw:Unbreaking|Unbreaking]] and [[Potency]] enchantments; its enchantability is 5.
+
+== See also ==
+
+* [[Wand of Fire]]
+* [[Wand of Lightning]]
+* [[Wand of Water]]
+* [[Wand of Reversal]]
+* [[Wand of Bone]]
+
+[[Category:Tools]] [[Category:Items]] [[Category:Wands]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,54 @@
+{{Infobox
+| image      = Elemental Crusher.png
+| type       = Tool/Weapon
+| durability = 2000
+| made       = Infuser
+}}
+
+The '''Elemental Crusher''' is a pickaxe and shovel in one that breaks groups of identical blocks at once and can point towards nearby ores.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Elemental Crusher|Elemental Crusher]].
+{{Scroll
+|title=Elemental Crusher
+|type=infusion
+|vis=500 Vis
+|i1={{Slot|Void Crusher|icon=Void Crusher.png|size=24px}}
+|i2={{Slot|Pickaxe of the Core|icon=Pickaxe of the Core.png|size=24px}}
+|i3={{Slot|Shovel of Renewal|icon=Shovel of Renewal.png|size=24px}}
+|i4={{Slot|Extract of Deepest Earth|icon=Extract of Deepest Earth.png|size=24px}}
+|i5={{Slot|Extract of Warmest Fire|icon=Extract of Warmest Fire.png|size=24px}}
+|out={{Slot|Elemental Crusher|icon=Elemental Crusher.png|size=24px}}
+|text=Combining the raw elemental power of the Pick of the Core and the Shovel of Renewal with the versatility of the Void Crusher, this tool shatters earth and stone with frightening speed and efficiency.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Void Crusher|icon=Void Crusher.png|size=24px}}, {{Item|Pickaxe of the Core|icon=Pickaxe of the Core.png|size=24px}}, {{Item|Shovel of Renewal|icon=Shovel of Renewal.png|size=24px}}, {{Item|Extract of Deepest Earth|icon=Extract of Deepest Earth.png|size=24px}}, {{Item|Extract of Warmest Fire|icon=Extract of Warmest Fire.png|size=24px}}, using 500 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+The crusher mines stone, ores, dirt, sand, gravel and the other blocks a pickaxe or shovel is used for at speed 8 and can harvest every block a diamond pickaxe can. It mines [[mcw:Obsidian|obsidian]] at speed 40 and [[Tainted Ground|taint blocks]] at speed 20. It has 2000 durability, deals 5 damage and has enchantability 17.
+
+=== Area mining ===
+When a block of stone, ground, sand, gravel, clay, soul sand or grass is broken, the crusher also breaks every block with the same ID and metadata in the 3×3×3 cube around it, except blocks with a blast resistance of 10 or more and unbreakable blocks. Each extra block costs 1 durability. With the config option tools.shift.enables set to true, this only happens while sneaking; by default it happens only while not sneaking.
+
+=== Ore finding ===
+Right-clicking costs 10 durability. The crusher looks at every block within 8 blocks of the player (a 17×17×17 cube) and finds the ones with the highest [[vis]] value in a [[Crucible|crucible]]; [[Crystal Ore|crystal ore]] counts as 50. A wisp then flies from the player towards the closest of these blocks.
+
+=== Combat ===
+A hit costs 1 durability and knocks the target back a second time, on top of the normal knockback.
+
+It can be repaired in a [[Thaumic Restorer]] at 1 vis per point of durability.
+
+== See also ==
+
+* [[Sword of the Zephyr]]
+* [[Axe of the Stream]]
+* [[Pickaxe of the Core]]
+* [[Shovel of Renewal]]
+* [[Hoe of the Mystic]]
+* [[Bow of Bone]]
+* [[Elemental Cutter]]
+
+[[Category:Tools]] [[Category:Weapons]] [[Category:Items]] [[Category:Elemental tools]] [[Category:Thaumcraft 2]]

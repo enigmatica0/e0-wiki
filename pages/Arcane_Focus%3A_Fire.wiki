@@ -1,0 +1,47 @@
+{{Infobox
+| image      = Arcane Focus- Fire.png
+| type       = Item / Tool
+| durability = 2000
+| stack      = No (1)
+}}
+
+The '''Arcane Focus: Fire''' is an [[Arcane Focus]] for the [[Arcane Bore]] that destroys low-value mined items and turns them into extra mining time.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Arcane Focus: Fire|Arcane Focus: Fire]].
+{{Scroll
+|title=Arcane Focus: Fire
+|type=infusion
+|vis=10 Vis
+|i1={{Slot|Arcane Focus|icon=Arcane Focus.png|size=24px}}
+|i2={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|out={{Slot|Arcane Focus: Fire|icon=Arcane Focus- Fire.png|size=24px}}
+|text=This arcane focus has medium range and spread, but consumes low value items to increase the efficiency of the bore.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, using 10 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Placed in the focus slot of a powered [[Arcane Bore]], it sets the bore to:
+
+* Range: 40 blocks along the bore's facing.
+* Spread: each attempt picks a column offset by −2 to +2 blocks on both cross axes, weighted toward the centre (a 5×5 cross-section).
+* Speed: one mining cycle every 5 ticks (0.25 seconds), the same as the plain [[Arcane Focus]].
+
+Each block mined costs the focus 1 durability; it has 2,000 durability (the plain Arcane Focus has 2,500) and is destroyed when it runs out. Repairing costs 0.05 vis per point of damage.
+
+=== Item consumption ===
+
+When mined items reach the bore, any item whose listed [[Crucible]] value is above 0 and below 2 vis is destroyed instead of being ejected. Each destroyed item adds one mining cycle to the bore's remaining duration (an [[Arcane Singularity]] gives 250). Items are only consumed while the remaining duration plus the stack size does not exceed 250; otherwise they are ejected normally.
+
+== See also ==
+
+* [[Arcane Focus]]
+* [[Arcane Bore]]
+
+[[Category:Items]]
+[[Category:Tools]] [[Category:Thaumcraft 2]]

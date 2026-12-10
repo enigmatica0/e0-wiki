@@ -1,0 +1,26 @@
+{{Infobox
+| type       = Mob
+| health     = 25 (12.5 hearts)
+| armor      = 3
+| spawn      = Overworld, not in Mushroom Island biomes
+| drops      = [[mcw:Rotten Flesh|Rotten Flesh]], [[Zombie Brain]], [[Distorted Skull]]
+}}
+
+The '''Brainy Zombie''' is a hostile zombie variant with more health, armor and attack damage than a vanilla [[mcw:Zombie|Zombie]]. It drops [[Zombie Brain|Zombie Brains]].
+
+== Spawning ==
+
+Brainy Zombies spawn naturally as monsters in overworld biomes, with spawn weight 6 in groups of 0–1. They cannot spawn in Mushroom Island or Mushroom Island Shore biomes, or in the [[mcw:Nether|Nether]]. A [[Cerebral Enhancer]] turns the zombies of a zombie spawner into Brainy Zombies.
+
+== Behavior ==
+
+Brainy Zombies behave like vanilla zombies. They have 25 health, 3 armor points and an attack strength of 5 (vanilla zombie: 20 health, 2 armor, 4 attack).
+
+== Drops ==
+
+* 0–1 [[mcw:Rotten Flesh|Rotten Flesh]] (50% chance).
+* 1 [[Zombie Brain]] (1 in 3 chance), or, if no brain dropped, 1 [[Distorted Skull]] (1 in 3 of the remaining cases, 2 in 9 overall).
+
+Looting does not change these drops.
+
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

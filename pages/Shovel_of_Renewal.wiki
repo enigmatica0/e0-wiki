@@ -1,0 +1,64 @@
+{{Infobox
+| image      = Shovel of Renewal.png
+| type       = Tool
+| durability = 400
+| made       = Crafting table
+}}
+
+The '''Shovel of Renewal''' is a [[Thaumium Shovel]] upgrade that digs a 3×3 area of soft blocks, mines [[Tainted Ground]] quickly and makes plants grow when used on them.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Shovel of Renewal|Shovel of Renewal]].
+{{Scroll
+|title=Shovel of Renewal
+|type=craft
+|B1={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|A2={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|B2={{Slot|Thaumium Shovel|icon=Thaumium Shovel.png|size=24px}}
+|C2={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|B3={{Slot|Enchanted Wood|icon=Enchanted Wood.png|size=24px}}
+|out={{Slot|Shovel of Renewal|icon=Shovel of Renewal.png|size=24px}}
+|text=The enchanted shovel is capable of removing large sections of earth and sand. Holding shift supresses this power. It is also extremely effective at removing tainted ground. If right-clicked it will encourage plants to grow.
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Elemental Crusher|icon=Elemental Crusher.png|size=24px}} (infusion, research Elemental Crusher)
+<!-- generated:uses end -->
+
+=== Digging ===
+
+It is a shovel with the Thaumium tool material (harvest level 3, efficiency 7.0). When it breaks a block of dirt-type or sand-type material, gravel, clay, soul sand or grass, it also breaks every block of the same type and metadata in the 3×3 horizontal layer around it, at 1 durability each. Sneaking turns this off (the Thaumcraft config option for tools can invert this). It mines [[Tainted Ground]] at speed 20, but never breaks it as part of the 3×3 area.
+
+=== Growing plants ===
+
+Right-clicking with it acts like bone meal and costs 8 durability when it works:
+* Saplings grow into trees.
+* Wheat crops become fully grown.
+* Melon and pumpkin stems become fully grown.
+* Mushrooms grow into huge mushrooms if there is room.
+* On a grass block, it scatters tall grass and flowers around it.
+* Other plants that respond to bone meal through Forge also grow.
+
+== Properties ==
+
+* Durability: 400
+* Vis repair cost: 0.6 per point of damage
+* Rarity: rare
+
+== See also ==
+
+* [[Sword of the Zephyr]]
+* [[Axe of the Stream]]
+* [[Pickaxe of the Core]]
+* [[Hoe of the Mystic]]
+* [[Bow of Bone]]
+* [[Elemental Crusher]]
+* [[Elemental Cutter]]
+
+[[Category:Tools]] [[Category:Items]] [[Category:Elemental tools]] [[Category:Thaumcraft 2]]

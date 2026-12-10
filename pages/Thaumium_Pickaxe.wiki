@@ -1,0 +1,55 @@
+{{Infobox
+| image      = Thaumium Pickaxe.png
+| type       = Tool
+| durability = 400
+| damage     = 4
+| made       = Crafting table
+}}
+
+The '''Thaumium Pickaxe''' is a tool made from [[Thaumium Ingot]]. It has the same harvest level as a diamond pickaxe.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B2={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|B3={{Slot|Stick|link=mcw:Stick|icon=MC Stick.png}}
+|Output={{Slot|Thaumium Pickaxe|icon=Thaumium Pickaxe.png}}
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Pickaxe of the Core|icon=Pickaxe of the Core.png|size=24px}} (crafting, research Pickaxe of the Core)
+<!-- generated:uses end -->
+
+The Thaumium Pickaxe mines the same blocks as a diamond pickaxe (harvest level 3) at mining speed 7 (diamond: 8). It has 400 durability.
+
+== Material properties ==
+
+The Thaumium material has the following properties:
+* Harvest level: 3
+* Durability: 400
+* Mining efficiency: 7.0
+* Enchantability: 22
+
+As a weapon the pickaxe deals 4 damage (2 hearts).
+
+== See also ==
+
+* [[Thaumium Shovel]]
+* [[Thaumium Axe]]
+* [[Thaumium Hoe]]
+* [[Thaumium Sword]]
+* [[Thaumium Helm]]
+* [[Thaumium Chestplate]]
+* [[Thaumium Leggings]]
+* [[Thaumium Boots]]
+
+[[Category:Tools]] [[Category:Items]] [[Category:Thaumcraft 2]]

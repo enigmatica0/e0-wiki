@@ -1,0 +1,54 @@
+{{Infobox
+| image      = Arcane Singularity.png
+| type = Item
+| id = 2414
+| stack = 64
+| durability = 0
+| vis =
+| made =
+| research =
+}}
+
+The '''Arcane Singularity''' is a throwable item that creates a temporary destructive vortex. It spawns an entity that destroys blocks and items over a large area.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Arcane Singularity
+|type=infusion
+|vis=10 Vis
+|i1={{Slot|Alumentum|icon=Alumentum.png|size=24px}}
+|i2={{Slot|Nitor|icon=Nitor.png|size=24px}}
+|out={{Slot|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Alumentum|icon=Alumentum.png|size=24px}}, {{Item|Nitor|icon=Nitor.png|size=24px}}, using 10 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Portable Hole|icon=Portable Hole.png|size=24px}} (infusion)
+* {{Item|Stabilized Singularity|icon=Stabilized Singularity.png|size=24px}} (infusion, research Stabilized Singularity)
+* {{Item|Wand of Reversal|icon=Wand of Reversal.png|size=24px}} (infusion, research Wand of Reversal)
+<!-- generated:uses end -->
+
+Right-clicking throws the singularity and uses up one item. It flies forward, falls under gravity and bounces off blocks (each bounce keeps 25% of the speed). After 60 ticks (3 seconds) it explodes, or earlier if it is hit. It then stays in place and pulls things in for about 170 ticks (8.5 seconds) before it disappears.
+
+=== Explosion ===
+
+The explosion breaks blocks like a vanilla explosion of power 4; broken blocks drop with a 90% chance. Entities within 8 blocks take explosion damage that falls off with distance and are knocked back.
+
+=== Suction ===
+
+Every tick during the suction phase:
+* The nearest non-air block within 10 blocks is broken (90% drop chance), unless it is bedrock, unbreakable, or has a blast resistance of 100 or more (such as obsidian).
+* All entities within about 10 blocks are pulled toward the singularity, more strongly the closer they are.
+* Dropped items that reach the singularity are destroyed and their [[Item vis values|crucible vis value]] is added to a counter. Other entities touching it take 3 damage; each living one also adds 1 to the counter.
+
+When the singularity disappears, the chunk's [[Aura|badVibes]] rise by a quarter of the counter and its goodVibes by a third.
+
+[[Category:Items]] [[Category:Void]] [[Category:Thaumcraft 2]]

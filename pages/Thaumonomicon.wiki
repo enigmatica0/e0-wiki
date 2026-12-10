@@ -1,0 +1,49 @@
+The '''Thaumonomicon''' is a book that shows the research projects and the recipes of the research the player has learned.
+
+{{Infobox
+| image      = Thaumonomicon.png
+| type       = Item
+| id         = 2438
+| stack      = 1
+| rarity     = Rare
+}}
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|B1={{Slot|Discovery}}
+|A2={{Slot|Discovery}}
+|B2={{Slot|Book|link=mcw:Book|icon=MC Book.png}}
+|C2={{Slot|Discovery}}
+|B3={{Slot|Discovery}}
+|Output={{Slot|Thaumonomicon|icon=Thaumonomicon.png}}
+}}
+
+{{Crafting
+|A1={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|B1={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|C1={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|A2={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|B2={{Slot|Book|link=mcw:Book|icon=MC Book.png}}
+|C2={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|A3={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|B3={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|C3={{Slot|Fragment of Lost Knowledge|icon=Fragment of Lost Knowledge.png}}
+|Output={{Slot|Thaumonomicon|icon=Thaumonomicon.png}}
+}}
+<!-- generated:recipes end -->
+
+It is crafted from a [[mcw:Book|Book]] surrounded by either four [[Discovery|Discoveries]] (in a plus shape) or eight [[Fragment of Lost Knowledge|knowledge fragments]] of any kind.
+
+== Usage ==
+
+Using the Thaumonomicon opens its pages. Four bookmarks on the left switch between the research categories: Lost, Forbidden, Tainted and Eldritch. Arrows step through the projects of the chosen category one page at a time; a counter shows the page number.
+
+Each category lists every research project in it, sorted by name, with the learned ones first. A learned project's page shows its name, its description and its recipe: the crafting grid, the infusion ingredients and vis cost, or the dark infusion ingredients with the vis and taint cost. A project the player has not learned shows a blank scroll.
+
+The book only displays research; learning research happens elsewhere (see [[Research]]).
+
+[[Category:Items]]
+[[Category:Research]] [[Category:Thaumcraft 2]]

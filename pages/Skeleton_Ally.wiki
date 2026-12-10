@@ -1,0 +1,31 @@
+{{Infobox
+| type       = Mob (ally)
+| health     = 20 (10 hearts)
+| spawn      = Summoned only
+| experience = 0
+| drops      = None
+}}
+
+The '''Skeleton Ally''' is a summoned skeleton archer that shoots hostile mobs and disappears after a fixed time.
+
+== Spawning ==
+
+Skeleton Allies never spawn naturally. They are created by:
+* the [[Wand of Bone]], used on the top of a block: the skeleton appears on that block and lasts 1200 ticks (60 seconds);
+* the [[Bow of Bone]]: a mob that is not undead and dies within 2 seconds of being hit by its arrow (counted until the death animation ends) rises as a Skeleton Ally that lasts 300 ticks (15 seconds).
+
+== Behavior ==
+
+The Skeleton Ally targets the nearest hostile mob within 16 blocks and shoots it with arrows, at most once every 40 ticks (2 seconds). It does not attack players or passive mobs. Its movement speed is 0.275.
+
+Like a [[mcw:Skeleton|skeleton]], it is undead, avoids sunlight, and catches fire in direct sunlight during the day.
+
+When its time runs out it disappears in a puff of smoke with a skeleton sound, regardless of its health.
+
+The [[Crucible of Souls]] does not harm Skeleton Allies.
+
+== Drops ==
+
+None, and no experience.
+
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,50 @@
+{{Infobox
+| type       = Mob
+| health     = 22
+| experience = 5
+| spawn      = Overworld surface, not on Peaceful
+| drops      = [[Crystals]] or [[Cracked Wisp Shell]]
+}}
+
+The '''Wisp''' is a flying mob that shoots small lightning bolts. Its colour (type) depends on where it spawned; only tainted wisps attack on their own.
+
+== Spawning ==
+
+Wisps are in the monster spawn list (weight 4, groups of up to 1, at most 1 per chunk). A spawn attempt fails half of the time, and otherwise succeeds only if:
+* the difficulty is not Peaceful,
+* the space is free of blocks and liquid,
+* the spot can see the sky, and
+* the chunk is one of the 1 in 10 chunks that allow wisps (fixed per chunk by the chunk's coordinates).
+
+The type is chosen when it spawns, in this order:
+{| class="wikitable"
+! Type !! Colour !! Condition
+|-
+| 5 || Purple (tainted) || Chunk taint above 50% of the aura maximum
+|-
+| 0 || Blue (vis) || Chunk vis above 50% of the aura maximum
+|-
+| 4 || Red (fiery) || Desert, Hell, Extreme Hills or Desert Hills biome, or lava within 5 blocks
+|-
+| 3 || Brown (earthen) || Extreme Hills, Taiga, Forest, Ice Mountains, Jungle or Jungle Hills biome
+|-
+| 2 || Cyan (aqueous) || Ocean, Frozen Ocean, River, Ice Plains, Swampland or Ice Mountains biome, a spot where snow can fall, or rain
+|-
+| 1 || Green (vaporous) || Desert, Extreme Hills, Ice Mountains or Plains biome
+|-
+| 0 || Blue (vis) || Anything else
+|}
+
+== Behavior ==
+
+Wisps fly to random points up to 16 blocks away on each axis. A purple wisp looks for the nearest player within 16 blocks and attacks it. A wisp of any type that is hurt by a living entity attacks that entity.
+
+A wisp attacks a target within 12 blocks that it can see. The first lightning bolt comes after 20 ticks (1 second) of aiming and deals 1 damage; each further bolt comes 21–50 ticks (1–2.5 seconds) after the previous one.
+
+Red wisps are immune to fire. Wisps are removed when the difficulty is set to Peaceful, and they can despawn like other monsters.
+
+== Drops ==
+
+With a 5 in 9 chance a wisp drops 1 to (1 + Looting level) crystals of its own type (a purple wisp drops [[Tainted Crystal|tainted crystals]]). Otherwise it drops one [[Cracked Wisp Shell]].
+
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

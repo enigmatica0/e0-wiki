@@ -1,0 +1,118 @@
+{{Infobox
+| image      = Crystalline Glass.png
+| type       = Block
+| id         = 3016:0
+| hardness   = 0.3
+| resistance = 1.5
+| stack      = Yes (64)
+}}
+
+'''Crystalline Glass''' is a blue-tinted, translucent glass made by infusing ordinary glass with vis. It is an Enigmatica Zero addition.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Crystalline Glass|Crystalline Glass]].
+{{Scroll
+|title=Crystalline Glass
+|type=infusion
+|vis=5 Vis
+|i1={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|i2={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i3={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i4={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i5={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|out={{Slot|Crystalline Glass|icon=Crystalline Glass.png|n=8|size=24px}}
+|text=Infusing vis into the lattice structure of glass perfects its structure, creating an ideal form of glass. Its purity makes it flow into one another without a seam. However, it seems just as brittle as normal glass, and is tinted by the magics that perfect it.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, using 5 [[vis]].
+
+Requires the research [[List of research#Crystalline Glass|Crystalline Glass]].
+{{Scroll
+|title=Crystalline Glass
+|type=infusion
+|vis=5 Vis
+|i1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i2={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i3={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i4={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i5={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|out={{Slot|Crystalline Glass|icon=Crystalline Glass.png|n=8|size=24px}}
+|text=Infusing vis into the lattice structure of glass perfects its structure, creating an ideal form of glass. Its purity makes it flow into one another without a seam. However, it seems just as brittle as normal glass, and is tinted by the magics that perfect it.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, using 5 [[vis]].
+
+Requires the research [[List of research#Crystalline Glass|Crystalline Glass]].
+{{Scroll
+|title=Crystalline Glass
+|type=infusion
+|vis=5 Vis
+|i1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|i2={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i3={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i4={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i5={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|out={{Slot|Crystalline Glass|icon=Crystalline Glass.png|n=8|size=24px}}
+|text=Infusing vis into the lattice structure of glass perfects its structure, creating an ideal form of glass. Its purity makes it flow into one another without a seam. However, it seems just as brittle as normal glass, and is tinted by the magics that perfect it.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, using 5 [[vis]].
+
+Requires the research [[List of research#Crystalline Glass|Crystalline Glass]].
+{{Scroll
+|title=Crystalline Glass
+|type=infusion
+|vis=5 Vis
+|i1={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|i2={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i3={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i4={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i5={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|out={{Slot|Crystalline Glass|icon=Crystalline Glass.png|n=8|size=24px}}
+|text=Infusing vis into the lattice structure of glass perfects its structure, creating an ideal form of glass. Its purity makes it flow into one another without a seam. However, it seems just as brittle as normal glass, and is tinted by the magics that perfect it.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, using 5 [[vis]].
+
+Requires the research [[List of research#Crystalline Glass|Crystalline Glass]].
+{{Scroll
+|title=Crystalline Glass
+|type=infusion
+|vis=5 Vis
+|i1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|i2={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i3={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i4={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i5={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|out={{Slot|Crystalline Glass|icon=Crystalline Glass.png|n=8|size=24px}}
+|text=Infusing vis into the lattice structure of glass perfects its structure, creating an ideal form of glass. Its purity makes it flow into one another without a seam. However, it seems just as brittle as normal glass, and is tinted by the magics that perfect it.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, using 5 [[vis]].
+<!-- generated:recipes end -->
+
+Any vis, aqueous, vaporous, earthen or fiery [[Crystals|crystal]] works in the recipe. It costs 5 vis, the same as a [[Thaumium Ingot]], and makes 8.
+
+=== Breaking ===
+
+Like glass it drops nothing, except when broken with a [[mcw:Silk Touch|Silk Touch]] tool.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Thaumium Conduit|icon=Thaumium Conduit.png|size=24px}} (crafting)
+<!-- generated:uses end -->
+
+Built entirely from Crystalline Glass, an [[Advanced Vis Purifier]] destroys taint 50% faster than with plain glass.
+
+== Properties ==
+
+* Translucent, tinted #528CFF. Adjacent blocks of the same glass join: the border between them is left out, and joined faces keep two of the streaks.
+* Light passes through it.
+* Block ID 3016 in the pack's config, metadata 0 ([[Void Glass]] is metadata 1).
+
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

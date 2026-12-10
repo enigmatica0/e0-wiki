@@ -1,0 +1,25 @@
+{{Infobox
+| type       = Enchantment
+}}
+
+'''Striding''' is an enchantment for boots that increases walking speed.
+
+== Effect ==
+
+Multiplies the wearer's movement speed on the ground by 1 + 0.2 × level: +20% at level I, +40% at level II, +60% at level III.
+
+== Enchanting ==
+
+Boots only, maximum level III. Enchantment ID 207 by default.
+
+Enchantability range:
+* Level I: 15–65
+* Level II: 30–80
+* Level III: 45–95
+
+== See also ==
+
+* [[Swimming]]
+* [[Enchantments]]
+
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

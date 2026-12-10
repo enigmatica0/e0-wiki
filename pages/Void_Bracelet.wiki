@@ -1,0 +1,60 @@
+{{Infobox
+| image      = Void Bracelet.png
+| type = Item
+| id = 2409
+| stack = 1
+| durability = 0
+| made =
+| research =
+}}
+
+The '''Void Bracelet''' is an item that teleports the player to a random [[Portal Seal|portal seal]] of one network in the same dimension.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Void Bracelet|Void Bracelet]].
+{{Scroll
+|title=Void Bracelet
+|type=infusion
+|vis=200 Vis
+|i1={{Slot|Arcane Seal|icon=Arcane Seal.png|size=24px}}
+|i2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png|size=24px}}
+|i3={{Slot|Ender Pearl|link=mcw:Ender Pearl|icon=MC Ender Pearl.png|size=24px}}
+|i4={{Slot|Runic Essence: Magic|icon=Runic Essence- Magic.png|size=24px}}
+|i5={{Slot|Runic Essence: Air|icon=Runic Essence- Air.png|size=24px}}
+|out={{Slot|Void Bracelet|icon=Void Bracelet.png|size=24px}}
+|text=This bracelet allows you to travel to a random Void Portal. To link to a different network simply click on a Void Portal Seal.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Seal|icon=Arcane Seal.png|size=24px}}, {{Item|mcw:Iron Ingot|Iron Ingot|icon=MC Iron Ingot.png|size=24px}}, {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}}, {{Item|Runic Essence: Magic|icon=Runic Essence- Magic.png|size=24px}}, {{Item|Runic Essence: Air|icon=Runic Essence- Air.png|size=24px}}, using 200 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+=== Linking ===
+Right-clicking a portal seal (an [[Arcane Seal]] whose first rune is Magic and second rune is Air) links the bracelet to that seal's network, chosen by the seal's third rune. The tooltip shows the network:
+{| class="wikitable"
+! Damage value !! Network (third rune)
+|-
+| 0 || Default (no third rune)
+|-
+| 1 || Magic
+|-
+| 2 || Air
+|-
+| 3 || Water
+|-
+| 4 || Earth
+|-
+| 5 || Fire
+|-
+| 6 || Dark
+|}
+
+=== Teleporting ===
+Using the bracelet teleports the player to a random portal seal of the linked network in the current dimension. If there is none, the chat shows "No valid destinations found." The bracelet has no durability and no cost per use.
+
+The player arrives in the block in front of the seal's face. For a seal on a wall, the player faces away from it and is placed one block lower if the block under that space is air. The chunk the player left and the chunk of the destination seal each gain 25 bad vibes.
+
+[[Category:Items]] [[Category:Void]] [[Category:Thaumcraft 2]]

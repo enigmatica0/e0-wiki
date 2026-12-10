@@ -1,0 +1,53 @@
+{{Infobox
+| image      = Darkness Generator.png
+| type       = Block / Machine
+| id         = 199:6
+| stack      = Yes (64)
+}}
+
+The '''Darkness Generator''' is a machine that turns seeds into [[Seed of Darkness|Seeds of Darkness]]. It works only near a [[Monolith]] and runs fastest in darkness at new moon.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Darkness Generator|Darkness Generator]].
+{{Scroll
+|title=Darkness Generator
+|type=craft
+|B1={{Slot|Seed of Darkness|icon=Seed of Darkness.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B2={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A3={{Slot|Eldritch Stone|icon=Eldritch Stone.png|size=24px}}
+|B3={{Slot|Eldritch Stone|icon=Eldritch Stone.png|size=24px}}
+|C3={{Slot|Eldritch Stone|icon=Eldritch Stone.png|size=24px}}
+|out={{Slot|Darkness Generator|icon=Darkness Generator.png|size=24px}}
+|text=This strange device seems to be able to draw energy from a nearby Monolith and somehow shape it into liquid darkness. These drops of darkness only form around seeds. Light (even moonlight) slows it's operation.
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+=== Inventory ===
+* Input slot (filled from the top or bottom): [[mcw:Seeds|Seeds]], [[mcw:Melon Seeds|Melon Seeds]], [[mcw:Pumpkin Seeds|Pumpkin Seeds]] or [[mcw:Nether Wart|Nether Wart]].
+* Output slot (filled from the sides): Seeds of Darkness, up to 64.
+
+=== Monolith ===
+On the first tick after it is placed or loaded, the generator searches the 11×11×11 cube around itself (5 blocks in each direction) for a [[Monolith]] block. If none is found it does nothing until it is loaded again (for example after a chunk reload or server restart).
+
+=== Processing ===
+While a valid seed is in the input slot, progress rises every tick by:
+
+: 32 − ''moon'' − ''light''
+
+* ''moon'' = 4 × |phase − 4|, where phase is the moon phase (0 = full moon, 4 = new moon): 16 at full moon, 0 at new moon.
+* ''light'' = the light level at the generator (0–15, including sunlight and moonlight).
+
+At 90,000 progress one seed is consumed, one Seed of Darkness is added to the output slot, and progress resets. In darkness at new moon this takes 2,813 ticks (about 2 minutes 21 seconds); at the slowest rate (1 per tick) it takes 90,000 ticks (75 minutes).
+
+Removing the seeds resets progress to 0. If the output slot is full, progress stops at 89,999. If the output slot holds some other item, the seed is consumed without output.
+
+Each tick while processing there is a 1 in (50 + ''moon'' + ''light'') chance of a lightning effect between the monolith and the generator; it is only visual.
+
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

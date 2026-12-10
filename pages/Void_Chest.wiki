@@ -1,0 +1,45 @@
+{{Infobox
+| image      = Void Chest.png
+| type = Block
+| id = 197:0
+| stack = 64
+| hardness = 3.0
+| resistance = 17.0
+| tool =
+| made = Crafting table
+| research =
+}}
+
+The '''Void Chest''' is a storage block with 72 slots. With a [[Void Interface]] on top it joins a network of Void Chests that can be reached from any interface in that network.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Void Chest|Void Chest]].
+{{Scroll
+|title=Void Chest
+|type=craft
+|A1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B1={{Slot|Eldritch Mechanism|icon=Eldritch Mechanism.png|size=24px}}
+|C1={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B2={{Slot|Portable Hole|icon=Portable Hole.png|size=24px}}
+|C2={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|A3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|B3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|C3={{Slot|Void Ingot|icon=Void Ingot.png|size=24px}}
+|out={{Slot|Void Chest|icon=Void Chest.png|size=24px}}
+|text=This mysterious container seems to be much bigger on the inside. What is more, it's top seems like it should have something connected to it...
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+The Void Chest holds 72 stacks of up to 64 items. Right-click opens it; the player must stay within 8 blocks. Pipes and other automation can reach all 72 slots from every side. It plays a sound when closed.
+
+A [[Void Interface]] can only be placed on top of a Void Chest. Each interface belongs to one of six networks; the chest under it then belongs to that network, and its contents can be opened from any interface on the same network. See [[Void Interface]].
+
+The Void Chest is not solid on its sides, so blocks that need a solid face cannot be attached to it.
+
+[[Category:Blocks]] [[Category:Machines]] [[Category:Void]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,51 @@
+{{Infobox
+| image      = Arcane Focus- Water.png
+| type       = Item / Tool
+| durability = 2000
+| stack      = No (1)
+}}
+
+The '''Arcane Focus: Water''' is a focus for the [[Arcane Bore]]. It has the longest range of all foci: 80 blocks, twice that of the others.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Arcane Focus: Water|Arcane Focus: Water]].
+{{Scroll
+|title=Arcane Focus: Water
+|type=infusion
+|vis=10 Vis
+|i1={{Slot|Arcane Focus|icon=Arcane Focus.png|size=24px}}
+|i2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|out={{Slot|Arcane Focus: Water|icon=Arcane Focus- Water.png|size=24px}}
+|text=This arcane focus has long range and medium spread.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Focus|icon=Arcane Focus.png|size=24px}}, {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, using 10 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Placed in the focus slot of an [[Arcane Bore]], it sets the bore's mining pattern:
+
+{| class="wikitable"
+! Property !! Value
+|-
+| Range || 80 blocks (other foci: 40)
+|-
+| Spread || up to 2 blocks off the bore's axis in each direction (a 5×5 cross-section, denser near the centre)
+|-
+| Mining interval || one attempt every 5 ticks (4 per second) while the bore runs
+|-
+| Durability || 2000; each mined block costs 1, and the focus is destroyed when it runs out
+|}
+
+The tooltip reads "Range: Long - Focus: Medium". Repairing it in a [[Thaumic Restorer]] costs 0.05 vis per point of durability.
+
+== See also ==
+
+* [[Arcane Focus]]
+* [[Arcane Bore]]
+
+[[Category:Items]]
+[[Category:Tools]] [[Category:Thaumcraft 2]]

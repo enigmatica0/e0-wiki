@@ -1,0 +1,83 @@
+{{Infobox
+| image      = Enchanted Silverwood.png
+| type       = Item
+| stack      = Yes
+}}
+
+The '''Enchanted Silverwood''' is a crafting component made by infusing a [[Silverwood Log]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Enchanted Silverwood
+|type=infusion
+|vis=25 Vis
+|i1={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|i2={{Slot|Silverwood Log|icon=Silverwood Log.png|size=24px}}
+|out={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vis Crystal|icon=Vis Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, using 25 [[vis]].
+
+{{Scroll
+|title=Enchanted Silverwood
+|type=infusion
+|vis=25 Vis
+|i1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i2={{Slot|Silverwood Log|icon=Silverwood Log.png|size=24px}}
+|out={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, using 25 [[vis]].
+
+{{Scroll
+|title=Enchanted Silverwood
+|type=infusion
+|vis=25 Vis
+|i1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|i2={{Slot|Silverwood Log|icon=Silverwood Log.png|size=24px}}
+|out={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, using 25 [[vis]].
+
+{{Scroll
+|title=Enchanted Silverwood
+|type=infusion
+|vis=25 Vis
+|i1={{Slot|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}
+|i2={{Slot|Silverwood Log|icon=Silverwood Log.png|size=24px}}
+|out={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Earthen Crystal|icon=Earthen Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, using 25 [[vis]].
+
+{{Scroll
+|title=Enchanted Silverwood
+|type=infusion
+|vis=25 Vis
+|i1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|i2={{Slot|Silverwood Log|icon=Silverwood Log.png|size=24px}}
+|out={{Slot|Enchanted Silverwood|icon=Enchanted Silverwood.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Silverwood Log|icon=Silverwood Log.png|size=24px}}, using 25 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Vis Purifier|icon=Vis Purifier.png|size=24px}} (crafting, research Vis Purifier)
+<!-- generated:uses end -->
+
+Enchanted Silverwood has no listed [[Crucible]] value; the crucible values it by its first infusion recipe: 25 vis infusion cost + 25 for the [[Vis Crystal]] + 25 for the Silverwood Log = 75 vis.
+
+== See also ==
+
+* [[Enchanted Wood]]
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

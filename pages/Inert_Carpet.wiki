@@ -1,0 +1,46 @@
+{{Infobox
+| image      = Inert Carpet.png
+| type = Item
+| id = 2486
+| stack = 1
+| made = Crafting table
+| research = Inert Carpet
+}}
+
+The '''Inert Carpet''' is an uncharged [[Flying Carpet]]. It is crafted, and a Flying Carpet turns back into one when its charge runs out.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+Requires the research [[List of research#Inert Carpet|Inert Carpet]].
+{{Scroll
+|title=Inert Carpet
+|type=craft
+|A1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|B1={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}}
+|C1={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|A2={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}}
+|B2={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}}
+|C2={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|B3={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|out={{Slot|Inert Carpet|icon=Inert Carpet.png|size=24px}}
+|text=This magical carpet will allow you to soar through the air like a bird. Currently it is inert and you must first infuse it with an Extract of Lightest Air to charge it. Its magic will not last forever and it will need to be recharged.
+}}
+<!-- generated:recipes end -->
+
+=== Exhausted Flying Carpet ===
+A placed [[Flying Carpet]] uses up 1 point of charge for every 20 ticks it moves faster than 0.15 blocks per tick. When it has used 600 points (600 seconds of such flight), it breaks and drops an Inert Carpet.
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Flying Carpet|icon=Flying Carpet.png|size=24px}} (infusion, research Inert Carpet)
+<!-- generated:uses end -->
+
+The Inert Carpet cannot be placed or flown. Infusing it with an [[Extract of Lightest Air]] in the [[Thaumic Infuser]] (300 vis) makes a fully charged Flying Carpet.
+
+[[Category:Items]] [[Category:Void]] [[Category:Thaumcraft 2]]

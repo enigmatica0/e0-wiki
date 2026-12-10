@@ -1,0 +1,61 @@
+{{Infobox
+| image      = Brain-in-a-Jar.png
+| type = Block
+| id         = 198:4
+| stack = 64
+| hardness = 1.0
+| resistance =
+| tool =
+| light = 8
+| made =
+| research =
+}}
+
+The '''Brain-in-a-Jar''' is a block that boosts the [[Quaesitum]], the [[Thaumic Enchanter]] and the [[Occultic Enchanter]] in place of bookshelves.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Brain-in-a-Jar|Brain-in-a-Jar]].
+{{Scroll
+|title=Brain-in-a-Jar
+|type=dark
+|vis=16 Vis / 8 Taint
+|i1={{Slot|Zombie Brain|icon=Zombie Brain.png|size=24px}}
+|i2={{Slot|Glass|link=mcw:Glass|icon=MC Glass.png|size=24px}}
+|i3={{Slot|Soul Fragment|icon=Soul Fragment.png|size=24px}}
+|out={{Slot|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}
+|text=What else can I say? It's a brain in a jar. It does occasionally whisper something useful - maybe you should use it instead of bookcases for enchanting or research...
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}, {{Item|mcw:Glass|Glass|icon=MC Glass.png|size=24px}}, {{Item|Soul Fragment|icon=Soul Fragment.png|size=24px}}, using 16 [[vis]] and 8 [[taint|tainted vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Occultic Enchanter|icon=Occultic Enchanter.png|size=24px}} (infusion, research Occultic Enchanter)
+<!-- generated:uses end -->
+
+== Mechanics ==
+
+=== Booster ===
+
+The Quaesitum and both enchanters count bookshelves and Brains-in-a-Jar placed where bookshelves would go around a vanilla enchanting table: two blocks away horizontally, at the same height or one block higher, with air in the block between. A jar counts more than a bookshelf:
+
+{| class="wikitable"
+! Machine !! Bookshelf !! Brain-in-a-Jar
+|-
+| [[Quaesitum]] || cycle 2 ticks shorter, success bonus +1 || cycle 4 ticks shorter, success bonus +2, failure and item loss chances −1 percentage point
+|-
+| [[Thaumic Enchanter]] || 1 point (40 points maximum) || 4 points
+|-
+| [[Occultic Enchanter]] || 1 point || 4 points; the total is multiplied by 0.666
+|}
+
+=== Animation ===
+
+The brain turns to face the nearest player within 5 blocks. With no player in range it turns slowly on its own.
+
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

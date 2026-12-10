@@ -1,0 +1,65 @@
+{{Infobox
+| image      = Portable Hole.png
+| type = Item
+| id = 2416
+| stack = 1
+| durability = 500
+| made =
+| research =
+}}
+
+The '''Portable Hole''' is an item that opens a temporary passage through solid blocks. It has 500 durability.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Portable Hole
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}
+|i2={{Slot|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}}
+|i3={{Slot|Ender Pearl|link=mcw:Ender Pearl|icon=MC Ender Pearl.png|size=24px}}
+|out={{Slot|Portable Hole|icon=Portable Hole.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Arcane Singularity|icon=Arcane Singularity.png|size=24px}}, {{Item|Enchanted Fabric|icon=Enchanted Fabric.png|size=24px}}, {{Item|mcw:Ender Pearl|Ender Pearl|icon=MC Ender Pearl.png|size=24px}}, using 50 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Contained Emptiness|icon=Contained Emptiness.png|size=24px}} (infusion, research Contained Emptiness)
+* {{Item|Void Chest|icon=Void Chest.png|size=24px}} (crafting, research Void Chest)
+* {{Item|Void Interface|icon=Void Interface.png|size=24px}} (crafting, research Void Interface)
+<!-- generated:uses end -->
+
+Using the Portable Hole on a block face opens a passage through the blocks behind that face, from the face inwards. The passage ends at the first open space, which must be found within 32 blocks:
+
+* On the side of a block: the passage is 2 blocks tall (the clicked block's level and the level below) and ends where both levels are air.
+* On the top or bottom of a block: the passage is 1 block wide and ends at the first air block.
+
+The blocks in the passage are replaced by temporary holes and come back, with their contents, after max(20 × length, 50) ticks, where length is the number of blocks in the passage: from 2.5 seconds up to 31 seconds.
+
+Each use costs 1 durability per block of length. Nothing happens, with a chat message, if:
+* there is no open space within 32 blocks ("Can't make a hole that deep."),
+* the remaining durability is lower than the length ("Not enough charge."),
+* the passage would reach [[mcw:Bedrock|bedrock]], a [[Void Cube]] or [[Void Lock]] block, a block that is already part of a hole, or (top and bottom only) a block with a tile entity ("You cannot create a hole here.").
+
+== Mechanics ==
+
+{| class="wikitable"
+! Stat !! Value
+|-
+| Durability || 500
+|-
+| Enchantability || 5
+|-
+| Accepted enchantments || [[Self Repair]], [[mcw:Unbreaking|Unbreaking]]
+|-
+| Repair cost in the [[Thaumic Restorer]] || 0.75 vis per point
+|}
+
+[[Category:Items]] [[Category:Tools]] [[Category:Void]] [[Category:Thaumcraft 2]]

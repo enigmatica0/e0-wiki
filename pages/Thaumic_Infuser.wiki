@@ -1,0 +1,65 @@
+{{Infobox
+| image      = Thaumic Infuser.png
+| type       = Machine
+| id         = 199:1
+| made       = Crafting table
+}}
+
+The '''Thaumic Infuser''' is a machine that combines up to six ingredients into a new item, using [[vis]] supplied through [[Vis Conduit|vis conduits]].
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B1={{Slot|Stone Slab|link=mcw:Stone Slab|icon=MC Stone Slab.png}}
+|C1={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|B2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C2={{Slot|Iron Ingot|link=mcw:Iron Ingot|icon=MC Iron Ingot.png}}
+|A3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|B3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|C3={{Slot|Stone|link=mcw:Stone|icon=MC Stone.png}}
+|Output={{Slot|Thaumic Infuser|icon=Thaumic Infuser.png}}
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+=== Inventory ===
+
+The infuser has 8 slots:
+* 6 ingredient slots. Every item placed here is an ingredient; the order does not matter.
+* 1 output slot.
+* 1 byproduct slot for [[Depleted Crystal|Depleted Crystals]].
+
+When the ingredients match an infusion recipe and the output slot has room for the result, the infuser starts drawing vis. When it has collected the recipe's vis cost, one of each ingredient is used up and the result goes to the output slot.
+
+=== Vis ===
+
+The infuser draws pure vis from conduits, tanks or other vis sources on any of its six sides, up to 0.5 + 0.05 × boost vis per tick (+0.5 with a [[Quicksilver Core]]). Progress is kept when the vis supply stops. If the ingredients change to a recipe with a different cost, progress resets with a fizz sound.
+
+While working, the infuser adds 1 [[flux]] to its chunk every 62 ticks (3.1 seconds).
+
+=== Boost ===
+
+Every 10 ticks, if the chunk's [[aura]] has boost, the infuser moves 1 point of it into itself, up to 10. It loses 1 point every 20 ticks.
+
+=== Upgrades ===
+
+One upgrade slot, accepting a [[Quicksilver Core]] (+0.5 vis per tick) or a [[Stabilized Singularity]] (recipe costs × 0.8).
+
+=== Redstone ===
+
+The infuser stops drawing vis while it is powered by redstone.
+
+=== Depleted Crystals ===
+
+Each basic crystal used as an ingredient ([[Vis Crystal]], [[Vaporous Crystal|Vaporous]], [[Aqueous Crystal|Aqueous]], [[Earthen Crystal|Earthen]] or [[Fiery Crystal]]) has a 50% chance to leave a [[Depleted Crystal]] in the byproduct slot. If that slot is full or holds something else, the Depleted Crystal pops out on top of the infuser.
+
+=== Automation ===
+
+Items inserted from the top or bottom go to the ingredient slots; from the sides, to the output and byproduct slots.
+
+[[Category:Machines]] [[Category:Thaumcraft 2]]

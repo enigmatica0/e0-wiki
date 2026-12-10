@@ -1,0 +1,28 @@
+{{Infobox
+| image      = Cinnabar Ore.png
+| type       = Block
+| id         = 203
+| hardness   = 1.5
+| resistance = 5.0
+| tool       = [[mcw:Pickaxe|Pickaxe]] (any)
+| drops      = Itself
+}}
+
+'''Cinnabar Ore''' is an ore block that generates underground. Smelting it gives [[Quicksilver]].
+
+== Obtaining ==
+
+=== Natural generation ===
+
+During Overworld chunk generation, 15 random positions are picked in each chunk at heights 0 to 50 (world height ÷ 5). Each position that holds stone is replaced by a single Cinnabar Ore block, so there are at most 15 per chunk and they do not form veins. Generation does not depend on the biome.
+
+=== Breaking ===
+
+Cinnabar Ore drops itself when mined with any pickaxe.
+
+== Usage ==
+
+Smelting Cinnabar Ore in a furnace gives one [[Quicksilver]]. In a [[Crucible]] it is worth 16 [[vis]].
+
+[[Category:Blocks]]
+[[Category:Ores]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,42 @@
+{{Infobox
+| image      = Crystal Ball.png
+| type       = Item
+| stack      = 1
+| made       = Crafting table
+}}
+
+The '''Crystal Ball''' is an item used to learn and look up the effects of [[Arcane Seal]] rune combinations.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Runic Essence: Air|icon=Runic Essence- Air.png}}
+|B1={{Slot|Runic Essence: Magic|icon=Runic Essence- Magic.png}}
+|C1={{Slot|Runic Essence: Water|icon=Runic Essence- Water.png}}
+|A2={{Slot|Runic Essence: Earth|icon=Runic Essence- Earth.png}}
+|B2={{Slot|Vis Detector|icon=Vis Detector.png}}
+|C2={{Slot|Runic Essence: Fire|icon=Runic Essence- Fire.png}}
+|A3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|B3={{Slot|Runic Essence: Dark|icon=Runic Essence- Dark.png}}
+|C3={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png}}
+|Output={{Slot|Crystal Ball|icon=Crystal Ball.png}}
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Right-clicking with the Crystal Ball opens a screen with three columns of runes, one per rune position of an [[Arcane Seal]]. Clicking runes selects a combination, and the screen shows what a seal with that combination does if the combination is known, "You do not yet know what this combination of seals do." if it is not, or "This seal has no effect." if the combination does nothing.
+
+Right-clicking a placed seal with the Crystal Ball learns that seal's combination (the chat says "You have learned a new seal combination!" the first time) and opens the screen with it selected.
+
+== Notes ==
+
+* Learned combinations are stored with the world and shared by all players on the server.
+
+== See also ==
+
+* [[Arcane Seal]]
+* [[Crystalline Bell]]
+
+[[Category:Items]] [[Category:Thaumcraft 2]]

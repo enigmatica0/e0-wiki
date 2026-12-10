@@ -1,0 +1,57 @@
+{{Infobox
+| image      = Thaumic Enchanter.png
+| type       = Machine
+| id         = 199:3
+| made       = Infuser
+}}
+
+The '''Thaumic Enchanter''' is a machine that enchants items like an [[mcw:Enchantment Table|Enchantment Table]], but is paid in [[vis]] from [[Vis Conduit|vis conduits]] instead of experience levels.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Thaumic Enchanter|Thaumic Enchanter]].
+{{Scroll
+|title=Thaumic Enchanter
+|type=infusion
+|vis=20 Vis
+|i1={{Slot|Enchantment Table|link=mcw:Enchantment Table|icon=MC Enchantment Table.png|size=24px}}
+|i2={{Slot|Vis Conduit|icon=Vis Conduit.png|size=24px}}
+|i3={{Slot|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}
+|out={{Slot|Thaumic Enchanter|icon=Thaumic Enchanter.png|size=24px}}
+|text=This arcane device works exactly like a normal enchantment table, except that it requires vis instead of character levels.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|mcw:Enchantment Table|Enchantment Table|icon=MC Enchantment Table.png|size=24px}}, {{Item|Vis Conduit|icon=Vis Conduit.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}, using 20 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Occultic Enchanter|icon=Occultic Enchanter.png|size=24px}} (infusion, research Occultic Enchanter)
+<!-- generated:uses end -->
+
+The enchanter has one slot, holding one unenchanted, enchantable item. When an item is placed, it offers three enchantment levels, as an Enchantment Table does. Clicking one starts the enchantment; the enchanter then draws pure vis from conduits or other vis sources on its four horizontal sides and its bottom, up to 10 vis per tick. When it has collected the full cost, the item is enchanted and three new levels are offered. If the vis supply stops, progress waits.
+
+=== Levels ===
+The offered levels depend on nearby boosters, placed like bookshelves around an Enchantment Table (2 blocks away, on the same level or one up, with air in between). Each [[mcw:Bookshelf|Bookshelf]] counts 1 and each [[Brain-in-a-Jar]] counts 4, up to a total of 40 (boost). The three levels are rolled as follows (divisions rounded down):
+
+<syntaxhighlight lang="java">
+base  = 1 + boost / 2 + random(0..boost)
+roll  = random(0..4) + base
+slot1 = roll / 2 + 1
+slot2 = roll * 2 / 3 + 1
+slot3 = roll
+</syntaxhighlight>
+
+With 40 boost the third option can reach level 65; a vanilla Enchantment Table stops at 30.
+
+=== Cost ===
+The vis cost of an option of level ''L'' is L × 2 × (L ÷ 2), with the division rounded down. For example, level 30 costs 900 vis and level 65 costs 4160 vis. Each enchantment also adds L ÷ 2 to the chunk's [[flux]].
+
+=== Display ===
+The book on top turns towards the nearest player within 3 blocks.
+
+[[Category:Machines]] [[Category:Thaumcraft 2]]

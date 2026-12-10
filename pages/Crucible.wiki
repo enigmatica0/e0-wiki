@@ -1,0 +1,54 @@
+{{Infobox
+| image      = Crucible.png
+| type       = Block
+| id         = 197:0
+| made       = Crafting table
+| vis        = 500 (capacity)
+}}
+
+The '''Crucible''' is the first of four crucibles: a block that melts items thrown into it into pure and tainted [[Vis]]. It holds up to 500 vis.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|A2={{Slot|Cauldron|link=mcw:Cauldron|icon=MC Cauldron.png}}
+|A3={{Slot|Furnace|link=mcw:Furnace|icon=MC Furnace.png}}
+|Output={{Slot|Crucible|icon=Crucible.png}}
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Crucible of Eyes|icon=Crucible of Eyes.png|size=24px}} (infusion, research Crucible of Eyes)
+* {{Item|Crucible of Souls|icon=Crucible of Souls.png|size=24px}} (dark infusion, research Crucible of Souls)
+<!-- generated:uses end -->
+
+=== Melting ===
+Items thrown into the crucible are melted one at a time, picked at random from those inside. Each item yields its [[Item vis values|vis value]]; 50% of it becomes pure vis and the rest tainted vis. Values of crafted items without a listed value are worked out from their recipe ingredients (Enigmatica Zero works these out through the whole recipe chain, so a value no longer depends on what was looked up earlier). Items with no vis value are thrown back out with a pop and cannot be picked up for 10 ticks.
+
+After melting an item the crucible waits 10 + round(''value'' ÷ 5 ÷ ''speed'') ticks before the next one, where ''speed'' is 0.25 plus 0.1 for each [[Arcane Bellows]] next to it (on any of the four sides). With nothing to melt it checks again every 5 ticks.
+
+Each melted item adds ''value'' ÷ 10 [[Flux|flux]] to the chunk's [[aura]].
+
+=== Arcane Furnace ===
+On top of a burning [[Arcane Furnace]] the pure share rises by 0.1 plus 0.025 per bellows on the furnace (another 0.1 if the furnace is boosted), up to 100%, and the delay is multiplied by 0.8 − 0.05 × the furnace's bellows.
+
+=== Overflow ===
+While the crucible holds more than 500 vis, it loses up to 1 pure vis per tick, and when the excess is 2 or more it also releases 1 tainted vis per tick into the chunk's aura as [[taint]].
+
+=== Output ===
+[[Vis Conduit|Vis conduits]] can draw from the four sides and the bottom. A draw takes half pure and half tainted vis, as far as each is available. The Crucible gives no redstone signal.
+
+== See also ==
+
+* [[Crucible of Eyes|Crucible (Tier 2)]]
+* [[Thaumium Crucible|Crucible (Tier 3)]]
+* [[Crucible of Souls|Crucible (Tier 4)]]
+* [[Crucible Recipes]]
+
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

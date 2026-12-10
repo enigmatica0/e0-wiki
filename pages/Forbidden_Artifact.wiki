@@ -1,0 +1,45 @@
+{{Infobox
+| image      = Cracked Wisp Shell.png
+| type       = Item (6 variants)
+| stack      = 64
+}}
+'''Forbidden Artifacts''' are six items used for [[research]] in the Forbidden category (category 1). Each variant has a fixed research value: higher rarities are worth more.
+
+== Variants ==
+{| class="wikitable"
+! Icon !! Metadata !! Name !! Rarity !! Research value !! Leads to research
+|-
+| [[File:Cracked Wisp Shell.png|32px|Cracked Wisp Shell]] || 0 || {{anchor|Cracked Wisp Shell}}'''Cracked Wisp Shell''' || Common || 10 || —
+|-
+| [[File:Distorted Skull.png|32px|Distorted Skull]] || 1 || {{anchor|Distorted Skull}}'''Distorted Skull''' || Common || 10 || —
+|-
+| [[File:Inhuman Skull.png|32px|Inhuman Skull]] || 2 || {{anchor|Inhuman Skull}}'''Inhuman Skull''' || Uncommon || 20 || [[Crucible of Souls]], [[Charm of the Dead]]
+|-
+| [[File:Darkened Crystal Eye.png|32px|Darkened Crystal Eye]] || 3 || {{anchor|Darkened Crystal Eye}}'''Darkened Crystal Eye''' || Uncommon || 20 || [[Crucible of Souls]], [[Charm of the Dead]]
+|-
+| [[File:Knotted Spite.png|32px|Knotted Spite]] || 4 || {{anchor|Knotted Spite}}'''Knotted Spite''' || Rare || 40 || —
+|-
+| [[File:Tome of Forbidden Knowledge.png|32px|Tome of Forbidden Knowledge]] || 5 || {{anchor|Tome of Forbidden Knowledge}}'''Tome of Forbidden Knowledge''' || Epic || 80 || [[Crucible of Souls]], [[Charm of the Dead]]
+|}
+
+"Leads to research" lists research entries the item can produce a [[Theory]] for directly when researched in the [[Quaesitum]] (1 in 33 chance per attempt; 12 in 33 for restricted research).
+
+== Obtaining ==
+* [[Wisp]]s: Cracked Wisp Shell, when a wisp does not drop crystals (4 in 9 chance on death).
+* [[Brainy Zombie]]s: Distorted Skull, 2 in 9 chance on death (if it does not drop a [[Zombie Brain]]).
+* World generation chest loot, variants 0–5 (see [[Artifact#World generation chest loot]]).
+* [[Relic Hunter]]: variants 0–1 from level I, 2–3 from level II, 4 from level III.
+
+== Usage ==
+<!-- generated:uses Distorted Skull begin -->
+==== Distorted Skull ====
+* {{Item|Charm of the Dead|icon=Charm of the Dead.png|size=24px}} (dark infusion, research Charm of the Dead)
+<!-- generated:uses Distorted Skull end -->
+
+Artifacts are researched in the [[Quaesitum]], either in the main slot or in one of the two secondary slots. In the main slot, an artifact's research value sets how many [[Knowledge Fragment|Fragments of Forbidden Knowledge]] it yields per cycle. In a secondary slot, it adds its full value to the success chance when its category matches the item being researched, and half its value otherwise. Each cycle can consume the artifacts used; rarer artifacts are less likely to be consumed. The exact formulas are on the [[Quaesitum]] page.
+
+== See also ==
+* [[Artifact]] – all artifact types and world generation chest loot
+* [[List of research]]
+
+[[Category:Items]] [[Category:Research]] [[Category:Thaumcraft 2]]

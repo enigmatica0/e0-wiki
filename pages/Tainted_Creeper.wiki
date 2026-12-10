@@ -1,0 +1,33 @@
+{{Infobox
+| type       = Mob
+| health     = 30 (15 hearts)
+| armor      = 0
+| experience = 5
+| spawn      = Conversion of a creeper on [[Tainted Ground]]
+| drops      = [[Tainted Artifact]]
+}}
+
+The '''Tainted Creeper''' is a creeper changed by [[Taint]]. It has more health than a normal creeper, explodes with a smaller blast and adds taint to the aura when it explodes.
+
+== Spawning ==
+Tainted Creepers do not spawn naturally. A [[mcw:Creeper|creeper]] that walks on [[Tainted Ground]] is replaced by one with a chance of (1 + ''taint'' ÷ 500)% per step, where ''taint'' is the taint in that chunk's [[aura]] (with the default aura maximum of 15,000). They do not despawn.
+
+== Behavior ==
+
+Tainted Creepers use the normal creeper AI. Their fuse lasts 30 ticks (1.5 seconds). They give off wisp particles (1 in 5 chance each tick).
+
+When the fuse runs out:
+* Normal: explosion of power 2 (a creeper's is 3), adds 100–199 taint to the aura chunk.
+* Charged (struck by lightning, as with normal creepers): explosion of power 4 (a charged creeper's is 6), adds 200–399 taint.
+
+The explosion also tries to spread taint to each block within 2 blocks.
+
+== Drops ==
+
+* 1 in 3: one [[Tainted Artifact]] (variant 0)
+* Otherwise 1 in 3 (2 in 9 overall): one Tainted Artifact (variant 1)
+* Otherwise 1 in 50 (about 0.9% overall): one Tainted Artifact (variant 5)
+
+At most one artifact drops. They do not drop gunpowder.
+
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

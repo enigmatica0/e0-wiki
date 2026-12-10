@@ -1,0 +1,39 @@
+{{Infobox
+| image      = Animated Piston.png
+| type       = Item
+| stack      = Yes
+}}
+
+The '''Animated Piston''' is a crafting component used in Thaumcraft machines.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+{{Scroll
+|title=Animated Piston
+|type=infusion
+|vis=50 Vis
+|i1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i2={{Slot|Gold Ingot|link=mcw:Gold Ingot|icon=MC Gold Ingot.png|size=24px}}
+|i3={{Slot|Piston|link=mcw:Piston|icon=MC Piston.png|size=24px}}
+|out={{Slot|Animated Piston|icon=Animated Piston.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}, {{Item|mcw:Gold Ingot|Gold Ingot|icon=MC Gold Ingot.png|size=24px}}, {{Item|mcw:Piston|Piston|icon=MC Piston.png|size=24px}}, using 50 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Arcane Bore|icon=Arcane Bore.png|size=24px}} (crafting)
+* {{Item|Thaumic Duplicator|icon=Thaumic Duplicator.png|size=24px}} (crafting, research Thaumic Duplicator)
+* {{Item|Thaumic Restorer|icon=Thaumic Restorer.png|size=24px}} (crafting, research Thaumic Restorer)
+<!-- generated:uses end -->
+
+== See also ==
+
+* [[Crucible Recipes]]
+
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

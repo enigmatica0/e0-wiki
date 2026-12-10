@@ -1,0 +1,49 @@
+{{Infobox
+| image      = Silverwood Leaves.png
+| type = Block
+| hardness = 0.2
+| light = 10
+| flammability = 100
+| fire spread = 3
+| stack = 64
+}}
+
+The '''Silverwood Leaves''' are glowing leaves that form the canopy of Silverwood trees. They emit light level 10 and slowly remove [[flux]] from the aura.
+
+== Obtaining ==
+
+=== Natural generation ===
+
+Silverwood Leaves generate as part of Silverwood trees.
+
+=== Breaking ===
+
+Silverwood Leaves drop themselves only when sheared. When broken any other way or when they decay, they have a 1 in 30 chance of dropping a [[Quicksilver]].
+
+== Properties ==
+
+* Hardness: 0.2
+* Light level: 10
+* Flammability: 100
+* Fire spread speed: 3
+* Shearable: Yes
+
+== Usage ==
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Potion of Purity|icon=Potion of Purity.png|size=24px}} (infusion, research Potion of Purity)
+<!-- generated:uses end -->
+
+== Mechanics ==
+
+On each random tick, a Silverwood Leaves block lowers the [[flux]] of its aura chunk by 1 (if above 0).
+
+On each random tick the leaves also check for a Thaumcraft log (any type, e.g. [[Greatwood Log]] or [[Silverwood Log]]) within 4 blocks, connected through other Thaumcraft leaves. If none is found, the leaves decay. There is no "placed by player" flag, so placed leaves decay the same way.
+
+On the client, they show sparkle particles with a 1 in 8 chance per display tick.
+
+== Notes ==
+
+Silverwood Leaves are brighter than [[Greatwood Leaves]] (no light) and [[Tainted Leaves]] (light level 7).
+
+[[Category:Blocks]] [[Category:World generation]] [[Category:Thaumcraft 2]]

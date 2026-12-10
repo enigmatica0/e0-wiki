@@ -1,0 +1,17 @@
+{{Infobox
+| image      = Nitor.png
+| type = Block
+| id = 198:10
+| hardness = 0.0
+| light = 14
+}}
+
+The '''Glowing Nitor''' is the light-emitting block created by placing [[Nitor]].
+
+== Obtaining ==
+Right-clicking a block face with [[Nitor]] places a Glowing Nitor in front of it and uses up the Nitor. Breaking the block, which is instant, drops the Nitor again.
+
+== Usage ==
+The block gives off light level 14. It has no collision box, so players and mobs pass through it; its selection box is a small cube in the middle of the block space. While it is loaded it gives off sparkle and wisp particles.
+
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

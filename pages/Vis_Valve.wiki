@@ -1,0 +1,49 @@
+{{Infobox
+| image      = Vis Valve.png
+| type       = Block / Machine
+| id         = 198:5
+| vis        = 16 pure + 16 taint
+| stack      = Yes (64)
+}}
+
+The '''Vis Valve''' is a [[Vis]] transport block with a simple on/off gate controlled by redstone. It allows or blocks vis flow in both directions depending on the redstone signal.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Vis Conduit|icon=Vis Conduit.png}}
+|B1={{Slot|Lever|link=mcw:Lever|icon=MC Lever.png}}
+|C1={{Slot|Vis Conduit|icon=Vis Conduit.png}}
+|Output={{Slot|Vis Valve|icon=Vis Valve.png}}
+}}
+<!-- generated:recipes end -->
+
+== Usage ==
+
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Advanced Vis Valve|icon=Advanced Vis Valve.png|size=24px}} (crafting, research Advanced Vis Valve)
+<!-- generated:uses end -->
+
+A conduit that can be closed. It connects on all six sides like a [[Vis Conduit]]. Its body is 8 pixels wide, four times a conduit's cross section, so it holds 16 pure vis and 16 taint (a Vis Conduit 4 and 4) and draws up to 16 per neighbour per tick (a Vis Conduit 4). As in a conduit, it takes from one neighbour per tick at most a quarter of what that neighbour holds. While closed its suction is 0, so it stops pulling; what is inside can still be drained from the far side.
+
+=== Opening and closing ===
+
+* Right-click (not sneaking) toggles it open or closed. It is placed closed.
+* A redstone signal on the valve or on the block above it closes it. When the signal goes, it opens, whatever it was before.
+
+== Notes ==
+
+* In Thaumcraft 2 a valve that was powered when its chunk unloaded stayed closed after the signal went. Enigmatica Zero saves the powered state. A valve stuck before the fix needs one right-click.
+
+== See also ==
+
+* [[Vis Conduit]]
+* [[Thaumium Conduit]]
+* [[Advanced Vis Valve]]
+* [[Vis Pump]]
+
+[[Category:Blocks]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

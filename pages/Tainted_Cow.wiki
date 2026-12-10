@@ -1,0 +1,32 @@
+The '''Tainted Cow''' is a hostile mob created when a cow walks on [[Tainted Ground]]. It attacks players, villagers and animals.
+
+{{Infobox
+| type       = Mob
+| health     = 40 (20 hearts)
+| armor      = 0
+| experience = 5
+| spawn      = Cow on Tainted Ground
+| drops      = [[Taint Spores]], [[Tainted Organ]], [[Writhing Taint Tendrils]]
+}}
+
+== Spawning ==
+Tainted Cows do not spawn naturally. A [[mcw:Cow|cow]] that walks on [[Tainted Ground]] is replaced by one with a chance of (1 + ''taint'' ÷ 500, rounded down)% per step, where ''taint'' is the taint in that chunk's [[aura]] (with the default aura maximum of 15,000). It is removed in Peaceful difficulty and can despawn like other monsters.
+
+== Behavior ==
+
+Tainted Cows target, within 16 blocks:
+* players (only ones they can see),
+* [[mcw:Villager|villagers]],
+* other animals (lowest priority).
+
+They also fight back against anything that hurts them. They chase targets at movement speed 0.4 and wander at 0.2. They deal 6 damage (3 hearts) per hit, before the difficulty adjustment for players.
+
+== Drops ==
+
+* 1 in 3: 1 [[Taint Spores]]
+* otherwise 1 in 3: 1 [[Tainted Organ]]
+* otherwise 1 in 50: 1 [[Writhing Taint Tendrils]]
+
+At most one item drops. Looting has no effect.
+
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,47 @@
+The '''Portal Seal''' is a [[Seal|seal]] with [[Runic Essence: Magic|Magic]] as its first rune and [[Runic Essence: Air|Air]] as its second. It teleports entities that touch it to another portal seal in the same dimension. The third rune selects the network: portal seals only link to portal seals with the same third rune.
+
+== Creation ==
+
+# Place a [[Seal]].
+# Right-click it with a [[Runic Essence: Magic]], then a [[Runic Essence: Air]].
+# Right-click it with any [[Runic Essence]] as the third rune. Seals with the same third rune form one network. A seal with no third rune also works and links to other portal seals that have none.
+
+Each rune added pauses the seal for 60 ticks (3 seconds).
+
+== Mechanics ==
+
+=== Destinations ===
+
+Every portal seal of the same network in the same dimension is a possible destination. The seal sends to one of them at a time; right-clicking the seal moves to the next one (with a closing sound). The order is the order of the game's internal list, not distance or placement order. Seals that no longer exist are dropped from the list when the seal next finds them.
+
+=== Teleportation ===
+
+Every tick that the seal is active, the first entity inside the seal's block is teleported (particles are ignored):
+* It appears one block in front of the destination seal, at the centre of that block. For a seal on a wall, it is placed one block lower if the block below that spot is air.
+* For a seal on a wall, the entity's yaw is turned to face away from the wall; for a floor or ceiling seal it keeps its yaw.
+* Its horizontal motion is turned to match the change in facing between the two seals: reversed when both seals face the same way, unchanged when two wall seals face opposite ways, rotated 90° otherwise. When both seals are floor seals or both are ceiling seals, vertical motion is reversed as well.
+* An entity it is riding is moved with it.
+* The destination seal is paused for 40 ticks (2 seconds), so it does not send the entity straight back. The sending seal has no cooldown.
+* The aura chunks of both seals gain [[flux]]: 1 for a dropped item, 4 for any other entity.
+
+The destination's chunk is loaded if needed.
+
+=== Redstone ===
+
+Like most seals, a portal seal does nothing while it receives redstone power: it neither opens nor sends. A powered seal can still be the destination of another portal.
+
+=== Display ===
+
+When something is next to the seal and a destination exists, the portal opens with a sound and players see a view of the destination through it. It closes again (with a sound) when nothing is near, and shrinks while the seal is paused.
+
+== Notes ==
+
+* In multiplayer, the destination selection does not wrap around on the server: right-clicking past the last destination leaves the seal without a destination until it is broken and placed again, or until a seal in its network is removed.
+
+== See also ==
+
+* [[Seal]]
+* [[Runic Essence]]
+* [[List of seal combinations]]
+
+[[Category:Seals]] [[Category:Mechanics]] [[Category:Thaumcraft 2]]

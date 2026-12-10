@@ -1,0 +1,42 @@
+{{Infobox
+| image      = Fragment of Eldritch Knowledge.png
+| type       = Item
+| id         = 2435
+| stack      = 64
+| rarity     = Uncommon
+}}
+
+A '''Knowledge Fragment''' is a [[research]] item produced by the [[Quaesitum]]. There are four kinds, one for each research category.
+
+== Obtaining ==
+The [[Quaesitum]] produces fragments when it researches an ordinary item (anything that is not a fragment or a [[Theory]]): each successful roll that does not produce a theory gives a fragment of the main item's research category. A fragment in the main slot produces fragments only when no research of its category is left to give a theory for. See [[Quaesitum#Researching an item|Quaesitum]] for the formulas.
+
+== Usage ==
+<!-- generated:uses begin -->
+=== Used in ===
+* {{Item|Thaumonomicon|icon=Thaumonomicon.png|size=24px}} (crafting)
+<!-- generated:uses end -->
+
+=== Research ===
+A fragment in the Quaesitum's main slot has a 25% chance per cycle without boosters to produce a [[Theory]] for a random research of its category that is not restricted, not yet known, and whose prerequisites are met. Secondary items add half their research value if their category matches the fragment's, or a third otherwise (at least 1). After each cycle the fragment is used up with a chance of 80%, minus 1% per [[Brain-in-a-Jar]]; because fragments are uncommon, this is lowered by 5% to 75%. See [[Quaesitum#Researching a knowledge fragment]].
+
+As a secondary item, a fragment has a research value of 10.
+
+=== Crafting ===
+Eight fragments of any kind around a [[mcw:Book|book]] make a [[Thaumonomicon]].
+
+== Mechanics ==
+{| class="wikitable"
+! Metadata !! Display Name !! Category
+|-
+| 0 || [[File:Fragment of Lost Knowledge.png|32px|link=|Fragment of Lost Knowledge]] Fragment of Lost Knowledge || Lost
+|-
+| 1 || [[File:Fragment of Forbidden Knowledge.png|32px|link=|Fragment of Forbidden Knowledge]] Fragment of Forbidden Knowledge || Forbidden
+|-
+| 2 || [[File:Fragment of Tainted Knowledge.png|32px|link=|Fragment of Tainted Knowledge]] Fragment of Tainted Knowledge || Tainted
+|-
+| 3 || [[File:Fragment of Eldritch Knowledge.png|32px|link=|Fragment of Eldritch Knowledge]] Fragment of Eldritch Knowledge || Eldritch
+|}
+
+[[Category:Items]]
+[[Category:Research]] [[Category:Thaumcraft 2]]

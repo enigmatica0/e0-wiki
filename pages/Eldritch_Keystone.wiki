@@ -1,0 +1,42 @@
+{{Infobox
+| image      = Eldritch Keystone- Tlhutlh.png
+| type = Item
+| id = 2481
+| stack = 16
+| durability = 0
+| made =
+| research =
+}}
+
+The '''Eldritch Keystone''' is an item used to open [[Void Lock|void locks]] in the vaults under [[Monolith|monoliths]]. There are two variants: the [[Inert Eldritch Keystone]], which does nothing on a lock, and the '''Eldritch Keystone: Tlhutlh''', which opens it.
+
+== Obtaining ==
+
+<!-- generated:recipes Eldritch Keystone: Tlhutlh begin -->
+=== Eldritch Keystone: Tlhutlh ===
+==== Infusion ====
+Requires the research [[List of research#Eldritch Keystone: Tlhutlh|Eldritch Keystone: Tlhutlh]].
+{{Scroll
+|title=Eldritch Keystone: Tlhutlh
+|type=infusion
+|vis=5 Vis
+|i1={{Slot|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}}
+|i2={{Slot|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}
+|out={{Slot|Eldritch Keystone: Tlhutlh|icon=Eldritch Keystone- Tlhutlh.png|size=24px}}
+|text=This mechanism looks like it would fit into the slots you have found in the monolith chamber walls. It is crackling with energy and seems ready to perform whatever task it was designed for.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Inert Eldritch Keystone|icon=Inert Eldritch Keystone.png|size=24px}}, {{Item|Extract of Purest Magic|icon=Extract of Purest Magic.png|size=24px}}, using 5 [[vis]].
+<!-- generated:recipes Eldritch Keystone: Tlhutlh end -->
+
+== Usage ==
+
+Right-clicking a void lock with an Eldritch Keystone: Tlhutlh uses up one keystone and opens the lock. The lock builds a new 15×15 vault room behind it, at the same height as the vault (y 6 to 12), and opens a 3×3 doorway into it, framed with [[Eldritch Stone]]. The new room has walls of eldritch stone and four places where a [[Void Chest]] filled with loot appears with a 1 in 3 chance each. Each such chest also has a 1 in 4 chance each to hold a [[Void Compass]], a [[Void Crusher]] and a [[Void Cutter]].
+
+The inert keystone has no effect on a lock.
+
+== Notes ==
+
+* Enigmatica Zero makes a lock build its room only once. Before this fix, a lock block that survived the rebuild built the room again every tick, breaking and refilling the void chests each time.
+
+[[Category:Items]] [[Category:Void]] [[Category:Thaumcraft 2]]

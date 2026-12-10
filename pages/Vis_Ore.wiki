@@ -1,0 +1,176 @@
+{{Infobox
+| image      = Vis Ore.png
+| type       = Block (tile entity)
+| id         = 200
+| hardness   = 0.75
+| resistance = 2.5
+| light      = 12
+| tool       = Pickaxe
+| drops      = [[Crystals]]
+}}
+
+'''Vis Ore''' is a cluster of [[Crystals|crystals]] growing on a stone face. It comes in six types, one per crystal, and drops the crystals grown on it.
+
+<!-- generated:variants begin -->
+== Variants ==
+{| class="wikitable"
+! Icon !! Name
+|-
+| [[File:Aqueous Vis Ore.png|32px|link=Aqueous Vis Ore|Aqueous Vis Ore]] || [[File:Aqueous Vis Ore.png|32px|link=Aqueous Vis Ore|Aqueous Vis Ore]] [[Aqueous Vis Ore]]
+|-
+| [[File:Earthen Vis Ore.png|32px|link=Earthen Vis Ore|Earthen Vis Ore]] || [[File:Earthen Vis Ore.png|32px|link=Earthen Vis Ore|Earthen Vis Ore]] [[Earthen Vis Ore]]
+|-
+| [[File:Fiery Vis Ore.png|32px|link=Fiery Vis Ore|Fiery Vis Ore]] || [[File:Fiery Vis Ore.png|32px|link=Fiery Vis Ore|Fiery Vis Ore]] [[Fiery Vis Ore]]
+|-
+| [[File:Tainted Vis Ore.png|32px|link=Tainted Vis Ore|Tainted Vis Ore]] || [[File:Tainted Vis Ore.png|32px|link=Tainted Vis Ore|Tainted Vis Ore]] [[Tainted Vis Ore]]
+|-
+| [[File:Vaporous Vis Ore.png|32px|link=Vaporous Vis Ore|Vaporous Vis Ore]] || [[File:Vaporous Vis Ore.png|32px|link=Vaporous Vis Ore|Vaporous Vis Ore]] [[Vaporous Vis Ore]]
+|-
+| [[File:Vis Ore.png|32px|link=|Vis Ore]] || [[File:Vis Ore.png|32px|link=|Vis Ore]] '''Vis Ore'''
+|}
+<!-- generated:variants end -->
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|B1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C1={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|A2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|B2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C2={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|A3={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|B3={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|C3={{Slot|Vis Crystal|icon=Vis Crystal.png}}
+|Output={{Slot|Vis Ore|icon=Vis Ore.png}}
+}}
+<!-- generated:recipes end -->
+
+<!-- generated:recipes Aqueous Vis Ore begin -->
+=== Aqueous Vis Ore ===
+==== Crafting ====
+{{Crafting
+|A1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|B1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|C1={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|A2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|B2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|C2={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|A3={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|B3={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|C3={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png}}
+|Output={{Slot|Aqueous Vis Ore|icon=Aqueous Vis Ore.png}}
+}}
+<!-- generated:recipes Aqueous Vis Ore end -->
+
+<!-- generated:recipes Earthen Vis Ore begin -->
+=== Earthen Vis Ore ===
+==== Crafting ====
+{{Crafting
+|A1={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B1={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|C1={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|A2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|C2={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|A3={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|B3={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|C3={{Slot|Earthen Crystal|icon=Earthen Crystal.png}}
+|Output={{Slot|Earthen Vis Ore|icon=Earthen Vis Ore.png}}
+}}
+<!-- generated:recipes Earthen Vis Ore end -->
+
+<!-- generated:recipes Fiery Vis Ore begin -->
+=== Fiery Vis Ore ===
+==== Crafting ====
+{{Crafting
+|A1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|B1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|C1={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|A2={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|B2={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|C2={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|A3={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|B3={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|C3={{Slot|Fiery Crystal|icon=Fiery Crystal.png}}
+|Output={{Slot|Fiery Vis Ore|icon=Fiery Vis Ore.png}}
+}}
+<!-- generated:recipes Fiery Vis Ore end -->
+
+<!-- generated:recipes Tainted Vis Ore begin -->
+=== Tainted Vis Ore ===
+==== Crafting ====
+{{Crafting
+|A1={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|B1={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|C1={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|A2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|B2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|C2={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|A3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|B3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|C3={{Slot|Tainted Crystal|icon=Tainted Crystal.png}}
+|Output={{Slot|Tainted Vis Ore|icon=Tainted Vis Ore.png}}
+}}
+<!-- generated:recipes Tainted Vis Ore end -->
+
+<!-- generated:recipes Vaporous Vis Ore begin -->
+=== Vaporous Vis Ore ===
+==== Crafting ====
+{{Crafting
+|A1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|C1={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|A2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|C2={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|A3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|B3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|C3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png}}
+|Output={{Slot|Vaporous Vis Ore|icon=Vaporous Vis Ore.png}}
+}}
+<!-- generated:recipes Vaporous Vis Ore end -->
+
+=== Natural generation ===
+Each Overworld chunk gets 25 attempts. An attempt picks a random position with Y below one third of the world height; if that block is stone and touches stone, it becomes Vis Ore attached to a neighbouring stone face, with 1–4 crystals. Each attempt picks the type at random: Vis, Vaporous, Aqueous, Earthen, Fiery and Tainted each have a weight of 1, and the chunk's biome adds 1 to each type it is aligned with:
+
+{| class="wikitable"
+! Type !! Biomes with extra weight
+|-
+| Vis || Plains, Mushroom Island, Mushroom Island Shore, Jungle, Jungle Hills
+|-
+| Vaporous || Desert, Extreme Hills, Ice Mountains, Plains
+|-
+| Aqueous || Ocean, Frozen Ocean, River, Ice Plains, Swampland, Ice Mountains
+|-
+| Earthen || Extreme Hills, Taiga, Forest, Ice Mountains, Jungle, Jungle Hills
+|-
+| Fiery || Desert, Extreme Hills, Desert Hills
+|-
+| Tainted || Mushroom Island, Mushroom Island Shore, Swampland
+|}
+
+== Usage ==
+
+Mining Vis Ore with a pickaxe drops one crystal of its type per crystal grown on it. It also drops its crystals when the block it is attached to is removed.
+
+== Growth ==
+
+On each random block tick, a Vis Ore block with ''n'' crystals grows one more crystal:
+* with a 1 in (''n'' × 75) chance if ''n'' < 5 and its chunk has good vibes (for Tainted Vis Ore: [[Flux|flux]]);
+* failing that, with a 1 in (''n'' × 150) chance if ''n'' < 3, regardless of the aura.
+
+An ore block holds at most 5 crystals. On the same tick, if the chunk's vis is below 10% of the aura maximum, the ore adds a random 0 to ''n'' − 1 good vibes to the chunk (Tainted Vis Ore: adds flux if the chunk's taint is below 10%).
+
+== Aura interactions ==
+
+Breaking Vis Ore adds 5 flux to the chunk per crystal; breaking Tainted Vis Ore adds 5 good vibes per crystal instead.
+
+== Notes ==
+
+Nine crystals craft one Vis Ore of that type, but a placed ore always starts with 1 crystal, so mining it returns only one.
+
+[[Category:Blocks]]
+[[Category:Ores]] [[Category:Thaumcraft 2]]

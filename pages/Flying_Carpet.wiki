@@ -1,0 +1,59 @@
+{{Infobox
+| image      = Flying Carpet.png
+| type = Item
+| id = 2485
+| stack = 1
+| durability = 601
+| made =
+| research =
+}}
+
+The '''Flying Carpet''' is a rideable flying vehicle. The item places the carpet; its damage value stores how much flight time has been used.
+
+== Obtaining ==
+
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Inert Carpet|Inert Carpet]].
+{{Scroll
+|title=Inert Carpet
+|type=infusion
+|vis=300 Vis
+|i1={{Slot|Inert Carpet|icon=Inert Carpet.png|size=24px}}
+|i2={{Slot|Extract of Lightest Air|icon=Extract of Lightest Air.png|size=24px}}
+|out={{Slot|Flying Carpet|icon=Flying Carpet.png|size=24px}}
+|text=This magical carpet will allow you to soar through the air like a bird. Currently it is inert and you must first infuse it with an Extract of Lightest Air to charge it. Its magic will not last forever and it will need to be recharged.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Inert Carpet|icon=Inert Carpet.png|size=24px}}, {{Item|Extract of Lightest Air|icon=Extract of Lightest Air.png|size=24px}}, using 300 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Right-clicking a block within 5 blocks with the item places the carpet on top of it (in place of a snow layer). It cannot be placed once its damage reaches 600. Right-clicking the carpet mounts it; only one player can ride it.
+
+== Mechanics ==
+
+=== Flight ===
+
+The carpet has no gravity: it stays at its height unless the rider moves it.
+* Horizontal: the rider's movement is added to the carpet's motion ×2.3, capped at 0.5 blocks per tick on each horizontal axis.
+* Vertical: jump adds 0.0275 and sneak subtracts 0.0275 blocks per tick from vertical speed.
+* All motion is multiplied by 0.91 every tick; on the ground horizontal motion is also halved.
+
+The rider and carpet take no fall damage while riding. The carpet removes snow layers it passes through, and pushes other carpets it touches.
+
+=== Endurance ===
+
+Endurance starts at the item's damage value. For every 20 ticks (1 second) the carpet moves faster than 0.15 blocks per tick, endurance goes up by 1. When it reaches 600 (10 minutes of fast flight in total), the carpet breaks and drops an [[Inert Carpet]], which must be infused again.
+
+=== Breaking ===
+
+Each hit adds 10 × damage to the carpet's damage counter, which goes down by 1 per tick; above 40 the carpet breaks. It then drops a Flying Carpet with damage equal to its endurance, or an Inert Carpet if endurance is 600 or more. In water it takes a 1-damage hit every 6 ticks and breaks after about 2 seconds.
+
+== Notes ==
+
+* Stack size 1, rarity epic.
+* It cannot be repaired by crafting; [[Vis]] repair (e.g. in a [[Thaumic Restorer]]) costs 1.25 vis per point and lowers the stored endurance.
+
+[[Category:Items]] [[Category:Void]] [[Category:Thaumcraft 2]]

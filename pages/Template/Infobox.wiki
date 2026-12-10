@@ -1,0 +1,70 @@
+<includeonly>{| class="wikitable infobox" style="float:right; clear:right; margin:0 0 1em 1em; width:22em; font-size:90%;"
+! colspan="2" style="font-size:120%;" | {{{title|{{PAGENAME}}}}}
+{{#if:{{{image|}}}|{{!}}-
+{{!}} colspan="2" class="tc2-infobox-image" data-block="{{{title|{{PAGENAME}}}}}" {{!}} [[File:{{{image}}}|{{{imagesize|128px}}}|{{{title|{{PAGENAME}}}}}]]}}
+{{#if:{{{type|}}}|{{!}}-
+! Type
+{{!}} {{{type}}}}}
+{{#if:{{{id|}}}|{{!}}-
+! ID
+{{!}} {{{id}}}}}
+{{#if:{{{tool|}}}|{{!}}-
+! Tool
+{{!}} {{{tool}}}}}
+{{#if:{{{hardness|}}}|{{!}}-
+! Hardness
+{{!}} {{{hardness}}}}}
+{{#if:{{{resistance|}}}|{{!}}-
+! Blast resistance
+{{!}} {{{resistance}}}}}
+{{#if:{{{light|}}}|{{!}}-
+! Light level
+{{!}} {{{light}}}}}
+{{#if:{{{stack|}}}|{{!}}-
+! Stackable
+{{!}} {{{stack}}}}}
+{{#if:{{{durability|}}}|{{!}}-
+! Durability
+{{!}} {{{durability}}}}}
+{{#if:{{{damage|}}}|{{!}}-
+! Damage
+{{!}} {{{damage}}}}}
+{{#if:{{{armor|}}}|{{!}}-
+! Armor
+{{!}} {{{armor}}}}}
+{{#if:{{{health|}}}|{{!}}-
+! Health
+{{!}} {{{health}}}}}
+{{#if:{{{spawn|}}}|{{!}}-
+! Spawns
+{{!}} {{{spawn}}}}}
+{{#if:{{{drops|}}}|{{!}}-
+! Drops
+{{!}} {{{drops}}}}}
+{{#if:{{{vis|}}}|{{!}}-
+! Vis
+{{!}} {{{vis}}}}}
+{{#if:{{{research|}}}|{{!}}-
+! Research
+{{!}} {{{research}}}}}
+{{#if:{{{made|}}}|{{!}}-
+! Made in
+{{!}} {{{made}}}}}
+|}</includeonly><noinclude>
+Generic infobox for blocks, items, machines and mobs. All fields are optional; empty fields are hidden.
+
+<pre>
+{{Infobox
+| title      = (defaults to page name)
+| image      =
+| type       = Block / Item / Tool / Armor / Machine / Mob
+| id         = block or item ID and metadata, e.g. 242:1
+| tool       = | hardness = | resistance = | light =
+| stack      = | durability = | damage = | armor =
+| health     = | spawn = | drops =
+| vis        = vis cost or capacity
+| research   = research needed, if any
+| made       = where it is crafted (Crafting table, Crucible, Infuser...)
+}}
+</pre>
+</noinclude>

@@ -1,0 +1,27 @@
+{{Infobox
+| image      = Cinderpearl.png
+| type       = Block / Item
+| id         = Block 212 (metadata 1), Item 2405 (metadata 1)
+| hardness   = 0.0
+| light      = 10
+| drops      = [[Cinderpearl Pod]]
+}}
+
+The '''Cinderpearl''' is a plant that generates in deserts. Breaking it gives a [[Cinderpearl Pod]].
+
+== Obtaining ==
+
+=== Natural generation ===
+
+Cinderpearls generate in the Overworld during chunk generation, in chunks where no [[Monolith]], [[Silverwood Log|Silverwood]] or [[Greatwood Log|Greatwood]] tree was generated. A random column of the chunk is chosen; if it is in a Desert biome (or Extrabiomes XL's Mountain Desert) and the chunk's [[aura]] holds more than 1/9 of the aura maximum in [[vis]], there is a 1 in 4 chance of a patch. A patch makes 18 attempts to place a Cinderpearl in an air block on grass or sand, within 7 blocks horizontally and 3 blocks vertically of that spot.
+
+=== Breaking ===
+
+Breaking a Cinderpearl drops one [[Cinderpearl Pod]]. Using [[mcw:Shears|shears]] gives the Cinderpearl itself instead, which can be planted again by right-clicking the top of a block.
+
+== Usage ==
+
+The block gives off light level 10 and shows smoke and flame particles.
+
+[[Category:Blocks]]
+[[Category:Plants]] [[Category:Thaumcraft 2]]

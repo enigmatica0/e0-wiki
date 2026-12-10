@@ -1,0 +1,40 @@
+{{Infobox
+| image      = Charm of the Dead.png
+| type       = Charm
+| durability = 50
+| made       = Dark Infuser
+}}
+
+The '''Charm of the Dead''' is a charm that confuses nearby undead mobs when carried.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Charm of the Dead|Charm of the Dead]].
+{{Scroll
+|title=Charm of the Dead
+|type=dark
+|vis=100 Vis / 50 Taint
+|i1={{Slot|Distorted Skull|icon=Distorted Skull.png|size=24px}}
+|i2={{Slot|Zombie Brain|icon=Zombie Brain.png|size=24px}}
+|out={{Slot|Charm of the Dead|icon=Charm of the Dead.png|size=24px}}
+|text=This foreboding charm warps the mind of undead creatures, making them ignore you and turn on their fellows. Keep in mind that it can wear out and will be destroyed if overused.
+}}
+
+Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Distorted Skull|icon=Distorted Skull.png|size=24px}}, {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}}, using 100 [[vis]] and 50 [[taint|tainted vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+Once per second while the charm is anywhere in a player's inventory, it looks for an undead hostile mob within 8 blocks horizontally and 3 blocks vertically of that player whose target is a player. The first such mob found is confused: it gets Nausea for 2 seconds, drops its target, and from then on attacks other hostile mobs within 16 blocks instead (skeletons shoot them). Each confused mob costs the charm 1 durability; at most one mob is affected per second.
+
+The charm has 50 durability and breaks after confusing 50 mobs. Repairing it in a [[Thaumic Restorer]] costs 4 vis per point.
+
+== See also ==
+
+* [[Charm of Life]]
+* [[Charm of Vigor]]
+* [[Charm of Cleansing]]
+* [[Charm of Souls]]
+
+[[Category:Charms]] [[Category:Items]] [[Category:Thaumcraft 2]]

@@ -1,0 +1,67 @@
+{{Infobox
+| image      = Boots of the Meteor.png
+| type       = Armor
+| armor      = 1
+| durability = 325
+| made       = Infuser
+}}
+
+The '''Boots of the Meteor''' are boots that improve movement like the [[Seven League Boots]] and let the wearer slam into the ground with an explosion.
+
+== Obtaining ==
+<!-- generated:recipes begin -->
+=== Infusion ===
+Requires the research [[List of research#Boots of the Meteor|Boots of the Meteor]].
+{{Scroll
+|title=Boots of the Meteor
+|type=infusion
+|vis=100 Vis
+|i1={{Slot|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}
+|i2={{Slot|Seven League Boots|icon=Seven League Boots.png|size=24px}}
+|i3={{Slot|Blaze Powder|link=mcw:Blaze Powder|icon=MC Blaze Powder.png|size=24px}}
+|out={{Slot|Boots of the Meteor|icon=Boots of the Meteor.png|size=24px}}
+|text=These boots allows their wearer to make impressive leaps and bounds. If shift is held while a sufficient distance from the ground, the boots will hurl themselves (and their wearer) down with considerable force, causing a shockwave of blistering heat.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{Item|Fiery Crystal|icon=Fiery Crystal.png|size=24px}}, {{Item|Seven League Boots|icon=Seven League Boots.png|size=24px}}, {{Item|mcw:Blaze Powder|Blaze Powder|icon=MC Blaze Powder.png|size=24px}}, using 100 [[vis]].
+<!-- generated:recipes end -->
+
+== Usage ==
+
+=== Movement ===
+
+While worn, and while the wearer is not riding a [[Flying Carpet]]:
+
+* Ground movement speed is 0.15 instead of the normal 0.1.
+* Air movement speed is 0.075 instead of the normal 0.02.
+* Step height is 1 block instead of 0.5, so the wearer walks up full blocks.
+* Jumping adds 0.8 to vertical motion (capped at 1.6). The boost is not applied while sneaking. Each boosted jump adds 0.15 exhaustion.
+* The fall distance used for fall damage is divided by 3.
+
+=== Stomp ===
+
+After a boosted jump, holding sneak while falling multiplies downward speed by 1.09 each tick, with flame particles and an ignite sound. If the wearer lands while still sneaking after falling more than 3 blocks, the boots:
+
+* create an explosion of strength 2 at the wearer's position (this breaks blocks);
+* set every other living entity within a box reaching from 2 blocks below to 3 blocks above the wearer's position on each axis on fire for 3 seconds;
+* lose 1 durability.
+
+The stomp then has a cooldown of 50 ticks (2.5 seconds).
+
+== Properties ==
+
+* Armor: 1 point
+* Durability: 325
+* Rarity: Rare
+
+== Notes ==
+
+* In multiplayer the client detects the landing and the server makes the explosion. The server enforces its own cooldown of 40 ticks (2 seconds) per player.
+
+== See also ==
+
+* [[Boots of Striding]]
+* [[Seven League Boots]]
+* [[Thaumium Boots]]
+
+[[Category:Armor]] [[Category:Items]] [[Category:Thaumcraft 2]]
