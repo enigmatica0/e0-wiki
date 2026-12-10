@@ -12,7 +12,7 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 D = json.load(open(sys.argv[1]))
 PROJ = {r["index"]: r["name"] for r in D["research"]}
 RI = {r["item"]["item"]: r for r in D["research_items"]}
@@ -95,7 +95,7 @@ Artifacts are researched in the [[Quaesitum]], either in the main slot or in one
 * [[Artifact]] – all artifact types and world generation chest loot
 * [[List of research]]
 
-[[Category:Items]] [[Category:Research]]
+[[Category:Items]] [[Category:Research]] [[Category:Thaumcraft 2]]
 """
     (ROOT / "pages" / f"{key}_Artifact.wiki").write_text(text)
 print("wrote 4 artifact pages")

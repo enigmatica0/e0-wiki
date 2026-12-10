@@ -19,4 +19,4 @@ While a Void Compass is anywhere in the player's inventory, its needle points to
 
 A Void Compass melted in a [[Crucible]] gives 250 vis.
 
-[[Category:Items]] [[Category:Void]]
+[[Category:Items]] [[Category:Void]] [[Category:Thaumcraft 2]]

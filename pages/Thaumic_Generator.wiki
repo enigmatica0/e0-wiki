@@ -61,4 +61,4 @@ Lightning arcs are drawn to the machines it powers. When it outputs power on the
 * [[Vis Crystalizer]]
 * [[Vis]]
 
-[[Category:Blocks]] [[Category:Machines]]
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

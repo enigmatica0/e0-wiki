@@ -105,4 +105,4 @@ Right-clicking throws the potion like a vanilla splash potion. When it hits a bl
 * [[Taint]]
 * [[Aura]]
 
-[[Category:Items]] [[Category:Potions]]
+[[Category:Items]] [[Category:Potions]] [[Category:Thaumcraft 2]]

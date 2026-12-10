@@ -11,9 +11,9 @@ import json
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 PAGES, FILES = ROOT / "pages", ROOT / "files"
-ICONS = json.load(open(ROOT / "tools/data/icons.json"))
+ICONS = json.load(open(ROOT / "tools/tc2/data/icons.json"))
 BEGIN, END = "<!-- generated:variants begin -->", "<!-- generated:variants end -->"
 
 

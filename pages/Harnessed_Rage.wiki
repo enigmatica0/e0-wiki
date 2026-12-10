@@ -31,4 +31,4 @@ A [[Traveling Trunk]] with Harnessed Rage looks for hostile mobs within 16 block
 == Installation ==
 Right-clicking a traveling trunk with the upgrade installs it, if the trunk has a free upgrade slot (it has two) and no Harnessed Rage yet. A [[Wand of Reversal]] removes the last installed upgrade and drops it.
 
-[[Category:Items]] 
+[[Category:Items]]  [[Category:Thaumcraft 2]]

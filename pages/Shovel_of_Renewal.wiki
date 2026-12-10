@@ -61,4 +61,4 @@ Right-clicking with it acts like bone meal and costs 8 durability when it works:
 * [[Elemental Crusher]]
 * [[Elemental Cutter]]
 
-[[Category:Tools]] [[Category:Items]] [[Category:Elemental tools]]
+[[Category:Tools]] [[Category:Items]] [[Category:Elemental tools]] [[Category:Thaumcraft 2]]

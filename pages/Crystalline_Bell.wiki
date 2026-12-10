@@ -43,4 +43,4 @@ Right-clicking a [[Crystals|crystal cluster]] with the Crystalline Bell removes 
 * [[Crystal Ball]]
 * [[Crystals]]
 
-[[Category:Items]]
+[[Category:Items]] [[Category:Thaumcraft 2]]

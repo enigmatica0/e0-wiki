@@ -22,4 +22,4 @@ Enchantability range:
 * [[Swimming]]
 * [[Enchantments]]
 
-[[Category:Enchantments]]
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

@@ -44,4 +44,4 @@ In a [[Crucible]], a Discovery dissolves into 50 vis.
 * In multiplayer, research is shared by the whole server: a project unlocked by one player is unlocked for all players.
 
 [[Category:Items]]
-[[Category:Research]]
+[[Category:Research]] [[Category:Thaumcraft 2]]

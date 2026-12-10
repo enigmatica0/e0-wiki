@@ -17,4 +17,4 @@ On each update a chunk checks its four orthogonal neighbours in the same dimensi
 
 Flux does not turn vis into taint directly. On each update there is a (flux)% chance that the chunk's [[taint]] increases by 1, in addition to any vis change; flux then decreases by max(1, taint ÷ 1,500).
 
-[[Category:Mechanics]]
+[[Category:Mechanics]] [[Category:Thaumcraft 2]]

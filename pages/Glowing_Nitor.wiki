@@ -14,4 +14,4 @@ Right-clicking a block face with [[Nitor]] places a Glowing Nitor in front of it
 == Usage ==
 The block gives off light level 14. It has no collision box, so players and mobs pass through it; its selection box is a small cube in the middle of the block space. While it is loaded it gives off sparkle and wisp particles.
 
-[[Category:Blocks]]
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

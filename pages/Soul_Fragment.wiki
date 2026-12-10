@@ -49,4 +49,4 @@ A Soul Fragment dissolved in a [[Crucible]] gives 16 vis. It is the fuel of the 
 * [[Soulstealer]]
 * [[Zombie Brain]]
 
-[[Category:Items]] [[Category:Alchemical components]]
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

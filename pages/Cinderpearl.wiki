@@ -24,4 +24,4 @@ Breaking a Cinderpearl drops one [[Cinderpearl Pod]]. Using [[mcw:Shears|shears]
 The block gives off light level 10 and shows smoke and flame particles.
 
 [[Category:Blocks]]
-[[Category:Plants]]
+[[Category:Plants]] [[Category:Thaumcraft 2]]

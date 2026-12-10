@@ -43,4 +43,4 @@ The wand cannot be repaired in a crafting grid. In a [[Thaumic Restorer]] each p
 * [[Wand of Reversal]]
 * [[Wand of Bone]]
 
-[[Category:Tools]] [[Category:Items]] [[Category:Wands]]
+[[Category:Tools]] [[Category:Items]] [[Category:Wands]] [[Category:Thaumcraft 2]]

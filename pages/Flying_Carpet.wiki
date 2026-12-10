@@ -56,4 +56,4 @@ Each hit adds 10 × damage to the carpet's damage counter, which goes down by 1 
 * Stack size 1, rarity epic.
 * It cannot be repaired by crafting; [[Vis]] repair (e.g. in a [[Thaumic Restorer]]) costs 1.25 vis per point and lowers the stored endurance.
 
-[[Category:Items]] [[Category:Void]]
+[[Category:Items]] [[Category:Void]] [[Category:Thaumcraft 2]]

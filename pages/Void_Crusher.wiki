@@ -57,4 +57,4 @@ It deals 5 damage (2.5 hearts). Each hit knocks the target back a second time, o
 | Enchantability || 17
 |}
 
-[[Category:Items]] [[Category:Tools]] [[Category:Void]]
+[[Category:Items]] [[Category:Tools]] [[Category:Void]] [[Category:Thaumcraft 2]]

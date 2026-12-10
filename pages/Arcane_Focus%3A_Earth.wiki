@@ -42,4 +42,4 @@ Place the focus in the focus slot of the [[Arcane Bore]].
 * [[Arcane Bore]]
 
 [[Category:Items]]
-[[Category:Tools]]
+[[Category:Tools]] [[Category:Thaumcraft 2]]

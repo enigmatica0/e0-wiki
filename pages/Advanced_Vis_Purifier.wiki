@@ -73,4 +73,4 @@ While it works, purple particles flow through the glass from the intake to the o
 * [[Cerebral Enhancer]], the other E0Struct machine
 
 [[Category:Blocks]]
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

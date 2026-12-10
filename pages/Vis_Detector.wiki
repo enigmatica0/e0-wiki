@@ -119,4 +119,4 @@ Using a detector on a block that holds vis (a machine, conduit or tank) prints i
 * [[Vis]]
 * [[Taint]]
 
-[[Category:Items]]
+[[Category:Items]] [[Category:Thaumcraft 2]]

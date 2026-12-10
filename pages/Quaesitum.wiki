@@ -108,4 +108,4 @@ When a new theory is created, its difficulty is the research's listed difficulty
 * The Quaesitum does not respond to redstone.
 
 [[Category:Machines]]
-[[Category:Research]]
+[[Category:Research]] [[Category:Thaumcraft 2]]

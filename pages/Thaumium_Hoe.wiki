@@ -44,4 +44,4 @@ The '''Thaumium Hoe''' is a hoe made from [[Thaumium Ingot|Thaumium Ingots]]. It
 * [[Thaumium Leggings]]
 * [[Thaumium Boots]]
 
-[[Category:Tools]] [[Category:Items]]
+[[Category:Tools]] [[Category:Items]] [[Category:Thaumcraft 2]]

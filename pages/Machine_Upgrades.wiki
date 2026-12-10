@@ -89,4 +89,4 @@ Infinite Sadness has no recipe, is not in the creative inventory and no machine 
 
 A [[Wand of Reversal]] used on a machine or trunk removes one installed upgrade and costs 1 durability. The upgrade drops toward the player, but is destroyed with a 1 in 6 chance. On a machine block, the [[Potency]] enchantment lowers this to 1 in (6 + 2 × level).
 
-[[Category:Items]]
+[[Category:Items]] [[Category:Thaumcraft 2]]

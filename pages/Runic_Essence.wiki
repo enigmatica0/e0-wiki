@@ -168,4 +168,4 @@ A [[Wand of Reversal]] used on a seal removes its last rune and drops the essenc
 * [[Seal]]
 * [[List of seal combinations]]
 
-[[Category:Items]] [[Category:Seals]]
+[[Category:Items]] [[Category:Seals]] [[Category:Thaumcraft 2]]

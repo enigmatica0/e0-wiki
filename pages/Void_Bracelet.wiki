@@ -57,4 +57,4 @@ Using the bracelet teleports the player to a random portal seal of the linked ne
 
 The player arrives in the block in front of the seal's face. For a seal on a wall, the player faces away from it and is placed one block lower if the block under that space is air. The chunk the player left and the chunk of the destination seal each gain 25 bad vibes.
 
-[[Category:Items]] [[Category:Void]]
+[[Category:Items]] [[Category:Void]] [[Category:Thaumcraft 2]]

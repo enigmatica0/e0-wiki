@@ -31,4 +31,4 @@ Breaking a Shimmerleaf drops it as an item; [[mcw:Shears|shears]] give the same 
 <!-- generated:uses end -->
 
 [[Category:Blocks]]
-[[Category:Plants]]
+[[Category:Plants]] [[Category:Thaumcraft 2]]

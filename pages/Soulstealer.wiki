@@ -28,4 +28,4 @@ Weapon enchantment, levels I–III, weight 2. Minimum enchantment level 30 + 20 
 * [[Vampiric]]
 * [[Enchantments]]
 
-[[Category:Enchantments]]
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

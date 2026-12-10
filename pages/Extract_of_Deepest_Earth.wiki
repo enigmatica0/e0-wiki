@@ -38,4 +38,4 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 * [[Extract of Warmest Fire]]
 * [[Extract of Foulest Taint]]
 
-[[Category:Items]] [[Category:Alchemical components]]
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

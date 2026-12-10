@@ -109,4 +109,4 @@ Variant numbers are the item's metadata; see each artifact page for names. Chest
 * [[Research]]
 
 [[Category:Items]]
-[[Category:Research]]
+[[Category:Research]] [[Category:Thaumcraft 2]]

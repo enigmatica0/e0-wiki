@@ -58,4 +58,4 @@ The Quaesitum and both enchanters count bookshelves and Brains-in-a-Jar placed w
 
 The brain turns to face the nearest player within 5 blocks. With no player in range it turns slowly on its own.
 
-[[Category:Blocks]]
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

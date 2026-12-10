@@ -38,4 +38,4 @@ Right-clicking a void lock with the inert keystone does nothing.
 
 [[Eldritch Keystone|Eldritch keystones]] share one item ID: metadata 0 is the inert keystone, metadata 1 the Tlhutlh keystone. Both stack to 16.
 
-[[Category:Items]] [[Category:Void]]
+[[Category:Items]] [[Category:Void]] [[Category:Thaumcraft 2]]

@@ -81,4 +81,4 @@ The item's name is "Theory: " followed by the project name, for example "Theory:
 * Difficulty, project and progress are stored in the item's damage value: project in bits 0–7, difficulty in bits 8–11, progress in bits 12–15.
 
 [[Category:Items]]
-[[Category:Research]]
+[[Category:Research]] [[Category:Thaumcraft 2]]

@@ -45,4 +45,4 @@ The goggles work only in the helmet slot. While they are worn:
 * [[Mask of Cruelty]]
 * [[Vis Detector]]
 
-[[Category:Armor]] [[Category:Items]]
+[[Category:Armor]] [[Category:Items]] [[Category:Thaumcraft 2]]

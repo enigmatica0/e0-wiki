@@ -62,4 +62,4 @@ A redstone signal on the valve or on the block above it closes it (setting 0). W
 * [[Vis Filter]]
 
 [[Category:Blocks]]
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

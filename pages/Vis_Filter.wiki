@@ -54,4 +54,4 @@ Breaking a filter adds the tainted vis it holds to the chunk's taint.
 * [[Aura]]
 
 [[Category:Blocks]]
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

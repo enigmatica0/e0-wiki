@@ -715,4 +715,4 @@ The following items are made on a crafting table. Recipes marked with a research
 }} || Void Ingot
 |}
 
-[[Category:Lists]]
+[[Category:Lists]] [[Category:Thaumcraft 2]]

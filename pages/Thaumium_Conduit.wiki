@@ -70,4 +70,4 @@ Like the Vis Conduit, it shows its fill level, pure vis in blue and tainted vis 
 * [[Vis Storage Tank]]
 
 [[Category:Blocks]]
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

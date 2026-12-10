@@ -50,4 +50,4 @@ Overflow and output work as for the [[Crucible]]. It gives no redstone signal.
 * [[Thaumium Crucible|Crucible (Tier 3)]]
 * [[Crucible Recipes]]
 
-[[Category:Blocks]] [[Category:Machines]]
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

@@ -57,4 +57,4 @@ The restorer takes one upgrade:
 
 The restorer ignores redstone.
 
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

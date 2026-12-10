@@ -49,4 +49,4 @@ The shovel uses the Thaumium tool material:
 * [[Thaumium Leggings]]
 * [[Thaumium Boots]]
 
-[[Category:Tools]] [[Category:Items]]
+[[Category:Tools]] [[Category:Items]] [[Category:Thaumcraft 2]]

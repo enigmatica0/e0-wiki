@@ -35,4 +35,4 @@ The boots give 2 armor points. They have 325 durability (the thaumium armor mate
 * [[Thaumium Shovel]]
 * [[Thaumium Hoe]]
 
-[[Category:Armor]] [[Category:Items]]
+[[Category:Armor]] [[Category:Items]] [[Category:Thaumcraft 2]]

@@ -35,4 +35,4 @@ They are metadata 3 of Thaumcraft's wood block (ID 206 in the pack's config).
 * [[Greatwood Planks]]
 * [[Advanced Vis Purifier]] (its caps are silverwood planks)
 
-[[Category:Blocks]]
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

@@ -56,4 +56,4 @@ It works like a vanilla axe with the Thaumium tool material:
 * [[Thaumium Leggings]]
 * [[Thaumium Boots]]
 
-[[Category:Tools]] [[Category:Items]]
+[[Category:Tools]] [[Category:Items]] [[Category:Thaumcraft 2]]

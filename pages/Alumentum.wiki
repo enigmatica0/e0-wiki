@@ -39,4 +39,4 @@ Alumentum is a furnace fuel: one item burns for 16,000 ticks (800 seconds), enou
 * [[Nitor]]
 * [[Crucible Recipes]]
 
-[[Category:Items]] [[Category:Alchemical components]]
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

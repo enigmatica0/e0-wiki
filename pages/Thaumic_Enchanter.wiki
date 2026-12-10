@@ -54,4 +54,4 @@ The vis cost of an option of level ''L'' is L × 2 × (L ÷ 2), with the divisio
 === Display ===
 The book on top turns towards the nearest player within 3 blocks.
 
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

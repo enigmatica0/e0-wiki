@@ -47,4 +47,4 @@ Built entirely from Void Glass, an [[Advanced Vis Purifier]] destroys taint twic
 * Light passes through it.
 * Block ID 3016 in the pack's config, metadata 1.
 
-[[Category:Blocks]]
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

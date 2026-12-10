@@ -13,4 +13,4 @@ It has no recipe and is not in the creative inventory.
 == Usage ==
 No machine accepts it, and neither does the [[Traveling Trunk]], so it has no effect.
 
-[[Category:Items]] 
+[[Category:Items]]  [[Category:Thaumcraft 2]]

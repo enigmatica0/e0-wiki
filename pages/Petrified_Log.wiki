@@ -16,4 +16,4 @@ Petrified Logs do not burn and do not spread fire (flammability 0, fire spread 0
 
 Thaumcraft 2 contains unused code that turns vanilla and Greatwood logs into Petrified Logs (and another routine that turns them back); nothing runs it, so Petrified Logs never form in the world.
 
-[[Category:Blocks]]
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

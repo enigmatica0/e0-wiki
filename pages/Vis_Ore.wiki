@@ -173,4 +173,4 @@ Breaking Vis Ore adds 5 flux to the chunk per crystal; breaking Tainted Vis Ore 
 Nine crystals craft one Vis Ore of that type, but a placed ore always starts with 1 crystal, so mining it returns only one.
 
 [[Category:Blocks]]
-[[Category:Ores]]
+[[Category:Ores]] [[Category:Thaumcraft 2]]

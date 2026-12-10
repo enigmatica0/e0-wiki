@@ -78,4 +78,4 @@ With the [[Arcane Focus: Fire]], an item whose [[Crucible]] value is above 0 and
 * [[Arcane Singularity]]
 
 [[Category:Blocks]]
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

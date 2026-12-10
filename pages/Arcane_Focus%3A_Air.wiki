@@ -40,4 +40,4 @@ Each block mined costs the focus 1 durability; it has 2,000 durability (the plai
 * [[Arcane Bore]]
 
 [[Category:Items]]
-[[Category:Tools]]
+[[Category:Tools]] [[Category:Thaumcraft 2]]

@@ -16,15 +16,15 @@
 </style>
 </head>
 <body>
-<!-- Serve the repository root over HTTP (python3 -m http.server) and open /widget/demo.html. -->
+<!-- Serve the repository root over HTTP (python3 -m http.server) and open /tools/tc2/widget/demo.html. -->
 <div class="viewer" id="structure"></div>
 <div class="block" id="block"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="tc2-viewer.js"></script>
 <script>
   var opts = {
-    textureUrl: function ( sheet ) { return '../files/TC2 ' + sheet; },
-    iconUrl: function ( name ) { return '../files/' + name + '.png'; }
+    textureUrl: function ( sheet ) { return '../../../files/TC2 ' + sheet; },
+    iconUrl: function ( name ) { return '../../../files/' + name + '.png'; }
   };
   Promise.all( [ fetch( 'data/structures.json' ).then( function ( r ) { return r.json(); } ),
     fetch( 'data/models.json' ).then( function ( r ) { return r.json(); } ) ] ).then( function ( d ) {

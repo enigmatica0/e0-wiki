@@ -45,4 +45,4 @@ The wand cannot be repaired in a crafting grid. In a [[Thaumic Restorer]] each p
 * [[Wand of Bone]]
 * [[Wand of Equal Trade]]
 
-[[Category:Weapons]] [[Category:Items]] [[Category:Wands]]
+[[Category:Weapons]] [[Category:Items]] [[Category:Wands]] [[Category:Thaumcraft 2]]

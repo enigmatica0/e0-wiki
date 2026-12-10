@@ -25,4 +25,4 @@ Cinnabar Ore drops itself when mined with any pickaxe.
 Smelting Cinnabar Ore in a furnace gives one [[Quicksilver]]. In a [[Crucible]] it is worth 16 [[vis]].
 
 [[Category:Blocks]]
-[[Category:Ores]]
+[[Category:Ores]] [[Category:Thaumcraft 2]]

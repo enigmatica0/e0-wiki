@@ -17,4 +17,4 @@ Crafted from 9 [[Thaumium Ingot|Thaumium Ingots]] in a 3×3 grid; it crafts back
 * The lower half of the [[Cerebral Enhancer]]'s spike is made of Blocks of Thaumium.
 * Melted in a [[Crucible]] it gives the vis of its nine ingots.
 
-[[Category:Blocks]]
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

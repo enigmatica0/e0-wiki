@@ -46,4 +46,4 @@ The Thaumium armor material has the following properties:
 * [[Thaumium Shovel]]
 * [[Thaumium Hoe]]
 
-[[Category:Armor]] [[Category:Items]]
+[[Category:Armor]] [[Category:Items]] [[Category:Thaumcraft 2]]

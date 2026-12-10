@@ -43,4 +43,4 @@ A placed [[Flying Carpet]] uses up 1 point of charge for every 20 ticks it moves
 
 The Inert Carpet cannot be placed or flown. Infusing it with an [[Extract of Lightest Air]] in the [[Thaumic Infuser]] (300 vis) makes a fully charged Flying Carpet.
 
-[[Category:Items]] [[Category:Void]]
+[[Category:Items]] [[Category:Void]] [[Category:Thaumcraft 2]]

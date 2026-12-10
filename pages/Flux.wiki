@@ -26,4 +26,4 @@ Flux therefore goes away in three ways: it cancels against good vibes, it drains
 
 After the update, vis and taint also flow between neighbouring chunks. A chunk whose taint is above half the aura maximum starts to taint its blocks (see [[Taint]]).
 
-[[Category:Mechanics]]
+[[Category:Mechanics]] [[Category:Thaumcraft 2]]

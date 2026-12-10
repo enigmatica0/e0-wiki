@@ -61,4 +61,4 @@ Repairing it in a [[Thaumic Restorer]] costs 0.7 vis per point of durability.
 * [[Elemental Crusher]]
 * [[Elemental Cutter]]
 
-[[Category:Weapons]] [[Category:Items]] [[Category:Elemental tools]]
+[[Category:Weapons]] [[Category:Items]] [[Category:Elemental tools]] [[Category:Thaumcraft 2]]

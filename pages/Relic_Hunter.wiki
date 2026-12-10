@@ -39,4 +39,4 @@ Relic Hunter applies to weapons and has three levels. Its enchantability range s
 * [[Soulstealer]]
 * [[Enchantments]]
 
-[[Category:Enchantments]]
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

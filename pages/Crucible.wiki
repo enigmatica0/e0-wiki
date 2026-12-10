@@ -51,4 +51,4 @@ While the crucible holds more than 500 vis, it loses up to 1 pure vis per tick, 
 * [[Crucible of Souls|Crucible (Tier 4)]]
 * [[Crucible Recipes]]
 
-[[Category:Blocks]] [[Category:Machines]]
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

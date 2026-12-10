@@ -42,4 +42,4 @@ The other pieces of void metal armor are the [[Void Metal Helm]] (3 armor, 495 d
 
 [[Category:Void|Void]] armor set, which includes helmet, chestplate, leggings, and boots. All pieces are made from the same void metal ingots and have equivalent protection and durability ratings.
 
-[[Category:Items]] [[Category:Armor]] [[Category:Void]]
+[[Category:Items]] [[Category:Armor]] [[Category:Void]] [[Category:Thaumcraft 2]]

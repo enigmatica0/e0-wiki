@@ -46,4 +46,4 @@ A conduit that can be closed. It connects on all six sides like a [[Vis Conduit]
 * [[Vis Pump]]
 
 [[Category:Blocks]]
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

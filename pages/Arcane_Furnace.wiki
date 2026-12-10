@@ -53,4 +53,4 @@ Input slots are checked in order (9 to 17); the result goes into the first outpu
 
 A [[Crucible]] placed on top of a burning Arcane Furnace melts items 20% faster (5% more per bellows on the furnace) and turns 10% more of their vis into pure vis instead of tainted vis (+2.5% per bellows, +10% more if the furnace is vis-boosted, up to 100%).
 
-[[Category:Machines]] 
+[[Category:Machines]]  [[Category:Thaumcraft 2]]

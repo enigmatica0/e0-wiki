@@ -25,4 +25,4 @@ Enchantability range:
 * [[Venom Aspect]]
 * [[Enchantments]]
 
-[[Category:Enchantments]]
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

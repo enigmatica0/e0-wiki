@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
-"""Structures for TC2Viewer.structure (widget/tc2-viewer.js) from Enigmatica Zero's E0Struct definitions.
+"""Structures for TC2Viewer.structure (tools/tc2/widget/tc2-viewer.js) from Enigmatica Zero's E0Struct definitions.
 
 usage: gen_structures.py [<e0struct config dir>]
   default: ../enigmatica-zero/pack/overrides/config/e0struct next to this checkout
 
-Writes widget/data/structures.json and pages/MediaWiki/Structures.json.wiki (the same JSON, for the wiki), and
-widget/data/models.json (all block models, as MediaWiki:BlockModels.json); copies widget/tc2-viewer.js to
+Writes tools/tc2/widget/data/structures.json and pages/MediaWiki/Structures.json.wiki (the same JSON, for the wiki), and
+tools/tc2/widget/data/models.json (all block models, as MediaWiki:BlockModels.json); copies tools/tc2/widget/tc2-viewer.js to
 pages/MediaWiki/TC2Viewer.js.wiki. Run it after changing the widget, models or E0Struct definitions. Each
-key character becomes the block models it accepts (names in models/*.json), with the item names shown for them
+key character becomes the block models it accepts (names in tools/tc2/models/*.json), with the item names shown for them
 and a note for orientation rules. Unknown rules stop with an error, so a new block needs an entry below.
 """
 import json, os, re, sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 import tcnames  # noqa: E402  (TC_SRC: the port's source, for block localizations)
 
@@ -28,7 +28,7 @@ ORES = {"blockCopper": "Copper Block"}   # IC2's, under the ore name E0Struct gi
 # tile entity classes -> the block that has them, and its model for each axis the rule asks for
 TILES = {"thaumcraft.machine.TilePurifier": ("Vis Purifier", {"Y": "Vis Purifier (vertical)", "Z": "Vis Purifier"})}
 MODELS = {}
-for f in sorted((ROOT / "models").glob("*.json")):
+for f in sorted((ROOT / "tools/tc2/models").glob("*.json")):
     MODELS.update(json.load(open(f)))
 
 
@@ -95,7 +95,7 @@ def resolve(rule):
         sys.exit(f"gen_structures: unknown rule {rule}")
     missing = [m for m in models if m not in MODELS]
     if missing or not models:
-        sys.exit(f"gen_structures: no model for {missing or rule} (add one to models/*.json)")
+        sys.exit(f"gen_structures: no model for {missing or rule} (add one to tools/tc2/models/*.json)")
     note = None
     if "spawner" in rule:
         note = "Spawns " + rule["spawner"] + "s (as in a dungeon)"
@@ -137,13 +137,13 @@ def main():
             d["research"] = m["research"]
         out[s["id"]] = d
     text = json.dumps(out, indent=1, ensure_ascii=False)
-    (ROOT / "widget" / "data").mkdir(parents=True, exist_ok=True)
-    (ROOT / "widget" / "data" / "structures.json").write_text(text + "\n")
+    (ROOT / "tools/tc2/widget" / "data").mkdir(parents=True, exist_ok=True)
+    (ROOT / "tools/tc2/widget" / "data" / "structures.json").write_text(text + "\n")
     (ROOT / "pages" / "MediaWiki" / "Structures.json.wiki").write_text(text + "\n")
     # the wiki runs the same viewer file (Common.js loads MediaWiki:TC2Viewer.js)
-    (ROOT / "pages" / "MediaWiki" / "TC2Viewer.js.wiki").write_text((ROOT / "widget" / "tc2-viewer.js").read_text())
-    # the block models too, so widget/ works on its own (the wiki reads MediaWiki:BlockModels.json)
-    (ROOT / "widget" / "data" / "models.json").write_text(json.dumps(MODELS, separators=(",", ":")) + "\n")
+    (ROOT / "pages" / "MediaWiki" / "TC2Viewer.js.wiki").write_text((ROOT / "tools/tc2/widget" / "tc2-viewer.js").read_text())
+    # the block models too, so tools/tc2/widget/ works on its own (the wiki reads MediaWiki:BlockModels.json)
+    (ROOT / "tools/tc2/widget" / "data" / "models.json").write_text(json.dumps(MODELS, separators=(",", ":")) + "\n")
     print(f"structures: {', '.join(out)}", file=sys.stderr)
 
 

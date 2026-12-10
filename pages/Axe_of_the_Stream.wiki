@@ -57,4 +57,4 @@ The [[Thaumic Restorer]] repairs the axe for 0.7 vis per point of durability (1.
 * [[Elemental Crusher]]
 * [[Elemental Cutter]]
 
-[[Category:Tools]] [[Category:Items]] [[Category:Elemental tools]]
+[[Category:Tools]] [[Category:Items]] [[Category:Elemental tools]] [[Category:Thaumcraft 2]]

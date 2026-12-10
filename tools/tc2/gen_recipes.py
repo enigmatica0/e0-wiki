@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate recipe/research wiki content from recipes.json (tools/extract_recipes.py).
+"""Generate recipe/research wiki content from recipes.json (tools/tc2/extract_recipes.py).
 
 Writes list pages and inserts a generated "recipes" block into each item page:
   <!-- generated:recipes begin --> ... <!-- generated:recipes end -->
@@ -13,7 +13,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-PAGES = Path(__file__).resolve().parent.parent / "pages"
+PAGES = Path(__file__).resolve().parents[2] / "pages"
 D = json.load(open(sys.argv[1]))
 CATEGORY = ["Lost", "Forbidden", "Tainted", "Eldritch"]
 DIFFICULTY = ["Trivial", "Easy", "Moderate", "Hard", "Tricky", "Tortuous"]
@@ -21,7 +21,7 @@ BEGIN, END = "<!-- generated:recipes begin -->", "<!-- generated:recipes end -->
 UBEGIN, UEND = "<!-- generated:uses begin -->", "<!-- generated:uses end -->"
 PROJECTS = {r["index"]: r for r in D["research"]}
 VANILLA = set(D.get("vanilla_names", []))
-FILES = Path(__file__).resolve().parent.parent / "files"
+FILES = Path(__file__).resolve().parents[2] / "files"
 
 
 def icon_file(name):
@@ -310,7 +310,7 @@ def crafting_list():
         rows.append("|-")
         rows.append(f"| {link(rec['result'], count=False)} || {grid(rec)} || {p['name'] if p else '—'}")
     rows.append("|}")
-    return "\n".join(rows) + "\n\n[[Category:Lists]]\n"
+    return "\n".join(rows) + "\n\n[[Category:Lists]] [[Category:Thaumcraft 2]]\n"
 
 
 def infusion_list():
@@ -330,7 +330,7 @@ def infusion_list():
         vis = f"{rec['vis'] * 2 // 3} vis + {rec['vis'] // 3} taint" if rec.get("dark") else rec["vis"]
         rows.append(f"| {link(rec['result'])} || {where} || {ings} || {vis} || {link({'item': p['name']}) if p and p['type'] != 4 else (p['name'] if p else '—')}")
     rows.append("|}")
-    return "\n".join(rows) + "\n\n[[Category:Lists]]\n"
+    return "\n".join(rows) + "\n\n[[Category:Lists]] [[Category:Thaumcraft 2]]\n"
 
 
 def vis_values():
@@ -349,7 +349,7 @@ def vis_values():
         v = int(vis) if float(vis).is_integer() else vis
         rows.append(f"|-\n| {link({'item': item}, count=False)} || {v}")
     rows.append("|}")
-    return "\n".join(rows) + "\n\n[[Category:Lists]] [[Category:Mechanics]]\n"
+    return "\n".join(rows) + "\n\n[[Category:Lists]] [[Category:Mechanics]] [[Category:Thaumcraft 2]]\n"
 
 
 def research_list():
@@ -390,7 +390,7 @@ def research_list():
                          for i in (ri["projects"] or []) if i in PROJECTS) or "—"
         rows.append(f"|-\n| {link(ri['item'], count=False)} || {val} || {cat} || {spec}")
     rows.append("|}")
-    return "\n".join(rows) + "\n\n[[Category:Research]] [[Category:Lists]]\n"
+    return "\n".join(rows) + "\n\n[[Category:Research]] [[Category:Lists]] [[Category:Thaumcraft 2]]\n"
 
 
 (PAGES / "Crafting_recipes.wiki").write_text(crafting_list())

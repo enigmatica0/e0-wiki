@@ -35,4 +35,4 @@ Taking damage sets the tree's anger to 1,000 and makes it target the damage sour
 
 On death the tree makes 2 + (Looting level) rolls, each with a 50% chance to drop one [[Tainted Branch]]. It gives 15 experience.
 
-[[Category:Mobs]]
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

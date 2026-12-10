@@ -51,4 +51,4 @@ Every tick during the suction phase:
 
 When the singularity disappears, the chunk's [[Aura|badVibes]] rise by a quarter of the counter and its goodVibes by a third.
 
-[[Category:Items]] [[Category:Void]]
+[[Category:Items]] [[Category:Void]] [[Category:Thaumcraft 2]]

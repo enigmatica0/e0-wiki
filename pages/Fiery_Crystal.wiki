@@ -48,4 +48,4 @@ A Fiery Crystal melted in a [[Crucible]] gives 25 vis.
 * [[Tainted Crystal]]
 * [[Depleted Crystal]]
 
-[[Category:Items]] [[Category:Alchemical components]]
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

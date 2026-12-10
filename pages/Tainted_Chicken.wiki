@@ -23,4 +23,4 @@ Drops are checked in order; at most one item drops:
 * otherwise 1 in 3: [[Tainted Organ]] (2 in 9 overall)
 * otherwise 1 in 50: [[Writhing Taint Tendrils]] (2 in 225 overall)
 
-[[Category:Mobs]]
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

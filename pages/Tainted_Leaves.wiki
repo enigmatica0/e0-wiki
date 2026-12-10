@@ -29,4 +29,4 @@ Like [[Greatwood Leaves]], they decay unless a Thaumcraft log or planks block is
 
 The leaves give light level 7 and are flammable (flammability 100, fire spread speed 3).
 
-[[Category:Blocks]] [[Category:World generation]]
+[[Category:Blocks]] [[Category:World generation]] [[Category:Thaumcraft 2]]

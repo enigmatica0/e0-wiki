@@ -42,4 +42,4 @@ Maximum level 5. Enchantability needed per level:
 
 * [[Enchantments]]
 
-[[Category:Enchantments]]
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

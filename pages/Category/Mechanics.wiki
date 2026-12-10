@@ -1,1 +1,1 @@
-Pages describing game mechanics: aura, vis, flux, taint and related systems.
+Pages describing game mechanics.

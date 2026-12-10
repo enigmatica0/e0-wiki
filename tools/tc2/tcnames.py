@@ -6,7 +6,7 @@ import os
 import re
 from pathlib import Path
 
-ROOT = Path(os.environ.get("TC_SRC", Path(__file__).resolve().parents[2] / "tc-mp-port" / "build" / "port"))
+ROOT = Path(os.environ.get("TC_SRC", Path(__file__).resolve().parents[3] / "tc-mp-port" / "build" / "port"))
 COMMON = ROOT / "common"
 CONFIG = (COMMON / "thaumcraft/Config.java").read_text()
 

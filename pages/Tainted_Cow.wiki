@@ -29,4 +29,4 @@ They also fight back against anything that hurts them. They chase targets at mov
 
 At most one item drops. Looting has no effect.
 
-[[Category:Mobs]]
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

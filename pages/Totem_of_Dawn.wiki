@@ -40,4 +40,4 @@ The totem shows white wisp particles. It gives no light and has no inventory.
 == See also ==
 * [[Totem of Dusk]]
 
-[[Category:Blocks]]
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

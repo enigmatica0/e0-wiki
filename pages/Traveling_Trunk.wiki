@@ -74,4 +74,4 @@ A [[Wand of Reversal]] used on the trunk removes an upgrade; with no upgrades le
 == Notes ==
 * Because of an operator-precedence bug in Thaumcraft 2's damage formula, the bite deals 1 damage no matter which other upgrades the trunk has (2 with Harnessed Rage).
 
-[[Category:Mobs]] [[Category:Void]]
+[[Category:Mobs]] [[Category:Void]] [[Category:Thaumcraft 2]]

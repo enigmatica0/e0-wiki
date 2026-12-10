@@ -57,4 +57,4 @@ Enchantability ranges per level:
 * [[Thaumium Ingot|Thaumium]] tools and armor
 * [[:Category:Wands|Wands]]
 
-[[Category:Mechanics]] [[Category:Enchantments]]
+[[Category:Mechanics]] [[Category:Enchantments]] [[Category:Thaumcraft 2]]

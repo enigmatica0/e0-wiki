@@ -58,4 +58,4 @@ A seal does nothing while it, or the block above it, is powered by [[mcw:Redston
 * [[List of seal combinations]]
 * [[Thaumic Infuser]]
 
-[[Category:Blocks]] [[Category:Machines]] [[Category:Seals]]
+[[Category:Blocks]] [[Category:Machines]] [[Category:Seals]] [[Category:Thaumcraft 2]]

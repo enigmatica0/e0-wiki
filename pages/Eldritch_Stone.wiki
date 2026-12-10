@@ -46,4 +46,4 @@ Requires the research [[List of research#Eldritch Stone|Eldritch Stone]].
 * {{Item|Darkness Generator|icon=Darkness Generator.png|size=24px}} (crafting, research Darkness Generator)
 <!-- generated:uses end -->
 
-[[Category:Blocks]]
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

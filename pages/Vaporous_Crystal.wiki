@@ -46,4 +46,4 @@ In a [[Crucible]], a Vaporous Crystal dissolves into 25 vis.
 * [[Tainted Crystal]]
 * [[Depleted Crystal]]
 
-[[Category:Items]] [[Category:Alchemical components]]
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

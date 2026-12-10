@@ -44,4 +44,4 @@ Experience equals the slime's size.
 
 Thaumic Slimes are not hurt by standing in a [[Crucible]], unlike other mobs.
 
-[[Category:Mobs]]
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

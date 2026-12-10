@@ -26,4 +26,4 @@ Grubs move and target like silverfish. They bite for 2 damage (1 heart) when wit
 
 * 1 [[Tainted Fruit]] (1 in 10 chance).
 
-[[Category:Mobs]]
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

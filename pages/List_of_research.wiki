@@ -339,4 +339,4 @@ Any other item that can be melted in a [[Crucible]] has a research value of the 
 | {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}} || 20 || Forbidden || {{Item|Brain-in-a-Jar|icon=Brain-in-a-Jar.png|size=24px}}, {{Item|Occultic Enchanter|icon=Occultic Enchanter.png|size=24px}}, {{Item|Collected Wisdom|icon=Collected Wisdom.png|size=24px}}, [[Cerebral Enhancer]]
 |}
 
-[[Category:Research]] [[Category:Lists]]
+[[Category:Research]] [[Category:Lists]] [[Category:Thaumcraft 2]]

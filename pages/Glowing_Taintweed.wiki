@@ -21,4 +21,4 @@ The block gives off light level 7. The item can be planted on top of a taint blo
 
 A [[Totem of Dawn]] removes tainted blocks and plants within 2 blocks of itself, including this plant.
 
-[[Category:Blocks]] [[Category:Plants]] [[Category:Taint]]
+[[Category:Blocks]] [[Category:Plants]] [[Category:Taint]] [[Category:Thaumcraft 2]]

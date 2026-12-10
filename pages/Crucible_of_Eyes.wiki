@@ -57,4 +57,4 @@ The crucible gives a redstone signal while it holds at least 540 vis (90% of cap
 * [[Crucible of Souls]]
 * [[Crucible Recipes]]
 
-[[Category:Blocks]] [[Category:Machines]]
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

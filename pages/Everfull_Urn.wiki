@@ -48,4 +48,4 @@ Each fill adds 1 [[flux]] to the urn's aura chunk.
 
 On the client, the urn spawns water wisps that rise from its top to 4.5–5.5 blocks above it, spreading up to 1 block sideways: every tick with fancy graphics (unless Thaumcraft's low-graphics option is on), every 3 ticks otherwise. Every 33 ticks (1.65 seconds) it plays a water sound at a random pitch between 0.5 and 1.5.
 
-[[Category:Blocks]]
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

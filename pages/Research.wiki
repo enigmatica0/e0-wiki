@@ -36,4 +36,4 @@ Every step uses one sheet of [[mcw:Paper|paper]] per result. Success chances, ti
 * [[Crafting recipes]] · [[Infusion recipes]]
 
 [[Category:Mechanics]]
-[[Category:Research]]
+[[Category:Research]] [[Category:Thaumcraft 2]]

@@ -247,4 +247,4 @@ Items not in the table below get a value from their recipe when it is first aske
 | {{Item|Zombie Brain|icon=Zombie Brain.png|size=24px}} || 25
 |}
 
-[[Category:Lists]] [[Category:Mechanics]]
+[[Category:Lists]] [[Category:Mechanics]] [[Category:Thaumcraft 2]]

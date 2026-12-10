@@ -1,7 +1,6 @@
 # Writing style
 
-This wiki is a technical reference for Thaumcraft 2.1.6d (Minecraft 1.2.5) as played in Enigmatica Zero: the multiplayer port (tc-mp-port, `build/port`), with the pack's fixes and additions. Document what that game does, not original TC2; where Enigmatica Zero changed or added something, say so in a sentence (a Notes line for fixes). Write like the Minecraft Wiki: plain, factual, specific.
-
+This wiki is a technical reference for the Enigmatica Zero modpack (Minecraft 1.2.5) as played on the server. Each mod is documented as the pack runs it: Thaumcraft 2.1.6d through its multiplayer port (tc-mp-port, `build/port`), the Aether (1.9 pre-release 3) through aether-mp-port, each with the pack's fixes and additions. Document what that game does, not the original mod; where Enigmatica Zero changed or added something, say so in a sentence (a Notes line for fixes). Write like the Minecraft Wiki: plain, factual, specific.
 ## Tone
 
 - Third person, present tense. No "you" outside of guide pages (pages in [[Category:Guides]]).
@@ -25,7 +24,7 @@ This wiki is a technical reference for Thaumcraft 2.1.6d (Minecraft 1.2.5) as pl
 - MediaWiki wikitext only. No Markdown: no `**bold**`, no `#` headings, no backticks.
 - Headings: `== Obtaining ==`, `=== Crafting ===`. Never put a level-1 `= ... =` heading.
 - The first sentence names the subject in bold: `The '''Crucible''' is a block that…`.
-- Link the first mention of another Thaumcraft or vanilla thing: `[[Vis]]`, `[[Thaumium Ingot]]`. Link each thing once per section at most.
+- Link the first mention of another documented or vanilla thing: `[[Vis]]`, `[[Thaumium Ingot]]`, `[[mcw:Iron Ingot|Iron Ingot]]` (vanilla, Minecraft Wiki). Link each thing once per section at most.
 - Tables use `{| class="wikitable"`.
 - Code quotes: `<syntaxhighlight lang="java">…</syntaxhighlight>`. Use them only when they explain a mechanic better than prose (e.g. a formula). Most pages need none.
 
@@ -53,7 +52,7 @@ Mobs: Infobox, lead, `== Spawning ==`, `== Behavior ==`, `== Drops ==`, Notes, c
 
 Mechanics pages (Aura, Vis, Taint, Flux…): lead, then sections by topic; tables for values. These may be long.
 
-Categories in use: Blocks, Items, Machines, Tools, Weapons, Armor, Wands, Charms, Seals, Research, Mobs, World generation, Mechanics, Enchantments, Guides, Void.
+Every page gets its mod's category ([[Category:Thaumcraft 2]], [[Category:The Aether]]) as well as the type categories. Categories in use: Blocks, Items, Machines, Tools, Weapons, Armor, Accessories, Wands, Charms, Seals, Research, Mobs, Bosses, Dungeons, World generation, Mechanics, Enchantments, Guides, Void.
 
 ## Accuracy
 

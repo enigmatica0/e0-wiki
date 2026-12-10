@@ -22,4 +22,4 @@ Each Void Cube gets one of six runes at random when it generates. Right-clicking
 
 When all four cubes hold the right crystal, the central block disappears and the vault is built: a one-block-wide shaft lined with [[Eldritch Stone]] leads from there down to a room at y 6 to 13. The room contains [[Void Chest|Void Chests]] with loot (each of four places has a 3 in 4 chance), sometimes [[Void Interface|Void Interfaces]], and a [[Void Lock]] in the middle of each wall. The four Void Cubes and the blocks between them become eldritch stone.
 
-[[Category:Blocks]] [[Category:Void]]
+[[Category:Blocks]] [[Category:Void]] [[Category:Thaumcraft 2]]

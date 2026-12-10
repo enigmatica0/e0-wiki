@@ -92,4 +92,4 @@ A Thaumium Ingot dissolved in a [[Crucible]] gives 35 vis.
 
 * [[Crucible Recipes]]
 
-[[Category:Items]] [[Category:Alchemical components]]
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

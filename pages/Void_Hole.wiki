@@ -26,4 +26,4 @@ Duration: max(20 × ''length'', 50) ticks, where ''length'' is the number of blo
 
 Each random tick a Void Hole adds 1 to the chunk's badVibes (see [[Aura]]).
 
-[[Category:Blocks]] [[Category:Void]]
+[[Category:Blocks]] [[Category:Void]] [[Category:Thaumcraft 2]]

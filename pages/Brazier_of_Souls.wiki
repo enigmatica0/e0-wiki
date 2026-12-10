@@ -53,4 +53,4 @@ While burning, the brazier acts once per cycle. Each time it picks one of the fo
 
 The cycle length depends on the moon phase: 21 ticks (1.05 s) at full moon, 10 ticks longer for each phase away from full moon, up to 61 ticks (3.05 s) at new moon.
 
-[[Category:Blocks]] [[Category:Machines]]
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

@@ -24,4 +24,4 @@ A pod dissolved in a [[Crucible]] gives 9 vis.
 
 * [[Crucible Recipes]]
 
-[[Category:Items]] [[Category:Alchemical components]]
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

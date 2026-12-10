@@ -22,4 +22,4 @@ Enchanting requirements:
 * [[Striding]]
 * [[Enchantments]]
 
-[[Category:Enchantments]]
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

@@ -37,4 +37,4 @@ The wand accepts the [[Self Repair]], [[mcw:Unbreaking|Unbreaking]] and [[Potenc
 * [[Wand of Equal Trade]]
 * [[Wand of Water]]
 
-[[Category:Weapons]] [[Category:Tools]] [[Category:Items]] [[Category:Wands]]
+[[Category:Weapons]] [[Category:Tools]] [[Category:Items]] [[Category:Wands]] [[Category:Thaumcraft 2]]

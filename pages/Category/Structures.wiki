@@ -1,1 +1,1 @@
-Generated structures.
+Structures generated in the world, and multiblock structures.

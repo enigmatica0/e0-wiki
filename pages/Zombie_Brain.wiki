@@ -23,4 +23,4 @@ In the [[Quaesitum]], a Zombie Brain is a Forbidden research item with research 
 
 A Zombie Brain melted in a [[Crucible]] gives 25 vis.
 
-[[Category:Items]] [[Category:Alchemical components]]
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

@@ -46,4 +46,4 @@ On the client, they show sparkle particles with a 1 in 8 chance per display tick
 
 Silverwood Leaves are brighter than [[Greatwood Leaves]] (no light) and [[Tainted Leaves]] (light level 7).
 
-[[Category:Blocks]] [[Category:World generation]]
+[[Category:Blocks]] [[Category:World generation]] [[Category:Thaumcraft 2]]

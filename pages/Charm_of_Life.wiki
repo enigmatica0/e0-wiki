@@ -42,4 +42,4 @@ While the charm is anywhere in a player's inventory, once per second (real time)
 * [[Charm of Cleansing]]
 * [[Charm of Souls]]
 
-[[Category:Charms]] [[Category:Items]]
+[[Category:Charms]] [[Category:Items]] [[Category:Thaumcraft 2]]

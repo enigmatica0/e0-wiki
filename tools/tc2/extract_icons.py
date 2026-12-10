@@ -4,7 +4,7 @@
 The icon of an item is found the way the game finds it: the base index from the item's
 setIconCoord(x, y) call in Config.java, passed through the class's getIconFromDamage(i),
 looked up in the sheet named by getTextureFile(). Block items whose inventory icon is a 3D
-render (apparatus, logs, ores...) are skipped here; tools/render_blocks.py draws those.
+render (apparatus, logs, ores...) are skipped here; tools/tc2/render_blocks.py draws those.
 
 usage: TC_SRC=<port source root> extract_icons.py <thaumcraft zip dir> <out dir>
   writes <out dir>/<Display Name>.png (64x64, nearest-neighbour; ":" -> "-") and icons.json

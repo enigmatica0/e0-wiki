@@ -49,4 +49,4 @@ Each hex costs the mask 1 durability. It breaks when its durability runs out.
 * [[Goggles of Revealing]]
 * [[Thaumium Helm]]
 
-[[Category:Armor]] [[Category:Items]]
+[[Category:Armor]] [[Category:Items]] [[Category:Thaumcraft 2]]

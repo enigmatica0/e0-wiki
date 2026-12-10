@@ -87,4 +87,4 @@ A living mob that walks on a taint block (other than a spore pod) is converted w
 * [[mcw:Villager|Villager]] → [[Tainted Villager]]
 A [[Wisp|wisp]] is not replaced but changes into the tainted wisp type.
 
-[[Category:Mechanics]]
+[[Category:Mechanics]] [[Category:Thaumcraft 2]]

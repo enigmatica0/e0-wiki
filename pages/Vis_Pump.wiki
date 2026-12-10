@@ -50,4 +50,4 @@ The [[Arcane Tinkering Tool]] turns it through all six directions, two per axis.
 * [[Arcane Bellows]]
 
 [[Category:Blocks]]
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

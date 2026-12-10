@@ -32,4 +32,4 @@ Each successful use costs 1 durability and plays a sound. The tool has 250 durab
 
 It accepts the [[Self Repair]] and [[mcw:Unbreaking|Unbreaking]] enchantments (enchantability 5) and can be repaired in a [[Thaumic Restorer]].
 
-[[Category:Tools]] 
+[[Category:Tools]]  [[Category:Thaumcraft 2]]

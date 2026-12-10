@@ -49,4 +49,4 @@ The Thaumium tool material has the following properties (diamond in brackets):
 * [[Thaumium Leggings]]
 * [[Thaumium Boots]]
 
-[[Category:Weapons]] [[Category:Items]]
+[[Category:Weapons]] [[Category:Items]] [[Category:Thaumcraft 2]]

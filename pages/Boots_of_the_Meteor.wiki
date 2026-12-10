@@ -64,4 +64,4 @@ The stomp then has a cooldown of 50 ticks (2.5 seconds).
 * [[Seven League Boots]]
 * [[Thaumium Boots]]
 
-[[Category:Armor]] [[Category:Items]]
+[[Category:Armor]] [[Category:Items]] [[Category:Thaumcraft 2]]

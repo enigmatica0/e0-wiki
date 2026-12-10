@@ -62,4 +62,4 @@ Each use costs 1 durability per block of length. Nothing happens, with a chat me
 | Repair cost in the [[Thaumic Restorer]] || 0.75 vis per point
 |}
 
-[[Category:Items]] [[Category:Tools]] [[Category:Void]]
+[[Category:Items]] [[Category:Tools]] [[Category:Void]] [[Category:Thaumcraft 2]]

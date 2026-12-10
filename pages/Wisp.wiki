@@ -47,4 +47,4 @@ Red wisps are immune to fire. Wisps are removed when the difficulty is set to Pe
 
 With a 5 in 9 chance a wisp drops 1 to (1 + Looting level) crystals of its own type (a purple wisp drops [[Tainted Crystal|tainted crystals]]). Otherwise it drops one [[Cracked Wisp Shell]].
 
-[[Category:Mobs]]
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

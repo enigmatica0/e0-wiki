@@ -44,4 +44,4 @@ Made in the {{Item|Dark Infuser|icon=Dark Infuser.png|size=24px}} from {{Item|Se
 * {{Item|Void Metal Leggings|icon=Void Metal Leggings.png|size=24px}} (crafting, research Void Ingot)
 <!-- generated:uses end -->
 
-[[Category:Items]] [[Category:Alchemical components]]
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

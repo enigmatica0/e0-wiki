@@ -217,4 +217,4 @@ A nullifying seal works only while the seal's chunk (16×16 blocks) has both vis
 * [[Seal]] (overview and mechanics)
 * [[Runic Essence]] (essence types)
 
-[[Category:Seals]] [[Category:Mechanics]]
+[[Category:Seals]] [[Category:Mechanics]] [[Category:Thaumcraft 2]]

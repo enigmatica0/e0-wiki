@@ -62,4 +62,4 @@ Each basic crystal used as an ingredient ([[Vis Crystal]], [[Vaporous Crystal|Va
 
 Items inserted from the top or bottom go to the ingredient slots; from the sides, to the output and byproduct slots.
 
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

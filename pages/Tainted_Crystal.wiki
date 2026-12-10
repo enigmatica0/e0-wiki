@@ -44,4 +44,4 @@ Tainted Crystals melt in the [[Crucible]] for 9 vis each.
 * [[Depleted Crystal]]
 * [[Taint]]
 
-[[Category:Items]] [[Category:Alchemical components]]
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

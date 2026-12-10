@@ -42,4 +42,4 @@ The full Thaumium armor set gives 15 armor points (helm 2, chestplate 6, legging
 * [[Thaumium Shovel]]
 * [[Thaumium Hoe]]
 
-[[Category:Armor]] [[Category:Items]]
+[[Category:Armor]] [[Category:Items]] [[Category:Thaumcraft 2]]

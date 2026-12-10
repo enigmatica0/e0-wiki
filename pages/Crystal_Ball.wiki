@@ -39,4 +39,4 @@ Right-clicking a placed seal with the Crystal Ball learns that seal's combinatio
 * [[Arcane Seal]]
 * [[Crystalline Bell]]
 
-[[Category:Items]]
+[[Category:Items]] [[Category:Thaumcraft 2]]

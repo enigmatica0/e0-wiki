@@ -39,4 +39,4 @@ The inert keystone has no effect on a lock.
 
 * Enigmatica Zero makes a lock build its room only once. Before this fix, a lock block that survived the rebuild built the room again every tick, breaking and refilling the void chests each time.
 
-[[Category:Items]] [[Category:Void]]
+[[Category:Items]] [[Category:Void]] [[Category:Thaumcraft 2]]

@@ -27,4 +27,4 @@ The enchantment ID is 203 by default (config option <code>enchantment.id.venomas
 * [[Ice Aspect]]
 * [[Enchantments]]
 
-[[Category:Enchantments]]
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

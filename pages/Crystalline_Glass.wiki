@@ -115,4 +115,4 @@ Built entirely from Crystalline Glass, an [[Advanced Vis Purifier]] destroys tai
 * Light passes through it.
 * Block ID 3016 in the pack's config, metadata 0 ([[Void Glass]] is metadata 1).
 
-[[Category:Blocks]]
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

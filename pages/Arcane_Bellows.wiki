@@ -46,4 +46,4 @@ The bellows connects only on its front face. While it is not powered by redstone
 * a vis storage tank it faces gets +10 suction.
 A redstone signal to the bellows turns this off.
 
-[[Category:Machines]] 
+[[Category:Machines]]  [[Category:Thaumcraft 2]]

@@ -42,4 +42,4 @@ Artifacts are researched in the [[Quaesitum]], either in the main slot or in one
 * [[Artifact]] – all artifact types and world generation chest loot
 * [[List of research]]
 
-[[Category:Items]] [[Category:Research]]
+[[Category:Items]] [[Category:Research]] [[Category:Thaumcraft 2]]

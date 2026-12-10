@@ -28,4 +28,4 @@ On each random tick, the sapling has a 1 in 25 chance to try to grow if:
 The tree has a 2×2 trunk, with the sapling at one corner. All four trunk positions need grass or dirt below them; otherwise the sapling stays and tries again later. The tree is 10–19 blocks tall, shorter if something blocks the space above; with less than 6 blocks of space it does not grow.
 
 [[Category:Blocks]]
-[[Category:Plants]]
+[[Category:Plants]] [[Category:Thaumcraft 2]]

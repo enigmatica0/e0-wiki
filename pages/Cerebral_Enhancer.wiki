@@ -76,4 +76,4 @@ A Vis Outlet Port on the ring is a taint source on every side, holding up to 100
 * [[Advanced Vis Purifier]]
 
 [[Category:Blocks]]
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

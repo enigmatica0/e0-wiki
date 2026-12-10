@@ -44,4 +44,4 @@ The wand accepts the [[Self Repair]] and [[mcw:Unbreaking|Unbreaking]] enchantme
 * [[Wand of Equal Trade]]
 * [[Skeleton Ally]]
 
-[[Category:Tools]] [[Category:Weapons]] [[Category:Items]] [[Category:Wands]]
+[[Category:Tools]] [[Category:Weapons]] [[Category:Items]] [[Category:Wands]] [[Category:Thaumcraft 2]]

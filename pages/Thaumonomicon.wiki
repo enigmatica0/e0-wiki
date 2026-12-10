@@ -46,4 +46,4 @@ Each category lists every research project in it, sorted by name, with the learn
 The book only displays research; learning research happens elsewhere (see [[Research]]).
 
 [[Category:Items]]
-[[Category:Research]]
+[[Category:Research]] [[Category:Thaumcraft 2]]

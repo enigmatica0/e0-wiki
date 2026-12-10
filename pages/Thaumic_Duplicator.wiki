@@ -59,4 +59,4 @@ The duplicator stops drawing vis while it is powered by redstone.
 === Automation ===
 Items inserted from the top or bottom go to the template slot; from the sides, the output slots.
 
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

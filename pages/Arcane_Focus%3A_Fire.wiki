@@ -44,4 +44,4 @@ When mined items reach the bore, any item whose listed [[Crucible]] value is abo
 * [[Arcane Bore]]
 
 [[Category:Items]]
-[[Category:Tools]]
+[[Category:Tools]] [[Category:Thaumcraft 2]]

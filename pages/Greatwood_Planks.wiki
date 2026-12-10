@@ -34,4 +34,4 @@ They are metadata 2 of Thaumcraft's wood block (ID 206 in the pack's config).
 
 * [[Silverwood Planks]]
 
-[[Category:Blocks]]
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

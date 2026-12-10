@@ -31,4 +31,4 @@ A Tainted Sheep can be sheared once for 1–3 [[mcw:Wool|purple wool]]. Its wool
 
 At most one item drops. Looting has no effect.
 
-[[Category:Mobs]]
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

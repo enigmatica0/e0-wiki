@@ -39,4 +39,4 @@ Eight fragments of any kind around a [[mcw:Book|book]] make a [[Thaumonomicon]].
 |}
 
 [[Category:Items]]
-[[Category:Research]]
+[[Category:Research]] [[Category:Thaumcraft 2]]

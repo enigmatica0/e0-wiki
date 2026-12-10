@@ -30,4 +30,4 @@ In a [[Crucible]], a Depleted Crystal is worth 4 [[vis]]. It can be used as the 
 * [[Fiery Crystal]]
 * [[Tainted Crystal]]
 
-[[Category:Items]] [[Category:Alchemical components]]
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

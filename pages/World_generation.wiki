@@ -63,4 +63,4 @@ After the other features, every empty slot of every chest already in the chunk (
 If the chunk has no chest with an empty slot, there is a 1 in 10 chance to place a buried chest: in the first air pocket found going up from Y 5 at a random column, with stone somewhere above it, on a 3×3 floor of cobblestone and mossy cobblestone. It gets normal dungeon loot and is then filled the same way.
 
 [[Category:World generation]]
-[[Category:Mechanics]]
+[[Category:Mechanics]] [[Category:Thaumcraft 2]]

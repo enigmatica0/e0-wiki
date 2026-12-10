@@ -55,4 +55,4 @@ One upgrade slot, accepting:
 
 The brain turns to face the nearest player within 5 blocks, and turns slowly when no player is near.
 
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

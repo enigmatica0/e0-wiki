@@ -37,4 +37,4 @@ The charm has 50 durability and breaks after confusing 50 mobs. Repairing it in 
 * [[Charm of Cleansing]]
 * [[Charm of Souls]]
 
-[[Category:Charms]] [[Category:Items]]
+[[Category:Charms]] [[Category:Items]] [[Category:Thaumcraft 2]]

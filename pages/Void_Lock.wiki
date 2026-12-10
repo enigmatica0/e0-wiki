@@ -38,4 +38,4 @@ Lock orientation and direction of the new room:
 
 * Enigmatica Zero fix: the room is built only once. In Thaumcraft 2 the lock could survive the rebuild and rebuild the room every tick, breaking and refilling the void chests each time.
 
-[[Category:Blocks]] [[Category:Void]]
+[[Category:Blocks]] [[Category:Void]] [[Category:Thaumcraft 2]]

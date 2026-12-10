@@ -53,4 +53,4 @@ Pure and tainted vis are taken out through [[Vis Conduit|conduits]] connected to
 * [[Crucible of Souls|Crucible (Tier 4)]]
 * [[Crucible Recipes]]
 
-[[Category:Blocks]] [[Category:Machines]]
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

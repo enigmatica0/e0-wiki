@@ -202,4 +202,4 @@
 | {{Item|Wand of Water|icon=Wand of Water.png|size=24px}} || {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} || {{Item|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}, {{Item|Enchanted Wood|icon=Enchanted Wood.png|size=24px}} || 75 || —
 |}
 
-[[Category:Lists]]
+[[Category:Lists]] [[Category:Thaumcraft 2]]

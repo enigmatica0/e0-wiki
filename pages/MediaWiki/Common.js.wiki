@@ -1,8 +1,8 @@
-/* 3D views of blocks and structures. The viewer itself is MediaWiki:TC2Viewer.js, a copy of widget/tc2-viewer.js in
+/* 3D views of blocks and structures. The viewer itself is MediaWiki:TC2Viewer.js, a copy of tools/tc2/widget/tc2-viewer.js in
  * the wiki's repository: standalone (no MediaWiki), usable on any page with three.js. This file only finds the
  * places to put views and tells the viewer where the wiki keeps models, textures and icons.
  *
- * Data: MediaWiki:BlockModels.json (tools/render_blocks.py), MediaWiki:Structures.json (tools/gen_structures.py).
+ * Data: MediaWiki:BlockModels.json (tools/tc2/render_blocks.py), MediaWiki:Structures.json (tools/tc2/gen_structures.py).
  * Textures: File:TC2 <sheet> (e.g. File:TC2 blocks.png); icons: File:<Block name>.png.
  * Hooks:
  *  - an infobox image cell with data-block="Name" gets a "View in 3D" toggle if a model exists;

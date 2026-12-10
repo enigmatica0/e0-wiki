@@ -49,4 +49,4 @@ Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from {{I
 == Installation ==
 Right-clicking a machine with the upgrade puts it into a free upgrade slot, if the machine accepts that upgrade and does not already have one of the same kind. A [[Wand of Reversal]] removes the last installed upgrade and drops it. For the [[Traveling Trunk]], right-click the trunk.
 
-[[Category:Items]] 
+[[Category:Items]]  [[Category:Thaumcraft 2]]

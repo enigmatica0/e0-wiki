@@ -68,4 +68,4 @@ The chance that the removed item is kept is (5 + 2 × ''P'') / (6 + 2 × ''P''),
 * [[Wand of Equal Trade]]
 * [[Arcane Seal]]
 
-[[Category:Tools]] [[Category:Items]] [[Category:Wands]]
+[[Category:Tools]] [[Category:Items]] [[Category:Wands]] [[Category:Thaumcraft 2]]

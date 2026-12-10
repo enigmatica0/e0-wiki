@@ -59,4 +59,4 @@ The cutter deals 7 damage (3.5 hearts), as much as a diamond sword. Each hit giv
 * Enchantability: 17
 * Rarity: Rare
 
-[[Category:Items]] [[Category:Tools]] [[Category:Void]]
+[[Category:Items]] [[Category:Tools]] [[Category:Void]] [[Category:Thaumcraft 2]]

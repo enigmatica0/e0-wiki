@@ -1,5 +1,5 @@
 <div class="tc2-structure" data-structure="{{{1}}}"></div><noinclude>
-Shows a multiblock structure in 3D (drag to turn, wheel to zoom, step through layers, change repeated sections, hover a block to name it), with the blocks it takes. The argument is the structure's ID from [[MediaWiki:Structures.json]], which <code>tools/gen_structures.py</code> builds from the pack's E0Struct definitions.
+Shows a multiblock structure in 3D (drag to turn, wheel to zoom, step through layers, change repeated sections, hover a block to name it), with the blocks it takes. The argument is the structure's ID from [[MediaWiki:Structures.json]], which <code>tools/tc2/gen_structures.py</code> builds from the pack's E0Struct definitions.
 
 Usage: <code><nowiki>{{Structure|e0:advanced_vis_purifier}}</nowiki></code>
 </noinclude>

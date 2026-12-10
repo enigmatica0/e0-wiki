@@ -49,4 +49,4 @@ Arrow damage depends on the arrow's speed at impact, as for vanilla arrows. A fu
 * [[Elemental Crusher]]
 * [[Elemental Cutter]]
 
-[[Category:Weapons]] [[Category:Items]] [[Category:Elemental tools]]
+[[Category:Weapons]] [[Category:Items]] [[Category:Elemental tools]] [[Category:Thaumcraft 2]]

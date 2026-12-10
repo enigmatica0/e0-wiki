@@ -63,4 +63,4 @@ Using the pickaxe (right-click) costs 8 durability and searches the blocks withi
 * [[Elemental Crusher]]
 * [[Elemental Cutter]]
 
-[[Category:Tools]] [[Category:Items]] [[Category:Elemental tools]]
+[[Category:Tools]] [[Category:Items]] [[Category:Elemental tools]] [[Category:Thaumcraft 2]]

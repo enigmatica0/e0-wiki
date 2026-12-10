@@ -51,4 +51,4 @@ Vis Crystals are consumed in the [[Crucible]] for 25 vis each.
 * [[Tainted Crystal]]
 * [[Depleted Crystal]]
 
-[[Category:Items]] [[Category:Alchemical components]]
+[[Category:Items]] [[Category:Alchemical components]] [[Category:Thaumcraft 2]]

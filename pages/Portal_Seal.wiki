@@ -44,4 +44,4 @@ When something is next to the seal and a destination exists, the portal opens wi
 * [[Runic Essence]]
 * [[List of seal combinations]]
 
-[[Category:Seals]] [[Category:Mechanics]]
+[[Category:Seals]] [[Category:Mechanics]] [[Category:Thaumcraft 2]]

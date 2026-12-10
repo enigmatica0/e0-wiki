@@ -62,4 +62,4 @@ Items inserted from the bottom go to the output slot; from any other side, to th
 * [[Thaumic Crystalizer]]
 * [[Crystals]]
 
-[[Category:Blocks]] [[Category:Machines]]
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

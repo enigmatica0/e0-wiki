@@ -55,4 +55,4 @@ Sneaking suppresses both effects. With the config option toolShift set to true, 
 * [[Elemental Crusher]]
 * [[Elemental Cutter]]
 
-[[Category:Tools]] [[Category:Items]] [[Category:Elemental tools]]
+[[Category:Tools]] [[Category:Items]] [[Category:Elemental tools]] [[Category:Thaumcraft 2]]

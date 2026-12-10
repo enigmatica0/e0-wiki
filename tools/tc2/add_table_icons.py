@@ -8,7 +8,7 @@ contain a file, and generated recipe blocks, are left alone. usage: add_table_ic
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 FILES = {f.stem: f.name for f in (ROOT / "files").glob("*.png") if not f.name.startswith(("TC2 ", "MC "))}
 CELL = re.compile(r"^(\s*)(?:'''|\[\[)?([^\[\]|']+?)(?:'''|\]\]|\|[^\]]*\]\])?(\s*)$")
 

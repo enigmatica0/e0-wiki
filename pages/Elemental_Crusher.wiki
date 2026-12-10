@@ -51,4 +51,4 @@ It can be repaired in a [[Thaumic Restorer]] at 1 vis per point of durability.
 * [[Bow of Bone]]
 * [[Elemental Cutter]]
 
-[[Category:Tools]] [[Category:Weapons]] [[Category:Items]] [[Category:Elemental tools]]
+[[Category:Tools]] [[Category:Weapons]] [[Category:Items]] [[Category:Elemental tools]] [[Category:Thaumcraft 2]]

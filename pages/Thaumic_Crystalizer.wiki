@@ -67,4 +67,4 @@ The crystalizer holds one upgrade.
 * [[Vis Condenser]]
 * [[Crystals]]
 
-[[Category:Blocks]] [[Category:Machines]]
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

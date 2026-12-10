@@ -25,4 +25,4 @@ Only one of these, checked in order:
 * otherwise 1 in 3 (2 in 9 overall): [[Tainted Organ]]
 * otherwise 1 in 50 (about 1 in 112 overall): [[Writhing Taint Tendrils]]
 
-[[Category:Mobs]]
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

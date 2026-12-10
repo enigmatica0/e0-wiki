@@ -72,4 +72,4 @@ While the cutter is the held item, the player falls more slowly: each tick, down
 * [[Bow of Bone]]
 * [[Elemental Crusher]]
 
-[[Category:Weapons]] [[Category:Items]] [[Category:Elemental tools]]
+[[Category:Weapons]] [[Category:Items]] [[Category:Elemental tools]] [[Category:Thaumcraft 2]]

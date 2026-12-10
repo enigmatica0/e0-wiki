@@ -28,4 +28,4 @@ Weapon enchantment, maximum level 3.
 * [[Soulstealer]]
 * [[Enchantments]]
 
-[[Category:Enchantments]]
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

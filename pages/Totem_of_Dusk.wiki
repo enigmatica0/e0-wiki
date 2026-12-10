@@ -42,4 +42,4 @@ The spreading does nothing while a [[Silverwood Log]] or a [[Totem of Dawn]] is 
 
 Both effects need the chunk's aura to exist. The totem needs no fuel, vis or redstone, and shows dark wisps around it.
 
-[[Category:Blocks]]
+[[Category:Blocks]] [[Category:Thaumcraft 2]]

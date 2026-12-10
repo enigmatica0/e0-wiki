@@ -42,4 +42,4 @@ To pipes and other automation, the interface is one inventory made of the slots 
 
 While at least two chests are linked, small lightning bolts arc from the top of the interface.
 
-[[Category:Blocks]] [[Category:Machines]] [[Category:Void]]
+[[Category:Blocks]] [[Category:Machines]] [[Category:Void]] [[Category:Thaumcraft 2]]

@@ -58,4 +58,4 @@ The vertical orientation (4) is an Enigmatica Zero addition, for the [[Advanced 
 * [[Advanced Vis Purifier]]
 
 [[Category:Blocks]]
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

@@ -33,4 +33,4 @@ The tooltip reads "Increases capacity." It is accepted by:
 
 No other device accepts it.
 
-[[Category:Items]]
+[[Category:Items]] [[Category:Thaumcraft 2]]

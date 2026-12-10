@@ -4,13 +4,13 @@
 #   TC_SRC:     decompiled port source root (common/, client/)
 #   PY:         python with Pillow
 set -e
-cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/../.."
 : "${TC_ZIP_DIR:?}" "${TC_SRC:?}" "${PY:=python3}"
 mkdir -p files pages/MediaWiki
-TC_SRC="$TC_SRC" "$PY" tools/extract_icons.py "$TC_ZIP_DIR" files
+TC_SRC="$TC_SRC" "$PY" tools/tc2/extract_icons.py "$TC_ZIP_DIR" files
 # block renders; an item icon of the same name wins (e.g. Arcane Seal)
 tmp=$(mktemp -d)
-"$PY" tools/render_blocks.py "$TC_ZIP_DIR" models "$tmp" 128
+"$PY" tools/tc2/render_blocks.py "$TC_ZIP_DIR" tools/tc2/models "$tmp" 128
 "$PY" - "$tmp" <<'PYEOF'
 import json, shutil, sys
 from pathlib import Path
@@ -27,6 +27,6 @@ rm -rf "$tmp"
 for t in $("$PY" -c 'import json;print(" ".join(json.load(open("files/textures.json"))))') guiscrollinf.png guiscrollinfdark.png guiscrollcraft.png guiscrollench.png; do
   cp "$TC_ZIP_DIR/thaumcraft/resources/$t" "files/TC2 $t"
 done
-mv files/icons.json tools/data/icons.json
+mv files/icons.json tools/tc2/data/icons.json
 rm -f files/blockmodels.json files/textures.json
-"$PY" tools/add_images.py
+"$PY" tools/tc2/add_images.py

@@ -78,4 +78,4 @@ Metadata 10 is a taint spore pod. It has no solid top surface, and touching, wal
 On each random tick, Tainted Ground runs the taint spread or recede check for its aura chunk. If the chunk's taint is below 25% of the aura maximum, the block turns back as shown in the table: always if the chunk's vis is above 30% of the maximum, with a 1 in 5 chance above 20%, and 1 in 10 above 10%. A splash [[Potion of Purity]] also restores taint blocks within 4 blocks, and a [[Totem of Dawn]] restores one taint block within 2 blocks on each of its random ticks.
 
 [[Category:Blocks]]
-[[Category:Taint]]
+[[Category:Taint]] [[Category:Thaumcraft 2]]

@@ -52,4 +52,4 @@ As a weapon the pickaxe deals 4 damage (2 hearts).
 * [[Thaumium Leggings]]
 * [[Thaumium Boots]]
 
-[[Category:Tools]] [[Category:Items]]
+[[Category:Tools]] [[Category:Items]] [[Category:Thaumcraft 2]]

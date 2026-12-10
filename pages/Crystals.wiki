@@ -45,4 +45,4 @@ All crystals except the Depleted Crystal have the enchantment glint.
 * Fuel for the [[Vis Condenser]] (Tainted Crystals only with the [[Concentrated Evil]] upgrade).
 * A crystal can be placed into a [[Void Cube]].
 
-[[Category:Items]]
+[[Category:Items]] [[Category:Thaumcraft 2]]

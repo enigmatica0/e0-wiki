@@ -88,4 +88,4 @@ At a junction, a branch receives vis only if its first conduit has higher suctio
 * [[Advanced Vis Valve]]
 
 [[Category:Blocks]]
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

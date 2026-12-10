@@ -33,4 +33,4 @@ It works like the [[Vis Storage Tank]] in every way except capacity and overfill
 === Overfill ===
 Every 10 ticks, if the tainted vis in the tank is more than 90% of its capacity (900), it creaks with a 1 in 416 chance. Unlike the Vis Storage Tank, it never explodes.
 
-[[Category:Blocks]] [[Category:Machines]]
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]

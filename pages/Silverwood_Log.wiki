@@ -40,4 +40,4 @@ On each random block tick, a Silverwood Log improves the [[aura]] of its chunk: 
 
 [[Taint]] does not spread to blocks within 3 blocks of a Silverwood Log.
 
-[[Category:Blocks]] [[Category:World generation]]
+[[Category:Blocks]] [[Category:World generation]] [[Category:Thaumcraft 2]]

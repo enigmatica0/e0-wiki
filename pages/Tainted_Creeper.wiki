@@ -30,4 +30,4 @@ The explosion also tries to spread taint to each block within 2 blocks.
 
 At most one artifact drops. They do not drop gunpowder.
 
-[[Category:Mobs]]
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

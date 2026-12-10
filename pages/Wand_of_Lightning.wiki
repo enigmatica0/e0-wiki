@@ -44,4 +44,4 @@ The wand cannot be repaired by crafting; vis repair (e.g. [[Self Repair]] or a [
 * [[Wand of Equal Trade]]
 * [[Wand of Water]]
 
-[[Category:Weapons]] [[Category:Items]] [[Category:Wands]]
+[[Category:Weapons]] [[Category:Items]] [[Category:Wands]] [[Category:Thaumcraft 2]]

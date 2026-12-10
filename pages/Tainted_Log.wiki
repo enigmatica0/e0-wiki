@@ -31,4 +31,4 @@ On each random block tick, a Tainted Log runs the taint spread routine at its po
 
 Tainted Logs burn: their flammability is 75 and their fire spread speed 2. Purple drops fall from a Tainted Log that has air below it.
 
-[[Category:Blocks]] [[Category:World generation]]
+[[Category:Blocks]] [[Category:World generation]] [[Category:Thaumcraft 2]]

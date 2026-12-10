@@ -42,4 +42,4 @@ A [[Void Interface]] can only be placed on top of a Void Chest. Each interface b
 
 The Void Chest is not solid on its sides, so blocks that need a solid face cannot be attached to it.
 
-[[Category:Blocks]] [[Category:Machines]] [[Category:Void]]
+[[Category:Blocks]] [[Category:Machines]] [[Category:Void]] [[Category:Thaumcraft 2]]

@@ -36,4 +36,4 @@ All monolith, platform and Void Cube blocks are unbreakable (blast resistance 6,
 Placing the right [[Crystals|crystal]] on each of the four Void Cubes opens a shaft from the platform down to Y 14 and builds a vault of [[Eldritch Stone]] at Y 6 to 13, with [[Void Chest|Void Chests]] holding [[Eldritch Artifact|eldritch artifacts]] and other loot, [[Void Interface|Void Interfaces]] and [[Void Lock|Void Locks]]. A wrong crystal causes a small explosion and clears that cube. See [[Void Cube]].
 
 [[Category:Structures]]
-[[Category:World generation]]
+[[Category:World generation]] [[Category:Thaumcraft 2]]

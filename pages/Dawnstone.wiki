@@ -44,4 +44,4 @@ It only works from midday on (time of day 6000 or later) and while no other Dawn
 
 * [[Crystal Ball]]
 
-[[Category:Items]]
+[[Category:Items]] [[Category:Thaumcraft 2]]

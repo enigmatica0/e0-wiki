@@ -26,4 +26,4 @@ The leaves are flammable (flammability 100, fire spread speed 3).
 
 Spreading [[taint]] turns Greatwood Leaves that have a Thaumcraft log or planks block within 2 blocks into [[Tainted Leaves]].
 
-[[Category:Blocks]] [[Category:World generation]]
+[[Category:Blocks]] [[Category:World generation]] [[Category:Thaumcraft 2]]

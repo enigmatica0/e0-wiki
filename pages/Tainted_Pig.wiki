@@ -24,4 +24,4 @@ One roll on death:
 * otherwise 1 in 50 (about 0.9% overall): [[Writhing Taint Tendrils]]
 The mob also gives 5 experience.
 
-[[Category:Mobs]]
+[[Category:Mobs]] [[Category:Thaumcraft 2]]

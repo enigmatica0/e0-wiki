@@ -55,4 +55,4 @@ Each aura chunk also has a '''boost''' value from 0 to 100. It does not affect v
 
 The [[Thaumic Infuser]], [[Thaumic Duplicator]], [[Thaumic Restorer]] and [[Thaumic Crystalizer]] take boost from their chunk, one point at a time, up to 10 each. Each point makes the machine draw vis and work faster; see the machine pages.
 
-[[Category:Mechanics]]
+[[Category:Mechanics]] [[Category:Thaumcraft 2]]

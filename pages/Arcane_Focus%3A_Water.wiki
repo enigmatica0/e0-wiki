@@ -48,4 +48,4 @@ The tooltip reads "Range: Long - Focus: Medium". Repairing it in a [[Thaumic Res
 * [[Arcane Bore]]
 
 [[Category:Items]]
-[[Category:Tools]]
+[[Category:Tools]] [[Category:Thaumcraft 2]]

@@ -38,4 +38,4 @@ Requires the research [[List of research#Void Ingot|Void Ingot]].
 
 The full Void Metal armor set gives 20 armor points (helm 3, chestplate 8, leggings 6, boots 3), the same as diamond armor.
 
-[[Category:Items]] [[Category:Armor]] [[Category:Void]]
+[[Category:Items]] [[Category:Armor]] [[Category:Void]] [[Category:Thaumcraft 2]]

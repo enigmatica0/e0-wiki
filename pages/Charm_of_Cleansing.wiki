@@ -49,4 +49,4 @@ Each removal costs 1 durability. After 50 removals the charm breaks.
 * [[Charm of the Dead]]
 * [[Charm of Souls]]
 
-[[Category:Charms]] [[Category:Items]]
+[[Category:Charms]] [[Category:Items]] [[Category:Thaumcraft 2]]

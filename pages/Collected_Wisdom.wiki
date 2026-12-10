@@ -31,4 +31,4 @@ An [[Occultic Enchanter]] with Collected Wisdom can put four enchantments on an 
 == Installation ==
 Right-clicking a machine with the upgrade puts it into a free upgrade slot, if the machine accepts that upgrade and does not already have one of the same kind. A [[Wand of Reversal]] removes the last installed upgrade and drops it.
 
-[[Category:Items]]
+[[Category:Items]] [[Category:Thaumcraft 2]]

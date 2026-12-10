@@ -31,4 +31,4 @@ Every 2 seconds (real time, per player), each damaged item with Self Repair in t
 
 * [[Enchantments]]
 
-[[Category:Enchantments]]
+[[Category:Enchantments]] [[Category:Thaumcraft 2]]

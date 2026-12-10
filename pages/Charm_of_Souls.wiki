@@ -40,4 +40,4 @@ While the Charm of Souls is anywhere in a player's inventory, it absorbs experie
 * [[Charm of the Dead]]
 * [[Charm of Cleansing]]
 
-[[Category:Charms]] [[Category:Items]]
+[[Category:Charms]] [[Category:Items]] [[Category:Thaumcraft 2]]

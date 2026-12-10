@@ -25,4 +25,4 @@ The item is placed on the top face of a block. As with vanilla flowers, the plan
 
 [[Category:Blocks]]
 [[Category:Plants]]
-[[Category:Taint]]
+[[Category:Taint]] [[Category:Thaumcraft 2]]

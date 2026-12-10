@@ -50,4 +50,4 @@ The Dark Infuser does not work while it receives redstone power.
 == Mechanics ==
 While working it adds 2 bad vibes (see [[Aura#Vibes|Aura]]) to its chunk every 62 ticks (3.1 seconds). It glows while working; in this port the glow is also shown to players on a server.
 
-[[Category:Machines]]
+[[Category:Machines]] [[Category:Thaumcraft 2]]

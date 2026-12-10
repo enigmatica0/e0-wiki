@@ -59,4 +59,4 @@ The [[Thaumic Restorer]] repairs foci at 0.05 vis per point of damage.
 * [[Arcane Singularity]]
 
 [[Category:Items]]
-[[Category:Tools]]
+[[Category:Tools]] [[Category:Thaumcraft 2]]

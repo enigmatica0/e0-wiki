@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render isometric block icons (Minecraft Wiki style) from JSON box models.
 
-Model format (models/*.json, one object per block, keyed by in-game name):
+Model format (tools/tc2/models/*.json, one object per block, keyed by in-game name):
   {"Crucible": {"boxes": [BOX, ...]}}
 Coordinates are in pixels of a 16-pixel block: x east, y up, z south; [0,0,0] is the
 bottom north-west corner, [16,16,16] the opposite corner.

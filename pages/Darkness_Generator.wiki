@@ -50,4 +50,4 @@ Removing the seeds resets progress to 0. If the output slot is full, progress st
 
 Each tick while processing there is a 1 in (50 + ''moon'' + ''light'') chance of a lightning effect between the monolith and the generator; it is only visual.
 
-[[Category:Blocks]] [[Category:Machines]]
+[[Category:Blocks]] [[Category:Machines]] [[Category:Thaumcraft 2]]
