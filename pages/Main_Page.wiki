@@ -1,5 +1,15 @@
 '''Enigmatica Zero Wiki'''
 
-This wiki documents the Enigmatica Zero modpack (Minecraft 1.2.5) as played on the server.
+This wiki documents the Enigmatica Zero modpack (Minecraft 1.2.5) as played on the server. Values are taken from the source code of the versions the server runs, including the pack's multiplayer ports and fixes.
 
+== Mods ==
+* [[Thaumcraft 2]] – magic: aura, vis, alchemy, research, infusion
+* [[The Aether]] – a sky dimension with its own blocks, tools, mobs and dungeons
+
+== World ==
 * [[Terrain generation]]
+
+== About ==
+Page sources are kept in the [https://github.com/enigmatica0/e0-wiki enigmatica0/e0-wiki] repository and synced both ways every two minutes: edits made here are committed to git, and changes pushed to git appear here. Thaumcraft recipe sections and the recipe, research and vis value lists are generated from the mod's code.
+
+__NOTOC__
