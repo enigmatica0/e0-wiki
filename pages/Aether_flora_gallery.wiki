@@ -1,0 +1,23 @@
+Screenshots of the plants of the [[Aether dimension|Aether]] as the pack runs them: the flora added by Enigmatica Zero (playtest content, not released yet) and the original Aether's plants and trees. Each scene is built on a small platform in the Aether and photographed in the game client at noon. For where the plants grow see [[Aether biomes]]; for the original plants see [[Aether flowers]] and [[Aether world generation]].
+
+<!-- generated:gallery begin -->
+<gallery mode="packed" heights="220px">
+File:Aether flora - Puffgrass.png|'''Puffgrass''': Ground cover (block 450:0) of the Sky Shallows, White Meadows, Skyroot Kelpwoods and Crag Fields. By hand it drops an Aerroot 1 time in 12, else Wheat Seeds 1 time in 16; shears give the tuft.
+File:Aether flora - Skybell.png|'''Skybell''': Flower (450:1) of the Sky Shallows and the Drifting Archipelago's islets; crafts into 2 Light Blue Dye.
+File:Aether flora - Sunpetal.png|'''Sunpetal''': Flower (450:2) of the White Meadows; crafts into 2 Dandelion Yellow.
+File:Aether flora - Embercup.png|'''Embercup''': Flower (450:3) of the Crag Fields; crafts into 2 Rose Red.
+File:Aether flora - Aerroot.png|'''Aerroot''': Crop (block 449) planted from Aerroot on wet farmland; stages 0 to 7, left to right. An Ambrosium Shard advances it 2 to 4 stages; a mature plant drops 1 to 3 Aerroots.
+File:Aether flora - Cloudcotton.png|'''Cloudcotton''': Grows on Cold Aercloud (block 451): a bud (left) becomes a puff. A puff gives 2 to 3 Cloudcotton and goes back to a bud; 2 Cloudcotton make String.
+File:Aether flora - Zanite Lichen.png|'''Zanite Lichen''': Grows on stone faces around Zanite Ore in the Crag Fields and Frost Crags (block 452). It does not spread and is not climbable; shears take it, by hand it drops nothing. Crafts into Magenta Dye.
+File:Aether flora - White Flower and bushes.png|'''[[White Flower|White Flower and bushes]]''': On Enchanted Aether Grass a White Flower (left) grows into a bush 2, then 3 blocks tall (block 443). Breaking a bush drops one White Flower per block.
+File:Aether flora - Berry Bush.png|'''[[Berry Bush]]''': On Enchanted Aether Grass a picked bush drops 2 to 4 Enchanted Blue Berries (1 to 2 Blue Berries on Aether Grass) and leaves a Bush Stem (right), which grows back.
+File:Aether flora - Skyroot tree.png|'''[[Skyroot Log|Skyroot tree]]''': Skyroot Logs and Leaves, from the Aether's tree generator (AetherGenSkyroot).
+File:Aether flora - Golden Oak.png|'''[[Golden Oak Log|Golden Oak]]''': Golden Oak Logs and Leaves, from the Aether's golden oak generator (AetherGenGoldenOak).
+</gallery>
+<!-- generated:gallery end -->
+
+== See also ==
+* [[The Aether]]
+* [[Aether biomes]]
+
+[[Category:The Aether]]

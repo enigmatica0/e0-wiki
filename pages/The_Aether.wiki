@@ -13,6 +13,7 @@ The dungeons are the [[Bronze Dungeon]] (boss: [[Slider]]), the [[Silver Dungeon
 * [[Aether dimension]] – sky, falling out, day and night, weather, banned blocks, mob spawning
 * [[Aether world generation]] – islands, clouds, ores, trees, flowers
 * [[Aether biomes]] – biomes from the terrain's shape: Sky Shallows, White Meadows, Quicksoil Shoals, Crag Fields, Frost Crags, Ambrosium Spires (playtest content, not released yet)
+* [[Aether flora gallery]] – screenshots of the Aether's plants and trees, with the flora added for the playtest
 
 == Blocks ==
 ; Natural
