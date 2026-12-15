@@ -1,0 +1,202 @@
+# Gallery spec: Aether flora (aether-mp-port e0/integ, docs/aether-flora.md section 11) and the Aether trees.
+# Format: tools/gallery/README.md. Run:
+#   python3 tools/gallery/gallery.py tools/gallery/specs/aether-flora.toml --server-release ~/e0/build/server-release-0.15.0
+
+title = "Aether flora gallery"
+file_prefix = "Aether flora"            # images: "Aether flora - <name>.png"
+categories = ["The Aether"]
+intro = """
+Screenshots of the plants of the [[Aether dimension|Aether]] as the pack runs them: the flora added by Enigmatica Zero (playtest content, not released yet) and the original Aether's plants and trees. Each scene is built on a small platform in the Aether and photographed in the game client at noon. For where the plants grow see [[Aether biomes]]; for the original plants see [[Aether flowers]] and [[Aether world generation]].
+"""
+outro = """
+== See also ==
+* [[The Aether]]
+* [[Aether biomes]]
+"""
+
+dimension = 3                           # the Aether
+time = 6000                             # noon
+seed = "gallery"
+origin = [20000, 20000]                 # x, z of the first scene; scenes go east every `spacing` blocks
+y = 100                                 # the ground block of every scene
+spacing = 40
+clear = 12                              # air cleared around the row of scenes (blocks each side)
+height = 128                            # the Aether's world height
+
+[gallery]                               # attributes of the <gallery> tag
+mode = "packed"
+heights = "220px"
+
+[image]
+screen = "1280x720"
+crop = "640x360+320+180"                # the middle of the game window (854x480 at 213, 120)
+size = "640x360"
+
+[defaults]
+ground = "AetherBlocks.Grass"           # the platform's top layer (5x5 for floor = 2)
+base = "AetherBlocks.Dirt"              # the layer under it
+floor = 2
+camera = { target = [0, 1.4, 0], dist = 3.4, height = 0.9, angle = 20 }
+
+# ------------------------------------------------------------------ Enigmatica Zero flora, batch 1
+
+[[entry]]
+id = "puffgrass"
+name = "Puffgrass"
+text = "Ground cover (block 450:0) of the Sky Shallows, White Meadows, Skyroot Kelpwoods and Crag Fields. By hand it drops an Aerroot 1 time in 12, else Wheat Seeds 1 time in 16; shears give the tuft."
+place = [
+  { block = "AetherBlocks.AetherPlant:0", at = [0, 1, 0] },
+  { block = "AetherBlocks.AetherPlant:0", at = [-1, 1, 0] },
+  { block = "AetherBlocks.AetherPlant:0", at = [1, 1, -1] },
+  { block = "AetherBlocks.AetherPlant:0", at = [0, 1, 1] },
+  { block = "AetherBlocks.AetherPlant:0", at = [-1, 1, -1] },
+  { block = "AetherBlocks.AetherPlant:0", at = [1, 1, 1] },
+]
+
+[[entry]]
+id = "skybell"
+name = "Skybell"
+text = "Flower (450:1) of the Sky Shallows and the Drifting Archipelago's islets; crafts into 2 Light Blue Dye."
+place = [
+  { block = "AetherBlocks.AetherPlant:1", at = [0, 1, 0] },
+  { block = "AetherBlocks.AetherPlant:1", at = [-1, 1, -1] },
+  { block = "AetherBlocks.AetherPlant:1", at = [1, 1, 1] },
+]
+
+[[entry]]
+id = "sunpetal"
+name = "Sunpetal"
+text = "Flower (450:2) of the White Meadows; crafts into 2 Dandelion Yellow."
+place = [
+  { block = "AetherBlocks.AetherPlant:2", at = [0, 1, 0] },
+  { block = "AetherBlocks.AetherPlant:2", at = [-1, 1, -1] },
+  { block = "AetherBlocks.AetherPlant:2", at = [1, 1, 1] },
+]
+
+[[entry]]
+id = "embercup"
+name = "Embercup"
+text = "Flower (450:3) of the Crag Fields; crafts into 2 Rose Red."
+place = [
+  { block = "AetherBlocks.AetherPlant:3", at = [0, 1, 0] },
+  { block = "AetherBlocks.AetherPlant:3", at = [-1, 1, -1] },
+  { block = "AetherBlocks.AetherPlant:3", at = [1, 1, 1] },
+]
+
+[[entry]]
+id = "aerroot"
+name = "Aerroot"
+text = "Crop (block 449) planted from Aerroot on wet farmland; stages 0 to 7, left to right. An Ambrosium Shard advances it 2 to 4 stages; a mature plant drops 1 to 3 Aerroots."
+floor = 4
+place = [
+  { block = "60:7", from = [-3, 0, 0], to = [4, 0, 0] },
+  { block = "9", from = [-3, 0, -1], to = [4, 0, -1] },
+  { block = "AetherBlocks.Aerroot:0", at = [-3, 1, 0] },
+  { block = "AetherBlocks.Aerroot:1", at = [-2, 1, 0] },
+  { block = "AetherBlocks.Aerroot:2", at = [-1, 1, 0] },
+  { block = "AetherBlocks.Aerroot:3", at = [0, 1, 0] },
+  { block = "AetherBlocks.Aerroot:4", at = [1, 1, 0] },
+  { block = "AetherBlocks.Aerroot:5", at = [2, 1, 0] },
+  { block = "AetherBlocks.Aerroot:6", at = [3, 1, 0] },
+  { block = "AetherBlocks.Aerroot:7", at = [4, 1, 0] },
+]
+camera = { target = [0.5, 1, 0], dist = 5, height = 1.6, angle = 0 }
+
+[[entry]]
+id = "cloudcotton"
+name = "Cloudcotton"
+text = "Grows on Cold Aercloud (block 451): a bud (left) becomes a puff. A puff gives 2 to 3 Cloudcotton and goes back to a bud; 2 Cloudcotton make String."
+ground = "AetherBlocks.Aercloud:0"
+base = "AetherBlocks.Aercloud:0"
+floor = 1
+place = [
+  { block = "AetherBlocks.Cloudcotton:0", at = [-1, 1, 0] },
+  { block = "AetherBlocks.Cloudcotton:1", at = [0, 1, -1] },
+  { block = "AetherBlocks.Cloudcotton:1", at = [1, 1, 0] },
+]
+camera = { target = [0, 1.2, 0], dist = 3, height = 1.8, angle = 0 }
+
+[[entry]]
+id = "lichen"
+name = "Zanite Lichen"
+text = "Grows on stone faces around Zanite Ore in the Crag Fields and Frost Crags (block 452). It does not spread and is not climbable; shears take it, by hand it drops nothing. Crafts into Magenta Dye."
+ground = "AetherBlocks.Holystone"
+base = "AetherBlocks.Holystone"
+place = [
+  { block = "AetherBlocks.Holystone", from = [-1, 1, -1], to = [1, 3, -1] },
+  { block = "AetherBlocks.ZaniteOre", at = [0, 2, -1] },
+  { block = "AetherBlocks.ZaniteLichen:4", at = [-1, 1, 0] },
+  { block = "AetherBlocks.ZaniteLichen:4", at = [-1, 2, 0] },
+  { block = "AetherBlocks.ZaniteLichen:4", at = [0, 1, 0] },
+  { block = "AetherBlocks.ZaniteLichen:4", at = [1, 2, 0] },
+  { block = "AetherBlocks.ZaniteLichen:4", at = [0, 3, 0] },
+]
+camera = { target = [0, 2, -0.5], dist = 5, height = 0.6, angle = 15 }
+
+[[entry]]
+id = "whiteflower"
+name = "White Flower and bushes"
+link = "White Flower"
+text = "On Enchanted Aether Grass a White Flower (left) grows into a bush 2, then 3 blocks tall (block 443). Breaking a bush drops one White Flower per block."
+# plain grass: on Enchanted Aether Grass the flower and the 2-tall bush could grow while the gallery is shot
+place = [
+  { block = "AetherBlocks.WhiteFlower", at = [-1, 1, 0] },
+  { column = ["AetherBlocks.WhiteFlowerBush:0", "AetherBlocks.WhiteFlowerBush:1"], at = [0, 1, 0] },
+  { column = ["AetherBlocks.WhiteFlowerBush:0", "AetherBlocks.WhiteFlowerBush:0", "AetherBlocks.WhiteFlowerBush:1"], at = [1, 1, 0] },
+]
+camera = { target = [0, 1.8, 0], dist = 5, height = 0.8, angle = 10 }
+
+[[entry]]
+id = "berrybush"
+name = "Berry Bush"
+link = "Berry Bush"
+text = "On Enchanted Aether Grass a picked bush drops 2 to 4 Enchanted Blue Berries (1 to 2 Blue Berries on Aether Grass) and leaves a Bush Stem (right), which grows back."
+ground = "AetherBlocks.Grass:1"
+place = [
+  { block = "AetherBlocks.BerryBush", at = [-1, 1, 0] },
+  { block = "AetherBlocks.BerryBush", at = [0, 1, -1] },
+  { block = "AetherBlocks.BushStem", at = [1, 1, 0] },
+]
+
+# ------------------------------------------------------------------ the original Aether's trees (world generators)
+
+[[entry]]
+id = "skyroot"
+name = "Skyroot tree"
+link = "Skyroot Log"
+text = "Skyroot Logs and Leaves, from the Aether's tree generator (AetherGenSkyroot)."
+place = [{ gen = "AetherGenSkyroot", at = [0, 1, 0], seed = 3 }]
+camera = { target = [0, 4, 0], dist = 11, height = 1.5, angle = 20 }
+
+[[entry]]
+id = "goldenoak"
+name = "Golden Oak"
+link = "Golden Oak Log"
+text = "Golden Oak Logs and Leaves, from the Aether's golden oak generator (AetherGenGoldenOak)."
+place = [{ gen = "AetherGenGoldenOak", at = [0, 1, 0], seed = 5 }]
+camera = { target = [0, 6, 0], dist = 16, height = 1, angle = 20 }
+
+# ------------------------------------------------------------------ planned trees (docs/aether-flora.md section 10)
+# Being built on aether-mp-port branch e0/trees; no generator classes yet (2026-12-15). When the branch has them and a
+# server release contains it: uncomment, fix the class names (any class with a WorldGenerator generate or a method
+# (World, Random, int, int, int); "args" go to its constructor as ints, "method" picks a method by name), and adjust
+# each camera's dist/target to the tree's size. Leave a floor big enough for wide trees (floor = 3 or 4).
+#
+# [[entry]]
+# id = "kelpwood"
+# name = "Kelpwood"
+# text = "..."
+# place = [{ gen = "AetherGenKelpwood", at = [0, 1, 0], seed = 1 }]
+# camera = { target = [0, 6, 0], dist = 14, height = 1, angle = 20 }
+#
+# [[entry]]
+# id = "greatgoldenoak"
+# name = "Great Golden Oak"
+# text = "..."
+# floor = 4
+# place = [{ gen = "AetherGenGreatGoldenOak", at = [0, 1, 0], seed = 1 }]
+# camera = { target = [0, 9, 0], dist = 20, height = 1, angle = 20 }
+#
+# Likewise: Spirewood, Frostpine (ground = "AetherBlocks.Holystone" or snow as the generator needs), Underbough
+# (hangs from an underside: build a ceiling with a fill op and generate below it), Giant Glowcap, Blightwood,
+# Drifting Crystal Isle (floor = -1: no platform).

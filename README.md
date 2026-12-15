@@ -47,6 +47,7 @@ vanilla icons `MC <name>.png`, Thaumcraft texture sheets `TC2 <sheet>.png`.
 | `tools/fetch_vanilla_icons.py` | vanilla `MC <name>.png` icons |
 | `tools/tc2/` | Thaumcraft 2 generators (recipes, icons, block renders, structures, 3D viewer in `tools/tc2/widget/`) |
 | `tools/aether/` | Aether icons cut from the mod's texture sheets |
+| `tools/gallery/` | screenshot galleries: scenes from a spec built on a test server, shot in the headless client, written as a `<gallery>` page (`tools/gallery/README.md`) |
 
 Spaces become `_`, `/` becomes `%2F`, `:` becomes `%3A`, the namespace is the directory.
 
