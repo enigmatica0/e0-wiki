@@ -114,7 +114,7 @@ The Antique Atlas (4.4.0-e0.7) draws each biome with its own tiles: Sky Shallows
 
 == See also ==
 * [[Aether world generation]]
-* [[Aether flora gallery]] – screenshots of the plants that grow in these biomes
+* [[Aether flora and trees]] – screenshots of the plants and trees that grow in these biomes
 * [[The Aether]]
 
 [[Category:The Aether]] [[Category:World generation]]

@@ -70,6 +70,8 @@ origin = [20000, 20000]                 # x, z of the first scene; the others go
 y = 100                                 # y of every scene's ground block
 spacing = 40
 clear = 12                              # blocks of air cleared on each side of the row (and 10 below, 30 above)
+clear_below = 10                        # blocks of air cleared below the scenes' ground
+clear_above = 30                        # and above it (for tall trees: up to the top of the world)
 height = 128                            # the dimension's world height
 biome = 1                               # optional: biome id stored in the cleared columns (grass colour)
 view_distance = 1                       # client render distance (0 far .. 3 tiny)
@@ -111,7 +113,7 @@ plants go at `y = 1`; +x is east, +z south.
 | `{ block = "B", at = [x, y, z] }` | one block |
 | `{ block = "B", from = [x, y, z], to = [x, y, z] }` | fill a box |
 | `{ column = ["B1", "B2", ...], at = [x, y, z] }` | blocks stacked upwards from `at` (tall plants, bushes) |
-| `{ gen = "Class", at = [x, y, z], seed = 1, args = [..], method = "name" }` | run a world generator at `at`: the class (a mod class by its simple name, or a full name) is constructed with the int `args` (`boolean` parameters take 0/1); a `WorldGenerator` is run with `generate(world, random, x, y, z)`, any other class through its method with the parameters `(World, Random, int, int, int)` (static or not; `method` picks one by name). The Random is seeded with `seed`: change it for another tree shape |
+| `{ gen = "Class", at = [x, y, z], seed = 1, args = [..], method = "name" }` | run a world generator at `at`: the class (a mod class by its simple name, or a full name) is constructed with the int `args` (`boolean` parameters take 0/1); a `WorldGenerator` is run with `generate(world, random, x, y, z)`, any other class through its method with the parameters `(World, Random, int, int, int)` (static or not; `method` picks one by name; `args` no constructor takes go to a static method's further int/boolean parameters, as `AetherTrees.crystalIsle(world, random, x, y, z, variant)`). The Random is seeded with `seed`: change it for another tree shape |
 
 Blocks are placed without block updates, so a plant stays even where it could not be planted, and the order does not
 matter; add `notify = true` to an op to place it as the game would (neighbours updated). `B` is `ID` or `ID:META`, with

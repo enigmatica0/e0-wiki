@@ -25,7 +25,9 @@ import net.minecraft.server.MinecraftServer;
  *    gen DIM X Y Z CLASS SEED [ARG...] run a world generator: CLASS (a mod class name)
  *                                      constructed with the int ARGs; a WorldGenerator's generate(world, rand, x,
  *                                      y, z), else the class's (static or instance) method with the parameters
- *                                      (World, Random, int, int, int), named by an ARG "method=NAME" if several
+ *                                      (World, Random, int, int, int), named by an ARG "method=NAME" if several;
+ *                                      ARGs no constructor takes go to a static method's further int/boolean
+ *                                      parameters: (World, Random, int, int, int, ARG...)
  *    biome DIM X0 Z0 X1 Z1 BIOME       set the stored biome id of the columns (for chunks not yet sent)
  *    light DIM X0 Y0 Z0 X1 Y1 Z1       recompute sky and block light in the box
  *    hold PLAYER DIM X Y Z YAW PITCH TIME X0 Y0 Z0 X1 Y1 Z1
@@ -193,7 +195,10 @@ public class mod_E0Gallery extends BaseMod implements IChatHandler {
          for (int x = x0; x <= x1; x++) {
             for (int z = z0; z <= z1; z++) {
                for (int y = y1; y >= y0; y--) {   // top down: clearing opens the sky from above
-                  w.setBlockAndMetadata(x, y, z, b[0], b[1]);
+                  // again if the old block's removal put something there (a picked Berry Bush leaves its stem)
+                  for (int k = 0; k < 3 && (k == 0 || w.getBlockId(x, y, z) != b[0]); k++) {
+                     w.setBlockAndMetadata(x, y, z, b[0], b[1]);
+                  }
                }
             }
          }
@@ -258,12 +263,20 @@ public class mod_E0Gallery extends BaseMod implements IChatHandler {
          if (o instanceof WorldGenerator && method == null) {
             ok = ((WorldGenerator)o).generate(w, r, x, y, z);
          } else {
+            // ARGs no constructor took go to a static method's parameters after (World, Random, int, int, int)
+            int extra = o == null ? args.size() : 0;
             Method m = null;
             for (Class k = cls; k != null && m == null; k = k.getSuperclass()) {
                for (Method mm : k.getDeclaredMethods()) {
                   Class[] p = mm.getParameterTypes();
-                  if (p.length == 5 && p[0].isAssignableFrom(World.class) && p[1] == Random.class && p[2] == int.class && p[3] == int.class
-                     && p[4] == int.class && (method == null || mm.getName().equals(method))) {
+                  boolean fits = p.length == 5 + extra && p[0].isAssignableFrom(World.class) && p[1] == Random.class && p[2] == int.class
+                     && p[3] == int.class && p[4] == int.class && (method == null || mm.getName().equals(method))
+                     && (extra == 0 || Modifier.isStatic(mm.getModifiers()));
+                  for (int i = 5; i < p.length && fits; i++) {
+                     fits = p[i] == int.class || p[i] == boolean.class;
+                  }
+
+                  if (fits) {
                      m = mm;
                      break;
                   }
@@ -278,8 +291,19 @@ public class mod_E0Gallery extends BaseMod implements IChatHandler {
                throw new NoSuchMethodException(cn + ": no constructor for " + args);
             }
 
+            Class[] p = m.getParameterTypes();
+            Object[] v = new Object[p.length];
+            v[0] = w;
+            v[1] = r;
+            v[2] = x;
+            v[3] = y;
+            v[4] = z;
+            for (int i = 5; i < p.length; i++) {
+               v[i] = p[i] == int.class ? (Object)args.get(i - 5) : (Object)(args.get(i - 5) != 0);
+            }
+
             m.setAccessible(true);
-            ok = m.invoke(Modifier.isStatic(m.getModifiers()) ? null : o, w, r, x, y, z);
+            ok = m.invoke(Modifier.isStatic(m.getModifiers()) ? null : o, v);
          }
 
          return "generated " + ok;

@@ -1,12 +1,13 @@
-# Gallery spec: Aether flora (aether-mp-port e0/integ, docs/aether-flora.md section 11) and the Aether trees.
+# Gallery spec: Aether flora (aether-mp-port e0/integ, docs/aether-flora.md section 11) and the Aether trees (sections
+# 10 and 12; built by the static methods of AetherTrees).
 # Format: tools/gallery/README.md. Run:
 #   python3 tools/gallery/gallery.py tools/gallery/specs/aether-flora.toml --server-release ~/e0/build/server-release-0.15.0
 
-title = "Aether flora gallery"
+title = "Aether flora and trees"
 file_prefix = "Aether flora"            # images: "Aether flora - <name>.png"
 categories = ["The Aether"]
 intro = """
-Screenshots of the plants of the [[Aether dimension|Aether]] as the pack runs them: the flora added by Enigmatica Zero (playtest content, not released yet) and the original Aether's plants and trees. Each scene is built on a small platform in the Aether and photographed in the game client at noon. For where the plants grow see [[Aether biomes]]; for the original plants see [[Aether flowers]] and [[Aether world generation]].
+Screenshots of the plants and trees of the [[Aether dimension|Aether]] as the pack runs them: the flora and trees added by Enigmatica Zero (playtest content, not released yet) and the original Aether's plants and trees. Each scene is built in the Aether's open sky, on a small platform where it needs one, and photographed in the game client at noon. For where they grow see [[Aether biomes]]; for the original plants see [[Aether flowers]] and [[Aether world generation]].
 """
 outro = """
 == See also ==
@@ -18,9 +19,11 @@ dimension = 3                           # the Aether
 time = 6000                             # noon
 seed = "gallery"
 origin = [20000, 20000]                 # x, z of the first scene; scenes go east every `spacing` blocks
-y = 100                                 # the ground block of every scene
-spacing = 40
-clear = 12                              # air cleared around the row of scenes (blocks each side)
+y = 80                                  # the ground block of every scene (the Elder Kelpwood is 45 tall)
+spacing = 64
+clear = 96                              # air cleared around the row of scenes (blocks each side), so the trees
+clear_below = 79                        # stand in open sky: down to the bottom of the world
+clear_above = 47                        # and up to the top
 height = 128                            # the Aether's world height
 
 [gallery]                               # attributes of the <gallery> tag
@@ -176,27 +179,99 @@ text = "Golden Oak Logs and Leaves, from the Aether's golden oak generator (Aeth
 place = [{ gen = "AetherGenGoldenOak", at = [0, 1, 0], seed = 5 }]
 camera = { target = [0, 6, 0], dist = 16, height = 1, angle = 20 }
 
-# ------------------------------------------------------------------ planned trees (docs/aether-flora.md section 10)
-# Being built on aether-mp-port branch e0/trees; no generator classes yet (2026-12-15). When the branch has them and a
-# server release contains it: uncomment, fix the class names (any class with a WorldGenerator generate or a method
-# (World, Random, int, int, int); "args" go to its constructor as ints, "method" picks a method by name), and adjust
-# each camera's dist/target to the tree's size. Leave a floor big enough for wide trees (floor = 3 or 4).
-#
-# [[entry]]
-# id = "kelpwood"
-# name = "Kelpwood"
-# text = "..."
-# place = [{ gen = "AetherGenKelpwood", at = [0, 1, 0], seed = 1 }]
-# camera = { target = [0, 6, 0], dist = 14, height = 1, angle = 20 }
-#
-# [[entry]]
-# id = "greatgoldenoak"
-# name = "Great Golden Oak"
-# text = "..."
-# floor = 4
-# place = [{ gen = "AetherGenGreatGoldenOak", at = [0, 1, 0], seed = 1 }]
-# camera = { target = [0, 9, 0], dist = 20, height = 1, angle = 20 }
-#
-# Likewise: Spirewood, Frostpine (ground = "AetherBlocks.Holystone" or snow as the generator needs), Underbough
-# (hangs from an underside: build a ceiling with a fill op and generate below it), Giant Glowcap, Blightwood,
-# Drifting Crystal Isle (floor = -1: no platform).
+# ------------------------------------------------------------------ Enigmatica Zero trees (docs/aether-flora.md 10, 12)
+# AetherTrees: upright trees at the trunk's first block (soil at y - 1; 2x2 trees: the smallest corner); the Underbough
+# at its top log (soil at y + 1); the Crystal Isle at its islet's bottom, in empty air. Extra args go to the method.
+
+[[entry]]
+id = "kelpwood"
+name = "Kelpwood"
+text = "The Skyroot Kelpwoods' giant: a skyroot trunk 18 to 32 tall with blade tufts on alternating sides and a canopy of stacked leaf discs. A Skyroot Sapling on Enchanted Aether Grass grows one 1 time in 4."
+place = [{ gen = "AetherTrees", method = "kelpwood", at = [0, 1, 0], seed = 1 }]
+camera = { target = [0, 14, 0], dist = 24, height = 2, angle = 15 }
+
+[[entry]]
+id = "elderkelpwood"
+name = "Elder Kelpwood"
+text = "One Kelpwood in 8: a 2x2 skyroot trunk 28 to 40 tall, leaf discs of radius 5 and a second, smaller canopy halfway up. A 2x2 of Skyroot Saplings on Enchanted Aether Grass grows one."
+floor = 3
+place = [{ gen = "AetherTrees", method = "elderKelpwood", at = [0, 1, 0], seed = 1 }]
+camera = { target = [1, 21, 1], dist = 36, height = 3, angle = 15 }
+
+[[entry]]
+id = "greatgoldenoak"
+name = "Great Golden Oak"
+link = "Golden Oak Log"
+text = "A 2x2 golden oak trunk 8 to 12 tall whose branches end in blobs of golden leaves, about 13 across; in the Kelpwoods and alone in the White Meadows. A 2x2 of Golden Oak Saplings on Enchanted Aether Grass grows one."
+floor = 3
+place = [{ gen = "AetherTrees", method = "greatGoldenOak", at = [0, 1, 0], seed = 1 }]
+camera = { target = [1, 7, 1], dist = 19, height = 3, angle = 20 }
+
+[[entry]]
+id = "frostpine"
+name = "Frostpine"
+text = "A narrow cone 5 to 9 tall of grey-blue bark and frosted needles, some capped with snow; on the icestone of the Frost Crags and on Crag Fields ledges. Its sapling grows on icestone, Aether grass or dirt."
+ground = "AetherBlocks.Icestone"
+base = "AetherBlocks.Holystone"
+place = [{ gen = "AetherTrees", method = "frostpine", at = [0, 1, 0], seed = 1 }]
+camera = { target = [0, 4, 0], dist = 9, height = 1.5, angle = 20 }
+
+[[entry]]
+id = "spirewood"
+name = "Spirewood"
+text = "A gnarled, leaning trunk of pale bark with gold veins and clusters of Crystal Leaves on the Ambrosium Spires' ledges, rooted in ambrosium ore. Crystal Leaves drop its sapling, which grows only on ambrosium ore or an Ambrosium Block."
+ground = "AetherBlocks.Holystone"
+base = "AetherBlocks.Holystone"
+place = [{ gen = "AetherTrees", method = "spirewood", at = [0, 1, 0], seed = 1 }]
+camera = { target = [0, 4.5, 0], dist = 10, height = 1.5, angle = 20 }
+
+[[entry]]
+id = "underbough"
+name = "Underbough"
+text = "An upside-down skyroot hanging from the underside of islands, mostly in the Drifting Archipelago: a trunk 4 to 8 long and a cone of pale blue-grey leaves widest at the bottom. Its sapling is planted under grass, dirt or holystone."
+floor = -1
+place = [
+  { block = "AetherBlocks.Holystone", from = [-3, 14, -3], to = [3, 14, 3] },
+  { block = "AetherBlocks.Dirt", from = [-3, 15, -3], to = [3, 15, 3] },
+  { block = "AetherBlocks.Grass", from = [-3, 16, -3], to = [3, 16, 3] },
+  { gen = "AetherTrees", method = "underbough", at = [0, 13, 0], seed = 1 },
+]
+camera = { target = [0, 10, 0], dist = 16, height = -3, angle = 20 }
+
+[[entry]]
+id = "crystalisle"
+name = "Drifting Crystal Isle"
+text = "A floating islet of holystone and grass with a skyroot trunk and two tiers of Crystal Leaves, half of them fruit (White Apples); in the Drifting Archipelago 1 chunk in 3, elsewhere as the original 1 in 32."
+floor = -1
+place = [{ gen = "AetherTrees", method = "crystalIsle", at = [0, 2, 0], seed = 1, args = [0] }]
+camera = { target = [0, 7, 0], dist = 14, height = 3, angle = 20 }
+
+[[entry]]
+id = "crystalislespire"
+name = "Drifting Crystal Isle (Spirewood)"
+text = "One Crystal Isle in 3 grows a Spirewood trunk instead of skyroot."
+floor = -1
+place = [{ gen = "AetherTrees", method = "crystalIsle", at = [0, 2, 0], seed = 1, args = [1] }]
+camera = { target = [0, 7, 0], dist = 14, height = 3, angle = 20 }
+
+# ------------------------------------------------------------------ the new woods
+
+[[entry]]
+id = "frostpinewood"
+name = "Frostpine Log and Planks"
+text = "Frostpine Log (393:4) and Frostpine Planks (394:1, 4 from a log). The planks take the place of skyroot planks in the Aether's recipes (sticks, workbench, tools, chests), except Skyroot Stairs and Fences."
+place = [
+  { column = ["AetherBlocks.Log:4", "AetherBlocks.Log:4"], at = [-1, 1, 0] },
+  { block = "AetherBlocks.Plank:1", from = [0, 1, 0], to = [1, 2, 0] },
+]
+camera = { target = [0, 1.8, 0], dist = 4.5, height = 1.2, angle = 25 }
+
+[[entry]]
+id = "spirewoodwood"
+name = "Spirewood Log and Planks"
+text = "Spirewood Log (393:6) and Spirewood Planks (394:2, 4 from a log): pale cream with a gold grain. Like Frostpine Planks they work in the Aether's plank recipes except Skyroot Stairs and Fences."
+place = [
+  { column = ["AetherBlocks.Log:6", "AetherBlocks.Log:6"], at = [-1, 1, 0] },
+  { block = "AetherBlocks.Plank:2", from = [0, 1, 0], to = [1, 2, 0] },
+]
+camera = { target = [0, 1.8, 0], dist = 4.5, height = 1.2, angle = 25 }
