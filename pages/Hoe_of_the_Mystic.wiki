@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Hoe of the Mystic.png
 | type       = Tool
-| durability = 400
+| durability = 750
 | made       = Crafting table
 }}
 
@@ -36,7 +36,7 @@ Sneaking suppresses both effects. With the config option toolShift set to true, 
 {| class="wikitable"
 ! Stat !! Value
 |-
-| Durability || 400
+| Durability || 750
 |-
 | Enchantability || 5
 |-
@@ -44,6 +44,9 @@ Sneaking suppresses both effects. With the config option toolShift set to true, 
 |-
 | Repair cost in the [[Thaumic Restorer]] || 0.5 vis per point
 |}
+
+== Notes ==
+* Enigmatica Zero 0.13.16 raised the Thaumium tool material's durability from 400 to 750, for the Thaumium tools and the elemental tools made on it.
 
 == See also ==
 

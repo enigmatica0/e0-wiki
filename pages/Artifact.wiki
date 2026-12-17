@@ -107,6 +107,7 @@ Variant numbers are the item's metadata; see each artifact page for names. Chest
 * [[Eldritch Artifact]]
 * [[Quaesitum]]
 * [[Research]]
+* [[Relic Bag]] – holds any number of each artifact (Enigmatica Zero)
 
 [[Category:Items]]
 [[Category:Research]] [[Category:Thaumcraft 2]]

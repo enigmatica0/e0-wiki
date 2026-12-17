@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Thaumium Sword.png
 | type       = Weapon
-| durability = 400
+| durability = 750
 | damage     = 6
 | made       = Crafting table
 }}
@@ -20,6 +20,15 @@ The '''Thaumium Sword''' is a sword made from [[Thaumium Ingot]]s. It deals one 
 }}
 <!-- generated:recipes end -->
 
+=== Crafting with Skyroot Sticks ===
+With the Aether installed, a second recipe takes [[Skyroot Stick]]s in place of sticks (Enigmatica Zero 0.13.9; the Aether has no vanilla sticks). No research is needed:
+{{Crafting
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}
+|Output={{Slot|Thaumium Sword|icon=Thaumium Sword.png}}
+}}
+
 == Usage ==
 
 <!-- generated:uses begin -->
@@ -27,16 +36,19 @@ The '''Thaumium Sword''' is a sword made from [[Thaumium Ingot]]s. It deals one 
 * {{Item|Sword of the Zephyr|icon=Sword of the Zephyr.png|size=24px}} (crafting, research Sword of the Zephyr)
 <!-- generated:uses end -->
 
-The Thaumium Sword deals 6 damage (3 hearts); a diamond sword deals 7. It has 400 durability, using 1 per hit and 2 per block broken like other swords.
+The Thaumium Sword deals 6 damage (3 hearts); a diamond sword deals 7. It has 750 durability, using 1 per hit and 2 per block broken like other swords.
 
 == Material properties ==
 
 The Thaumium tool material has the following properties (diamond in brackets):
 * Harvest level: 3 (3)
-* Durability: 400 (1,561)
+* Durability: 750 (1,561)
 * Mining efficiency: 7.0 (8.0)
 * Damage bonus: 2 (3)
 * Enchantability: 22 (10)
+
+== Notes ==
+* Enigmatica Zero 0.13.16 raised the Thaumium tool material's durability from 400 to 750, for the Thaumium tools and the elemental tools made on it.
 
 == See also ==
 

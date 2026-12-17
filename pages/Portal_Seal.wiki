@@ -36,7 +36,9 @@ When something is next to the seal and a destination exists, the portal opens wi
 
 == Notes ==
 
-* In multiplayer, the destination selection does not wrap around on the server: right-clicking past the last destination leaves the seal without a destination until it is broken and placed again, or until a seal in its network is removed.
+* Right-clicking past the last destination wraps around to the first. If the selection ever points past the last destination, the seal sends to the first one.
+* A partner seal in an unloaded chunk stays linked; only a partner whose chunk is loaded and holds no seal any more is dropped from the network.
+* Enigmatica Zero 0.12.34 fixed both on the server: before, the selection did not wrap there (the portal opened but did not teleport), and partners in unloaded chunks were dropped.
 
 == See also ==
 

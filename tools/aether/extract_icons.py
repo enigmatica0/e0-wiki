@@ -124,6 +124,9 @@ E0 = {
     "Ambrosium Block": ("EB", 0),
     "Infused Ambrosium": ("EB", 1),
     "Zanite Cauldron": ("EB", 3),                  # side face
+    "Gravitic Controller": ("EB", 9),              # the front (lens)
+    "Aetheric Input Port": ("EB", 11),
+    "Light Bridge": ("EB", 13),
     "Cleansing Petal": ("I", 0, 0x9FE4FF),         # the Aechor Petal, tinted (ItemCleansingPetal)
     "Scaffold Weaver": ("EB", 16),                 # side face
     "Incorporeal Scaffold": ("EB", 19),

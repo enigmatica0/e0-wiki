@@ -1,0 +1,37 @@
+{{Infobox
+| image      = Grave.png
+| type       = Block
+| id         = 3005
+| hardness   = Unbreakable
+| resistance = 6000000.0
+| drops      = Nothing
+}}
+
+A '''Grave''' is a headstone that holds a dead player's items. When a player dies, their inventory, armor and Aether [[Accessories|accessories]] go into a grave at the spot instead of dropping, so they cannot despawn, burn or be picked up by others. It comes from E0Grave, an Enigmatica Zero mod by Miroslav.
+
+== Obtaining ==
+A grave appears only when a player dies with at least one item. It cannot be crafted, mined or blown up.
+
+== Placement ==
+The grave goes at the death spot, or the nearest place within 3 blocks: the search goes outwards in rings, at the death's height first, then 1, 2 and 3 blocks above and below. It can replace air, water, lava, fire, tall grass, dead bushes, snow cover and vines, nothing solid. A death below the world counts from Y 1, a death above it from the top. If there is no room, the items drop as usual.
+
+The headstone faces the way the dead player looked. The player gets the chat line "Your items are in a grave at x, y, z."
+
+== Usage ==
+Right-clicking the grave opens it: the grave disappears and its items go to the player on their next tick. Armor goes into empty armor slots, everything else into the inventory, and what does not fit drops at the player's feet. Aether accessories are not put back into the accessory slots; they go into the inventory.
+
+For the first 60 minutes after the death only the dead player can open the grave; anyone else gets "Here lies ''name''. Only they may open this grave for another ''N'' min." After that, anyone can open it. The time is counted in world time, so sleeping through a night in the Overworld, or the Sun Altar in the Aether, shortens it.
+
+== Properties ==
+* The block is a narrow upright slab (12 × 14 × 4 pixels) with an engraved face on both large sides.
+* It cannot be broken and resists every explosion. If it is removed anyway (creative mode, a world editor), its items drop.
+
+== Notes ==
+* Config in <code>config/e0.cfg</code>: <code>grave.block</code> (block ID, 3005), <code>grave.ownerMinutes</code> (60).
+* The grave takes the items before the Aether drops its accessories on death.
+* Added in Enigmatica Zero 0.13.14.
+
+== See also ==
+* [[Enigmatica Zero additions]]
+
+[[Category:Blocks]] [[Category:Enigmatica Zero]]

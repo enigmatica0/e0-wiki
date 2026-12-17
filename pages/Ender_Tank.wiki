@@ -1,0 +1,47 @@
+{{Infobox
+| image      = Ender Tank.png
+| type       = Block
+| id         = 3003
+| hardness   = 20.0
+| resistance = 60.0
+}}
+
+The '''Ender Tank''' is a liquid tank of 16 buckets whose contents are shared by every Ender Tank of the same three colours, anywhere in the world. It is an Enigmatica Zero addition (E0Struct, with BuildCraft), modelled on EnderStorage's Ender Chest; its liquid is separate from EnderStorage's chests.
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Blaze Rod|icon=MC Blaze Rod.png|link=mcw:Blaze Rod}}
+|B1={{Slot|Wool|icon=MC Wool.png|link=mcw:Wool}}
+|C1={{Slot|Blaze Rod|icon=MC Blaze Rod.png|link=mcw:Blaze Rod}}
+|A2={{Slot|Obsidian|icon=MC Obsidian.png|link=mcw:Obsidian}}
+|B2={{Slot|Cauldron|icon=MC Cauldron.png|link=mcw:Cauldron}}
+|C2={{Slot|Obsidian|icon=MC Obsidian.png|link=mcw:Obsidian}}
+|A3={{Slot|Blaze Rod|icon=MC Blaze Rod.png|link=mcw:Blaze Rod}}
+|B3={{Slot|Ender Pearl|icon=MC Ender Pearl.png|link=mcw:Ender Pearl}}
+|C3={{Slot|Blaze Rod|icon=MC Blaze Rod.png|link=mcw:Blaze Rod}}
+|Output={{Slot|Ender Tank|icon=Ender Tank.png}}
+}}
+
+The wool's colour sets all three bands of the new tank.
+
+== Usage ==
+=== Frequency ===
+The lid has three coloured bands; the three colours, read left to right, are the tank's frequency (16 × 16 × 16 = 4096 frequencies). The bands are read from the side of the player who placed the tank. All Ender Tanks with the same frequency, in any dimension and placed by any player, share one tank of 16,000 mB (16 buckets) of one liquid.
+
+To change a band, right-click it with a dye; the dye is used up. A tank item can also be recoloured in the crafting grid: the tank with three dyes in the row below it (the bands left to right), and nothing else in the grid.
+
+Breaking a tank drops it with its frequency (shown in the item's tooltip); the liquid stays with the frequency, so the other tanks of that frequency keep it.
+
+=== Liquids ===
+* Right-clicking with a full bucket or other liquid container pours it in, if all of it fits; with an empty one, fills it, if the tank holds enough of a liquid it can carry.
+* Right-clicking with an empty hand shows the colours and contents in chat, for example "Ender Tank (White / White / White): 3000 / 16000 mB of Water".
+* It fills and drains on every side through BuildCraft's liquid API: BuildCraft liquid pipes and pumps and Railcraft connect to it.
+
+The liquid is drawn inside the tank. The shared tanks are saved with the world in <code>data/e0struct-endertanks.dat</code>.
+
+== Notes ==
+* Config: <code>struct.block.endertank</code> in <code>config/e0.cfg</code> (3003). The tank exists only with BuildCraft installed.
+* Added in Enigmatica Zero 0.12.14; 0.12.15 made NEI list it once instead of 16 times.
+
+[[Category:Blocks]] [[Category:Enigmatica Zero]]

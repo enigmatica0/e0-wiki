@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Shovel of Renewal.png
 | type       = Tool
-| durability = 400
+| durability = 750
 | made       = Crafting table
 }}
 
@@ -47,9 +47,12 @@ Right-clicking with it acts like bone meal and costs 8 durability when it works:
 
 == Properties ==
 
-* Durability: 400
+* Durability: 750
 * Vis repair cost: 0.6 per point of damage
 * Rarity: rare
+
+== Notes ==
+* Enigmatica Zero 0.13.16 raised the Thaumium tool material's durability from 400 to 750, for the Thaumium tools and the elemental tools made on it.
 
 == See also ==
 

@@ -52,7 +52,9 @@ Most recipes are locked behind [[Research]], done in the [[Quaesitum]].
 ; Void
 : [[Void Chest]] · [[Void Interface]] · [[Portable Hole]] · [[Arcane Singularity]] · [[Void Bracelet]] · [[Void Compass]] · [[Eldritch Keystone]] · [[Traveling Trunk]] · [[Flying Carpet]]
 ; Research
-: [[Thaumonomicon]] · [[Theory]] · [[Discovery]] · [[Knowledge Fragment]] · [[Artifact]]s
+: [[Relic Bag]] · [[Thaumonomicon]] · [[Theory]] · [[Discovery]] · [[Knowledge Fragment]] · [[Artifact]]s
+; Building
+: [[Block of Thaumium]] · [[Crystalline Glass]] · [[Void Glass]] · [[Eldritch Stone]] · [[Eldritch Stone Bricks]] · [[Greatwood Planks]] · [[Silverwood Planks]]
 * [[Enchantments]] · [[Crafting recipes]]
 
 == World ==

@@ -1,0 +1,52 @@
+{{Infobox
+| image      = Relic Bag.png
+| type       = Item
+| id         = 2491
+| stack      = 1
+}}
+
+The '''Relic Bag''' is a bag for Thaumcraft's research [[Artifact|artifacts]]. It holds any number of each artifact and pulls nearby artifacts in. It is an Enigmatica Zero addition to the Thaumcraft port.
+
+== Obtaining ==
+=== Crafting ===
+The recipe exists only with Equivalent Exchange installed. It is the shape of Equivalent Exchange's purple Alchemy Bag, with a [[Traveling Trunk]] in place of the Alchemical Chest:
+
+{{Crafting
+|A1={{Slot|High Covalence Dust}}
+|B1={{Slot|High Covalence Dust}}
+|C1={{Slot|High Covalence Dust}}
+|A2={{Slot|Purple Wool|icon=MC Wool.png|link=mcw:Wool}}
+|B2={{Slot|Traveling Trunk|icon=Traveling Trunk.png}}
+|C2={{Slot|Purple Wool|icon=MC Wool.png|link=mcw:Wool}}
+|A3={{Slot|Purple Wool|icon=MC Wool.png|link=mcw:Wool}}
+|B3={{Slot|Purple Wool|icon=MC Wool.png|link=mcw:Wool}}
+|C3={{Slot|Purple Wool|icon=MC Wool.png|link=mcw:Wool}}
+|Output={{Slot|Relic Bag|icon=Relic Bag.png}}
+}}
+
+The Traveling Trunk here is the item (the apparatus block, metadata 7) that places a trunk.
+
+== Usage ==
+Right-clicking with the bag opens its screen: 24 fixed slots in four rows, Lost, Forbidden, Tainted and Eldritch (see [[Lost Artifact]], [[Forbidden Artifact]], [[Tainted Artifact]], [[Eldritch Artifact]]), and six columns for the variants 0 to 5 (common to exceptional). Each slot holds only its own artifact, in any number; the count is drawn on the slot (shortened above 999, for example 1.2k).
+
+* Clicking a slot with that artifact in hand puts the whole stack in; right-clicking puts in one.
+* Clicking a slot with an empty hand takes up to a stack; right-clicking takes one.
+* Shift-clicking a bag slot moves up to a stack into the inventory; shift-clicking an artifact in the inventory puts the whole stack into its slot.
+* The inventory slot that holds the bag cannot be clicked while the bag is open.
+
+The tooltip shows the total number of artifacts in the bag.
+
+=== Collecting ===
+While the bag is in the main inventory (not only when held), every 4 ticks the server pulls dropped artifacts within 6 blocks towards the player and puts those within about 3 blocks straight into the bag, before the normal pickup can take them. Only the first Relic Bag in the inventory collects.
+
+== Notes ==
+* The contents are stored in the bag item itself, so the bag keeps them when it is dropped, stored or moved.
+* Rarity: Epic (purple name).
+* Config: <code>RelicBag</code> in <code>config/ThaumCraft2.cfg</code> (2491).
+* Added in Enigmatica Zero 0.12.29.
+
+== See also ==
+* [[Artifact]]
+* [[Quaesitum]]
+
+[[Category:Items]] [[Category:Thaumcraft 2]] [[Category:Enigmatica Zero]]

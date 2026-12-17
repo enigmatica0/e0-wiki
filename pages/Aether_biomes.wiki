@@ -1,65 +1,78 @@
-''This page describes playtest content: the Aether biomes are not in a released version of Enigmatica Zero yet. Values are from the test build (aether-mp-port branch e0/biomes1) and may change before release.''
-
-'''Aether biomes''' are regions of the [[Aether dimension]] that differ in surface, plants, ores, [[Crystal Ore|crystals]], [[Aura|aura]] and mobs. They are an Enigmatica Zero addition: the original Aether has one biome. A column's biome comes from the shape of the terrain there (how high, thick, steep and isolated the island is) and from the terrain's strangeness, not from temperature or rainfall. The game keeps one biome per column, so the dark layer under island roofs (the hollows) is a rule of its own, not a biome.
+'''Aether biomes''' are regions of the [[Aether dimension]] that differ in terrain, surface, plants, ores, [[Crystal Ore|crystals]], [[Aura|aura]] and mobs. They are an Enigmatica Zero addition: the original Aether has one biome. The world is first divided into large regions, picked from the world seed; each region's biome shapes its terrain. A few local features (the islands of gold dungeons, the [[Tainted Reach]], the peaks of the Ambrosium Spires and the low floors of the Quicksoil Shoals) then override the region column by column. The game keeps one biome per column, so the dark layer under island roofs (the hollows) is a rule of its own, not a biome.
 
 == Strangeness ==
 
-Strangeness is a value from 0 to 1 that grows with the horizontal distance from the Overworld spawn (where the Sky Camp is). The default profile is 0.25 up to 150 blocks, rising smoothly to 1 at 650 blocks, 1 up to 3000 blocks, and falling back to 0 (the original Aether) at 6000 blocks. Strangeness makes the terrain steeper and taller and multiplies ore and crystal amounts by 1 + strangeness. Within about 250 blocks of the camp (strangeness below 0.4) only Sky Shallows, White Meadows and Quicksoil Shoals exist.
+Strangeness is a value from 0 to 1 that grows with the horizontal distance from the Overworld spawn (where the Sky Camp is). The default profile is 0.25 up to 150 blocks, rising smoothly to 1 at 650 blocks, 1 up to 3000 blocks, and falling back to 0 (the original Aether) at 6000 blocks (<code>strangeness</code> in <code>config/Aether.cfg</code>). Strangeness makes the terrain steeper and taller and multiplies ore and crystal amounts by 1 + strangeness. The calm basin around the Sky Camp (strangeness below 0.3, within about 230 blocks) holds only Sky Shallows and Quicksoil Shoals.
+
+== Regions ==
+
+The world is divided into cells of 192 × 192 blocks. Each cell has one point at a random place in it (at least 8 blocks from its edges), and every column belongs to the region of the nearest point, so regions are irregular areas about 190 blocks across. A cell whose point has a strangeness below 0.3 (the basin, and the far Aether beyond about 4900 blocks) is Sky Shallows; any other cell gets a biome drawn from the seed with these weights:
+
+{| class="wikitable"
+! Region biome !! Weight !! Terrain
+|-
+| [[#Crag Fields and Frost Crags|Crag Fields]] || 22 || steeper, with sheer walls, towers and gaps; less land
+|-
+| [[#Skyroot Kelpwoods|Skyroot Kelpwoods]] || 20 || big, thick islands; more land
+|-
+| [[#White Meadows|White Meadows]] || 16 || flat plateaus (each region's plateau height between Y 60 and 88); more land
+|-
+| [[#Sky Shallows|Sky Shallows]] || 16 || the plain terrain
+|-
+| [[#Drifting Archipelago|Drifting Archipelago]] || 14 || many small floating islets; less land
+|-
+| [[#Crag Fields and Frost Crags|Frost Crags]] || 12 || as Crag Fields, steeper still
+|}
+
+Each region biome changes the terrain generator's parameters: the strength of the shape noise, how sharply it switches between its two noises (walls and ridges), a bias towards more or less land, how high and low islands reach, and, for the Crags, a noise that barely changes with height (towers), for the Archipelago, a finer noise that breaks land into islets, and for the Meadows, a flattening above the plateau height. Across region borders the parameters blend over about 40 blocks, so borders are slopes, not cliffs. They fade in with strangeness, from none at 0.25 to full at 0.5, so the basin and the far Aether keep the plain terrain.
 
 == Biomes ==
 
-Each column takes the first biome whose rule it matches, in the order of this table. "Relief" is the height difference of the island tops within 8 blocks, "thickness" the solid blocks from the column's top down to the first air.
+Each ground column takes the first rule it matches, in the order of this table. "Relief" is the height difference of the island tops in the 17 × 17 square around the column.
 
 {| class="wikitable"
-! Biome !! ID !! Rule (abridged) !! Strangeness
+! Biome !! ID !! Rule
 |-
-| Gumdrop Isle || 247 || within 30 blocks of a [[Gold Dungeon]] site || any
+| [[#Gumdrop Isle|Gumdrop Isle]] || 247 || within 30 blocks of a [[Gold Dungeon]] site (one per 24 × 24 chunks)
 |-
-| [[Tainted Reach]] || 246 || inside a Reach disc (radius 96 to 160), 1500 or more blocks out || 0.9 and more
+| [[Tainted Reach]] || 246 || inside a Reach disc (radius 96 to 160), 1500 or more blocks out, strangeness 0.9 and more
 |-
-| [[#Ambrosium Spires|Ambrosium Spires]] || 244 || within 16 blocks of a spire peak and at most 32 blocks below it || 0.45 and more
+| [[#Ambrosium Spires|Ambrosium Spires]] || 244 || within 16 blocks of a spire peak and at most 32 blocks below it; strangeness 0.45 and more; not in Crag Fields or Frost Crags regions
 |-
-| [[#Crag Fields and Frost Crags|Crag Fields]] / [[#Crag Fields and Frost Crags|Frost Crags]] || 242 / 243 || steep (6 blocks of height over 2) or relief 20 or more, thickness 6 or more; Frost Crags where the top is high for its strangeness || 0.5 and more
+| [[#Quicksoil Shoals|Quicksoil Shoals]] || 240 || in a Sky Shallows or White Meadows region: tops below Y 48 + 8 × strangeness with relief 10 or less
 |-
-| Drifting Archipelago || 245 || small, isolated islets || 0.6 and more
-|-
-| [[#Quicksoil Shoals|Quicksoil Shoals]] || 240 || low tops (below Y 48 + 8 × strangeness), flat or thin || any
-|-
-| [[#White Meadows|White Meadows]] || 239 || flat tops (relief 14 or less) of thick islands, not at an edge || below 0.9
-|-
-| Skyroot Kelpwoods || 241 || thick, big islands || 0.4 and more
-|-
-| [[#Sky Shallows|Sky Shallows]] || 238 || everything else || any
-|-
-| Aether || 237 || open sky (no ground) || any
+| the region's biome || 238, 239, 241, 242, 243, 245 || everything else
 |}
 
-A spire peak is a chunk's highest column that stands out: well above the heights usual for its strangeness, at least 16 blocks above the mean top of the surrounding 5 × 5 chunks, and the highest within 12 blocks.
+Columns without ground are open sky (ID 237, the original Aether biome), except inside a Reach disc (Tainted Reach), near a gold dungeon site (Gumdrop Isle) and, in an Archipelago region, within 16 blocks of ground (Drifting Archipelago).
 
-The sections below describe the biomes that have their own content in the test build. The [[Tainted Reach]] has a page of its own (tainted ground, dead skyroots, a high-taint aura that stays inside it, Thaumcraft's tainted animals; Enigmatica Zero 0.18.0). Skyroot Kelpwoods, Drifting Archipelago and Gumdrop Isle are not described here yet.
+A spire peak is a chunk's highest column if it stands out: well above the heights usual for its strangeness, at least 12 blocks above the mean top of the surrounding 5 × 5 chunks, at least 8 blocks thick at the top, the highest within 12 blocks, and with at most 250 columns within 12 blocks whose tops are no more than 12 blocks lower (a needle, not a plateau).
+
+The sections below describe each biome. Mob weights are relative within a biome's list; caps per player are on [[Aether dimension]].
 
 === Sky Shallows ===
 [[File:Aether_biome_Sky_Shallows.png|thumb|400px|Sky Shallows near the Sky Camp]]
-'''Sky Shallows''' are the default biome: rolling, uneven islands, the most common biome of the basin around the Sky Camp (about 70 % of the ground within 150 blocks).
+'''Sky Shallows''' are the plain biome: rolling, uneven islands. They cover the basin around the Sky Camp and the far Aether, and are one of the region biomes of the wild ring.
 
 * Surface: [[Aether Grass]] over [[Aether Dirt]].
-* Plants: in 1 of 2 chunks a copse of 4 to 7 [[Skyroot Log|skyroot]] trees within 6 blocks of each other, plus one more tree per chunk and the original tree tries. Two small [[Berry Bush]] patches, one [[White Flower]] and one [[Purple Flower]] patch per chunk, on the top grass.
+* Plants: in 1 of 2 chunks a copse of 4 to 7 [[Skyroot Log|skyroot]] trees within 6 blocks of each other, plus one more tree per chunk and the original tree tries. Two small [[Berry Bush]] patches, one [[White Flower]] and one [[Purple Flower]] patch per chunk, on the top grass. Flora: two Puffgrass patches and a Skybell patch per chunk, wild Aerroot (3 to 6 plants) in 1 of 2 chunks, Cloudcotton on cloud banks (see [[Aether flora and trees]]).
 * Ores: as the rest of the Aether, plus two veins of 8 [[Ambrosium Ore]] per chunk in the island sides, 2 to 8 blocks below the top, where the holystone shows.
 * Crystals: Vis, Vaporous and Aqueous 2 : 3 : 1.
 * Mobs: [[Phyg]] (weight 12), [[Flying Cow]] (10), [[Aerbunny]] (11), [[Sheepuff]] (4), [[Moa]] (3); [[Swets]]; [[Aechor Plant]]s; [[Whirlwind]]s.
 
 === White Meadows ===
 [[File:Aether_biome_White_Meadows.png|thumb|400px|White Meadows, with White Flower bushes]]
-'''White Meadows''' are the flat tops of thick islands, white with flowers.
+'''White Meadows''' are regions of flat plateaus, white with flowers.
 
-* Plants: four White Flower patches per chunk, a patch of 3 to 6 natural White Flower bushes (2 or 3 blocks tall), one Purple Flower patch, a Berry Bush patch in 1 of 2 chunks. Trees are rare: one lone skyroot in 1 of 2 chunks; the original tree tries skip meadow columns.
-* Bronze dungeons: 2 extra tries per chunk where the island is at least 16 blocks thick (see [[Bronze Dungeon]]).
+* Plants: four White Flower patches per chunk, a patch of 3 to 6 natural White Flower bushes (2 or 3 blocks tall), one Purple Flower patch, a Berry Bush patch in 1 of 2 chunks. Flora: two Sunpetal patches and a little Puffgrass per chunk, Skybells in 1 of 4 chunks.
+* Trees are rare: one lone skyroot in 1 of 2 chunks and a Great Golden Oak in 1 of 16; the original tree tries skip meadow columns.
+* Bronze dungeons: 2 extra tries per chunk, shared with the Skyroot Kelpwoods, where the island is at least 16 blocks thick (see [[Bronze Dungeon]]).
 * Crystals: 3 : 3 : 1.
 * Mobs: Sheepuff (14), Aerbunny (8), Flying Cow (8), Phyg (4); Aechor Plants; Whirlwinds. No Swets on the surface.
 
 === Quicksoil Shoals ===
 [[File:Aether_biome_Quicksoil_Shoals.png|thumb|400px|Quicksoil Shoals under a wild island]]
-'''Quicksoil Shoals''' are the low floors of the Aether, below Y 48 + 8 × strangeness.
+'''Quicksoil Shoals''' are the low, fairly flat floors inside Sky Shallows and White Meadows regions, below Y 48 + 8 × strangeness.
 
 * Surface: the top block becomes [[Quicksoil]] over the dirt.
 * Quicksoil shelves (a disc of radius 3 hung under a one-block grass ledge) form in every chunk with Shoals, up to Y 48 + 8 × strangeness; elsewhere in 1 of 5 chunks below Y 48, as in the original.
@@ -71,10 +84,11 @@ The sections below describe the biomes that have their own content in the test b
 === Crag Fields and Frost Crags ===
 [[File:Aether_biome_Crag_Fields.png|thumb|400px|Crag Fields: bare holystone walls, grassy ledges, Quicksoil Shoals below]]
 [[File:Aether_biome_Frost_Crags.png|thumb|400px|Frost Crags: an icestone-capped ridge]]
-'''Crag Fields''' are the steep parts of the islands from strangeness 0.5 (about 300 blocks out) on: walls, rifts and terraces of bare [[Holystone]]. '''Frost Crags''' are the crags whose tops are high for their strangeness.
+'''Crag Fields''' are regions of walls, towers, rifts and terraces of bare [[Holystone]]. '''Frost Crags''' are regions of the same kind, steeper still, capped with icestone.
 
 * Surface: the grass and dirt of the top layer are removed, so the holystone is bare, except on ledges (columns with less than 3 blocks of height difference over 2 blocks), which keep their grass.
-* Decoration: four seams of 6 [[Zanite Ore]] per chunk in the exposed faces, two patches of [[Mossy Holystone]] on the faces, a small skyroot on a ledge in 1 of 3 chunks.
+* Decoration: four seams of 6 [[Zanite Ore]] per chunk in the exposed faces, two patches of [[Mossy Holystone]] on the faces, a small skyroot on a ledge in 1 of 3 chunks (Crag Fields). Zanite Lichen around exposed zanite ore; Puffgrass and Embercups on Crag Fields ledges.
+* Trees: two Frostpine tries per chunk on the Frost Crags' icestone; in Crag Fields a Frostpine on a high ledge in 1 of 4 chunks.
 * Frost Crags: the top 1 or 2 blocks of every column are [[Icestone]], and 20 more icestone veins of 32 per chunk lie in the top layer (fuel for the [[Freezer]]).
 * Ores: Zanite Ore × 2 in Crag Fields (measured: about 1.6 times the zanite per holystone of other wild biomes), × 1.5 in Frost Crags.
 * Crystals: 2 : 4 : 1 (Frost Crags 2 : 2 : 3), × 1.25.
@@ -83,26 +97,55 @@ The sections below describe the biomes that have their own content in the test b
 === Ambrosium Spires ===
 [[File:Aether_biome_Ambrosium_Spires.png|thumb|400px|Ambrosium Spires, each tip marked by a gold aercloud]]
 [[File:Aether_biome_Ambrosium_Spire_tip.png|thumb|400px|A spire tip: an Ambrosium Block in a crown of Ambrosium Ore, Vis crystals on the faces]]
-'''Ambrosium Spires''' are the high, prominent peaks from strangeness 0.45 on, and the region within 16 blocks of each peak and at most 32 blocks below it. In the test world the nearest was about 320 blocks from the Sky Camp.
+'''Ambrosium Spires''' are the high, prominent peaks from strangeness 0.45 (about 320 blocks out) on, and the area within 16 blocks of each peak and at most 32 blocks below it. They are a local feature and appear in any region except the Crags.
 
 * Surface: bare holystone.
 * Tip: each peak has one Ambrosium Block (light 15, nine [[Ambrosium Shard]]s) at its top, in a 3 × 3 crown of Ambrosium Ore, and a small [[Gold Aercloud]] 4 to 12 blocks above it, visible from far off.
 * Ores: Ambrosium Ore at three times the usual density in the spire's top 40 blocks; Zanite Ore and [[Gravitite Ore]] × 0.5.
+* Trees: two Spirewood tries per chunk on ledges in the spire's top 40 blocks, and one beside the Ambrosium Block of 1 in 3 tips.
 * Crystals: 6 : 3 : 1, × 2.5 (about 60 per chunk in the wild ring), half of them on the faces where they can be seen.
-* Aura: vis 60 % to 80 % of the maximum (Sky Shallows, White Meadows, Quicksoil Shoals and the crags: a third to 60 %), taint a twentieth of the vis.
+* Aura: vis 60 % to 80 % of the maximum, taint a twentieth of the vis.
 * Mobs: Zephyrs and Whirlwinds; no animals.
+
+=== Skyroot Kelpwoods ===
+'''Skyroot Kelpwoods''' are regions of big, thick islands under a dense forest.
+
+* Trees: 12 tree tries per chunk: a Kelpwood; 1 in 12 an Elder Kelpwood instead; 1 in 17 a Great Golden Oak instead (see [[Aether flora and trees]]).
+* Flora: three Puffgrass patches per chunk.
+* Bronze dungeons: the 2 extra tries per chunk, shared with the White Meadows, where the island is at least 16 blocks thick.
+* Crystals: 2 : 3 : 1, × 1.25.
+* Aura: vis 40 % to 65 % of the maximum.
+* Mobs: Moa (12), Phyg (10), Flying Cow (6); Aechor Plants.
+
+=== Drifting Archipelago ===
+'''Drifting Archipelago''' regions break into many small floating islets. The open sky within 16 blocks of their ground belongs to the biome too.
+
+* Trees: a Drifting Crystal Isle (a floating islet with a tree) in 1 of 3 chunks of the region, between Y 40 and 100; two Underbough tries per chunk under the islets.
+* Flora: Skybells on islets in 1 of 2 chunks, four Cloudcotton patches per chunk on cloud banks.
+* Crystals: 2 : 5 : 1, × 1.5.
+* Aura: vis 45 % to 70 % of the maximum.
+* Mobs: Aerbunny (4), Zephyrs, Aerwhales.
+
+=== Gumdrop Isle ===
+'''Gumdrop Isle''' is the island of a [[Gold Dungeon]] and the area within 30 blocks of its site. There is one gold dungeon site per region of 24 × 24 chunks, placed from the seed. Nothing spawns on it. It is not tainted even where it lies inside a Tainted Reach.
+
+=== Tainted Reach ===
+The '''[[Tainted Reach]]''' is a disc of dead, tainted land far out (1500 blocks and more, strangeness 0.9 and more), with a high-taint aura that stays inside it and Thaumcraft's tainted animals; see its page.
+
+=== Defaults ===
+Unless a section above says otherwise, a biome has crystals 2 : 3 : 1 at the normal count, an aura of a third to 60 % of the maximum vis with taint a tenth of the vis, and ores at the normal amount. Underboughs hang under island edges in 1 of 4 chunks in every biome except the Archipelago (which has its own) and the Tainted Reach.
 
 == Hollows ==
 
-Where a column has an air gap with a solid roof (at least 3 blocks thick) at most 12 blocks above and a floor at most 12 blocks below, that space is a hollow, under any biome. On hollow floors only [[Cockatrice]]s and Swets spawn. More hollow content (Glowcaps, gravitite in the roofs) is planned.
+Where a column has an air gap with a solid roof (at least 3 blocks thick) at most 12 blocks above and a floor at most 12 blocks below, that space is a hollow, under any biome. On hollow floors only [[Cockatrice]]s and Swets spawn.
 
 == Mob spawning ==
 
-The Aether's spawner picks a position first (24 to 96 blocks from a player) and then a mob of the kind it is spawning from that column's biome, or from the hollow list if the floor is in a hollow. Caps per player stay as before (see [[Aether dimension]]). Open sky has only Zephyrs and [[Aerwhale]]s, and only from strangeness 0.5. The animals that world generation places with a new chunk come from the commonest biome of its ground. Mobs that other mods add to the Aether's biomes are removed at startup.
+The Aether's spawner picks a position first (24 to 96 blocks from a player) and then a mob of the kind it is spawning from that column's biome, or from the hollow list if the floor is in a hollow. Caps per player are on [[Aether dimension]]. In open sky, Zephyrs and [[Aerwhale]]s spawn only from strangeness 0.5. In the Crags, Zephyrs spawn within 16 blocks above the ground. The animals that world generation places with a new chunk come from the commonest biome of its ground. Mobs that other mods add to the Aether's biomes are removed at startup.
 
 == Crystals and aura ==
 
-With [[Thaumcraft 2]] installed, each chunk gets [[Crystal Ore]] and an aura by its commonest biome. The crystal count is Thaumcraft's overworld count times 1 + strangeness, times the biome's factor; the weights are [[Vis Crystal|Vis]] : [[Vaporous Crystal|Vaporous]] : [[Aqueous Crystal|Aqueous]] as listed above. Fiery and Earthen crystals do not grow in the Aether.
+With [[Thaumcraft 2]] installed, each chunk gets [[Crystal Ore]] and an aura by its commonest biome. The crystal count is Thaumcraft's overworld count times 1 + strangeness, times the biome's factor; the weights are [[Vis Crystal|Vis]] : [[Vaporous Crystal|Vaporous]] : [[Aqueous Crystal|Aqueous]] as listed above (the Tainted Reach adds [[Tainted Crystal|Tainted]]). Fiery and Earthen crystals do not grow in the Aether.
 
 == Sky Camp ==
 
@@ -111,6 +154,12 @@ In a new world the Sky Camp's pier faces the nearest Ambrosium Spire, if a camp 
 == Antique Atlas ==
 [[File:Aether_biomes_Antique_Atlas.png|thumb|400px|The basin in an Antique Atlas: skyroot forest, crags drawn as mountains, the Sky Camp]]
 The Antique Atlas (4.4.0-e0.7) draws each biome with its own tiles: Sky Shallows as plains (as skyroot forest where a chunk has copses), White Meadows as a sunflower field, Quicksoil Shoals as desert, Crag Fields as bare mountains, Frost Crags as snow-capped mountains, Ambrosium Spires as rock needles, Skyroot Kelpwoods as tall birch forest, Drifting Archipelago as hills, Tainted Reach as swamp, Gumdrop Isle as a mushroom island. Open sky stays drawn as sea, golden oak groves keep their tile, and chunks generated before the biomes keep the old rules.
+
+== History ==
+* 0.14.0: biomes classified from the shape of the terrain; Sky Shallows, White Meadows, Quicksoil Shoals, Crag Fields, Frost Crags and Ambrosium Spires get their own content.
+* 0.15.0: biomes become large regions; 0.16.0: smaller regions; Aether trees.
+* 0.17.0: each region's biome shapes its terrain.
+* 0.18.0: the Tainted Reach is tainted.
 
 == See also ==
 * [[Aether world generation]]

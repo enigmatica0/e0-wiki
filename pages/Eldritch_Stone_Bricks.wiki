@@ -1,0 +1,47 @@
+{{Infobox
+| image      = Eldritch Stone Bricks.png
+| type       = Block
+| id         = 3018:0 (Bricks), 3018:1 (Tiles)
+| hardness   = 10.0
+| resistance = 100.0
+| light      = 12
+}}
+
+'''Eldritch Stone Bricks''' and '''Eldritch Stone Tiles''' are decorative building blocks made from [[Eldritch Stone]]. Like it, they give off light and resist explosions. They are an Enigmatica Zero addition to the Thaumcraft port.
+
+[[File:Eldritch Stone Tiles.png|128px|thumb|Eldritch Stone Tiles]]
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Eldritch Stone|icon=Eldritch Stone.png}}
+|B1={{Slot|Eldritch Stone|icon=Eldritch Stone.png}}
+|A2={{Slot|Eldritch Stone|icon=Eldritch Stone.png}}
+|B2={{Slot|Eldritch Stone|icon=Eldritch Stone.png}}
+|Output={{Slot|Eldritch Stone Bricks|icon=Eldritch Stone Bricks.png|n=4}}
+}}
+
+{{Crafting
+|A1={{Slot|Eldritch Stone Bricks|icon=Eldritch Stone Bricks.png}}
+|B1={{Slot|Eldritch Stone Bricks|icon=Eldritch Stone Bricks.png}}
+|A2={{Slot|Eldritch Stone Bricks|icon=Eldritch Stone Bricks.png}}
+|B2={{Slot|Eldritch Stone Bricks|icon=Eldritch Stone Bricks.png}}
+|Output={{Slot|Eldritch Stone Tiles|icon=Eldritch Stone Tiles.png|n=4}}
+}}
+
+No research is needed. There is no recipe back to Eldritch Stone.
+
+== Usage ==
+Both are building blocks. Each drops itself when broken.
+
+Eldritch Stone Tiles join with each other: on each face, the border towards a neighbouring tile block (in the plane of that face) is left out, so a wall or floor of tiles shows one large panel instead of separate squares. Bricks do not join.
+
+== Properties ==
+* Light level 12, hardness 10, explosion resistance 100, as [[Eldritch Stone]].
+* Config: <code>EldritchStone</code> in <code>config/ThaumCraft2.cfg</code> (3018).
+* Added in Enigmatica Zero 0.12.25.
+
+== See also ==
+* [[Eldritch Stone]]
+
+[[Category:Blocks]] [[Category:Thaumcraft 2]] [[Category:Enigmatica Zero]]

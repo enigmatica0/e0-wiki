@@ -1,0 +1,84 @@
+{{Infobox
+| image      = Gravitic Controller.png
+| type       = Multiblock / Machine
+| research   = [[Aetheric research#Gravitic Infusion|Gravitic Infusion]]
+}}
+
+The '''Gravitic Bridge''' is a three-block machine that projects a bridge of solid light, three blocks wide and up to 128 blocks long, from an island's edge while it is fed [[Ambrosium Shard]]s. It is an Enigmatica Zero addition to the Aether, built on E0Struct, and needs [[Thaumcraft 2]] for its controller.
+
+== Structure ==
+One row of three blocks: a [[Block of Thaumium]], the Gravitic Controller in the middle and an Aetheric Input Port, side by side. The row lies across the direction the bridge goes; the Block of Thaumium may be on either side. There is no other block to build: the controller checks the row itself.
+
+The controller faces the way the player looked when placing it, and the bridge goes out in that direction, so a player places it while facing the gap.
+
+== Blocks ==
+=== Gravitic Controller ===
+{| class="wikitable"
+! ID !! Hardness !! Blast resistance
+|-
+| 440 || 5.0 || 10.0
+|}
+Made in the [[Thaumic Infuser]] after the research Gravitic Infusion:
+{{Scroll
+|title=Gravitic Controller
+|type=infusion
+|vis=80 Vis
+|i1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png|size=24px}}
+|i2={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png|size=24px}}
+|i3={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}
+|i4={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}
+|i5={{Slot|Golden Amber|icon=Golden Amber.png|size=24px}}
+|i6={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|out={{Slot|Gravitic Controller|icon=Gravitic Controller.png|size=24px}}
+}}
+
+Right-clicking it with an empty hand shows its state in chat (bridge length, fuel left, what is in the port, or what is missing); sneaking while doing so cycles the maximum length: 16, 32, 64 or 128 blocks (128 for a new controller).
+
+=== Aetheric Input Port ===
+{| class="wikitable"
+! ID !! Hardness !! Blast resistance
+|-
+| 441 || 2.0 || 10.0
+|}
+{{Crafting
+|A1={{Slot|Holystone|icon=Holystone.png}}
+|C1={{Slot|Holystone|icon=Holystone.png}}
+|A2={{Slot|Holystone|icon=Holystone.png}}
+|B2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}
+|C2={{Slot|Holystone|icon=Holystone.png}}
+|A3={{Slot|Holystone|icon=Holystone.png}}
+|B3={{Slot|Holystone|icon=Holystone.png}}
+|C3={{Slot|Holystone|icon=Holystone.png}}
+|Output={{Slot|Aetheric Input Port|icon=Aetheric Input Port.png}}
+}}
+A holystone block with one slot of up to 64 items. Pipes and other machines insert through it; a player right-clicks it with a stack to put the stack in, and with an empty hand to see what it holds. It drops its contents when broken. It is an E0Struct item port of its own type, so the E0Struct [[Item Intake Port]] does not fit in its place.
+
+=== Light Bridge ===
+[[File:Light Bridge.png|64px|right]]
+The bridge's blocks (ID 442): yellow, translucent light, light level 10. Players, mobs and items stand on it. It cannot be mined or pushed by pistons and drops nothing.
+
+== Usage ==
+While the structure is complete, the controller gets no redstone signal and there is fuel, the controller builds the bridge one block below its own level, three blocks wide, outwards in its facing, 4 rows a tick:
+
+* '''Length:''' the bridge runs along its middle lane up to the first block that is not air (or is in an unloaded chunk), so it joins the next island by itself, at most to the controller's maximum length. With nothing in reach it ends in the air at the maximum. If the block in front, below the machine, is not air, there is no bridge.
+* Light is placed only into air, and never into a cell where an entity stands; a block in a side lane leaves a hole there. Every 40 ticks (2 seconds) the controller checks the structure, the redstone and the length again and fills cells that have become free, so a block placed in the path shortens the bridge and removing it lets the bridge grow again.
+* A redstone signal on the controller switches the bridge off; it comes back when the signal ends.
+
+=== Fuel ===
+The controller takes Ambrosium Shards, or Ambrosium Blocks (9 shards each), from the port one at a time as it needs them. One shard keeps 16 blocks of bridge standing for 2 hours: the controller uses fuel each tick in proportion to the bridge's current length, so a full 128-block bridge uses 8 shards every 2 hours and a bridge that is down uses nothing. The port accepts other items too, but only shards and Ambrosium Blocks are fuel.
+
+When the port is empty and less than 10 seconds of fuel are left, the bridge flickers (its blocks dim and light up) and the controller hums.
+
+=== Collapse ===
+When the fuel runs out, the structure is broken or the controller gets a redstone signal, the bridge is taken down from the far end, 8 rows a tick. If the controller is broken, its bridge collapses the same way. Each light block also removes itself about 10 seconds after the controller last renewed it (every 2 seconds), so a bridge whose controller's chunk is unloaded, or that was saved half-built, clears itself.
+
+== Notes ==
+* NEI shows the structure on the pages of the port's recipe and of the controller, the port and the Block of Thaumium.
+* The blocks exist only with E0Struct installed; the controller's recipe only with Thaumcraft.
+* Added in Enigmatica Zero 0.13.0.
+
+== See also ==
+* [[Aetheric research]]
+* [[Block of Thaumium]]
+
+[[Category:Blocks]] [[Category:Machines]] [[Category:The Aether]] [[Category:Enigmatica Zero]]

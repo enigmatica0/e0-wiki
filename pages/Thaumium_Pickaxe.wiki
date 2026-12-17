@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Thaumium Pickaxe.png
 | type       = Tool
-| durability = 400
+| durability = 750
 | damage     = 4
 | made       = Crafting table
 }}
@@ -22,6 +22,17 @@ The '''Thaumium Pickaxe''' is a tool made from [[Thaumium Ingot]]. It has the sa
 }}
 <!-- generated:recipes end -->
 
+=== Crafting with Skyroot Sticks ===
+With the Aether installed, a second recipe takes [[Skyroot Stick]]s in place of sticks (Enigmatica Zero 0.13.9; the Aether has no vanilla sticks). No research is needed:
+{{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|C1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}
+|B3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}
+|Output={{Slot|Thaumium Pickaxe|icon=Thaumium Pickaxe.png}}
+}}
+
 == Usage ==
 
 <!-- generated:uses begin -->
@@ -29,17 +40,20 @@ The '''Thaumium Pickaxe''' is a tool made from [[Thaumium Ingot]]. It has the sa
 * {{Item|Pickaxe of the Core|icon=Pickaxe of the Core.png|size=24px}} (crafting, research Pickaxe of the Core)
 <!-- generated:uses end -->
 
-The Thaumium Pickaxe mines the same blocks as a diamond pickaxe (harvest level 3) at mining speed 7 (diamond: 8). It has 400 durability.
+The Thaumium Pickaxe mines the same blocks as a diamond pickaxe (harvest level 3) at mining speed 7 (diamond: 8). It has 750 durability.
 
 == Material properties ==
 
 The Thaumium material has the following properties:
 * Harvest level: 3
-* Durability: 400
+* Durability: 750
 * Mining efficiency: 7.0
 * Enchantability: 22
 
 As a weapon the pickaxe deals 4 damage (2 hearts).
+
+== Notes ==
+* Enigmatica Zero 0.13.16 raised the Thaumium tool material's durability from 400 to 750, for the Thaumium tools and the elemental tools made on it.
 
 == See also ==
 

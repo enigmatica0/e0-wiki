@@ -1,0 +1,63 @@
+{{Infobox
+| image      = Surveyor's Square.png
+| type       = Item
+| id         = 3020
+| stack      = 1
+}}
+
+The '''Surveyor's Square''' is an item that shows the room the player stands in: its type, its decor and its outline. It belongs to E0Survival, Enigmatica Zero's rooms and temperature mod.
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Stick|icon=MC Stick.png|link=mcw:Stick}}
+|B1={{Slot|Iron Ingot|icon=MC Iron Ingot.png|link=mcw:Iron Ingot}}
+|A2={{Slot|Stick|icon=MC Stick.png|link=mcw:Stick}}
+|B2={{Slot|Stick|icon=MC Stick.png|link=mcw:Stick}}
+|Output={{Slot|Surveyor's Square|icon=Surveyor's Square.png}}
+}}
+
+== Usage ==
+While the square is held (and no screen is open), the type of the room the player stands in is written under the crosshair, and below it the room's decor score ("Decor 3.5"). The room's walls, floor and ceiling are outlined and tinted by how well the room does:
+
+{| class="wikitable"
+! Colour !! Meaning
+|-
+| grey || no bonus (a plain room, or decor below 2)
+|-
+| green || decor 2 or more: the room type's bonus applies
+|-
+| gold || decor 8 or more ("fine"): the larger bonus applies
+|}
+
+Outside a room, or in a space too large to be one, it shows "Outdoors". Using the square does nothing else. The server works out the room and sends it to the player's game once a second when it changes.
+
+== Rooms ==
+A room is an enclosed space of 8 to 512 air blocks, closed off by solid blocks, glass, doors, trapdoors, fences, panes, stairs and slabs. Its type comes from what it contains, in this order:
+
+{| class="wikitable"
+! Type !! Needs !! Bonus (decor 2 / decor 8)
+|-
+| Bedroom || exactly one bed, no machines || sleeping through the night gives Well Rested (natural regeneration twice as fast) for 20 / 30 minutes
+|-
+| Study || a [[Quaesitum]], 8 bookshelves, 2 light sources, no machines or beds, 20 to 256 air blocks || research 30 % / 45 % faster
+|-
+| Greenhouse || 12 plants, at least half of the ceiling glass, water || plants grow 25 % / 40 % faster
+|-
+| Workshop || a crafting table and at least 2 machines (up to 4096 air blocks) || IC2 and BuildCraft machines use 25 % less energy
+|-
+| Kitchen || a furnace, a crafting table and a chest || food smelts 25 % / 40 % faster
+|-
+| Room || anything else || none
+|}
+
+Decor is the average, over the room's floor, of what decorative blocks and items around it add, plus a term for its walls; the values are in <code>config/e0-decor.cfg</code>. A Workshop ignores its machines' decor.
+
+== Notes ==
+* Config: <code>survival.item.square</code> in <code>config/e0.cfg</code>, default 3020. This is the ID shown in game. <code>survival.square</code> switches the item off; the room thresholds and bonuses are <code>survival.rooms.*</code> settings.
+* Added in Enigmatica Zero 0.13.3; the Study in 0.13.6.
+
+== See also ==
+* [[Enigmatica Zero additions]]
+
+[[Category:Items]] [[Category:Tools]] [[Category:Enigmatica Zero]]

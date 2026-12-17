@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Sword of the Zephyr.png
 | type       = Weapon
-| durability = 400
+| durability = 750
 | damage     = 6
 | made       = Crafting table
 }}
@@ -32,7 +32,7 @@ Requires the research [[List of research#Sword of the Zephyr|Sword of the Zephyr
 * {{Item|Elemental Cutter|icon=Elemental Cutter.png|size=24px}} (infusion, research Elemental Cutter)
 <!-- generated:uses end -->
 
-It deals 6 damage (3 hearts) and has 400 durability, like the [[Thaumium Sword]].
+It deals 6 damage (3 hearts) and has 750 durability, like the [[Thaumium Sword]].
 
 === Lightning ===
 When it hits a mob, a lightning bolt jumps from that mob to every other living creature within 2 blocks horizontally and 1 block vertically of it, except players, [[Flying Carpet|flying carpets]] and [[Traveling Trunk|traveling trunks]]. Each bolt deals 4 magic damage and, on Normal and Hard difficulty, Slowness for 6 or 12 seconds.
@@ -49,6 +49,7 @@ While the sword is held and the wielder is falling, the accumulated fall distanc
 Repairing it in a [[Thaumic Restorer]] costs 0.7 vis per point of durability.
 
 == Notes ==
+* Enigmatica Zero 0.13.16 raised the Thaumium tool material's durability from 400 to 750, for the Thaumium tools and the elemental tools made on it.
 * Sword of the Zephyr can also be found in Thaumcraft treasure chests (see [[World generation]]).
 
 == See also ==

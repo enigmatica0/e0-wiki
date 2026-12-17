@@ -27,7 +27,7 @@ The dungeons are the [[Bronze Dungeon]] (boss: [[Slider]]), the [[Silver Dungeon
 ; Building
 : [[Skyroot Plank]] · [[Holystone Bricks]] · [[Quicksoil Glass]] · [[Zanite Block]] · [[Enchanted Gravitite]] · [[Ambrosium Torch]] · [[Holystone Stairs]] · [[Holystone Fence]] · [[Skyroot Stairs]] · [[Skyroot Fence]] · [[Icestone Stairs]] · [[Icestone Fence]]
 ; Machines
-: [[Altar]] · [[Freezer]] · [[Incubator]] · [[Sun Altar]] · [[Scaffold Weaver]]
+: [[Altar]] · [[Freezer]] · [[Incubator]] · [[Sun Altar]] · [[Scaffold Weaver]] · [[Gravitic Bridge]]
 ; Enigmatica Zero
 : [[Incorporeal Scaffold]]
 ; Dungeons

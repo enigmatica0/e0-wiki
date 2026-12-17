@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Thaumium Axe.png
 | type       = Tool
-| durability = 400
+| durability = 750
 | damage     = 5
 | made       = Crafting table
 }}
@@ -22,6 +22,17 @@ The '''Thaumium Axe''' is an axe made from [[Thaumium Ingot|Thaumium Ingots]].
 }}
 <!-- generated:recipes end -->
 
+=== Crafting with Skyroot Sticks ===
+With the Aether installed, a second recipe takes [[Skyroot Stick]]s in place of sticks (Enigmatica Zero 0.13.9; the Aether has no vanilla sticks). No research is needed:
+{{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|A2={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}
+|B3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}
+|Output={{Slot|Thaumium Axe|icon=Thaumium Axe.png}}
+}}
+
 == Usage ==
 
 <!-- generated:uses begin -->
@@ -34,7 +45,7 @@ It works like a vanilla axe with the Thaumium tool material:
 {| class="wikitable"
 ! Stat !! Value
 |-
-| Durability || 400
+| Durability || 750
 |-
 | Mining efficiency || 7.0 (iron 6.0, diamond 8.0)
 |-
@@ -44,6 +55,9 @@ It works like a vanilla axe with the Thaumium tool material:
 |-
 | Enchantability || 22
 |}
+
+== Notes ==
+* Enigmatica Zero 0.13.16 raised the Thaumium tool material's durability from 400 to 750, for the Thaumium tools and the elemental tools made on it.
 
 == See also ==
 

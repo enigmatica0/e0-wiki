@@ -35,16 +35,16 @@ Each feature of E0Core, E0QoL, E0Tweaks and E0Survival can be switched off in <c
 * [[Advanced Vis Purifier]] – a large [[Vis Purifier]] of glass sections, research Advanced Vis Purifier (0.11.0).
 * [[Cerebral Enhancer]] – a lightning machine over a zombie spawner that turns its zombies into [[Brainy Zombie]]s, research Cerebral Enhancer (0.12.0).
 * '''Ports''' – [[Vis Intake Port]], [[Vis Outlet Port]], [[Taint Vent]], [[Item Intake Port]] and [[EU Intake Port]], block 3001; the three Thaumcraft ports craft into each other (0.11.0, 0.12.0).
-* '''Ender Tank''' – a tank of 16 buckets shared by all tanks of the same three colours, block 3003 (0.12.14).
+* [[Ender Tank]] – a tank of 16 buckets shared by all tanks of the same three colours, block 3003 (0.12.14).
 
 === E0Survival ===
 * '''Rooms''' – enclosed rooms get a type and a decor score: Bedroom (Well Rested), Kitchen (faster food smelting), Workshop (IC2 and BuildCraft machines use 25 % less energy), Greenhouse (faster plant growth) (0.13.3); Study (a Quaesitum with 8 bookshelves and 2 lights researches 30 % faster, 45 % when fine) (0.13.6).
 * '''Temperature''' – far from spawn, where the Overworld's land gets wilder, extreme biomes are cold or hot; insulating armor and heated rooms help; none in the Aether (0.13.3).
-* '''Surveyor's Square''' – an item that shows a room's type, decor and outline (0.13.3).
+* [[Surveyor's Square]] – an item that shows a room's type, decor and outline (0.13.3).
 
 === Other pack mods ===
 * [[Nature's Compass]] (E0Compass) – finds the nearest area of a chosen biome, in the Overworld and the Aether (0.17.1).
-* '''Gravestones''' (E0Grave) – a dead player's inventory, armor and Aether accessories go into a gravestone at the spot; only the owner can open it for the first hour (0.13.14).
+* [[Grave|Gravestones]] (E0Grave) – a dead player's inventory, armor and Aether accessories go into a gravestone at the spot; only the owner can open it for the first hour (0.13.14).
 * '''Teleport commands''' (E0Commands) – <code>/tp x y z</code> and <code>/tp &lt;player&gt; x y z</code> for operators (0.14.1).
 * '''Client fixes''' (E0Launch, client jar mod) – OptiFine 1.2.5 HD U C7 included (0.11.1); the game window on macOS can be resized and does not crash (0.12.2–0.12.9).
 * '''Server fixes''' (server jar mod) – items no longer vanish after a respawn or teleport (0.13.4); chunks arrive correctly lit, so island undersides in the Aether look right at once (0.13.7); structures no longer lose blocks at chunk borders (0.13.0).
@@ -88,7 +88,7 @@ The Aether runs through a multiplayer port; its fixes of the original's bugs are
 * [[Condensed Scaffold]] – holds up to 512 scaffold in one item (0.18.0).
 * '''Zanite Cauldron''' – 7 Zanite Gemstones in a U; the [[Crucible]] is made from it (0.13.0).
 * '''Cleansing Petal''' – cures Aether poison, Poison and Nausea, research Sky Purification (0.13.0).
-* '''Gravitic Bridge''' – a Block of Thaumium, a Gravitic Controller and an Aetheric Input Port in a row project a bridge of light, fuelled by Ambrosium Shards (0.13.0).
+* [[Gravitic Bridge]] – a Block of Thaumium, a Gravitic Controller and an Aetheric Input Port in a row project a bridge of light, fuelled by Ambrosium Shards (0.13.0).
 * '''[[Accessories#Glasses slot|Glasses slot]]''' – a ninth accessory slot for goggles such as the [[Goggles of Revealing]] (0.12.2); goggles shown on the player (0.12.16).
 * '''Accessories protect''' – gloves and capes give armor (see [[Accessories#Armor|Accessories]]) (0.13.0).
 * [[Enchanted Gravitite]] – made only in the [[Thaumic Infuser]], research Gravitic Infusion (no Altar recipe, no EMC) (0.13.1).
@@ -119,8 +119,8 @@ Thaumcraft runs through a multiplayer port. Research is shared by all players on
 * '''Vertical [[Vis Purifier]]''' – placed while looking up or down, it runs vertically (0.11.0).
 * [[Block of Thaumium]] – 9 Thaumium Ingots (0.12.0).
 * [[Thaumium Conduit]] – a wider vis conduit holding 9 (0.12.10).
-* '''Eldritch Stone Bricks and Tiles''' – from 2 × 2 Eldritch Stone and 2 × 2 bricks; tiles join, both glow (0.12.25).
-* '''Relic Bag''' – holds any number of each Thaumcraft artifact and pulls nearby ones in; made from the Equivalent Exchange Alchemy Bag recipe with a Traveling Trunk (0.12.29).
+* [[Eldritch Stone Bricks|Eldritch Stone Bricks and Tiles]] – from 2 × 2 Eldritch Stone and 2 × 2 bricks; tiles join, both glow (0.12.25).
+* [[Relic Bag]] – holds any number of each Thaumcraft artifact and pulls nearby ones in; made from the Equivalent Exchange Alchemy Bag recipe with a Traveling Trunk (0.12.29).
 * '''Fragment of Aetheric Knowledge''' – the knowledge fragment of the [[Aetheric research|Aetheric]] category (0.13.0).
 
 === Research ===

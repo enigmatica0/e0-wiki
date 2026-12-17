@@ -3,7 +3,7 @@ The '''Tainted Reach''' is an [[Aether biomes|Aether biome]] (biome ID 246) of d
 == Location ==
 Each Reach is a disc with a radius of 96 to 160 blocks. The world is divided into cells of 1024 × 1024 blocks; a cell gets a Reach with a chance of 1 in 5 if its centre is at least 1500 blocks from the Overworld spawn (the Sky Camp's site) and has a [[Aether biomes#Strangeness|strangeness]] of 0.9 or more. The disc starts at a random point of the cell and is moved towards the cell's centre, 16 blocks at a time, until the whole disc lies at least 1500 blocks out and at strangeness 0.9 or more; if that does not happen, the cell has none. With the default strangeness profile that keeps Reaches between 1500 and about 3590 blocks from spawn.
 
-Every column inside a disc, ground or open sky, belongs to the Tainted Reach. The shape of the islands comes from the region underneath, as anywhere else.
+Every column inside a disc, ground or open sky, belongs to the Tainted Reach, except the island of a [[Gold Dungeon]] (Gumdrop Isle, within 30 blocks of its site): that rule comes first, so a gold dungeon's island inside a Reach stays untainted. This is intended. The shape of the islands comes from the region underneath, as anywhere else.
 
 [[Nature's Compass]] can search for the Tainted Reach.
 
@@ -28,7 +28,7 @@ A chunk whose most common ground biome is the Tainted Reach gets this [[aura]] w
 With taint above half the maximum, Thaumcraft's own mechanics keep working on the Reach: each aura update makes a spread attempt in the chunk, and the taint blocks spread further on their random ticks (see [[Taint#Tainting the world|Taint]]). Taint blocks over Aether ground behave like taint over dirt: they grow taint plants and fibrous taint, drop nothing, and revert when the chunk's taint falls low enough (metadata 13 into Aether Dirt, 14 into Holystone).
 
 === Containment ===
-Thaumcraft moves taint from a chunk to a neighbour with less (see [[Taint#Spread between chunks|Taint]]). Enigmatica Zero blocks this at the Reach's edge: no taint moves from a chunk whose most common biome is the Tainted Reach into a chunk whose most common biome is not. Taint can still flow into the Reach, and taint made outside it spreads as usual. The chunks around a Reach therefore keep their normal, low taint, and taint blocks that spread over the rim into them stop spreading and revert there once the chunk's vis allows it.
+Thaumcraft moves taint from a chunk to a neighbour with less (see [[Taint#Spread between chunks|Taint]]). Enigmatica Zero blocks this at the Reach's edge, in one direction only: no taint moves from a chunk whose most common biome is the Tainted Reach into a chunk whose most common biome is not, but taint from outside can drift into the Reach as usual. Taint made outside the Reach also spreads between other chunks as usual. The chunks around a Reach therefore keep their normal, low taint, and taint blocks that spread over the rim into them stop spreading and revert there once the chunk's vis allows it.
 
 == Mobs ==
 {| class="wikitable"

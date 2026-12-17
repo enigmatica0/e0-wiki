@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Thaumium Hoe.png
 | type       = Tool
-| durability = 400
+| durability = 750
 | made       = Crafting table
 }}
 
@@ -20,6 +20,16 @@ The '''Thaumium Hoe''' is a hoe made from [[Thaumium Ingot|Thaumium Ingots]]. It
 }}
 <!-- generated:recipes end -->
 
+=== Crafting with Skyroot Sticks ===
+With the Aether installed, a second recipe takes [[Skyroot Stick]]s in place of sticks (Enigmatica Zero 0.13.9; the Aether has no vanilla sticks). No research is needed:
+{{Crafting
+|A1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B1={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png}}
+|B2={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}
+|B3={{Slot|Skyroot Stick|icon=Skyroot Stick.png}}
+|Output={{Slot|Thaumium Hoe|icon=Thaumium Hoe.png}}
+}}
+
 == Usage ==
 
 <!-- generated:uses begin -->
@@ -29,9 +39,12 @@ The '''Thaumium Hoe''' is a hoe made from [[Thaumium Ingot|Thaumium Ingots]]. It
 
 == Properties ==
 
-* Durability: 400 (1 per block tilled)
+* Durability: 750 (1 per block tilled)
 * Enchantability: 5
 * Rarity: Uncommon
+
+== Notes ==
+* Enigmatica Zero 0.13.16 raised the Thaumium tool material's durability from 400 to 750, for the Thaumium tools and the elemental tools made on it.
 
 == See also ==
 

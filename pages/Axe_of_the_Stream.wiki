@@ -1,7 +1,7 @@
 {{Infobox
 | image      = Axe of the Stream.png
 | type       = Tool
-| durability = 400
+| durability = 750
 | made       = Crafting
 }}
 
@@ -31,7 +31,7 @@ Requires the research [[List of research#Axe of the Stream|Axe of the Stream]].
 * {{Item|Elemental Cutter|icon=Elemental Cutter.png|size=24px}} (infusion, research Elemental Cutter)
 <!-- generated:uses end -->
 
-The axe uses the Thaumium tool material: 400 durability, harvest level 3, mining speed 7.
+The axe uses the Thaumium tool material: 750 durability, harvest level 3, mining speed 7.
 
 === Felling ===
 
@@ -46,6 +46,9 @@ Using the axe (right-click) pulls all dropped items within 8 blocks toward the p
 === Repair ===
 
 The [[Thaumic Restorer]] repairs the axe for 0.7 vis per point of durability (1.5 times that if the axe is enchanted).
+
+== Notes ==
+* Enigmatica Zero 0.13.16 raised the Thaumium tool material's durability from 400 to 750, for the Thaumium tools and the elemental tools made on it.
 
 == See also ==
 
