@@ -15,5 +15,6 @@ Right-clicking it in the Aether, once a Sun Spirit has been beaten, opens a wind
 
 == Notes ==
 * Enigmatica Zero: the window opens on the player's client, which sends the new time to the server; the server applies it only if the player is in the Aether, a Sun Spirit has been beaten (the shared world flag, see [[Sun Spirit#Day and night|Sun Spirit]]) and a Sun Altar is within 4 blocks of the player.
+* Enigmatica Zero 0.18.0: the Overworld's clock follows the change and stays half a day (12000 ticks) from the Aether's, so setting noon in the Aether makes midnight in the Overworld (see [[Aether dimension#Opposite clocks|Aether dimension]]).
 
 [[Category:The Aether]] [[Category:Blocks]]

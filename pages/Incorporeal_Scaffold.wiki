@@ -1,0 +1,54 @@
+{{Infobox
+| image      = Incorporeal Scaffold.png
+| type       = Block
+| id         = 445
+| hardness   = 0.0
+| resistance = 0.0
+| stack      = 64
+| drops      = Nothing
+| made       = [[Scaffold Weaver]]
+}}
+
+'''Incorporeal Scaffold''' is a golden, see-through scaffolding block woven from [[vis]] by the [[Scaffold Weaver]]. Players climb inside it like a ladder and stand on top of it, it can be placed in the open air, and it drops nothing when broken. It is an Enigmatica Zero addition to the Aether, from the Aetheric research Incorporeal Scaffold (see [[Aetheric research]]).
+
+== Obtaining ==
+The [[Scaffold Weaver]] makes it from vis, 8 blocks at a time. It cannot be crafted, and breaking it gives nothing back. A [[Condensed Scaffold]] stores up to 512 of it in one item.
+
+== Placement ==
+Incorporeal Scaffold needs no support: it can be placed anywhere, in the open air too, and stays where it is put.
+
+Used on a scaffold block without sneaking, the item extends the scaffold instead of placing against the clicked face:
+* on a side: the block goes out horizontally from that side, past any scaffold already there (up to 64 blocks), to the first free block, so clicking the side of an arm lengthens it;
+* on the top: it goes up the column to the first free block above;
+* on the bottom: it goes down the column to the first free block below.
+A free block is air or a replaceable block such as tall grass or snow. If the line ends at another block first, nothing is placed. Sneaking, or using it on any other block, places it against the clicked face like any block. The server decides where the block goes; clients see it when the server sends it.
+
+The [[Scaffold Wand]] places scaffold at a distance.
+
+== Movement ==
+* The block has no collision box: players and mobs walk into it.
+* Inside it a player is on a ladder: with nothing pressed they slide down slowly; sneaking holds them in place; walking forward or jumping climbs at 0.12 blocks per tick (about a ladder's speed). Walking forward without strafing climbs straight up, so a player does not walk out of the far side of a one-block column. Climbing resets fall distance.
+* To step off, walk backwards or sideways, or sneak while walking. At the top of a column the player comes out above it.
+* A player can stand on the top of the uppermost block of a column (a block with no scaffold above it). Sneaking on top drops them into it. Blocks with scaffold above them have no top to stand on, so a player climbs through them.
+* Only players stand on it. Mobs and items fall through it; mobs inside climb it like a ladder.
+
+The player's own client moves them; the server checks the movement with the same boxes, computed from that player's position and sneaking.
+
+== Properties ==
+* Breaks instantly by hand. It drops nothing whether it is broken or pushed by a piston.
+* Light passes through it. It is drawn in the translucent pass: a gold frame with crossed struts over a faint golden haze. Faces between two scaffold blocks are not drawn.
+* Its step sound is cloth.
+
+== Notes ==
+* Config: block ID 445 in <code>config/Aether.cfg</code> (<code>idBlockIncorporealScaffold</code>). The block exists with or without Thaumcraft, but only the Scaffold Weaver, which needs Thaumcraft, makes it.
+* Until Enigmatica Zero 0.18.0 a scaffold block needed a supported column within 6 blocks, kept that distance as its metadata and vanished without support. Blocks placed before then keep a metadata value that no longer means anything.
+* Added in Enigmatica Zero 0.13.15; the support rule was removed in 0.18.0.
+
+<!-- TODO(scaffold-plane): add what Plane mode and Unravel (aether-mp-port e0/scaffold-plane) change for the block itself, if anything. -->
+
+== See also ==
+* [[Scaffold Weaver]]
+* [[Scaffold Wand]]
+* [[Condensed Scaffold]]
+
+[[Category:Blocks]] [[Category:The Aether]]

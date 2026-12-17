@@ -37,10 +37,10 @@ Enigmatica Zero adds a ninth slot (slot 8, right of the 2×2 crafting output) fo
 == Mechanics ==
 
 === Durability ===
-Every accessory has a durability of 30 × 2<sup>level</sup>, where the level is the accessory's material tier (0 for most; gloves 0 to 4); capes other than the Invisibility Cloak and the Iron Bubble have no durability, and the [[Shield of Repulsion]] has 512. Durability is used only by the effects below that wear their item: the [[#Zanite Ring|Zanite]] and [[#Ice Ring|Ice]] rings and pendants lose 1 every 400 ticks (20 seconds) while worn, the Shield of Repulsion loses 1 per deflected projectile, and [[#Phoenix Gloves|Phoenix Gloves]] wear in water. Taking damage does not wear accessories.
+Every accessory has a durability of 30 × 2<sup>level</sup>, where the level is the accessory's material tier (0 for most; gloves 0 to 4); capes other than the Invisibility Cloak and the Iron Bubble have no durability, and the [[Shield of Repulsion]] has 512. Durability is used only by the effects below that wear their item: the [[#Zanite Ring|Zanite]] and [[#Ice Ring|Ice]] rings and pendants lose 1 every 400 ticks (20 seconds) while worn, the Shield of Repulsion loses 1 per deflected projectile, and [[#Phoenix Gloves|Phoenix Gloves]] wear in water. Taking damage wears gloves (see [[#Armor|Armor]]), no other accessory.
 
 === Armor ===
-Each accessory type has an armor value in the code (gloves 2, capes 1, the rest 0), and InventoryAether has a method that totals them, but nothing in the released port calls it: accessories add no protection.
+Each accessory type has an armor value: gloves 2, capes 1, the rest 0. In Enigmatica Zero (since 0.13.0) the worn accessories protect: the server reduces each hit by 4 % per point of their total (at most 20 points) before vanilla armor applies, so gloves and a cape take 12 % off; fractions carry over to the next hit. Damage that bypasses armor, such as falls, is not reduced. Each such hit wears worn gloves by a quarter of the damage (at least 1); capes do not wear. In the original Aether the values existed but nothing used them.
 
 === Where effects run ===
 The effects of accessories and armor sets are applied once per tick for each player by the server (mod_Aether.tickPlayer → AetherItems.tick). The port's survey of the original code notes that player movement is controlled by the client in Minecraft 1.2.5, so effects that change the player's motion or step height were meant for the owning client; the released port applies them on the server only. This concerns the [[#Valkyrie Cape|Valkyrie Cape]] (slow fall), the [[#Agility Cape|Agility Cape]] (step height) and the jump of the [[Gravitite armor]] set.
@@ -59,12 +59,17 @@ The tick counter that times the [[#Regeneration Stone|Regeneration Stone]] and t
 | {{Item|Zanite Ring|icon=Zanite Ring.png}} || 17304 || 30 || Faster mining, growing with wear; wears 1 every 20 s || Crafting; chests in the [[Bronze Dungeon|Bronze]] and [[Silver Dungeon|Silver]] dungeons
 |-
 | {{Item|Ice Ring|icon=Ice Ring.png}} || 17350 || 30 || Freezes water and lava around the player; wears 1 every 20 s || [[Freezer]]
+|-
+| {{Item|Lucky Charm|icon=Lucky Charm.png}} || 17375 || none || A fall leaves at least 1 health point (Enigmatica Zero) || [[Thaumic Infuser]], research Lucky Charm
 |}
 
 === Zanite Ring ===
 A worn Zanite Ring multiplies the player's mining speed by 1 + damage ÷ (3 × max durability): ×1 when new, up to ×1.33 when worn out. The [[#Zanite Pendant|Zanite Pendant]] has the same effect. Each worn item applies its own factor, so a pendant and two rings that are nearly worn out mine about 2.37 times as fast. The ring loses 1 durability every 400 ticks (20 seconds) while worn, so it lasts about 10 minutes and then breaks. The [[Altar]] repairs it (2000 ticks, 100 seconds), which also resets the bonus.
 
 In the original Aether the bonus never applied: the multiplier was an integer that started at −1. The multiplayer port fixed it.
+
+=== Lucky Charm ===
+An Enigmatica Zero ring made in the [[Thaumic Infuser]] after the Aetheric research Lucky Charm. Worn in either ring slot, it cuts fall damage that would kill the wearer so that 1 health point is left. It never wears. See [[Lucky Charm]].
 
 === Ice Ring ===
 While an Ice Ring is worn in either ring slot (or an [[#Ice Pendant|Ice Pendant]] in the pendant slot), every tick the water and lava blocks in the 3×3×3 cube around the block at the player's feet turn into [[mcw:Ice|Ice]] and [[mcw:Obsidian|Obsidian]] (still and flowing alike). It loses 1 durability every 400 ticks (20 seconds) while worn, about 10 minutes in total.

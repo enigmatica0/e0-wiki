@@ -6,15 +6,17 @@
 | resistance = 6000000.0
 }}
 
-The '''Aether Portal''' is the block inside a lit frame of [[mcw:Glowstone|Glowstone]]. A player who stands in it for 4 seconds travels between the Overworld and the [[Aether dimension]].
+The '''Aether Portal''' is the block inside a lit frame of [[mcw:Glowstone|Glowstone]] or Infused Ambrosium. A player who stands in it for 4 seconds travels between the Overworld and the [[Aether dimension]].
 
 == Building ==
 
 The frame is built like a Nether portal, with glowstone instead of obsidian: a ring 4 blocks wide and 5 tall, standing upright along the X or the Z axis, around an opening 2 blocks wide and 3 tall. The four corner blocks are not needed. The opening must hold only air or flowing water.
 
-The portal is lit with a [[mcw:Water Bucket|Water Bucket]]: emptying it by clicking a glowstone block of the frame, so that the water would go into one of the two bottom cells of the opening, fills the opening with portal blocks instead of water. If the frame is incomplete, the water is placed as usual. In the Nether, water from the bucket still evaporates, so no portal can be lit there. A [[Skyroot Bucket]] of water does not light the portal.
+In Enigmatica Zero a frame block can be [[mcw:Glowstone|Glowstone]] or Infused Ambrosium (an Ambrosium Block infused with a Vis crystal, research Ambrosial Infusion, see [[Aetheric research]]); one frame may mix both.
 
-The game replaces the vanilla Water Bucket and Lava Bucket items with its own versions for this; they otherwise work as in vanilla, except that lava emptied in the Aether becomes [[Aerogel]] (see [[Aether dimension#Banned blocks|Aether dimension]]).
+The portal is lit with [[Zanite and Steel]], used like flint and steel on a frame block or inside the frame. If the frame is complete, the opening fills with portal blocks; otherwise nothing happens. Lighting works in any dimension.
+
+A [[mcw:Water Bucket|Water Bucket]] no longer lights the portal (Enigmatica Zero 0.18.0); in the original Aether, emptying one against the frame did. The game still replaces the vanilla Water Bucket and Lava Bucket items with its own versions; they work as in vanilla, except that lava emptied in the Aether becomes [[Aerogel]] (see [[Aether dimension#Banned blocks|Aether dimension]]).
 
 A portal block disappears when the frame around its column is no longer complete. It cannot be broken directly and drops nothing.
 
@@ -35,7 +37,7 @@ If there is none, it builds a new portal near the arrival point:
 * Failing that, it looks for a 4 by 1 strip of such ground under 4 blocks of air.
 * If neither exists, the portal is placed at the arrival point with its height clamped to Y 70–118, on a 3 by 2 [[mcw:Glowstone|glowstone]] platform with the space above it cleared.
 
-The new frame is a full 4 by 5 glowstone ring, corners included, around 2 by 3 portal blocks.
+The new frame is a full 4 by 5 ring, corners included, around 2 by 3 portal blocks. It is glowstone, unless there is Infused Ambrosium within 3 blocks horizontally (2 below to 4 above the player's feet) of the portal the player stepped through: then the new frame is Infused Ambrosium and its fallback platform is [[Holystone]], so an Infused Ambrosium portal does not produce glowstone on the other side.
 
 == Notes ==
 

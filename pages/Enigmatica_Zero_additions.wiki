@@ -1,0 +1,161 @@
+This page lists what Enigmatica Zero adds to or changes in the mods it runs: the pack's own mods, the additions in the multiplayer ports of [[The Aether]] and [[Thaumcraft 2]], and patches to other mods that players notice. One line per item, grouped by mod. The version in brackets is the pack version that brought it, from the changelog the game shows on login; items without one predate the changelog (before 0.10.0). Purely technical changes (server performance, build fixes) are left out unless players see them.
+
+== The pack's own mods ==
+Each feature of E0Core, E0QoL, E0Tweaks and E0Survival can be switched off in <code>config/e0.cfg</code>.
+
+=== E0Core ===
+* '''Version check''' – the server lets in clients from the oldest compatible pack version up to its own, tells older ones an update is out and turns others away; the title screen shows the pack version.
+* '''Update & restart''' – a button on the title screen and on the kick screen, and a clickable chat line, update the pack through the Prism launcher and restart the game; optional automatic update (0.12.28).
+* '''View distance 24''' – chunks are loaded and sent by priority, where players are heading, up to 24 chunks away (vanilla: 15) (0.12.36).
+* '''Wilder land far out''' – in the Overworld, land biomes get higher and wilder from 5000 blocks from spawn: higher hills, cliffs and floating islands from 11,000, terrain like Amplified beyond 21,000, up to Y 256; land within 4000 blocks is vanilla (0.12.33).
+* '''Ores''' – the pack places all ores itself (vanilla, IC2, RedPower, Thaumcraft); in the wilder land ores reach higher and are up to 4 times as plentiful (0.12.36).
+* '''Tab info''' – holding Tab shows the player's ping, the server's TPS and the chunks generated and sent per second under the player list (0.12.37).
+* '''Achievements on the server''' – each player's achievements are kept by the server and shown on any computer (0.13.0).
+
+=== E0QoL ===
+* '''Inventory keys''' – in container screens: number keys swap with the hotbar, Q and Ctrl+Q drop, double-click collects, drag-splitting, middle-click pick.
+* '''NEI recipe fill''' – the "?" button of an NEI recipe fills the crafting grid from the inventory.
+* '''Sprint key''' – a key to sprint, Left Ctrl by default.
+* '''Look overlay''' – a box at the top of the screen names the block, item or entity looked at and its mod; NEI tooltips show the mod's name.
+* '''Light overlay''' – F7 marks the spots where mobs can spawn.
+* '''Window''' – resizing and fullscreen fixes for Linux and macOS (0.12.2–0.12.9).
+* '''Changelog''' – on login, the chat lists what changed since the player's last visit.
+* '''Minimap radar''' – the server allows Rei's Minimap's entity radar; the cave map stays off.
+
+=== E0Tweaks ===
+* '''Leaves''' – shears break every kind of leaves instantly.
+* '''One copper, one tin''' – IC2's copper and tin only; RedPower and TubeStuff ores and blocks are converted and their recipes rewritten.
+* '''Pickaxe tiers''' – ores need a pickaxe of the right tier (bronze and zanite between stone and iron); a lower pickaxe mines them slowly and gets no drop (0.13.2).
+* '''Blast furnace metals''' – refined iron and steel are made in the Railcraft Blast Furnace instead of a furnace (0.13.2).
+* '''Grout''' – clay, sand and gravel make Grout, which smelts into Fire Bricks for Blast Furnace Bricks (0.13.2).
+* '''Shared EMC''' – Equivalent Exchange has one EMC pool and one transmutation knowledge for all players.
+
+=== E0Struct ===
+* '''Multiblocks without a controller''' – structures checked from their ports; NEI shows them in 3D (0.11.4).
+* [[Advanced Vis Purifier]] – a large [[Vis Purifier]] of glass sections, research Advanced Vis Purifier (0.11.0).
+* [[Cerebral Enhancer]] – a lightning machine over a zombie spawner that turns its zombies into [[Brainy Zombie]]s, research Cerebral Enhancer (0.12.0).
+* '''Ports''' – [[Vis Intake Port]], [[Vis Outlet Port]], [[Taint Vent]], [[Item Intake Port]] and [[EU Intake Port]], block 3001; the three Thaumcraft ports craft into each other (0.11.0, 0.12.0).
+* '''Ender Tank''' – a tank of 16 buckets shared by all tanks of the same three colours, block 3003 (0.12.14).
+
+=== E0Survival ===
+* '''Rooms''' – enclosed rooms get a type and a decor score: Bedroom (Well Rested), Kitchen (faster food smelting), Workshop (IC2 and BuildCraft machines use 25 % less energy), Greenhouse (faster plant growth) (0.13.3); Study (a Quaesitum with 8 bookshelves and 2 lights researches 30 % faster, 45 % when fine) (0.13.6).
+* '''Temperature''' – far from spawn, where the Overworld's land gets wilder, extreme biomes are cold or hot; insulating armor and heated rooms help; none in the Aether (0.13.3).
+* '''Surveyor's Square''' – an item that shows a room's type, decor and outline (0.13.3).
+
+=== Other pack mods ===
+* [[Nature's Compass]] (E0Compass) – finds the nearest area of a chosen biome, in the Overworld and the Aether (0.17.1).
+* '''Gravestones''' (E0Grave) – a dead player's inventory, armor and Aether accessories go into a gravestone at the spot; only the owner can open it for the first hour (0.13.14).
+* '''Teleport commands''' (E0Commands) – <code>/tp x y z</code> and <code>/tp &lt;player&gt; x y z</code> for operators (0.14.1).
+* '''Client fixes''' (E0Launch, client jar mod) – OptiFine 1.2.5 HD U C7 included (0.11.1); the game window on macOS can be resized and does not crash (0.12.2–0.12.9).
+* '''Server fixes''' (server jar mod) – items no longer vanish after a respawn or teleport (0.13.4); chunks arrive correctly lit, so island undersides in the Aether look right at once (0.13.7); structures no longer lose blocks at chunk borders (0.13.0).
+
+== The Aether ==
+The Aether runs through a multiplayer port; its fixes of the original's bugs are listed on [[The Aether#Enigmatica Zero|The Aether]].
+
+=== Start and portal ===
+* '''Sky Camp start''' – new players start in the Aether at the Sky Camp, near the Overworld spawn; until they first go down through a portal, falling off the islands puts them back over the nearest ground instead of into the Overworld (0.13.0).
+* '''Achievement "Grounded"''' – go down to the Overworld through a portal (0.13.0).
+* '''Infused Ambrosium''' – an Ambrosium Block (9 [[Ambrosium Shard]]s) infused with a Vis crystal; a portal frame block in place of glowstone, research Ambrosial Infusion (see [[Aetheric research]]) (0.13.0).
+* [[Zanite and Steel]] – the only way to light an [[Aether Portal]]; water no longer lights it (0.18.0).
+* '''Opposite clocks''' – the Overworld is always half a day from the Aether; beds and <code>/time</code> below move the Aether, the [[Sun Altar]] moves the Overworld (see [[Aether dimension#Opposite clocks|Aether dimension]]) (0.18.0).
+* '''Accessories kept''' – Aether accessories are no longer lost going through portals (0.13.0).
+
+=== World ===
+* '''Strangeness''' – the Aether gets wilder with distance from the Sky Camp (cliffs, spires, floating fragments, more ore and crystals) and calm again far out (see [[Aether biomes#Strangeness|Aether biomes]]) (0.13.0).
+* '''Ores follow the terrain''' – ore height bands move with the islands; about (1 + strangeness) times the ore (0.13.12).
+* [[Aether biomes]] – Sky Shallows, White Meadows, Quicksoil Shoals, Skyroot Kelpwoods, Crag Fields, Frost Crags, Ambrosium Spires, Drifting Archipelago, Gumdrop Isle (0.14.0); large regions (0.15.0); shaped terrain (0.17.0).
+* [[Tainted Reach]] – a tainted biome far out, with Thaumcraft's tainted animals and a taint that stays inside it (0.18.0).
+* [[Aether flora and trees|Flora]] – Puffgrass, Aerroot, Skybell, Sunpetal, Embercup, Cloudcotton, Zanite Lichen (0.15.0).
+* [[Aether flora and trees|Trees]] – Kelpwood and Elder Kelpwood, Great Golden Oak, Frostpine, Spirewood, Underbough, Drifting Crystal Isle; Frostpine and Spirewood logs and planks (0.16.0).
+* '''Golden Amber''' – drops from golden oak logs only (0.16.0).
+* '''Dungeons''' – each treasure chest opens only with its own key; loot includes Thaumcraft artifacts and crystals; gold dungeons placed one per region of 24 × 24 chunks (0.13.0); silver dungeons as rare as in the original (0.14.1).
+* '''Crystals''' – Thaumcraft [[Crystal Ore|crystals]] grow in holystone, and Aether chunks have an aura (0.13.0).
+
+=== Farming and food ===
+* '''[[Enchanted Aether Grass]] and [[White Flower]]s''' – a White Flower on Enchanted Aether Grass grows into a bush up to 3 blocks tall; breaking it gives a flower per block (0.13.6); 3 White Flowers make 3 paper.
+* [[Berry Bush]] – always gives berries: 1–2 Blue Berries, or 2–4 Enchanted Blue Berries on Enchanted Aether Grass (0.13.1).
+* '''Aerroot''' – a root crop; roasted at the [[Altar]] it becomes Roasted Aerroot (0.15.0).
+* '''Cloudcotton''' – grows on aercloud; 2 make a string (0.15.0).
+* '''Meat''' – Phygs drop pork, Flying Cows beef; the Altar cooks meat; hoes till Aether grass and dirt (0.13.1).
+* '''Breeding''' – Aether animals can be bred with Blue Berries and Enchanted Blue Berries as well as wheat (0.13.1).
+* '''Ambrosium Shard''' – heals 1 heart when right-clicked while hurt (0.13.4); sprayed on Enchanted Aether Grass, it also copies dye flowers growing nearby (0.15.0).
+* '''Sticks and bookshelves''' – Skyroot Sticks make ordinary sticks (0.15.0); bookshelves can be made with Skyroot Planks (0.13.5).
+
+=== Items and blocks ===
+* [[Lucky Charm]] – a ring: a fall leaves at least half a heart (0.18.0).
+* [[Incorporeal Scaffold]] and the [[Scaffold Weaver]] – scaffold woven from vis; climb it, stand on it, it drops nothing (0.13.15); no support needed (0.18.0).
+* [[Scaffold Wand]] – places scaffold where the player looks, reach 4 to 16 when charged (0.18.0).
+* [[Condensed Scaffold]] – holds up to 512 scaffold in one item (0.18.0).
+* '''Zanite Cauldron''' – 7 Zanite Gemstones in a U; the [[Crucible]] is made from it (0.13.0).
+* '''Cleansing Petal''' – cures Aether poison, Poison and Nausea, research Sky Purification (0.13.0).
+* '''Gravitic Bridge''' – a Block of Thaumium, a Gravitic Controller and an Aetheric Input Port in a row project a bridge of light, fuelled by Ambrosium Shards (0.13.0).
+* '''[[Accessories#Glasses slot|Glasses slot]]''' – a ninth accessory slot for goggles such as the [[Goggles of Revealing]] (0.12.2); goggles shown on the player (0.12.16).
+* '''Accessories protect''' – gloves and capes give armor (see [[Accessories#Armor|Accessories]]) (0.13.0).
+* [[Enchanted Gravitite]] – made only in the [[Thaumic Infuser]], research Gravitic Infusion (no Altar recipe, no EMC) (0.13.1).
+
+=== Mobs ===
+* '''Spawning per player''' – Aether animals keep spawning; Cockatrices, Zephyrs and Aerwhales are limited to a couple per player (0.13.6).
+* '''Riding''' – Moas, Phygs, Flying Cows and Cockatrices are steered by the rider's own game (0.13.10).
+* '''Saddles''' – sneak and right-click with an empty hand takes a saddle off a Flying Cow, Phyg or Moa; saddled animals drop theirs (0.13.12).
+* [[Zephyr]] – its snowballs can be hit back, which pops it; no spawning in lit areas (0.13.2).
+* [[Slider]] – 300 health (the original: 500), moves smoothly and only hurts on contact (0.13.2).
+* [[Aether poison]] – 3 seconds of reeling with the purple screen, then ordinary Poison (0.13.5).
+
+=== Thaumcraft in the Aether ===
+* [[Aetheric research]] – a fifth research category with 8 projects: Infused Ambrosium, Thaumium from zanite, Goggles of Revealing, Cleansing Petal, Enchanted Gravitite, Tainted Crystal, Incorporeal Scaffold, Lucky Charm (0.13.0; Incorporeal Scaffold 0.13.15, Lucky Charm 0.18.0).
+* '''Aether recipes for Thaumcraft''' – Crucible, Thaumic Infuser, Vis Conduits, Quaesitum and the detectors from Aether materials, no research needed (0.13.0); Thaumium tools with Skyroot Sticks (0.13.9); Enchanted Wood from Skyroot logs (0.13.17). See [[Aetheric research#Thaumcraft recipes without research|Aetheric research]].
+
+=== Other ===
+* '''EMC''' – Aether items have Equivalent Exchange values (raw materials like their vanilla counterparts, crafted items the sum of their parts, dungeon loot none) (0.12.21).
+* '''NEI''' – pages for the [[Altar]] and [[Freezer]] recipes (0.12.20) and the [[Scaffold Weaver]].
+* '''Antique Atlas''' – maps the Aether: islands, open sky and clouds, the Sky Camp, dungeons and portals (0.13.11), each biome with its own tiles (0.14.0).
+
+== Thaumcraft 2 ==
+Thaumcraft runs through a multiplayer port. Research is shared by all players on the server, and a [[Traveling Trunk]] follows the player who placed it.
+
+=== Blocks and items ===
+* [[Crystalline Glass]] and [[Void Glass]] – connected glass; research Crystalline Glass (Lost) and Void Glass (Eldritch) (0.11.0).
+* [[Greatwood Planks]] and [[Silverwood Planks]] – the Thaumcraft logs craft into their own planks (0.11.0).
+* '''Vertical [[Vis Purifier]]''' – placed while looking up or down, it runs vertically (0.11.0).
+* [[Block of Thaumium]] – 9 Thaumium Ingots (0.12.0).
+* [[Thaumium Conduit]] – a wider vis conduit holding 9 (0.12.10).
+* '''Eldritch Stone Bricks and Tiles''' – from 2 × 2 Eldritch Stone and 2 × 2 bricks; tiles join, both glow (0.12.25).
+* '''Relic Bag''' – holds any number of each Thaumcraft artifact and pulls nearby ones in; made from the Equivalent Exchange Alchemy Bag recipe with a Traveling Trunk (0.12.29).
+* '''Fragment of Aetheric Knowledge''' – the knowledge fragment of the [[Aetheric research|Aetheric]] category (0.13.0).
+
+=== Research ===
+* [[List of research#Advanced Vis Purifier|Advanced Vis Purifier]] (Tainted) and [[List of research#Cerebral Enhancer|Cerebral Enhancer]] (Forbidden) – knowledge research that lets those E0Struct machines work (0.11.0, 0.12.0).
+* [[Aetheric research|Aetheric category]] – a fifth bookmark in the [[Thaumonomicon]] for the Aether's projects (0.13.0).
+* '''[[Item vis values]]''' – the crucible values of crafted items are worked out through the whole recipe chain.
+
+=== Balance ===
+* '''[[Thaumium Pickaxe|Thaumium tools]]''' – 750 uses (the original: 400) (0.13.16).
+* [[Vis Valve]], [[Advanced Vis Valve]] and [[Vis Pump]] – hold 16 vis instead of 4 (0.12.10).
+* '''Elemental tools''' – Elemental and Void Crushers and Cutters and the Axe of the Stream no longer take Respiration or Aqua Affinity (0.12.9).
+* '''Taint hooks''' – other mods' blocks can be tainted (taint block metadata 13 and 14) and taint can be kept from spreading between chunks; used by the [[Tainted Reach]] (0.18.0).
+
+=== Fixes players notice ===
+* Seal portals that opened but did not teleport, and portals to far seals losing their link (0.12.34).
+* [[Arcane Seal]]s invisible after reloading and to other players (0.12.25).
+* The [[Charm of Cleansing]] kicking its wearer from the server (0.12.25).
+* [[Eldritch Keystone]]s opening nothing (0.12.2).
+* The [[Darkness Generator]]'s progress bar not moving, and the server freezing with one above a monolith (0.12.9).
+* [[Thaumic Infuser|Infusers]] and [[Dark Infuser]]s not glowing while working (0.11.4).
+* [[Vis Valve|Vis Valves]] and [[Advanced Vis Valve]]s stuck closed after their area unloaded (0.11.3, 0.11.4).
+* Conduits and valves looking empty while full (0.12.12); Thaumcraft textures turning white (0.12.30).
+
+== Other mods ==
+* '''BuildCraft''' – Golden Transport Pipes connect to each other (0.12.27).
+* '''Equivalent Exchange''' – the Transmutation Tablet works again with four dimensions; double-clicking in it no longer buys every stack (0.12.26).
+* '''NEI''' – favorites (key A) (0.12.22); <code>@mod</code> search; Ctrl+Backspace deletes a word; no search lag (0.12.13).
+* '''Dimensional Anchors''' – up to 9 chunks per player (0.12.18).
+* '''Antique Atlas''' – a port of the 1.7.10 mod to 1.2.5: an atlas that maps explored chunks, with markers, villages, Nether fortresses, Thaumcraft monoliths and trees, Battle Towers and Millénaire villages (0.12.0).
+* '''Battle Towers''' – a server port of the client-only build; towers are built faster (0.12.32).
+* '''Millénaire''' – village sites are tried only on chunks with even coordinates, for faster world generation (0.12.32).
+
+== See also ==
+* [[The Aether]]
+* [[Thaumcraft 2]]
+* [[Main Page]]
+
+[[Category:Lists]] [[Category:Enigmatica Zero]]

@@ -14,13 +14,15 @@ Most recipes are locked behind [[Research]], done in the [[Quaesitum]].
 * Crucible [[Item vis values|vis values]] of crafted items are worked out through the whole recipe chain.
 * Greatwood and Silverwood logs craft into their own planks.
 * A [[Traveling Trunk]] follows the player who placed it rather than the nearest player.
+* [[Aetheric research]]: a fifth research category, with projects for [[The Aether]].
+* The full list of the pack's Thaumcraft additions and fixes is on [[Enigmatica Zero additions#Thaumcraft 2|Enigmatica Zero additions]].
 
 == Mechanics ==
 * [[Aura]] – per-chunk vis and taint storage, regeneration, biome effects
 * [[Vis]] – how vis is produced, moved and consumed
 * [[Flux]] – what happens when an aura is overloaded or drained
 * [[Taint]] – spread, effects on blocks and mobs, purification
-* [[Research]] – theories, discoveries and the [[Quaesitum]]; [[List of research]]
+* [[Research]] – theories, discoveries and the [[Quaesitum]]; [[List of research]]; [[Aetheric research]]
 * [[Arcane Seal|Seals]] – runes, effects and portals; [[List of seal combinations]]
 * [[Item vis values]] – how much vis each item gives in a crucible
 

@@ -1,0 +1,50 @@
+{{Infobox
+| image      = Lucky Charm.png
+| type       = Accessory (ring)
+| id         = 17375
+| stack      = 1
+| research   = [[Aetheric research#Lucky Charm|Lucky Charm]]
+| made       = [[Thaumic Infuser]]
+}}
+
+The '''Lucky Charm''' is a ring [[Accessories|accessory]] that keeps a fall from killing its wearer: fall damage leaves at least 1 health point (half a heart). It is an Enigmatica Zero addition, made with [[Thaumcraft 2]] through Aetheric research.
+
+== Obtaining ==
+=== Infusion ===
+Requires the research [[Aetheric research#Lucky Charm|Lucky Charm]].
+{{Scroll
+|title=Lucky Charm
+|type=infusion
+|vis=30 Vis
+|i1={{Slot|Zanite Ring|icon=Zanite Ring.png|size=24px}}
+|i2={{Slot|Feather|link=mcw:Feather|icon=MC Feather.png|size=24px}}
+|i3={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i4={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i5={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i6={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|out={{Slot|Lucky Charm|icon=Lucky Charm.png|size=24px}}
+|text=Up here a fall is the usual way to die. A zanite ring steeped in airy vis around a feather keeps its wearer light at the last moment: worn as a ring, no fall leaves less than half a heart.
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from a {{Item|Zanite Ring|icon=Zanite Ring.png|size=24px}}, a {{Item|mcw:Feather|Feather|icon=MC Feather.png|size=24px}} and 4 {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}s, using 30 [[vis]].
+
+=== Research ===
+The research Lucky Charm is in the Aetheric category, difficulty Moderate, with no prerequisites. A [[Zanite Ring]] in the [[Quaesitum]] can lead to it directly (research value 10), and a Fragment of Aetheric Knowledge can give it as a [[Theory]].
+
+== Usage ==
+The Lucky Charm is worn in either of the two ring slots of the accessory inventory. While it is worn, damage from a fall that would take the wearer to 0 health or below is cut so that 1 health point remains (to 0 damage if the wearer has only 1 point left). Falls that would not kill do full damage, and no other kind of damage is reduced.
+
+The check runs on the server after accessory armor (see [[Accessories#Armor|Accessories]]) and before vanilla armor. One charm is enough; a second one in the other ring slot adds nothing.
+
+The charm has no durability: it never wears and the [[Altar]] has nothing to repair. It gives no armor.
+
+== Notes ==
+* Config: item ID 17119 in <code>config/Aether.cfg</code> (<code>idItemLuckyCharm</code>), shown in game as 17375.
+* Without Thaumcraft the item exists but has no recipe.
+* Added in Enigmatica Zero 0.18.0.
+
+== See also ==
+* [[Accessories#Rings|Rings]]
+* [[Aetheric research]]
+
+[[Category:Items]] [[Category:Accessories]] [[Category:The Aether]]

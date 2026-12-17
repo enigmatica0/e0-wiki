@@ -16,6 +16,16 @@ A parachute only opens if there is room for the cloud. On Peaceful difficulty th
 
 Until a player has defeated the [[Sun Spirit]], the sun stands still at noon in the Aether. Once anyone has defeated it, the Aether has the normal day/night cycle for all players. The flag is stored for the world (in <code>aether-world.dat</code> in the save folder) and sent to every client. After that, a player within 4 blocks of a [[Sun Altar]] in the Aether can set the time.
 
+=== Opposite clocks ===
+
+In Enigmatica Zero the Overworld's time of day is always the Aether's plus 12000 ticks (half a day): when it is noon in the Aether it is midnight in the Overworld, and the reverse. The server enforces this after every tick:
+
+* Normally both clocks advance by one tick together.
+* When the Overworld's clock jumps (all players in the Overworld sleep through the night in [[mcw:Bed|beds]], or an operator uses <code>/time set</code>), the Aether's clock follows. <code>/time set 0</code> makes morning in the Overworld and evening in the Aether; sleeping through the night below brings dusk above. <code>/time add</code> moves both clocks alike.
+* When the Aether's clock jumps (the [[Sun Altar]]), the Overworld's clock follows.
+
+The clock runs whether or not the Sun Spirit has been defeated; until then the Aether's sky stays at noon whatever its clock says. The Aether's time is saved in <code>data/AetherClock.dat</code> in the world folder, because every dimension writes its own time into the one <code>level.dat</code>. The Aether only ticks when <code>allow-nether</code> is on in server.properties; with it off, the clocks are not linked. Added in 0.18.0.
+
 == Sky and weather ==
 
 The base sky colour is a light blue-violet (#C0C0FF). The vanilla cloud layer is drawn at Y 8, below most islands. The fog is grey-blue and darkens at night.

@@ -7,13 +7,17 @@ icon (getBlockTextureFromSideAndMetadata / getIconFromDamage / setIconIndex) and
 (getRenderColor / getColorFromDamage). Blocks are shown as one flat face (the side face of cubes). Sheets:
   B = /aetherBlocks.png, I = /aetherItems.png (Aether zip, Jar/),
   T = /terrain.png, V = /gui/items.png (vanilla 1.2.5 client jar; Zanite Block, Enchanted Gravitite, Chest Mimic and the
-      ItemColouredArmor pieces use vanilla tiles, tinted).
+      ItemColouredArmor pieces use vanilla tiles, tinted),
+  E = /aether/e0items.png, EB = /aether/e0blocks.png (Enigmatica Zero's own sheets, aether-mp-port res/aether/; --port-res),
+  C = /e0compass/items.png (E0Compass, enigmatica-zero src/compass/res/e0compass/; --compass-res).
 Icons are scaled to 64x64 nearest-neighbour, like the "MC *.png" icons. Existing files that are not on this list are
 never overwritten; a name that already exists is skipped unless --force is given.
 
-usage: extract_icons.py [--force] [--zip AETHER_ZIP] [--jar MC_CLIENT_JAR] [--out FILES_DIR]
+usage: extract_icons.py [--force] [--zip AETHER_ZIP] [--jar MC_CLIENT_JAR] [--port-res DIR] [--compass-res DIR] [--out FILES_DIR]
   defaults: ~/e0/sources/cache/Aether_v1.9_Pre-release_3_Minecraft_1.2.5.zip,
-            ~/e0/sources/cache/minecraft-1.2.5-client.jar, <repo>/files
+            ~/e0/sources/cache/minecraft-1.2.5-client.jar, ~/e0/aether-mp-port/res,
+            ~/e0/enigmatica-zero/src/compass/res, <repo>/files
+  (the E0 sheets must be from a checkout that has the items, e.g. aether-mp-port e0/integ)
 Needs Pillow (e.g. `uv run --with pillow python tools/aether/extract_icons.py`).
 """
 import argparse
@@ -26,7 +30,8 @@ from PIL import Image
 REPO = Path(__file__).resolve().parents[2]
 CACHE = Path.home() / "e0" / "sources" / "cache"
 SHEETS = {"B": ("aether", "Jar/aetherBlocks.png"), "I": ("aether", "Jar/aetherItems.png"),
-          "T": ("mc", "terrain.png"), "V": ("mc", "gui/items.png")}
+          "T": ("mc", "terrain.png"), "V": ("mc", "gui/items.png"),
+          "E": ("port", "aether/e0items.png"), "EB": ("port", "aether/e0blocks.png"), "C": ("compass", "e0compass/items.png")}
 
 # name: (sheet, index[, tint 0xRRGGBB])
 BLOCKS = {
@@ -104,6 +109,25 @@ BLOCKS = {
     "Crystal Fruit Leaves": ("B", 56),
     "Present": ("B", 48),
     "Sun Altar": ("B", 58),
+}
+
+# Enigmatica Zero additions (AetherItems/AetherBlocks/AetherThaumcraft in aether-mp-port e0/integ; E0CompassItem)
+E0 = {
+    "Enchanted Blue Berry": ("E", 0),
+    "Aerroot": ("E", 1),
+    "Roasted Aerroot": ("E", 2),
+    "Cloudcotton": ("E", 3),
+    "Zanite and Steel": ("E", 8),
+    "Lucky Charm": ("E", 9),
+    "Scaffold Wand": ("E", 10),
+    "Condensed Scaffold": ("E", 11),
+    "Ambrosium Block": ("EB", 0),
+    "Infused Ambrosium": ("EB", 1),
+    "Zanite Cauldron": ("EB", 3),                  # side face
+    "Cleansing Petal": ("I", 0, 0x9FE4FF),         # the Aechor Petal, tinted (ItemCleansingPetal)
+    "Scaffold Weaver": ("EB", 16),                 # side face
+    "Incorporeal Scaffold": ("EB", 19),
+    "Nature's Compass": ("C", 0),                  # the needle's first icon
 }
 
 RING, PENDANT, GLOVE, GLOVE_CHAIN, CAPE = 55, 42, 26, 27, 15
@@ -210,14 +234,21 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--zip", default=CACHE / "Aether_v1.9_Pre-release_3_Minecraft_1.2.5.zip", type=Path)
     ap.add_argument("--jar", default=CACHE / "minecraft-1.2.5-client.jar", type=Path)
+    ap.add_argument("--port-res", default=Path.home() / "e0" / "aether-mp-port" / "res", type=Path)
+    ap.add_argument("--compass-res", default=Path.home() / "e0" / "enigmatica-zero" / "src" / "compass" / "res", type=Path)
     ap.add_argument("--out", default=REPO / "files", type=Path)
     ap.add_argument("--force", action="store_true", help="overwrite existing files of the same name")
     a = ap.parse_args()
     archives = {"aether": zipfile.ZipFile(a.zip), "mc": zipfile.ZipFile(a.jar)}
-    sheets = {k: Image.open(io.BytesIO(archives[src].read(path))).convert("RGBA") for k, (src, path) in SHEETS.items()}
+    dirs = {"port": a.port_res, "compass": a.compass_res}
+
+    def read(src, path):
+        return (dirs[src] / path).read_bytes() if src in dirs else archives[src].read(path)
+
+    sheets = {k: Image.open(io.BytesIO(read(src, path))).convert("RGBA") for k, (src, path) in SHEETS.items()}
     a.out.mkdir(parents=True, exist_ok=True)
     written, skipped = [], []
-    for name, spec in {**BLOCKS, **ITEMS}.items():
+    for name, spec in {**BLOCKS, **ITEMS, **E0}.items():
         f = a.out / (name.replace(":", "-").replace("/", "-") + ".png")
         if f.exists() and not a.force:
             skipped.append(name)

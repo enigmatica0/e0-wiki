@@ -2,7 +2,7 @@
 
 == Overview ==
 
-The [[Aether Portal]] is a frame of [[mcw:Glowstone|Glowstone]] lit with a [[mcw:Water Bucket|Water Bucket]]. It leads from the Overworld to the [[Aether dimension]], dimension 3: islands of [[Holystone]] covered with [[Aether Grass]] and [[Aether Dirt]], floating over an empty void. Falling off the islands drops the player into the Overworld. Until a player has defeated the [[Sun Spirit]], it is always noon in the Aether.
+The [[Aether Portal]] is a frame of [[mcw:Glowstone|Glowstone]] (in Enigmatica Zero also Infused Ambrosium) lit with [[Zanite and Steel]]. It leads from the Overworld to the [[Aether dimension]], dimension 3: islands of [[Holystone]] covered with [[Aether Grass]] and [[Aether Dirt]], floating over an empty void. Falling off the islands drops the player into the Overworld. Until a player has defeated the [[Sun Spirit]], it is always noon in the Aether. In Enigmatica Zero the Overworld's clock always runs half a day from the Aether's.
 
 Tools progress from [[Skyroot tools|Skyroot]] and [[Holystone tools|Holystone]] to [[Zanite tools|Zanite]] and [[Gravitite tools|Gravitite]]. [[Gravitite Ore]] is turned into [[Enchanted Gravitite]] in the [[Altar]], which runs on [[Ambrosium Shard]]s; the [[Freezer]] runs on [[Icestone]]. [[Moa Egg]]s hatch in the [[Incubator]].
 
@@ -14,6 +14,8 @@ The dungeons are the [[Bronze Dungeon]] (boss: [[Slider]]), the [[Silver Dungeon
 * [[Aether world generation]] – islands, clouds, ores, trees, flowers
 * [[Aether biomes]] – biomes from the terrain's shape: Sky Shallows, White Meadows, Quicksoil Shoals, Crag Fields, Frost Crags, Ambrosium Spires (playtest content, not released yet)
 * [[Aether flora and trees]] – screenshots of the Aether's plants and trees, with the flora and trees added for the playtest
+* [[Tainted Reach]] – the tainted biome far from the Sky Camp (Enigmatica Zero)
+* [[Aetheric research]] – the Thaumcraft research category for the Aether (Enigmatica Zero)
 
 == Blocks ==
 ; Natural
@@ -25,7 +27,9 @@ The dungeons are the [[Bronze Dungeon]] (boss: [[Slider]]), the [[Silver Dungeon
 ; Building
 : [[Skyroot Plank]] · [[Holystone Bricks]] · [[Quicksoil Glass]] · [[Zanite Block]] · [[Enchanted Gravitite]] · [[Ambrosium Torch]] · [[Holystone Stairs]] · [[Holystone Fence]] · [[Skyroot Stairs]] · [[Skyroot Fence]] · [[Icestone Stairs]] · [[Icestone Fence]]
 ; Machines
-: [[Altar]] · [[Freezer]] · [[Incubator]] · [[Sun Altar]]
+: [[Altar]] · [[Freezer]] · [[Incubator]] · [[Sun Altar]] · [[Scaffold Weaver]]
+; Enigmatica Zero
+: [[Incorporeal Scaffold]]
 ; Dungeons
 : [[Dungeon blocks]] · [[Treasure Chest]] · [[Chest Mimic]]
 
@@ -33,15 +37,15 @@ The dungeons are the [[Bronze Dungeon]] (boss: [[Slider]]), the [[Silver Dungeon
 ; Materials
 : [[Ambrosium Shard]] · [[Zanite Gemstone]] · [[Golden Amber]] · [[Aechor Petal]] · [[Swetty Ball]] · [[Skyroot Stick]] · [[Victory Medal]] · [[Bronze Key]] · [[Silver Key]] · [[Gold Key]]
 ; Tools
-: [[Skyroot tools]] · [[Holystone tools]] · [[Zanite tools]] · [[Gravitite tools]] · [[Valkyrie tools]] · [[Skyroot Bucket]] · [[Cloud Staff]]
+: [[Skyroot tools]] · [[Holystone tools]] · [[Zanite tools]] · [[Gravitite tools]] · [[Valkyrie tools]] · [[Skyroot Bucket]] · [[Cloud Staff]] · [[Zanite and Steel]] · [[Scaffold Wand]]
 ; Weapons
 : [[Pig Slayer]] · [[Vampire Blade]] · [[Flaming Sword]] · [[Holy Sword]] · [[Lightning Sword]] · [[Lightning Knife]] · [[Hammer of Notch]] · [[Valkyrie Lance]] · [[Phoenix Bow]] · [[Dart Shooter]] · [[Golden Dart]]
 ; Armor
 : [[Zanite armor]] · [[Gravitite armor]] · [[Neptune armor]] · [[Phoenix armor]] · [[Obsidian armor]] · [[Valkyrie armor]] · [[Sentry Boots]]
 ; Accessories
-: [[Accessories]] – rings, pendants, gloves, capes, shields and stones in the eight accessory slots and the glasses slot
+: [[Accessories]] – rings, pendants, gloves, capes, shields and stones in the eight accessory slots and the glasses slot; [[Lucky Charm]]
 ; Other
-: [[Cloud Parachute]] · [[Golden Parachute]] · [[Life Shard]] · [[Healing Stone]] · [[Gummie Swet]] · [[Blue Berry]] · [[White Apple]] · [[Moa Egg]] · [[Blue Music Disk]] · [[Valkyrie Music Disk]]
+: [[Condensed Scaffold]] · [[Cloud Parachute]] · [[Golden Parachute]] · [[Life Shard]] · [[Healing Stone]] · [[Gummie Swet]] · [[Blue Berry]] · [[White Apple]] · [[Moa Egg]] · [[Blue Music Disk]] · [[Valkyrie Music Disk]]
 
 == Mobs ==
 ; Passive
@@ -66,7 +70,10 @@ The original Aether 1.9 Pre-release 3 is a singleplayer client mod. The pack run
 * NEI shows the [[Altar]] and [[Freezer]] recipes.
 * The Aether's title screen is not included.
 
+Enigmatica Zero also adds content of its own: the Sky Camp start, [[Aether biomes|biomes]], [[Aether flora and trees|flora and trees]], the [[Tainted Reach]], [[Aetheric research]] with Thaumcraft, [[Zanite and Steel]], the [[Lucky Charm]], the scaffold line ([[Incorporeal Scaffold]], [[Scaffold Weaver]], [[Scaffold Wand]], [[Condensed Scaffold]]) and opposite clocks ([[Aether dimension#Opposite clocks|Aether dimension]]). The full list, with the version each arrived in, is on [[Enigmatica Zero additions#The Aether|Enigmatica Zero additions]].
+
 == See also ==
 * [[Thaumcraft 2]]
+* [[Enigmatica Zero additions]]
 
 [[Category:The Aether]]

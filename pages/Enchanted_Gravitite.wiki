@@ -5,14 +5,17 @@
 | tool       = Pickaxe (Zanite or better)
 | hardness   = 5.0
 | stack      = 64
-| made       = [[Altar]]
+| made       = [[Thaumic Infuser]]
 }}
 
-'''Enchanted Gravitite''' is the top-tier material of the Aether, made from [[Gravitite Ore]] at the [[Altar]]. It is a block; it uses the iron block texture tinted pink.
+'''Enchanted Gravitite''' is the top-tier material of the Aether, made from [[Gravitite Ore]]. It is a block; it uses the iron block texture tinted pink.
 
 == Obtaining ==
+=== Infusion ===
+In Enigmatica Zero Enchanted Gravitite comes only from the [[Thaumic Infuser]]: a Gravitite Ore and a [[Vis Crystal]], 40 [[vis]], after the research Gravitic Infusion (see [[Aetheric research#Enchanted Gravitite|Aetheric research]]), which only [[Carved Stone]] from the [[Bronze Dungeon]] leads to.
+
 === Altar ===
-One [[Gravitite Ore]] is enchanted into one Enchanted Gravitite in 1000 ticks (50 seconds).
+In the original Aether one Gravitite Ore was enchanted into one Enchanted Gravitite at the [[Altar]] in 1000 ticks (50 seconds). Enigmatica Zero removed this recipe (0.13.1).
 
 == Usage ==
 Enchanted Gravitite is the material of the [[Gravitite tools]], the [[Gravitite armor]] and [[Gravitite Gloves]].
@@ -35,6 +38,6 @@ Enchanted Gravitite is the material of the [[Gravitite tools]], the [[Gravitite 
 Enchanted Gravitite rises like [[Gravitite Ore]] (see there), but only while it is powered by redstone; otherwise it stays in place.
 
 == Notes ==
-* EMC value 2176 (Enigmatica Zero: the value of gold ore plus two Ambrosium Shards of Altar fuel).
+* No EMC value since Enigmatica Zero 0.13.1 (it had 2176 before), so Equivalent Exchange cannot condense it.
 
 [[Category:Blocks]] [[Category:The Aether]]

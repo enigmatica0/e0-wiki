@@ -1,0 +1,97 @@
+{{Infobox
+| image      = Scaffold Weaver.png
+| type       = Block / Machine
+| id         = 444
+| tool       = Pickaxe
+| hardness   = 2.5
+| resistance = 10.0
+| research   = [[Aetheric research#Incorporeal Scaffold|Incorporeal Scaffold]]
+}}
+
+The '''Scaffold Weaver''' is a machine that turns [[vis]] from [[Vis Conduit|vis conduits]] into [[Incorporeal Scaffold]]. It is an Enigmatica Zero addition to the Aether and needs [[Thaumcraft 2]].
+
+== Obtaining ==
+=== Crafting ===
+Requires the research Incorporeal Scaffold (Aetheric; see [[Aetheric research]]). Research is shared, so once anyone on the server has it, everyone can craft the Weaver.
+
+{{Crafting
+|A1={{Slot|Infused Ambrosium|link=Aetheric research#Ambrosial Infusion}}
+|B1={{Slot|Holystone Bricks|icon=Holystone Bricks.png}}
+|C1={{Slot|Infused Ambrosium|link=Aetheric research#Ambrosial Infusion}}
+|A2={{Slot|Holystone Bricks|icon=Holystone Bricks.png}}
+|B2={{Slot|Vis Conduit|icon=Vis Conduit.png}}
+|C2={{Slot|Holystone Bricks|icon=Holystone Bricks.png}}
+|A3={{Slot|Infused Ambrosium|link=Aetheric research#Ambrosial Infusion}}
+|B3={{Slot|Holystone Bricks|icon=Holystone Bricks.png}}
+|C3={{Slot|Infused Ambrosium|link=Aetheric research#Ambrosial Infusion}}
+|Output={{Slot|Scaffold Weaver|icon=Scaffold Weaver.png}}
+}}
+
+== Usage ==
+The Weaver draws pure vis from vis conduits on any of its six sides, as the [[Thaumic Infuser]] does. While it has the vis for a batch and room for the batch in its output slot, it makes a batch of 8 Incorporeal Scaffold every 40 ticks (2 seconds), at 4 blocks per vis, so 2 vis a batch. While it weaves it keeps a suction of 50 on its conduits and golden motes rise from its top.
+
+{| class="wikitable"
+! !! Without a crystal !! With a crystal
+|-
+| Time per batch of 8 || 40 ticks (2 s) || 20 ticks (1 s)
+|-
+| Vis per batch || 2 || 1
+|-
+| Scaffold per vis || 4 || 8
+|}
+
+A crystal in the crystal slot doubles the speed and halves the vis. Any [[Crystals|crystal]] that is not depleted works (Vis, Vaporous, Aqueous, Fiery, Earthen or Tainted). Every 64 batches made with a crystal use it up (512 scaffold); it then becomes a [[Depleted Crystal]], which goes into the depleted slot, or is dropped on top of the Weaver if that slot is full.
+
+=== Screen ===
+Right-clicking the Weaver (without sneaking) opens its screen, drawn on the [[Freezer]]'s:
+
+{| class="wikitable"
+! Slot !! Holds
+|-
+| Lower left (the Freezer's fuel slot) || the crystal
+|-
+| Upper left || depleted crystals (take out only)
+|-
+| Right (output) || Incorporeal Scaffold, up to 64 (take out only)
+|}
+
+The flame shows the vis drawn towards the next batch, the arrow the batch's progress. When the output slot cannot take 8 more blocks, the Weaver stops.
+
+<!-- TODO(scaffold-plane): the Weaver's charging slot (aether-mp-port e0/scaffold-plane): what it charges (Scaffold Wand / Condensed Scaffold?), from what, how fast; update the slot table and the pipe sides. -->
+'''TODO: charging slot''' (in progress on aether-mp-port branch e0/scaffold-plane).
+
+=== Automation ===
+Pipes and other machines that use sided inventories put crystals in from the top and the sides, and take scaffold and depleted crystals out of the bottom.
+
+== Mechanics ==
+The numbers are set in <code>config/Aether.cfg</code>, section <code>[scaffold]</code>; the server's values apply:
+
+{| class="wikitable"
+! Key !! Default !! Meaning
+|-
+| <code>batch</code> || 8 || blocks per batch
+|-
+| <code>ticksPerBatch</code> || 40 || ticks per batch without a crystal
+|-
+| <code>blocksPerVis</code> || 4 || blocks per vis without a crystal
+|-
+| <code>crystalTicksPerBatch</code> || 20 || ticks per batch with a crystal
+|-
+| <code>crystalBlocksPerVis</code> || 8 || blocks per vis with a crystal
+|-
+| <code>crystalBatches</code> || 64 || batches a crystal lasts
+|}
+
+Breaking the Weaver drops its contents. Vis drawn towards a batch is kept in the block while it stands.
+
+== Notes ==
+* NEI has a Scaffold Weaver page (with and without a crystal).
+* Config: block ID 444 (<code>idBlockScaffoldWeaver</code>). The block is only registered when Thaumcraft is installed.
+* Added in Enigmatica Zero 0.13.15. Since 0.13.18 it takes any undepleted crystal, not only Vis crystals.
+
+== See also ==
+* [[Incorporeal Scaffold]]
+* [[Scaffold Wand]]
+* [[Condensed Scaffold]]
+
+[[Category:Blocks]] [[Category:Machines]] [[Category:The Aether]] [[Category:Thaumcraft 2]]

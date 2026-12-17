@@ -1,0 +1,77 @@
+{{Infobox
+| image      = Scaffold Wand.png
+| type       = Tool
+| id         = 17376
+| stack      = 1
+| research   = [[Aetheric research#Incorporeal Scaffold|Incorporeal Scaffold]]
+| made       = [[Thaumic Infuser]]
+}}
+
+The '''Scaffold Wand''' is a tool that places [[Incorporeal Scaffold]] at a distance, where the player looks, using scaffold from the player's inventory. Charged with more scaffold, it reaches farther. It is an Enigmatica Zero addition.
+
+== Obtaining ==
+=== Infusion ===
+Requires the research [[Aetheric research#Incorporeal Scaffold|Incorporeal Scaffold]], which also unlocks the [[Scaffold Weaver]].
+{{Scroll
+|title=Scaffold Wand
+|type=infusion
+|vis=25 Vis
+|i1={{Slot|Skyroot Stick|icon=Skyroot Stick.png|size=24px}}
+|i2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png|size=24px}}
+|i3={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png|size=24px}}
+|i4={{Slot|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}}
+|i5={{Slot|Incorporeal Scaffold|icon=Incorporeal Scaffold.png|size=24px}}
+|i6={{Slot|Incorporeal Scaffold|icon=Incorporeal Scaffold.png|size=24px}}
+|out={{Slot|Scaffold Wand|icon=Scaffold Wand.png|size=24px}}
+}}
+
+Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from a {{Item|Skyroot Stick|icon=Skyroot Stick.png|size=24px}}, 2 {{Item|Zanite Gemstone|icon=Zanite Gemstone.png|size=24px}}s, a {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}} and 2 {{Item|Incorporeal Scaffold|icon=Incorporeal Scaffold.png|size=24px}}, using 25 [[vis]]. A new wand is at level 0 (reach 4).
+
+== Usage ==
+=== Placing ===
+Right-clicking, in the air or at a block, places one Incorporeal Scaffold along the player's line of sight:
+* in front of the first block in the way within the wand's reach, on the face the line hits; only blocks with a collision box count, so the line passes through scaffold, plants and liquids (a player climbing inside a scaffold column can use it);
+* if nothing is in the way, at the end of the reach, in the open air.
+Nothing is placed if that spot holds a block other than air, a replaceable block or a liquid, lies outside the world, or may not be edited by the player (spawn protection in the Overworld).
+
+Each block uses one scaffold from the player's main inventory: from a [[Condensed Scaffold]] first, then loose Incorporeal Scaffold. The wand uses no vis and has no durability. In creative mode it uses nothing. The server places the block.
+
+=== Charging ===
+The wand has five levels; the level sets the reach:
+
+{| class="wikitable"
+! Level !! Reach (blocks) !! Scaffold to reach this level
+|-
+| 0 || 4 || —
+|-
+| 1 || 6 || 16
+|-
+| 2 || 8 || 32
+|-
+| 3 || 12 || 48
+|-
+| 4 || 16 || 64
+|}
+
+Pressing the charge key with the wand in hand (and no screen open) raises the level by one, for 16 × the new level scaffold, taken the same way as for placing (160 in total from level 0 to 4). Without enough scaffold, or at level 4, it only clicks. Sneaking while pressing the key lowers the level by one; the scaffold is not returned. The charge key is Equivalent Exchange's "Charge Item" key (V by default) when EE is installed, otherwise the Aether's own "Charge Scaffold Wand" key, also V by default. EE's own use of that key does nothing while the wand is held.
+
+The level is stored as the item's damage value, and the item's name shows the reach, for example "Scaffold Wand (reach 8)". Level 0 is a little short of a survival player's normal reach of 4.5 blocks, so an uncharged wand mainly adds placing in the air.
+
+=== Plane mode ===
+<!-- TODO(scaffold-plane): Plane mode (aether-mp-port e0/scaffold-plane): how it is switched on, what shape it places, limits, cost. -->
+'''TODO: Plane mode''' (in progress on aether-mp-port branch e0/scaffold-plane).
+
+=== Unravel ===
+<!-- TODO(scaffold-plane): Unravel (aether-mp-port e0/scaffold-plane): what it removes, range, whether scaffold is returned and where it goes. -->
+'''TODO: Unravel''' (in progress on aether-mp-port branch e0/scaffold-plane).
+
+== Notes ==
+* Config: item ID 17120 in <code>config/Aether.cfg</code> (<code>idItemScaffoldWand</code>), shown in game as 17376.
+* Added in Enigmatica Zero 0.18.0.
+
+== See also ==
+* [[Incorporeal Scaffold]]
+* [[Condensed Scaffold]]
+* [[Scaffold Weaver]]
+
+[[Category:Items]] [[Category:Tools]] [[Category:The Aether]]

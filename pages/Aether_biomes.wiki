@@ -15,7 +15,7 @@ Each column takes the first biome whose rule it matches, in the order of this ta
 |-
 | Gumdrop Isle || 247 || within 30 blocks of a [[Gold Dungeon]] site || any
 |-
-| Tainted Reach || 246 || inside a Reach disc, 1500 or more blocks out || 0.9 and more
+| [[Tainted Reach]] || 246 || inside a Reach disc (radius 96 to 160), 1500 or more blocks out || 0.9 and more
 |-
 | [[#Ambrosium Spires|Ambrosium Spires]] || 244 || within 16 blocks of a spire peak and at most 32 blocks below it || 0.45 and more
 |-
@@ -36,7 +36,7 @@ Each column takes the first biome whose rule it matches, in the order of this ta
 
 A spire peak is a chunk's highest column that stands out: well above the heights usual for its strangeness, at least 16 blocks above the mean top of the surrounding 5 × 5 chunks, and the highest within 12 blocks.
 
-The sections below describe the biomes that have their own content in the test build. Skyroot Kelpwoods, Drifting Archipelago, Tainted Reach and Gumdrop Isle are classified but have no content of their own yet; they get the spawn lists, crystal mixes and aura of the tables below.
+The sections below describe the biomes that have their own content in the test build. The [[Tainted Reach]] has a page of its own (tainted ground, dead skyroots, a high-taint aura that stays inside it, Thaumcraft's tainted animals; Enigmatica Zero 0.18.0). Skyroot Kelpwoods, Drifting Archipelago and Gumdrop Isle are not described here yet.
 
 === Sky Shallows ===
 [[File:Aether_biome_Sky_Shallows.png|thumb|400px|Sky Shallows near the Sky Camp]]
@@ -115,6 +115,8 @@ The Antique Atlas (4.4.0-e0.7) draws each biome with its own tiles: Sky Shallows
 == See also ==
 * [[Aether world generation]]
 * [[Aether flora and trees]] – screenshots of the plants and trees that grow in these biomes
+* [[Tainted Reach]]
+* [[Nature's Compass]] – finds the nearest area of a chosen biome
 * [[The Aether]]
 
 [[Category:The Aether]] [[Category:World generation]]

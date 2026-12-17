@@ -1,0 +1,39 @@
+{{Infobox
+| image      = Zanite and Steel.png
+| type       = Item
+| id         = 17374
+| stack      = 1
+| durability = 64
+}}
+
+'''Zanite and Steel''' is the item that lights an [[Aether Portal]]. It is an Enigmatica Zero addition: in the original Aether a [[mcw:Water Bucket|Water Bucket]] lit the portal, which no longer works.
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting
+|A1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}
+|B1={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png}}
+|Output={{Slot|Zanite and Steel|icon=Zanite and Steel.png}}
+|shapeless=1
+}}
+
+[[Enchanted Gravitite]] comes only from the [[Thaumic Infuser]], through the research Gravitic Infusion (see [[Aetheric research]]).
+
+== Usage ==
+Zanite and Steel is used like [[mcw:Flint and Steel|Flint and Steel]]: right-clicking a block lights a portal in the cell next to the clicked face, if that cell is air or flowing water and belongs to a complete frame. The click can be on a frame block or on any block inside the frame (the floor of the opening, for example). If the target cell is higher in the opening, the item steps down through open cells (at most 2) to the bottom row before it tries.
+
+The frame is the usual Aether portal frame (see [[Aether Portal#Building|Aether Portal]]): [[mcw:Glowstone|Glowstone]], [[Aetheric research#Ambrosial Infusion|Infused Ambrosium]], or a mix of both. If the frame is complete, the opening fills with portal blocks, the flint and steel sound plays at a slightly higher pitch, and the item loses 1 durability. If the frame is incomplete, nothing happens and no durability is used.
+
+It sets no fire and lights nothing else. The player must be allowed to edit the target block (spawn protection applies). The server decides whether the portal is lit and sends the portal blocks to clients.
+
+== Notes ==
+* Config: item ID 17118 in <code>config/Aether.cfg</code> (<code>idItemZaniteAndSteel</code>), shown in game as 17374.
+* The icon is the vanilla flint and steel with the flint recoloured in the Zanite Gemstone's violets.
+* It works in any dimension. The water bucket could not light a portal in the Nether, where the water evaporated; Zanite and Steel can, and that portal leads to the Overworld.
+* Added in Enigmatica Zero 0.18.0.
+
+== See also ==
+* [[Aether Portal]]
+* [[Zanite Gemstone]]
+
+[[Category:Items]] [[Category:Tools]] [[Category:The Aether]]

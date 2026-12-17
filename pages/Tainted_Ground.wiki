@@ -46,12 +46,16 @@ The metadata records the block it replaced:
 |-
 | 12 || [[Vis Ore]] || never
 |-
+| 13 || [[Aether Grass]], [[Aether Dirt]] (Enigmatica Zero) || [[Aether Dirt]]
+|-
+| 14 || [[Holystone]] (Enigmatica Zero) || [[Holystone]]
+|-
 | 15 || Netherrack, Soul Sand, Glowstone, Clay, Pumpkin, Melon, Cactus, Sponge, Wool || never
 |}
 
 === Drops ===
 
-* Metadata 0–4 and 15: nothing.
+* Metadata 0–4, 13, 14 and 15: nothing.
 * Metadata 5–9, 11 and 12: a [[Congealed Taint]] with a chance of (metadata + Fortune level) in 16.
 * Metadata 10: an [[Intact Taintspore Pod]] (Tainted Artifact) with a chance of (Fortune level + 1) in 15.
 

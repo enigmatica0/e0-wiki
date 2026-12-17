@@ -54,7 +54,13 @@ Tainted logs and leaves remember the block they replaced.
 | Thaumcraft ore || 12
 |-
 | Netherrack, soul sand, glowstone, clay, pumpkin, melon, cactus, sponge, wool || 15
+|-
+| [[Aether Grass]], [[Aether Dirt]] (Enigmatica Zero) || 13
+|-
+| [[Holystone]] (Enigmatica Zero) || 14
 |}
+
+Metadata 13 and 14 are an Enigmatica Zero addition to the Thaumcraft port: other mods can register blocks that taint into them and the block each turns back into. The Aether registers its grass, dirt and holystone, for the [[Tainted Reach]]. They behave like metadata 0 (tainted soil): they grow taint plants and fibrous taint and drop nothing.
 
 === When spread attempts happen ===
 * Each aura update, a chunk with taint above 50% of the maximum makes one attempt at a random block in the chunk.
@@ -73,7 +79,7 @@ Tainted logs and leaves remember the block they replaced.
 * [[Tainted Tree|Tainted trees]] react the same way. [[Tainted Villager|Tainted villagers]], exploding [[Tainted Creeper|tainted creepers]], the [[Totem of Dusk]] and a splash potion also cause spread attempts.
 
 == Reverting ==
-When a taint block, tainted log or tainted leaves gets a random tick in a chunk with taint below 25%, it reverts if the chunk's vis is above 30% of the maximum; above 20% it reverts with a chance of 1 in 5, and above 10% with a chance of 1 in 10. A taint block turns back into the block in the table above (metadata 0 into dirt; metadata 15 into air, so those blocks are lost). Tainted logs and leaves turn back into the block they replaced.
+When a taint block, tainted log or tainted leaves gets a random tick in a chunk with taint below 25%, it reverts if the chunk's vis is above 30% of the maximum; above 20% it reverts with a chance of 1 in 5, and above 10% with a chance of 1 in 10. A taint block turns back into the block in the table above (metadata 0 into dirt; 13 into Aether Dirt; 14 into Holystone; metadata 15 into air, so those blocks are lost). Tainted logs and leaves turn back into the block they replaced.
 
 A [[Totem of Dawn]] reverts tainted blocks and removes tainted plants within 2 blocks of itself, one per tick of the totem.
 

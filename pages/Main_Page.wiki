@@ -6,6 +6,10 @@ This wiki documents the Enigmatica Zero modpack (Minecraft 1.2.5) as played on t
 * [[Thaumcraft 2]] – magic: aura, vis, alchemy, research, infusion
 * [[The Aether]] – a sky dimension with its own blocks, tools, mobs and dungeons
 
+== Enigmatica Zero ==
+* [[Enigmatica Zero additions]] – everything the pack adds to or changes in its mods, by mod
+* [[Nature's Compass]] – finds the nearest area of a chosen biome
+
 == World ==
 * [[Terrain generation]]
 

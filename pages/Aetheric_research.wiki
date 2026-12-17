@@ -1,0 +1,201 @@
+'''Aetheric research''' is a fifth [[Research|research]] category that Enigmatica Zero adds to [[Thaumcraft 2]] for [[The Aether]]. Its projects are researched from Aether items and unlock Thaumcraft recipes made from Aether materials. The projects are registered by the Aether port when Thaumcraft is installed; the Thaumcraft port supplies the category.
+
+== The category ==
+* The category number is 4, after Thaumcraft's Lost (0), Forbidden (1), Tainted (2) and Eldritch (3).
+* The [[Thaumonomicon]] has a fifth bookmark, "Aetheric", in gold below Eldritch, listing the Aetheric projects.
+* Theories and Discoveries of the category use the Lost icon tinted gold. A [[Knowledge Fragment]] of the category is a "Fragment of Aetheric Knowledge".
+* Aetheric research items (below) produce Aetheric fragments and Theories in the [[Quaesitum]]. Thaumcraft's own items never do: the researcher's random fallback stays among the four original categories.
+* None of the Aetheric projects needs another first, and none of Thaumcraft's projects needs an Aetheric one. A fragment can give any project except the two restricted ones, which only their own items lead to.
+* Research is shared on the server: once anyone has a project, its recipes work for everyone.
+
+Research is saved by project number, so the Aetheric projects always take numbers 74 to 81, after Thaumcraft's own projects and the pack's Thaumcraft additions (0 to 73).
+
+== Projects ==
+A project's name in game is the name of the item it makes (for Incorporeal Scaffold, the project's own name). The design names used in the pack's changelog are given in brackets.
+
+{| class="wikitable"
+! # !! Research !! Difficulty !! Restricted !! Unlocks
+|-
+| 74 || {{anchor|Ambrosial Infusion}}{{Item|Infused Ambrosium|icon=Infused Ambrosium.png|size=24px}} (Ambrosial Infusion) || Easy || yes: only ambrosium items || Infusion: Infused Ambrosium
+|-
+| 75 || {{anchor|Zanite Thaumaturgy}}{{Item|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}} (Zanite Thaumaturgy) || Moderate || no || Infusion: Thaumium Ingot from zanite
+|-
+| 76 || {{anchor|Aetheric Lenses}}{{Item|Goggles of Revealing|icon=Goggles of Revealing.png|size=24px}} (Aetheric Lenses) || Moderate || no || Crafting: Goggles of Revealing
+|-
+| 77 || {{anchor|Sky Purification}}{{Item|Cleansing Petal|icon=Cleansing Petal.png|size=24px}} (Sky Purification) || Moderate || no || Infusion: Cleansing Petal
+|-
+| 78 || {{anchor|Gravitic Infusion}}{{Item|Enchanted Gravitite|icon=Enchanted Gravitite.png|size=24px}} (Gravitic Infusion) || Hard || yes: only Carved Stone || Infusion: Enchanted Gravitite; Gravitic Controller
+|-
+| 79 || {{anchor|Fouling Ritual}}{{Item|Tainted Crystal|icon=Tainted Crystal.png|size=24px}} (Fouling Ritual) || Hard || no || Infusion: Tainted Crystal
+|-
+| 80 || {{anchor|Incorporeal Scaffold}}[[Incorporeal Scaffold]] || Moderate || no || Crafting: [[Scaffold Weaver]]; infusion: [[Scaffold Wand]]
+|-
+| 81 || {{anchor|Lucky Charm}}{{Item|Lucky Charm|icon=Lucky Charm.png|size=24px}} || Moderate || no || Infusion: [[Lucky Charm]]
+|}
+
+=== Infused Ambrosium ===
+{{Scroll
+|title=Infused Ambrosium
+|type=infusion
+|vis=25 Vis
+|i1={{Slot|Ambrosium Block|icon=Ambrosium Block.png|size=24px}}
+|i2={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|out={{Slot|Infused Ambrosium|icon=Infused Ambrosium.png|size=24px}}
+|text=Ambrosium drinks in vis like nothing else up here. An Ambrosium Block infused with a Vis crystal glows with a light steady enough to hold a portal open: ten of them frame the way down to the world below.
+}}
+
+Infused Ambrosium (block 438, metadata 1) gives light 15 and is a frame block for the [[Aether Portal]], in place of glowstone. An Ambrosium Block (438:0) is crafted from 9 [[Ambrosium Shard]]s and back. Research items: Ambrosium Shard (value 6), Ambrosium Block (15).
+
+=== Thaumium Ingot ===
+{{Scroll
+|title=Thaumium Ingot
+|type=infusion
+|vis=25 Vis
+|i1={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png|size=24px}}
+|i2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png|size=24px}}
+|i3={{Slot|Ambrosium Shard|icon=Ambrosium Shard.png|size=24px}}
+|i4={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|out={{Slot|Thaumium Ingot|icon=Thaumium Ingot.png|size=24px}}
+|text=Zanite takes vis almost as well as silver does, but it needs coaxing: two gemstones, an ambrosium shard and a Vis crystal make one ingot of thaumium, and thaumium makes tools that outlast zanite.
+}}
+
+Thaumcraft's own [[Thaumium Ingot]] recipe stays. Research items: Zanite Gemstone (8), Zanite Lichen (3).
+
+=== Goggles of Revealing ===
+{{Crafting
+|A1={{Slot|Vis Detector|icon=Vis Detector.png}}
+|B1={{Slot|Golden Amber|icon=Golden Amber.png}}
+|C1={{Slot|Taint Detector|icon=Taint Detector.png}}
+|A2={{Slot|Leather|icon=MC Leather.png|link=mcw:Leather}}
+|B2={{Slot|Leather|icon=MC Leather.png|link=mcw:Leather}}
+|C2={{Slot|Leather|icon=MC Leather.png|link=mcw:Leather}}
+|Output={{Slot|Goggles of Revealing|icon=Goggles of Revealing.png}}
+}}
+
+A second recipe for the [[Goggles of Revealing]], next to Thaumcraft's own. Research item: [[Golden Amber]] (8).
+
+=== Cleansing Petal ===
+{{Scroll
+|title=Cleansing Petal
+|type=infusion
+|vis=30 Vis
+|i1={{Slot|Aechor Petal|icon=Aechor Petal.png|size=24px}}
+|i2={{Slot|Aechor Petal|icon=Aechor Petal.png|size=24px}}
+|i3={{Slot|Aechor Petal|icon=Aechor Petal.png|size=24px}}
+|i4={{Slot|Aqueous Crystal|icon=Aqueous Crystal.png|size=24px}}
+|out={{Slot|Cleansing Petal|icon=Cleansing Petal.png|size=24px}}
+|text=Aechor petals carry their plant's poison, but steeped in watery vis it turns against itself. A Cleansing Petal clears Aether poison and the sickness that taint brings.
+}}
+
+The Cleansing Petal (item 17365; config 17109) is drunk like a potion, even at full hunger. It cures [[Aether poison]] and keeps it off for a while, as a [[White Apple]] does, and ends Poison and Nausea effects. Research items: [[Aechor Petal]] (6), [[Swetty Ball]] (6).
+
+=== Enchanted Gravitite ===
+{{Scroll
+|title=Enchanted Gravitite
+|type=infusion
+|vis=40 Vis
+|i1={{Slot|Gravitite Ore|icon=Gravitite Ore.png|size=24px}}
+|i2={{Slot|Vis Crystal|icon=Vis Crystal.png|size=24px}}
+|out={{Slot|Enchanted Gravitite|icon=Enchanted Gravitite.png|size=24px}}
+|text=Gravitite ore already strains upwards, but no Altar fire can wake it. Infused with a Vis crystal it wakes: Enchanted Gravitite, which rises when powered and makes the lightest tools and armour.
+}}
+
+In Enigmatica Zero this is the only way to make [[Enchanted Gravitite]]; the [[Altar]] recipe of the original is removed. Only [[Carved Stone]] (from the [[Bronze Dungeon]], value 15) leads to this research.
+
+The same research unlocks the Gravitic Controller, part of the Gravitic Bridge (an E0Struct multiblock of a [[Block of Thaumium]], the controller and an Aetheric Input Port in a row, which projects a bridge of solid light while it is fed Ambrosium Shards): infusion of 2 Enchanted Gravitite, 2 [[Thaumium Ingot]]s, a [[Golden Amber]] and a [[Vis Crystal]], 80 vis. The Aetheric Input Port needs no research: [[Holystone]] in a U (<code>H H</code> / <code>HZH</code> / <code>HHH</code>) around a [[Zanite Gemstone]].
+
+=== Tainted Crystal ===
+{{Scroll
+|title=Tainted Crystal
+|type=infusion
+|vis=30 Vis
+|i1={{Slot|Aechor Petal|icon=Aechor Petal.png|size=24px}}
+|i2={{Slot|Aechor Petal|icon=Aechor Petal.png|size=24px}}
+|i3={{Slot|Aechor Petal|icon=Aechor Petal.png|size=24px}}
+|i4={{Slot|Aechor Petal|icon=Aechor Petal.png|size=24px}}
+|i5={{Slot|Aechor Petal|icon=Aechor Petal.png|size=24px}}
+|i6={{Slot|Depleted Crystal|icon=Depleted Crystal.png|size=24px}}
+|out={{Slot|Tainted Crystal|icon=Tainted Crystal.png|size=24px}}
+|text=Taint is rare in the clean air up here, and must be made. Five aechor petals spoil a depleted crystal into a tainted one, and every ritual fouls the aura around the Infuser a little.
+}}
+
+Each [[Tainted Crystal]] made this way adds 5 taint to the [[aura]] of the Infuser's chunk. Research item: Aechor Petal (6).
+
+=== Incorporeal Scaffold ===
+A knowledge project: its scroll shows the [[Scaffold Weaver]]'s recipe under the project's name, and the research enables that crafting recipe (4 Infused Ambrosium, 4 [[Holystone Bricks]], a [[Vis Conduit]]) and the [[Scaffold Wand]]'s infusion (Skyroot Stick, 2 Zanite Gemstones, a Vaporous Crystal, 2 Incorporeal Scaffold; 25 vis). Research item: Infused Ambrosium (20).
+
+=== Lucky Charm ===
+Infusion of a [[Zanite Ring]], a [[mcw:Feather|Feather]] and 4 [[Vaporous Crystal]]s, 30 vis; see [[Lucky Charm]]. Research item: Zanite Ring (10).
+
+== Research items ==
+Aether items in the [[Quaesitum]] produce Aetheric research. "Leads to" lists the projects an item can lead to directly.
+
+{| class="wikitable sortable"
+! Item !! Value !! Leads to
+|-
+| {{Item|Ambrosium Shard|icon=Ambrosium Shard.png|size=24px}} || 6 || Infused Ambrosium
+|-
+| {{Item|Ambrosium Block|icon=Ambrosium Block.png|size=24px}} || 15 || Infused Ambrosium
+|-
+| {{Item|Infused Ambrosium|icon=Infused Ambrosium.png|size=24px}} || 20 || Incorporeal Scaffold
+|-
+| {{Item|Zanite Gemstone|icon=Zanite Gemstone.png|size=24px}} || 8 || Thaumium Ingot
+|-
+| Zanite Lichen || 3 || Thaumium Ingot
+|-
+| {{Item|Golden Amber|icon=Golden Amber.png|size=24px}} || 8 || Goggles of Revealing
+|-
+| {{Item|Aechor Petal|icon=Aechor Petal.png|size=24px}} || 6 || Cleansing Petal, Tainted Crystal
+|-
+| {{Item|Swetty Ball|icon=Swetty Ball.png|size=24px}} || 6 || Cleansing Petal
+|-
+| {{Item|Carved Stone|icon=Carved Stone.png|size=24px}} || 15 || Enchanted Gravitite
+|-
+| {{Item|Zanite Ring|icon=Zanite Ring.png|size=24px}} || 10 || Lucky Charm
+|-
+| {{Item|Skyroot Log|icon=Skyroot Log.png|size=24px}} || 2 || —
+|-
+| {{Item|Golden Oak Log|icon=Golden Oak Log.png|size=24px}} || 3 || —
+|-
+| Frostpine Log || 2 || —
+|-
+| Spirewood Log || 4 || —
+|-
+| {{Item|Holystone|icon=Holystone.png|size=24px}} || 2 || —
+|-
+| {{Item|Cloudcotton|icon=Cloudcotton.png|size=24px}} || 2 || —
+|-
+| {{Item|Gravitite Ore|icon=Gravitite Ore.png|size=24px}} || 15 || —
+|-
+| {{Item|Enchanted Gravitite|icon=Enchanted Gravitite.png|size=24px}} || 25 || —
+|-
+| {{Item|Victory Medal|icon=Victory Medal.png|size=24px}} || 15 || —
+|-
+| {{Item|Angelic Stone|icon=Angelic Stone.png|size=24px}} || 15 || —
+|-
+| {{Item|Hellfire Stone|icon=Hellfire Stone.png|size=24px}} || 25 || —
+|-
+| {{Item|Sun Altar|icon=Sun Altar.png|size=24px}} || 40 || —
+|}
+
+== Thaumcraft recipes without research ==
+With Thaumcraft installed, the Aether port also adds recipes that need no research, so that players who start in the Aether can begin Thaumcraft there:
+
+* '''[[Crucible]]:''' any [[Crystals|crystal]] over a Zanite Cauldron over a [[mcw:Furnace|Furnace]] or an [[Altar]] (one column). Thaumcraft's own recipe with the iron cauldron is removed, in the Overworld too. The Zanite Cauldron is crafted from 7 Zanite Gemstones in a U (<code>Z Z</code> / <code>Z Z</code> / <code>ZZZ</code>).
+* '''[[Thaumic Infuser]]:''' <code>ZHZ</code> / <code>ZVZ</code> / <code>HHH</code>, with Zanite Gemstones (Z), Holystone (H) and any crystal (V).
+* '''8 [[Vis Conduit]]s:''' <code>WGW</code> / <code>GAG</code> / <code>WGW</code>, with Skyroot Planks (W), [[Quicksoil Glass]] (G) and an Ambrosium Shard (A).
+* '''[[Quaesitum]]:''' a Feather, Quicksoil Glass and an Aechor Petal over 3 Golden Amber over 3 Holystone.
+* '''[[Vis Detector]]''' and '''[[Taint Detector]]''' (Infuser, 50 vis): a Vis Crystal (Taint Detector: a Tainted Crystal), a Zanite Gemstone and a Golden Amber.
+* '''3 [[Enchanted Wood]]''' (Infuser, 15 vis): any crystal except tainted and depleted, and a Skyroot Log.
+* '''[[Thaumium Pickaxe|Thaumium tools]]''' with [[Skyroot Stick]]s in place of sticks.
+
+== Notes ==
+* All recipes on this page are registered by the Aether port (aether-mp-port), not generated from the Thaumcraft port like the rest of the Thaumcraft pages.
+* The Aetheric category arrived in Enigmatica Zero 0.13.0 with projects 74 to 79. Since 0.13.8 no project needs another first; Incorporeal Scaffold was added in 0.13.15, Lucky Charm in 0.18.0.
+
+== See also ==
+* [[Research]]
+* [[List of research]]
+* [[Enigmatica Zero additions]]
+
+[[Category:Research]] [[Category:The Aether]] [[Category:Thaumcraft 2]]

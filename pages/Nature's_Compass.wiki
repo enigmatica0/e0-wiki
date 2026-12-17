@@ -1,0 +1,70 @@
+{{Infobox
+| image      = Nature's Compass.png
+| type       = Item
+| id         = 3021
+| stack      = 1
+}}
+
+'''Nature's Compass''' is an item that searches for the nearest area of a chosen biome and then points to it. It comes from E0Compass, Enigmatica Zero's port of the later mod Nature's Compass, written by Miroslav. It works in the Overworld and in the [[Aether dimension|Aether]].
+
+== Obtaining ==
+=== Crafting ===
+{{Crafting
+|B1={{Slot|Sapling|icon=MC Sapling.png|link=mcw:Sapling}}
+|A2={{Slot|Sapling|icon=MC Sapling.png|link=mcw:Sapling}}
+|B2={{Slot|Compass|icon=MC Compass.png|link=mcw:Compass}}
+|C2={{Slot|Sapling|icon=MC Sapling.png|link=mcw:Sapling}}
+|B3={{Slot|Sapling|icon=MC Sapling.png|link=mcw:Sapling}}
+|Output={{Slot|Nature's Compass|icon=Nature's Compass.png}}
+}}
+
+Any vanilla sapling (oak, spruce, birch or jungle, mixed as wanted) works. Saplings of other mods do not.
+
+With the Aether installed there is a second recipe, for players who start in the Aether and have no iron for a compass:
+
+{{Crafting
+|B1={{Slot|Skyroot Sapling|icon=Skyroot Sapling.png}}
+|A2={{Slot|Skyroot Sapling|icon=Skyroot Sapling.png}}
+|B2={{Slot|Zanite Gemstone|icon=Zanite Gemstone.png}}
+|C2={{Slot|Skyroot Sapling|icon=Skyroot Sapling.png}}
+|B3={{Slot|Skyroot Sapling|icon=Skyroot Sapling.png}}
+|Output={{Slot|Nature's Compass|icon=Nature's Compass.png}}
+}}
+
+Golden Oak Saplings do not work in this recipe. Both recipes can be used anywhere; the compass they make is the same.
+
+== Usage ==
+=== Picking a biome ===
+Right-clicking with the compass opens a list titled "Search for a biome", in two columns of up to 14 biomes per page with page buttons and Cancel. The list depends on the dimension the player is in:
+
+* Overworld: every registered biome except the Aether's, the Nether and the Sky (End) biome, so oceans, rivers, beaches, shores and hills are included.
+* Aether: Sky Shallows, White Meadows, Skyroot Kelpwoods, Crag Fields, Frost Crags, Drifting Archipelago, [[Tainted Reach]] and Gumdrop Isle (see [[Aether biomes]]). Ambrosium Spires and Quicksoil Shoals cannot be searched for, because they follow the local shape of the terrain rather than the large biome regions.
+* Any other dimension: the list is empty and the screen says "The compass spins: nothing to find here".
+
+Clicking a biome closes the screen and starts the search at once.
+
+=== Search ===
+The search runs where the world runs (the server, or the player's game in singleplayer). It checks points on a grid 32 blocks apart in square rings around the block where the player stood when it started, ring by ring outwards, 2000 points per tick, and stops at the first point in the chosen biome. The last ring is 4992 blocks from the start along the axes (the square's corners reach about 7060 blocks). A full search with no result takes about 49 ticks (2.5 seconds). Because the rings are square and the grid is coarse, the point found is near the nearest area of that biome but not always the nearest.
+
+When it ends the player gets a chat line: "''biome'' found at x, z (N blocks)." or "No ''biome'' within 5000 blocks." Each player has one search at a time; picking another biome replaces it, and dying or changing dimension cancels it. The result is stored in the compass held (or, if none is held, the first one in the main inventory); if the player has no compass when the search ends, nothing is stored.
+
+=== Needle and display ===
+The compass icon is a needle in 32 positions:
+
+* While searching it spins quickly; with nothing to point at (no search yet, nothing found, or the target in another dimension) it turns slowly.
+* Once a target is found in the same dimension, it points to it relative to the direction the player faces, swinging towards the new bearing as the player turns.
+* Within 8 blocks of the target it spins.
+
+While the compass is held, a line above the hotbar shows its state: "Right-click to pick a biome", "Searching for ''biome''...", "No ''biome'' within 5000 blocks", "''biome'': in another dimension", or "''biome'': N blocks" ("''biome'': here" within 8 blocks).
+
+== Notes ==
+* Config: <code>compass.item</code> in <code>config/e0.cfg</code>, default 3021. Unlike most mods' settings this is the ID shown in game (the item is registered at 3021 − 256). It must be the same on the server and the client.
+* The display keeps its state per game, not per compass: after a relog the needle and the line show "Right-click to pick a biome" again until a new search, and all compasses in one player's inventory show the same target.
+* In the Aether the compass asks the Aether port for each point's biome region; this needs the Aether port of Enigmatica Zero 0.17.1 or later.
+* Added in Enigmatica Zero 0.17.1; 0.17.2 made picking a biome start the search; 0.17.3 made the needle point to the result and spin while searching.
+
+== See also ==
+* [[Aether biomes]]
+* [[Enigmatica Zero additions]]
+
+[[Category:Items]] [[Category:Tools]] [[Category:Enigmatica Zero]]

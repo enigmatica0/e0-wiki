@@ -1,0 +1,63 @@
+The '''Tainted Reach''' is an [[Aether biomes|Aether biome]] (biome ID 246) of dead, tainted islands far from the Sky Camp. It is the only place in the [[Aether dimension|Aether]] where [[taint]] is part of the generated world; elsewhere the Aether's taint comes only from what players do. It is an Enigmatica Zero addition. Its taint needs [[Thaumcraft 2]] (which the pack always has); without it the Reach is only a dead zone.
+
+== Location ==
+Each Reach is a disc with a radius of 96 to 160 blocks. The world is divided into cells of 1024 × 1024 blocks; a cell gets a Reach with a chance of 1 in 5 if its centre is at least 1500 blocks from the Overworld spawn (the Sky Camp's site) and has a [[Aether biomes#Strangeness|strangeness]] of 0.9 or more. The disc starts at a random point of the cell and is moved towards the cell's centre, 16 blocks at a time, until the whole disc lies at least 1500 blocks out and at strangeness 0.9 or more; if that does not happen, the cell has none. With the default strangeness profile that keeps Reaches between 1500 and about 3590 blocks from spawn.
+
+Every column inside a disc, ground or open sky, belongs to the Tainted Reach. The shape of the islands comes from the region underneath, as anywhere else.
+
+[[Nature's Compass]] can search for the Tainted Reach.
+
+== Generation ==
+* '''Dead zone:''' the grass on top of every column (each run of ground, where islands are stacked) becomes [[Aether Dirt]] before the other features generate, so no flowers, berry bushes, flora or leafy trees grow there. The original Aether's flower and berry patches and tree tries, and the Underboughs under island edges, skip Reach columns.
+* '''Taint:''' over the dirt the Reach gets [[Tainted Ground|taint blocks]] in patches about 7 blocks across. Whether a column's top is tainted depends on a noise value and a share that rises from 40 % at the rim of the disc to 80 % at its centre, so the taint is denser towards the middle. Aether Dirt and Aether Grass become taint block metadata 13, [[Holystone]] metadata 14. Down the sides of islands at an edge, exposed holystone up to 4 blocks below the top is tainted at 60 % of that share. One in two 4 × 4 cells gets a taint plant on a tainted top: [[Glowing Taintweed]] (1 in 4) or [[Taintweed]]. Blocks under a trunk, a cloud or a dungeon are not tainted.
+* '''Dead skyroots:''' 2 tries per chunk for a bare [[Skyroot Log|skyroot]] trunk, 3 to 6 blocks tall, on dirt or grass, 1 in 3 of them with a one-block stub branch near the top. They have no leaves.
+* '''Ores:''' [[Ambrosium Ore|ambrosium]], [[Zanite Ore|zanite]] and [[Gravitite Ore|gravitite]] at half the usual amount.
+* '''Crystals:''' [[Crystal Ore|crystals]] at 1.5 times the usual count, [[Vis Crystal|Vis]] : [[Vaporous Crystal|Vaporous]] : [[Aqueous Crystal|Aqueous]] : [[Tainted Crystal|Tainted]] in the ratio 1 : 1 : 1 : 4. This is the only Aether biome where tainted crystals generate.
+
+== Aura and taint ==
+A chunk whose most common ground biome is the Tainted Reach gets this [[aura]] when it generates (fractions of the aura maximum, 15,000 in the pack):
+
+{| class="wikitable"
+! !! Tainted Reach !! Other Aether biomes
+|-
+| Vis || 15–30 % (2250–4500) || a third to 80 %, by biome
+|-
+| Taint || 55–75 % (8250–11,250) || a tenth of the vis (Ambrosium Spires: a twentieth)
+|}
+
+With taint above half the maximum, Thaumcraft's own mechanics keep working on the Reach: each aura update makes a spread attempt in the chunk, and the taint blocks spread further on their random ticks (see [[Taint#Tainting the world|Taint]]). Taint blocks over Aether ground behave like taint over dirt: they grow taint plants and fibrous taint, drop nothing, and revert when the chunk's taint falls low enough (metadata 13 into Aether Dirt, 14 into Holystone).
+
+=== Containment ===
+Thaumcraft moves taint from a chunk to a neighbour with less (see [[Taint#Spread between chunks|Taint]]). Enigmatica Zero blocks this at the Reach's edge: no taint moves from a chunk whose most common biome is the Tainted Reach into a chunk whose most common biome is not. Taint can still flow into the Reach, and taint made outside it spreads as usual. The chunks around a Reach therefore keep their normal, low taint, and taint blocks that spread over the rim into them stop spreading and revert there once the chunk's vis allows it.
+
+== Mobs ==
+{| class="wikitable"
+! Mob !! Weight !! Pack size
+|-
+| [[Tainted Pig]] || 10 || 1–2
+|-
+| [[Tainted Cow]] || 8 || 1–2
+|-
+| [[Tainted Sheep]] || 8 || 1–2
+|-
+| [[Tainted Chicken]] || 8 || 1–2
+|-
+| [[Thaumic Slime]] || 4 || 1
+|}
+
+These Thaumcraft mobs spawn through the Aether's spawner as their own kind: an attempt every 400 ticks (20 seconds), up to 3 within 128 blocks of each player (<code>spawning.taintedPerPlayer</code> in <code>config/Aether.cfg</code>), only in Reach columns. Their own spawn checks (darkness for the tainted animals, slime chunks for the Thaumic Slime) are skipped; they need room and no liquid, and like other ground mobs a solid, full block to stand on, so they do not spawn on taint blocks. [[Swets]] and [[Cockatrice]]s also spawn in the Reach. There are no passive animals.
+
+== Sky ==
+The sky over the Reach is faintly violet (#C8B4F0) instead of the Aether's light blue-violet (#C0C0FF).
+
+== Notes ==
+* The Antique Atlas draws the Reach with its swamp tiles.
+* Taint block metadata 13 and 14 come from a hook Enigmatica Zero added to the Thaumcraft port, which lets other mods' blocks be tainted and restored. Without it the Reach generates as a dead zone with no taint, and its taint would spread out of it; the server log warns in that case.
+* Added in Enigmatica Zero 0.14.0 as a classified biome without content; tainted, with its mobs, aura and containment, in 0.18.0.
+
+== See also ==
+* [[Aether biomes]]
+* [[Taint]]
+* [[Tainted Ground]]
+
+[[Category:The Aether]] [[Category:World generation]] [[Category:Taint]]
