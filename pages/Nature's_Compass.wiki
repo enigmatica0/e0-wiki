@@ -44,7 +44,7 @@ Right-clicking with the compass opens a list titled "Search for a biome", in two
 Clicking a biome closes the screen and starts the search at once.
 
 === Search ===
-The search runs where the world runs (the server, or the player's game in singleplayer). It checks points on a grid 32 blocks apart in square rings around the block where the player stood when it started, ring by ring outwards, 2000 points per tick, and stops at the first point in the chosen biome. The last ring is 4992 blocks from the start along the axes (the square's corners reach about 7060 blocks). A full search with no result takes about 49 ticks (2.5 seconds). Because the rings are square and the grid is coarse, the point found is near the nearest area of that biome but not always the nearest.
+The search runs where the world runs (the server, or the player's game in singleplayer). It checks points on a grid 32 blocks apart in square rings around the block where the player stood when it started, ring by ring outwards, 2000 points per server tick (in singleplayer the search runs from the render hook, so 2000 points per frame), and stops at the first point in the chosen biome. The last ring is 4992 blocks from the start along the axes (the square's corners reach about 7060 blocks). A full search with no result takes about 49 ticks (2.5 seconds). Because the rings are square and the grid is coarse, the point found is near the nearest area of that biome but not always the nearest.
 
 When it ends the player gets a chat line: "''biome'' found at x, z (N blocks)." or "No ''biome'' within 5000 blocks." Each player has one search at a time; picking another biome replaces it, and dying or changing dimension cancels it. The result is stored in the compass held (or, if none is held, the first one in the main inventory); if the player has no compass when the search ends, nothing is stored.
 
@@ -59,7 +59,7 @@ While the compass is held, a line above the hotbar shows its state: "Right-click
 
 == Notes ==
 * Config: <code>compass.item</code> in <code>config/e0.cfg</code>, default 3021. Unlike most mods' settings this is the ID shown in game (the item is registered at 3021 − 256). It must be the same on the server and the client.
-* The display keeps its state per game, not per compass: after a relog the needle and the line show "Right-click to pick a biome" again until a new search, and all compasses in one player's inventory show the same target.
+* The display keeps its state in the player's game, not in the compass: it survives relogging, even into another world or server, and the needle and line keep the last target until the game is restarted, which shows "Right-click to pick a biome" again. All compasses in one player's inventory show the same target.
 * In the Aether the compass asks the Aether port for each point's biome region; this needs the Aether port of Enigmatica Zero 0.17.1 or later.
 * Added in Enigmatica Zero 0.17.1; 0.17.2 made picking a biome start the search; 0.17.3 made the needle point to the result and spin while searching.
 

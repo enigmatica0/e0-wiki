@@ -33,7 +33,7 @@ Each ground column takes the first rule it matches, in the order of this table. 
 {| class="wikitable"
 ! Biome !! ID !! Rule
 |-
-| [[#Gumdrop Isle|Gumdrop Isle]] || 247 || within 30 blocks of a [[Gold Dungeon]] site (one per 24 × 24 chunks)
+| [[#Gumdrop Isle|Gumdrop Isle]] || 247 || within 30 blocks of a [[Gold Dungeon]] site (one per 384 × 384-block area)
 |-
 | [[Tainted Reach]] || 246 || inside a Reach disc (radius 96 to 160), 1500 or more blocks out, strangeness 0.9 and more
 |-
@@ -127,7 +127,7 @@ The sections below describe each biome. Mob weights are relative within a biome'
 * Mobs: Aerbunny (4), Zephyrs, Aerwhales.
 
 === Gumdrop Isle ===
-'''Gumdrop Isle''' is the island of a [[Gold Dungeon]] and the area within 30 blocks of its site. There is one gold dungeon site per region of 24 × 24 chunks, placed from the seed. Nothing spawns on it. It is not tainted even where it lies inside a Tainted Reach.
+'''Gumdrop Isle''' is the island of a [[Gold Dungeon]] and the area within 30 blocks of its site. There is at most one gold dungeon site per 384 × 384-block area (24 × 24 chunks; not the biome regions), placed from the seed. Nothing spawns on it. It is not tainted even where it lies inside a Tainted Reach.
 
 === Tainted Reach ===
 The '''[[Tainted Reach]]''' is a disc of dead, tainted land far out (1500 blocks and more, strangeness 0.9 and more), with a high-taint aura that stays inside it and Thaumcraft's tainted animals; see its page.
