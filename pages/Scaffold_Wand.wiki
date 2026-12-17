@@ -7,7 +7,7 @@
 | made       = [[Thaumic Infuser]]
 }}
 
-The '''Scaffold Wand''' is a tool that places [[Incorporeal Scaffold]] at a distance, where the player looks, using scaffold from the player's inventory. Charged with more scaffold, it reaches farther. It is an Enigmatica Zero addition.
+The '''Scaffold Wand''' is a tool that places [[Incorporeal Scaffold]] at a distance, using scaffold from the player's inventory: one block where the player looks, or, in Plane mode, a whole ledge or wall where a fired mote strikes. It also takes scaffold back. Charged with more scaffold, it reaches farther and builds larger patches. It is an Enigmatica Zero addition.
 
 == Obtaining ==
 === Infusion ===
@@ -28,46 +28,70 @@ Requires the research [[Aetheric research#Incorporeal Scaffold|Incorporeal Scaff
 Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from a {{Item|Skyroot Stick|icon=Skyroot Stick.png|size=24px}}, 2 {{Item|Zanite Gemstone|icon=Zanite Gemstone.png|size=24px}}s, a {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}} and 2 {{Item|Incorporeal Scaffold|icon=Incorporeal Scaffold.png|size=24px}}, using 25 [[vis]]. A new wand is at level 0 (reach 4).
 
 == Usage ==
-=== Placing ===
+The wand has two modes, Single and Plane, and five levels. The item's name shows both, for example "Scaffold Wand (Single, reach 8)" or "Scaffold Wand (Plane, 4)" (the patch size k, below).
+
+The mode key switches between them, keeping the level, with a click sound. It is Equivalent Exchange's "Toggle Active" key (G by default) when EE is installed, otherwise the Aether's own "Scaffold Wand Mode" key, also G by default. With the wand in hand, EE's own use of the key only switches EE movement armor, as it does with any item that is not EE's. A wand made before Plane mode existed is in Single mode at its old level.
+
+=== Single mode ===
 Right-clicking, in the air or at a block, places one Incorporeal Scaffold along the player's line of sight:
 * in front of the first block in the way within the wand's reach, on the face the line hits; only blocks with a collision box count, so the line passes through scaffold, plants and liquids (a player climbing inside a scaffold column can use it);
 * if nothing is in the way, at the end of the reach, in the open air.
-Nothing is placed if that spot holds a block other than air, a replaceable block or a liquid, lies outside the world, or may not be edited by the player (spawn protection in the Overworld).
+Nothing is placed if that spot holds a block other than air, a replaceable block (tall grass, vines, snow layers) or a liquid, lies outside the world, or may not be edited by the player (spawn protection in the Overworld).
 
 Each block uses one scaffold from the player's main inventory: from a [[Condensed Scaffold]] first, then loose Incorporeal Scaffold. The wand uses no vis and has no durability. In creative mode it uses nothing. The server places the block.
 
-=== Charging ===
-The wand has five levels; the level sets the reach:
+=== Plane mode ===
+Right-clicking fires a small golden mote that flies straight along the player's line of sight at 3 blocks per tick, without gravity, for up to 48 blocks, leaving a trail of golden sparks. It passes plants, liquids and anything else without a collision box, and the scaffold the player stands in when firing; it stops at the first block with a collision box or at scaffold. A mote that hits nothing just ends and costs nothing.
+
+Where it strikes, a patch of scaffold grows out of the surface. Its size k depends on the wand's level:
 
 {| class="wikitable"
-! Level !! Reach (blocks) !! Scaffold to reach this level
+! Level !! 0 !! 1 !! 2 !! 3 !! 4
 |-
-| 0 || 4 || —
+| k || 2 || 3 || 4 || 6 || 8
 |-
-| 1 || 6 || 16
-|-
-| 2 || 8 || 32
-|-
-| 3 || 12 || 48
-|-
-| 4 || 16 || 64
+| Blocks in a flat patch (4k × k) || 16 || 36 || 64 || 144 || 256
 |}
 
-Pressing the charge key with the wand in hand (and no screen open) raises the level by one, for 16 × the new level scaffold, taken the same way as for placing (160 in total from level 0 to 4). Without enough scaffold, or at level 4, it only clicks. Sneaking while pressing the key lowers the level by one; the scaffold is not returned. The charge key is Equivalent Exchange's "Charge Item" key (V by default) when EE is installed, otherwise the Aether's own "Charge Scaffold Wand" key, also V by default. EE's own use of that key does nothing while the wand is held.
+* '''Which way the surface faces:''' the exposed faces of the solid blocks (and scaffold) within 2 blocks of the struck block are added up and the result snapped to the nearest axis. If the two largest parts are close (the second more than 0.7 of the first), the struck face is used.
+* '''A side''' (a cliff, the flank of an island): a ledge at the height of the struck block, k blocks out from the wall and 4k blocks along it (2k one way, 2k − 1 the other, plus the block in front of the strike). The ledge follows the wall's outline in that layer: at an outer corner it fills the k × k square round the corner, so there are no gaps; at an inner corner it turns along the new wall and the reaches overlap. A straight wall gives 4k × k blocks.
+* '''The ground''' (surface facing up): a wall k blocks tall and 4k wide, standing on the ground across the player's horizontal line of sight (snapped to an axis). Its foot follows the terrain from column to column, up or down by at most max(1, k − 1) blocks per column, so the wall stays connected.
+* '''An underside''' (surface facing down): the same wall hanging down from it.
+* Where the surface runs out (the outline reaches unloaded chunks, or the ground steps more than allowed or falls away), the patch goes on straight for at most k more blocks, then stops.
 
-The level is stored as the item's damage value, and the item's name shows the reach, for example "Scaffold Wand (reach 8)". Level 0 is a little short of a survival player's normal reach of 4.5 blocks, so an uncharged wand mainly adds placing in the air.
+The patch only fills air and replaceable blocks: tall grass, dead bushes, vines, snow layers and also water and lava (which 1.2.5 treats as replaceable). It never replaces any other block: flowers, saplings and the Aether's flowers and Puffgrass are skipped, as are solid blocks, and blocks the player may not edit (spawn protection, as in Single mode). Skipped blocks cost nothing.
 
-=== Plane mode ===
-<!-- TODO(scaffold-plane): Plane mode (aether-mp-port e0/scaffold-plane): how it is switched on, what shape it places, limits, cost. -->
-'''TODO: Plane mode''' (in progress on aether-mp-port branch e0/scaffold-plane).
+The patch grows as a ripple from the block in front of the strike over a few ticks: its radius grows by 1.5 blocks per tick, at most 24 blocks per tick for each player, nearest blocks first. Each block uses one scaffold, from a Condensed Scaffold first, then loose scaffold. When the player runs out, the patch stops, so a short supply builds its middle. The server builds the patch.
 
 === Unravel ===
-<!-- TODO(scaffold-plane): Unravel (aether-mp-port e0/scaffold-plane): what it removes, range, whether scaffold is returned and where it goes. -->
-'''TODO: Unravel''' (in progress on aether-mp-port branch e0/scaffold-plane).
+In Plane mode, sneaking and right-clicking while looking at a scaffold block within reach (the wand's reach, at least 5 blocks; the first block along the line of sight that is scaffold or has a collision box) takes scaffold back: the scaffold connected to that block through faces, up to 256 blocks, nearest first, disappears at once. Blocks the player may not edit stay. The scaffold goes into the player's Condensed Scaffold first (up to 1024 each), then onto loose scaffold stacks and into empty inventory slots; what does not fit is dropped at the player. In creative mode nothing is given back.
+
+If the player sneaks and right-clicks without looking at scaffold, the wand fires a mote as usual.
+
+=== Charging ===
+The level sets the reach in Single mode and k in Plane mode:
+
+{| class="wikitable"
+! Level !! Reach (blocks) !! k !! Scaffold to reach this level
+|-
+| 0 || 4 || 2 || —
+|-
+| 1 || 6 || 3 || 16
+|-
+| 2 || 8 || 4 || 32
+|-
+| 3 || 12 || 6 || 48
+|-
+| 4 || 16 || 8 || 64
+|}
+
+Pressing the charge key with the wand in hand (and no screen open) raises the level by one, for 16 × the new level scaffold, taken the same way as for placing (160 in total from level 0 to 4). Without enough scaffold, or at level 4, it only clicks. Sneaking while pressing the key lowers the level by one; the scaffold is not returned. The charge key is Equivalent Exchange's "Charge Item" key (V by default) when EE is installed, otherwise the Aether's own "Charge Scaffold Wand" key, also V by default. EE's own use of that key does nothing while the wand is held. Charging keeps the mode.
+
+Level 0 is a little short of a survival player's normal reach of 4.5 blocks, so an uncharged wand in Single mode mainly adds placing in the air.
 
 == Notes ==
 * Config: item ID 17120 in <code>config/Aether.cfg</code> (<code>idItemScaffoldWand</code>), shown in game as 17376.
-* Added in Enigmatica Zero 0.18.0.
+* Added in Enigmatica Zero 0.18.0, with Plane mode and Unravel.
 
 == See also ==
 * [[Incorporeal Scaffold]]

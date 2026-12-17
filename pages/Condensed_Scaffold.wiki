@@ -3,10 +3,10 @@
 | type       = Item
 | id         = 17377
 | stack      = 1
-| durability = 512 (the scaffold it holds)
+| durability = 1024 (the scaffold it holds)
 }}
 
-'''Condensed Scaffold''' is an item that holds up to 512 [[Incorporeal Scaffold]] blocks in one inventory slot and places them like the scaffold itself. It is an Enigmatica Zero addition.
+'''Condensed Scaffold''' is an item that holds up to 1024 [[Incorporeal Scaffold]] blocks in one inventory slot and places them like the scaffold itself. It is an Enigmatica Zero addition.
 
 == Obtaining ==
 === Crafting ===
@@ -25,22 +25,21 @@
 The new item holds 8 scaffold. No research is needed, but Incorporeal Scaffold only comes from the [[Scaffold Weaver]].
 
 === Filling ===
-A Condensed Scaffold with 1 to 8 Incorporeal Scaffold anywhere in the crafting grid gives the same item holding that many more (one block from each grid slot, since a recipe takes one item per slot). A fill that would take it over 512 does not match, so nothing is lost. Only one Condensed Scaffold can be in the grid; two cannot be merged.
+A Condensed Scaffold with 1 to 8 Incorporeal Scaffold anywhere in the crafting grid gives the same item holding that many more (one block from each grid slot, since a recipe takes one item per slot). A fill that would take it over 1024 does not match, so nothing is lost. Only one Condensed Scaffold can be in the grid; two cannot be merged.
 
-<!-- TODO(scaffold-plane): capacity 1024 (aether-mp-port e0/scaffold-plane): update the lead, the infobox, the Filling and Notes sections; check whether filling or the recipe changed with it. -->
-'''TODO: capacity 1024''' (in progress on aether-mp-port branch e0/scaffold-plane; this page describes 512).
+The [[Scaffold Weaver]]'s charging slot fills a Condensed Scaffold directly from the scaffold the Weaver makes.
 
 == Usage ==
 Used on a block, it places one Incorporeal Scaffold from its store exactly as the scaffold item would, including extending a scaffold arm or column when used on a scaffold block (see [[Incorporeal Scaffold#Placement|Incorporeal Scaffold]]). In creative mode the store is not used up.
 
-The [[Scaffold Wand]] takes its scaffold from Condensed Scaffold before loose scaffold, both for placing and for charging.
+The [[Scaffold Wand]] takes its scaffold from Condensed Scaffold before loose scaffold, for placing (in both modes) and for charging, and its Unravel puts scaffold back into Condensed Scaffold first.
 
 The durability bar shows how much is left, and the item's name shows the count, for example "Condensed Scaffold (300)". An empty one stays in the inventory as an empty item and can be filled again. There is no recipe to turn it back into loose scaffold.
 
 == Notes ==
-* The stored count is kept as the item's damage value (512 minus the count). The usual repair-by-crafting of two damaged items does not apply to it.
+* The stored count is kept as the item's damage value (1024 minus the count). The usual repair-by-crafting of two damaged items does not apply to it.
 * Config: item ID 17121 in <code>config/Aether.cfg</code> (<code>idItemCondensedScaffold</code>), shown in game as 17377. It exists with or without Thaumcraft.
-* Added in Enigmatica Zero 0.18.0.
+* Added in Enigmatica Zero 0.18.0. Its capacity was 512 at first; an item from then carries no capacity tag and is converted to the new scale, keeping its count, the first time it sits in a player's inventory or is filled or emptied.
 
 == See also ==
 * [[Incorporeal Scaffold]]

@@ -12,7 +12,7 @@
 '''Incorporeal Scaffold''' is a golden, see-through scaffolding block woven from [[vis]] by the [[Scaffold Weaver]]. Players climb inside it like a ladder and stand on top of it, it can be placed in the open air, and it drops nothing when broken. It is an Enigmatica Zero addition to the Aether, from the Aetheric research Incorporeal Scaffold (see [[Aetheric research]]).
 
 == Obtaining ==
-The [[Scaffold Weaver]] makes it from vis, 8 blocks at a time. It cannot be crafted, and breaking it gives nothing back. A [[Condensed Scaffold]] stores up to 512 of it in one item.
+The [[Scaffold Weaver]] makes it from vis, 8 blocks at a time. It cannot be crafted, and breaking it gives nothing back; only the Scaffold Wand's Unravel returns scaffold. A [[Condensed Scaffold]] stores up to 1024 of it in one item.
 
 == Placement ==
 Incorporeal Scaffold needs no support: it can be placed anywhere, in the open air too, and stays where it is put.
@@ -21,9 +21,9 @@ Used on a scaffold block without sneaking, the item extends the scaffold instead
 * on a side: the block goes out horizontally from that side, past any scaffold already there (up to 64 blocks), to the first free block, so clicking the side of an arm lengthens it;
 * on the top: it goes up the column to the first free block above;
 * on the bottom: it goes down the column to the first free block below.
-A free block is air or a replaceable block such as tall grass or snow. If the line ends at another block first, nothing is placed. Sneaking, or using it on any other block, places it against the clicked face like any block. The server decides where the block goes; clients see it when the server sends it.
+A free block is air, a replaceable block such as tall grass or a snow layer, or a liquid. If the line ends at another block first, nothing is placed. Sneaking, or using it on any other block, places it against the clicked face like any block. The server decides where the block goes; clients see it when the server sends it.
 
-The [[Scaffold Wand]] places scaffold at a distance.
+The [[Scaffold Wand]] places scaffold at a distance: one block where the player looks, or in Plane mode a ledge or wall of up to 256 blocks where its mote strikes. Its Unravel takes up to 256 connected scaffold blocks back into the inventory.
 
 == Movement ==
 * The block has no collision box: players and mobs walk into it.
@@ -43,8 +43,6 @@ The player's own client moves them; the server checks the movement with the same
 * Config: block ID 445 in <code>config/Aether.cfg</code> (<code>idBlockIncorporealScaffold</code>). The block exists with or without Thaumcraft, but only the Scaffold Weaver, which needs Thaumcraft, makes it.
 * Until Enigmatica Zero 0.18.0 a scaffold block needed a supported column within 6 blocks, kept that distance as its metadata and vanished without support. Blocks placed before then keep a metadata value that no longer means anything.
 * Added in Enigmatica Zero 0.13.15; the support rule was removed in 0.18.0.
-
-<!-- TODO(scaffold-plane): add what Plane mode and Unravel (aether-mp-port e0/scaffold-plane) change for the block itself, if anything. -->
 
 == See also ==
 * [[Scaffold Weaver]]

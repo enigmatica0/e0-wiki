@@ -28,7 +28,7 @@ Requires the research Incorporeal Scaffold (Aetheric; see [[Aetheric research]])
 }}
 
 == Usage ==
-The Weaver draws pure vis from vis conduits on any of its six sides, as the [[Thaumic Infuser]] does. While it has the vis for a batch and room for the batch in its output slot, it makes a batch of 8 Incorporeal Scaffold every 40 ticks (2 seconds), at 4 blocks per vis, so 2 vis a batch. While it weaves it keeps a suction of 50 on its conduits and golden motes rise from its top.
+The Weaver draws pure vis from vis conduits on any of its six sides, as the [[Thaumic Infuser]] does. While it has the vis for a batch and room for the batch (in its output slot and the charging slot together), it makes a batch of 8 Incorporeal Scaffold every 40 ticks (2 seconds), at 4 blocks per vis, so 2 vis a batch. While it weaves it keeps a suction of 50 on its conduits and golden motes rise from its top.
 
 {| class="wikitable"
 ! !! Without a crystal !! With a crystal
@@ -53,15 +53,17 @@ Right-clicking the Weaver (without sneaking) opens its screen, drawn on the [[Fr
 | Upper left || depleted crystals (take out only)
 |-
 | Right (output) || Incorporeal Scaffold, up to 64 (take out only)
+|-
+| Under the output (charging slot) || one [[Condensed Scaffold]]; a grey Condensed Scaffold is drawn there while it is empty
 |}
 
-The flame shows the vis drawn towards the next batch, the arrow the batch's progress. When the output slot cannot take 8 more blocks, the Weaver stops.
+The flame shows the vis drawn towards the next batch, the arrow the batch's progress. Shift-clicking a crystal sends it to the crystal slot, and a Condensed Scaffold to the charging slot if that slot is empty.
 
-<!-- TODO(scaffold-plane): the Weaver's charging slot (aether-mp-port e0/scaffold-plane): what it charges (Scaffold Wand / Condensed Scaffold?), from what, how fast; update the slot table and the pipe sides. -->
-'''TODO: charging slot''' (in progress on aether-mp-port branch e0/scaffold-plane).
+=== Charging slot ===
+A Condensed Scaffold in the charging slot takes the scaffold the Weaver makes before the output slot does, until it holds 1024; what does not fit goes to the output slot as usual, so a batch is never lost or held back by it. The Weaver weaves while the charging item and the output slot together have room for a whole batch of 8, and stops when they do not. Only a Condensed Scaffold fits in the slot, one at a time.
 
 === Automation ===
-Pipes and other machines that use sided inventories put crystals in from the top and the sides, and take scaffold and depleted crystals out of the bottom.
+Pipes and other machines that use sided inventories put crystals in from the top and the sides, and take scaffold and depleted crystals out of the bottom. They cannot reach the charging slot.
 
 == Mechanics ==
 The numbers are set in <code>config/Aether.cfg</code>, section <code>[scaffold]</code>; the server's values apply:
@@ -87,7 +89,7 @@ Breaking the Weaver drops its contents. Vis drawn towards a batch is kept in the
 == Notes ==
 * NEI has a Scaffold Weaver page (with and without a crystal).
 * Config: block ID 444 (<code>idBlockScaffoldWeaver</code>). The block is only registered when Thaumcraft is installed.
-* Added in Enigmatica Zero 0.13.15. Since 0.13.18 it takes any undepleted crystal, not only Vis crystals.
+* Added in Enigmatica Zero 0.13.15. Since 0.13.18 it takes any undepleted crystal, not only Vis crystals; the charging slot came in 0.18.0. Weavers placed before keep their items.
 
 == See also ==
 * [[Incorporeal Scaffold]]

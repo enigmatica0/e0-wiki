@@ -84,8 +84,8 @@ The Aether runs through a multiplayer port; its fixes of the original's bugs are
 === Items and blocks ===
 * [[Lucky Charm]] – a ring: a fall leaves at least half a heart (0.18.0).
 * [[Incorporeal Scaffold]] and the [[Scaffold Weaver]] – scaffold woven from vis; climb it, stand on it, it drops nothing (0.13.15); no support needed (0.18.0).
-* [[Scaffold Wand]] – places scaffold where the player looks, reach 4 to 16 when charged (0.18.0).
-* [[Condensed Scaffold]] – holds up to 512 scaffold in one item (0.18.0).
+* [[Scaffold Wand]] – places scaffold where the player looks, reach 4 to 16 when charged; in Plane mode its mote grows a scaffold ledge or wall, and sneak-use unravels scaffold back (0.18.0).
+* [[Condensed Scaffold]] – holds up to 1024 scaffold in one item; the Scaffold Weaver's charging slot fills it (0.18.0).
 * '''Zanite Cauldron''' – 7 Zanite Gemstones in a U; the [[Crucible]] is made from it (0.13.0).
 * '''Cleansing Petal''' – cures Aether poison, Poison and Nausea, research Sky Purification (0.13.0).
 * [[Gravitic Bridge]] – a Block of Thaumium, a Gravitic Controller and an Aetheric Input Port in a row project a bridge of light, fuelled by Ambrosium Shards (0.13.0).
