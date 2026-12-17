@@ -16,6 +16,8 @@ Every 5 ticks a swet without a target looks for prey within 6 blocks: the first 
 
 When a swet that is on its first hop touches its target, it swallows it: the target becomes its rider, held inside it. Anything riding the target is thrown off first. Carrying its prey, the swet makes three hops, each higher (upward speed 0.35, 0.45, then 1.25), and when it lands after the third one it bursts, letting the prey out.
 
+Hitting a swet that holds a player with a [[Gravitite Sword]] knocks the player loose at the height where they were held, with no fall damage built up, and launches the swet upward alone; for 2 seconds afterwards it swallows nothing (Enigmatica Zero 0.18.2).
+
 A swet also bursts as soon as it touches water, and an untamed swet bursts when it lands after its third hop. A burst swet leaves no drops.
 
 === Taming and riding ===

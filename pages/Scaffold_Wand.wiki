@@ -28,15 +28,18 @@ Requires the research [[Aetheric research#Incorporeal Scaffold|Incorporeal Scaff
 Made in the {{Item|Thaumic Infuser|icon=Thaumic Infuser.png|size=24px}} from a {{Item|Skyroot Stick|icon=Skyroot Stick.png|size=24px}}, 2 {{Item|Zanite Gemstone|icon=Zanite Gemstone.png|size=24px}}s, a {{Item|Vaporous Crystal|icon=Vaporous Crystal.png|size=24px}} and 2 {{Item|Incorporeal Scaffold|icon=Incorporeal Scaffold.png|size=24px}}, using 25 [[vis]]. A new wand is at level 0 (reach 4).
 
 == Usage ==
-The wand has two modes, Single and Plane, and five levels. The item's name shows both, for example "Scaffold Wand (Single, reach 8)" or "Scaffold Wand (Plane, 4)" (the patch size k, below).
+The wand has two modes, Line and Plane, and five levels. The item's name shows both, for example "Scaffold Wand (Line, reach 8)" or "Scaffold Wand (Plane, 4)" (the patch size k, below).
 
-The mode key switches between them, keeping the level, with a click sound. It is Equivalent Exchange's "Toggle Active" key (G by default) when EE is installed, otherwise the Aether's own "Scaffold Wand Mode" key, also G by default. With the wand in hand, EE's own use of the key only switches EE movement armor, as it does with any item that is not EE's. A wand made before Plane mode existed is in Single mode at its old level.
+The mode key switches between them, keeping the level, with a click sound. It is Equivalent Exchange's "Toggle Active" key (G by default) when EE is installed, otherwise the Aether's own "Scaffold Wand Mode" key, also G by default. With the wand in hand, EE's own use of the key only switches EE movement armor, as it does with any item that is not EE's. A wand made before Plane mode existed is in Line mode at its old level.
 
-=== Single mode ===
-Right-clicking, in the air or at a block, places one Incorporeal Scaffold along the player's line of sight:
-* in front of the first block in the way within the wand's reach, on the face the line hits; only blocks with a collision box count, so the line passes through scaffold, plants and liquids (a player climbing inside a scaffold column can use it);
-* if nothing is in the way, at the end of the reach, in the open air.
-Nothing is placed if that spot holds a block other than air, a replaceable block (tall grass, vines, snow layers) or a liquid, lies outside the world, or may not be edited by the player (spawn protection in the Overworld).
+=== Line mode ===
+Right-clicking, in the air or at a block, lays a line of Incorporeal Scaffold starting at the block under the player's feet (before 0.18.2 this mode, then called Single, placed one block at the end of the reach):
+* '''Direction:''' the direction the player faces, rounded to the nearest of the 8 horizontal directions (north, north-east, east, ...). Diagonal lines are thin: their blocks touch only at the edges. A horizontal line stays at the height of the block under the player's feet; there are no staircases.
+* '''Vertical:''' looking more than 60° up or down lays a straight column instead. Upwards it fills the player's own two blocks, so the player stands inside it.
+* '''Length:''' up to the point the player looks at, measured along the line; if the look hits nothing within reach, the full reach of the wand's level. A diagonal step counts as 1.41 blocks of reach.
+* The solid ground the line starts in is skipped (looking at that ground, for example straight down, sets no limit). Scaffold already along the line is passed and costs nothing. The first other solid block ends the line.
+* It fills air and replaceable blocks (tall grass, vines, snow layers), not water or lava, and nothing the player may not edit (spawn protection in the Overworld).
+The line grows outward from the feet over a few ticks, like a Plane patch.
 
 Each block uses one scaffold from the player's main inventory: from a [[Condensed Scaffold]] first, then loose Incorporeal Scaffold. The wand uses no vis and has no durability. In creative mode it uses nothing. The server places the block.
 
@@ -59,17 +62,17 @@ Where it strikes, a patch of scaffold grows out of the surface. Its size k depen
 * '''An underside''' (surface facing down): the same wall hanging down from it.
 * Where the surface runs out (the outline reaches unloaded chunks, or the ground steps more than allowed or falls away), the patch goes on straight for at most k more blocks, then stops.
 
-The patch only fills air and replaceable blocks: tall grass, dead bushes, vines and snow layers. Unlike Single mode it leaves water and lava alone (from 0.18.1). It never replaces any other block: flowers, saplings and the Aether's flowers and Puffgrass are skipped, as are solid blocks, and blocks the player may not edit (spawn protection, as in Single mode). Skipped blocks cost nothing.
+The patch only fills air and replaceable blocks: tall grass, dead bushes, vines and snow layers. It leaves water and lava alone (from 0.18.1). It never replaces any other block: flowers, saplings and the Aether's flowers and Puffgrass are skipped, as are solid blocks, and blocks the player may not edit (spawn protection, as in Line mode). Skipped blocks cost nothing.
 
 The patch grows as a ripple from the block in front of the strike over a few ticks: its radius grows by 1.5 blocks per tick, at most 24 blocks per tick for each player, nearest blocks first. Each block uses one scaffold, from a Condensed Scaffold first, then loose scaffold. When the player runs out, the patch stops, so a short supply builds its middle. The server builds the patch.
 
 === Unravel ===
-In Plane mode, sneaking and right-clicking while looking at a scaffold block within reach (the wand's reach, at least 5 blocks; the first block along the line of sight that is scaffold or has a collision box) takes scaffold back: the scaffold connected to that block through faces, up to 256 blocks, nearest first, disappears at once. Blocks the player may not edit stay. The scaffold goes into the player's Condensed Scaffold first (up to 1024 each), then onto loose scaffold stacks and into empty inventory slots; what does not fit is dropped at the player. In creative mode nothing is given back.
+In Plane mode, sneaking and right-clicking while looking at a scaffold block within reach (the wand's reach, at least 5 blocks; the first block along the line of sight that is scaffold or has a collision box) takes scaffold back: the scaffold connected to that block through faces, edges or corners (so thin diagonal lines come back whole), up to 256 blocks, nearest first, disappears at once. Blocks the player may not edit stay. The scaffold goes into the player's Condensed Scaffold first (up to 1024 each), then onto loose scaffold stacks and into empty inventory slots; what does not fit is dropped at the player. In creative mode nothing is given back.
 
 If the player sneaks and right-clicks without looking at scaffold, the wand fires a mote as usual.
 
 === Charging ===
-The level sets the reach in Single mode and k in Plane mode:
+The level sets the reach in Line mode and k in Plane mode:
 
 {| class="wikitable"
 ! Level !! Reach (blocks) !! k !! Scaffold to reach this level
@@ -87,11 +90,11 @@ The level sets the reach in Single mode and k in Plane mode:
 
 Pressing the charge key with the wand in hand (and no screen open) raises the level by one, for 16 × the new level scaffold, taken the same way as for placing (160 in total from level 0 to 4). Without enough scaffold, or at level 4, it only clicks. Sneaking while pressing the key lowers the level by one; the scaffold is not returned. The charge key is Equivalent Exchange's "Charge Item" key (V by default) when EE is installed, otherwise the Aether's own "Charge Scaffold Wand" key, also V by default. EE's own use of that key does nothing while the wand is held. Charging keeps the mode.
 
-Level 0 is a little short of a survival player's normal reach of 4.5 blocks, so an uncharged wand in Single mode mainly adds placing in the air.
+Level 0 is a little short of a survival player's normal reach of 4.5 blocks, so an uncharged wand in Line mode makes short lines.
 
 == Notes ==
 * Config: item ID 17120 in <code>config/Aether.cfg</code> (<code>idItemScaffoldWand</code>), shown in game as 17376.
-* Added in Enigmatica Zero 0.18.0, with Plane mode and Unravel.
+* Added in Enigmatica Zero 0.18.0, with Plane mode and Unravel. 0.18.2 turned the first mode (Single, one block) into Line mode.
 
 == See also ==
 * [[Incorporeal Scaffold]]

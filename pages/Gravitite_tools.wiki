@@ -45,7 +45,7 @@ Right-clicking with the pickaxe, shovel or axe traces up to 5 blocks along the p
 A floating block removes the block it came from and rises, its upward speed growing by 0.04 blocks per tick (with 2% drag per tick). If it hits a ceiling, it is placed back as a block just below it, where the space allows. After 100 ticks (5 seconds) in flight it disappears, and the block is lost.
 
 === Sword ===
-A hit with the Gravitite Sword that damages the target adds 1 to the target's upward speed, throwing it into the air, and costs 1 durability.
+A hit with the Gravitite Sword that damages the target adds 1 to the target's upward speed, throwing it into the air, and costs 1 durability. A [[Swet]] holding a player lets go of them first, so it flies up alone and the player stays where they were held (Enigmatica Zero 0.18.2).
 
 === Golden amber ===
 Cutting a [[Golden Oak Log]] with a Gravitite Axe has a 1 in 2 chance to drop 2 or 3 [[Golden Amber]] (also with the [[Zanite tools|Zanite Axe]]).
