@@ -59,7 +59,7 @@ Where it strikes, a patch of scaffold grows out of the surface. Its size k depen
 * '''An underside''' (surface facing down): the same wall hanging down from it.
 * Where the surface runs out (the outline reaches unloaded chunks, or the ground steps more than allowed or falls away), the patch goes on straight for at most k more blocks, then stops.
 
-The patch only fills air and replaceable blocks: tall grass, dead bushes, vines, snow layers and also water and lava (which 1.2.5 treats as replaceable). It never replaces any other block: flowers, saplings and the Aether's flowers and Puffgrass are skipped, as are solid blocks, and blocks the player may not edit (spawn protection, as in Single mode). Skipped blocks cost nothing.
+The patch only fills air and replaceable blocks: tall grass, dead bushes, vines and snow layers. Unlike Single mode it leaves water and lava alone (from 0.18.1). It never replaces any other block: flowers, saplings and the Aether's flowers and Puffgrass are skipped, as are solid blocks, and blocks the player may not edit (spawn protection, as in Single mode). Skipped blocks cost nothing.
 
 The patch grows as a ripple from the block in front of the strike over a few ticks: its radius grows by 1.5 blocks per tick, at most 24 blocks per tick for each player, nearest blocks first. Each block uses one scaffold, from a Condensed Scaffold first, then loose scaffold. When the player runs out, the patch stops, so a short supply builds its middle. The server builds the patch.
 
